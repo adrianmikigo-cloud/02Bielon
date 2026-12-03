@@ -13,6 +13,7 @@ Adres publiczny: <https://adrianmikigo-cloud.github.io/02Bielon/FREAK_FIGHT_POLS
 - filtr po federacji, sortowanie po popularności, nazwisku i pseudonimie,
 - losowanie zawodnika, licznik wyników, komunikat o braku wyników,
 - karta z głównym zdjęciem, pseudonimem, tytułem, opisem i federacjami,
+- do 10 kadrów na osobę, w tym osobna partia zbliżeń twarzy i mimiki,
 - podgląd galerii: duże zdjęcie, miniatury, strzałki, klawiatura, ESC, swipe na telefonie,
 - obsługa brakujących i zduplikowanych zdjęć (czytelny placeholder, bez udawania pliku),
 - lazy loading, responsywna siatka, ciemny motyw z czerwono-pomarańczowymi akcentami.
@@ -30,6 +31,7 @@ FREAK_FIGHT_POLSKA/
 ├── data/
 │   ├── fighters.json
 │   ├── image_sources.json
+│   ├── faces_sources.json
 │   └── download_report.json
 └── tools/
     ├── build_data.py
@@ -44,18 +46,22 @@ Nazwy katalogów odpowiadają identyfikatorom: `najman`, `ferrari`, `don-kasjo`,
 
 ## Zdjęcia — metodologia i ograniczenia
 
-Zdjęcia pozyskano z **publicznych wyników wyszukiwania obrazów**. Dla każdej postaci
-pobrano pięć plików i zapisano adres strony źródłowej w `data/image_sources.json`.
+Zdjęcia pozyskano z **publicznych wyników wyszukiwania obrazów** w dwóch turach:
+portret/gala (5 plików) oraz zbliżenia twarzy i mimiki (5 plików). Każdy plik ma zapisany
+adres strony źródłowej w `data/image_sources.json`; adresy dodatkowej tury znajdują się
+w `data/faces_sources.json`.
 
-- `downloaded: true` — plik faktycznie znajduje się w repozytorium (150),
+- `downloaded: true` — plik faktycznie znajduje się w repozytorium (300),
 - `available: false` — kadr zbiorowy, kolaż, grafika z podpisami lub osoba
-  niepotwierdzona; slot pozostaje **do uzupełnienia** (31 z 150),
+  niepotwierdzona; slot pozostaje **do uzupełnienia** (119 z 300),
 - `verified: true` — źródłem jest profil zawodnika (FAME, FameLive, Tapology, Wikipedia/Commons),
 - `verified: false` — materiał poglądowy z artykułu lub galerii gali; tożsamość i prawa
   wymagają ręcznego potwierdzenia,
 - duplikaty wykrywane są przez SHA-256 oraz perceptual hash (dHash, Hamming ≤ 3),
 - brak weryfikacji nie jest ukrywany — karta i podgląd pokazują odpowiedni status,
-- 19 postaci ma obecnie mniej niż 5 użytecznych kadrów; pełna lista w
+- galeria w portalu pokazuje wyłącznie użyteczne kadry (181 zdjęć), a liczbę
+  pominiętych slotów podaje w podglądzie i w raporcie,
+- 8 postaci ma mniej niż 5 użytecznych kadrów; pełna lista w
   `data/download_report.json` (`fightersNeedingImages`).
 
 **Prawa autorskie:** pliki nie są własnością projektu. Portal używa ich poglądowo i podaje

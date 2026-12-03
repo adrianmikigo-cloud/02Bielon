@@ -1,14 +1,14 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T20:58:00.118609+00:00",
+  "generatedAt": "2026-12-03T21:08:41.071563+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 103,
+    "directories": 104,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
     "mediaSubtitles": 6,
-    "feedItems": 338,
-    "feedImages": 247,
+    "feedItems": 488,
+    "feedImages": 397,
     "feedVideos": 45,
     "feedAudio": 40,
     "feedSubtitles": 6,
@@ -3302,7 +3302,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/alanik",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Alanik — walka",
+      "title": "Walka",
       "type": "image",
       "extension": "jpg",
       "size": 109914,
@@ -3311,6 +3311,91 @@ window.PORTFOLIO_DATA = {
       "duration": null,
       "source": "",
       "position": 193
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/alanik",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Alanik — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 86856,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 194
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/alanik",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 86001,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 195
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/alanik",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Alanik — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 25404,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 196
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/alanik",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Alanik — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 101730,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 197
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/alanik",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 108434,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 198
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/01_media.jpg",
@@ -3327,7 +3412,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 194
+      "position": 199
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/02_portret.jpg",
@@ -3344,7 +3429,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 195
+      "position": 200
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/03_media.jpg",
@@ -3361,7 +3446,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 196
+      "position": 201
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/04_media.jpg",
@@ -3378,7 +3463,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 197
+      "position": 202
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/05_media.jpg",
@@ -3395,7 +3480,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 198
+      "position": 203
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/aroy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 84669,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 204
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/aroy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Aroy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 61594,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 205
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/aroy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 127073,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 206
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/aroy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Aroy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 149251,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 207
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/aroy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Aroy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 46001,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 208
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/01_media.jpg",
@@ -3404,7 +3574,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/bandura",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Bandura — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 62935,
@@ -3412,7 +3582,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 199
+      "position": 209
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/02_media.jpg",
@@ -3429,7 +3599,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 200
+      "position": 210
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/03_media.jpg",
@@ -3446,7 +3616,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 201
+      "position": 211
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/04_media.jpg",
@@ -3463,7 +3633,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 202
+      "position": 212
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/05_media.jpg",
@@ -3472,7 +3642,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/bandura",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Bandura — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 18218,
@@ -3480,7 +3650,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 203
+      "position": 213
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bandura",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Bandura — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 37892,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 214
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bandura",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 62935,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 215
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bandura",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 72431,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 216
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bandura",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 74201,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 217
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bandura",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 82470,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 218
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/01_media.jpg",
@@ -3497,7 +3752,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 204
+      "position": 219
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/02_media.jpg",
@@ -3506,7 +3761,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/bonus",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Bonus BGC — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 69241,
@@ -3514,7 +3769,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 205
+      "position": 220
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/03_media.jpg",
@@ -3531,7 +3786,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 206
+      "position": 221
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/04_media.jpg",
@@ -3540,7 +3795,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/bonus",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Bonus BGC — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 78215,
@@ -3548,7 +3803,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 207
+      "position": 222
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/05_media.jpg",
@@ -3557,7 +3812,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/bonus",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Bonus BGC — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 48060,
@@ -3565,7 +3820,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 208
+      "position": 223
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bonus",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 42212,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 224
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bonus",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Bonus BGC — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 27866,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 225
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bonus",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 70154,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 226
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bonus",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 69241,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 227
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/bonus",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Bonus BGC — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 23534,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 228
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/01_media.jpg",
@@ -3582,7 +3922,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 209
+      "position": 229
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/02_media.jpg",
@@ -3599,7 +3939,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 210
+      "position": 230
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/03_media.jpg",
@@ -3616,7 +3956,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 211
+      "position": 231
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/04_media.jpg",
@@ -3633,7 +3973,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 212
+      "position": 232
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/05_media.jpg",
@@ -3650,7 +3990,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 213
+      "position": 233
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/boxdel",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Boxdel — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 47037,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 234
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/boxdel",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Boxdel — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 96319,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 235
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/boxdel",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Boxdel — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 38515,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 236
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/boxdel",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 36246,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 237
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/boxdel",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 38651,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 238
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/01_walka.jpg",
@@ -3667,7 +4092,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 214
+      "position": 239
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/02_media.jpg",
@@ -3684,7 +4109,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 215
+      "position": 240
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/03_walka.jpg",
@@ -3701,7 +4126,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 216
+      "position": 241
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/04_portret.jpg",
@@ -3718,7 +4143,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 217
+      "position": 242
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/05_media.jpg",
@@ -3735,7 +4160,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 218
+      "position": 243
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/daro-lew",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 87678,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 244
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/daro-lew",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Daro Lew — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 84978,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 245
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/daro-lew",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 50952,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 246
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/daro-lew",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 59177,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 247
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/daro-lew",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Daro Lew — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 84994,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 248
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/01_walka.jpg",
@@ -3752,7 +4262,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 219
+      "position": 249
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/02_walka.jpg",
@@ -3769,7 +4279,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 220
+      "position": 250
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/03_walka.jpg",
@@ -3786,7 +4296,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 221
+      "position": 251
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/04_walka.jpg",
@@ -3803,7 +4313,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 222
+      "position": 252
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/05_walka.jpg",
@@ -3820,7 +4330,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 223
+      "position": 253
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/dawid-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 120960,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 254
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/dawid-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Crazy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 126201,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 255
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/dawid-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Crazy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 125658,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 256
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/dawid-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Crazy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 85068,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 257
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/dawid-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Crazy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 104119,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 258
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/01_portret.jpg",
@@ -3829,7 +4424,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/denis-zalecki",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Bad Boy — portret",
+      "title": "Portret",
       "type": "image",
       "extension": "jpg",
       "size": 65611,
@@ -3837,7 +4432,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 224
+      "position": 259
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/02_media.jpg",
@@ -3854,7 +4449,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 225
+      "position": 260
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/03_walka.jpg",
@@ -3871,7 +4466,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 226
+      "position": 261
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/04_walka.jpg",
@@ -3888,7 +4483,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 227
+      "position": 262
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/05_media.jpg",
@@ -3897,7 +4492,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/denis-zalecki",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Bad Boy — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 52077,
@@ -3905,7 +4500,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 228
+      "position": 263
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/denis-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 65611,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 264
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/denis-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 106920,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 265
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/denis-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Bad Boy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 45656,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 266
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/denis-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 109361,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 267
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/denis-zalecki",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 130691,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 268
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/01_walka.jpg",
@@ -3914,7 +4594,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/don-diego",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Don Diego — walka",
+      "title": "Walka",
       "type": "image",
       "extension": "jpg",
       "size": 156405,
@@ -3922,7 +4602,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 229
+      "position": 269
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/02_portret.jpg",
@@ -3939,7 +4619,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 230
+      "position": 270
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/03_walka.jpg",
@@ -3956,7 +4636,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 231
+      "position": 271
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/04_media.jpg",
@@ -3973,7 +4653,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 232
+      "position": 272
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/05_walka.jpg",
@@ -3990,7 +4670,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 233
+      "position": 273
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-diego",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 44655,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 274
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-diego",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 129950,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 275
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-diego",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Don Diego — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 114370,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 276
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-diego",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 86110,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 277
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-diego",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 42921,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 278
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/01_portret.jpg",
@@ -4007,7 +4772,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 234
+      "position": 279
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/02_media.jpg",
@@ -4024,7 +4789,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 235
+      "position": 280
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/03_portret.jpg",
@@ -4041,7 +4806,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 236
+      "position": 281
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/04_media.jpg",
@@ -4058,7 +4823,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 237
+      "position": 282
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/05_media.jpg",
@@ -4075,7 +4840,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 238
+      "position": 283
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-kasjo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Don Kasjo — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 40608,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 284
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-kasjo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 85128,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 285
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-kasjo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 16998,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 286
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-kasjo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 47752,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 287
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/don-kasjo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 31623,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 288
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/01_media.jpg",
@@ -4092,7 +4942,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 239
+      "position": 289
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/02_media.jpg",
@@ -4109,7 +4959,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 240
+      "position": 290
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/03_media.jpg",
@@ -4118,7 +4968,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/fagata",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Fagata — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 78289,
@@ -4126,7 +4976,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 241
+      "position": 291
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/04_media.jpg",
@@ -4143,7 +4993,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 242
+      "position": 292
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/05_media.jpg",
@@ -4152,7 +5002,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/fagata",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Fagata — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 111346,
@@ -4160,7 +5010,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 243
+      "position": 293
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/fagata",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Fagata — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 78680,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 294
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/fagata",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 69136,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 295
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/fagata",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 62642,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 296
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/fagata",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Fagata — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 29550,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 297
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/fagata",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 14511,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 298
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/01_walka.jpg",
@@ -4177,7 +5112,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 244
+      "position": 299
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/02_walka.jpg",
@@ -4194,7 +5129,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 245
+      "position": 300
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/03_walka.jpg",
@@ -4211,7 +5146,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 246
+      "position": 301
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/04_walka.jpg",
@@ -4228,7 +5163,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 247
+      "position": 302
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/05_walka.jpg",
@@ -4245,7 +5180,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 248
+      "position": 303
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/ferrari",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Ferrari — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 103051,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 304
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/ferrari",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Ferrari — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 103776,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 305
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/ferrari",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 107860,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 306
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/ferrari",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Ferrari — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 72549,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 307
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/ferrari",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 127731,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 308
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/01_media.jpg",
@@ -4262,7 +5282,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 249
+      "position": 309
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/02_media.jpg",
@@ -4279,7 +5299,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 250
+      "position": 310
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/03_media.jpg",
@@ -4296,7 +5316,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 251
+      "position": 311
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/04_media.jpg",
@@ -4305,7 +5325,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/gimper",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Gimper — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 41735,
@@ -4313,7 +5333,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 252
+      "position": 312
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/05_media.jpg",
@@ -4322,7 +5342,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/gimper",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Gimper — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 40843,
@@ -4330,7 +5350,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 253
+      "position": 313
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/gimper",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Gimper — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 36561,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 314
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/gimper",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Gimper — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 123905,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 315
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/gimper",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Gimper — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 106573,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 316
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/gimper",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 51507,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 317
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/gimper",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Gimper — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 147633,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 318
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/01_media.jpg",
@@ -4347,7 +5452,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 254
+      "position": 319
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/02_media.jpg",
@@ -4364,7 +5469,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 255
+      "position": 320
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/03_media.jpg",
@@ -4373,7 +5478,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/kubanczyk",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Kubańczyk — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 150205,
@@ -4381,7 +5486,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 256
+      "position": 321
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/04_media.jpg",
@@ -4398,7 +5503,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 257
+      "position": 322
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/05_media.jpg",
@@ -4407,7 +5512,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/kubanczyk",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Kubańczyk — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 80690,
@@ -4415,7 +5520,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 258
+      "position": 323
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/kubanczyk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 65235,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 324
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/kubanczyk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 48574,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 325
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/kubanczyk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 63170,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 326
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/kubanczyk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Kubańczyk — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 35465,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 327
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/kubanczyk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 20101,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 328
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/01_media.jpg",
@@ -4424,7 +5614,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/lexy",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Lexy — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 46774,
@@ -4432,7 +5622,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 259
+      "position": 329
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/02_media.jpg",
@@ -4449,7 +5639,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 260
+      "position": 330
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/03_media.jpg",
@@ -4458,7 +5648,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/lexy",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Lexy — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 75339,
@@ -4466,7 +5656,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 261
+      "position": 331
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/04_media.jpg",
@@ -4475,7 +5665,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/lexy",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Lexy — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 22629,
@@ -4483,7 +5673,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 262
+      "position": 332
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/05_media.jpg",
@@ -4500,7 +5690,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 263
+      "position": 333
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lexy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 94462,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 334
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lexy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 123719,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 335
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lexy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Lexy — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 64429,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 336
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lexy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 75950,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 337
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lexy",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 86376,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 338
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/01_media.jpg",
@@ -4509,7 +5784,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/lil-masti",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Lil Masti — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 85853,
@@ -4517,7 +5792,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 264
+      "position": 339
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/02_media.jpg",
@@ -4534,7 +5809,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 265
+      "position": 340
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/03_media.jpg",
@@ -4551,7 +5826,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 266
+      "position": 341
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/04_media.jpg",
@@ -4568,7 +5843,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 267
+      "position": 342
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/05_media.jpg",
@@ -4585,7 +5860,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 268
+      "position": 343
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lil-masti",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 85853,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 344
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lil-masti",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Lil Masti — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 135809,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 345
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lil-masti",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 125744,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 346
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lil-masti",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Lil Masti — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 62533,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 347
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/lil-masti",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Lil Masti — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 159106,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 348
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/01_media.jpg",
@@ -4602,7 +5962,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 269
+      "position": 349
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/02_media.jpg",
@@ -4619,7 +5979,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 270
+      "position": 350
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/03_media.jpg",
@@ -4636,7 +5996,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 271
+      "position": 351
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/04_media.jpg",
@@ -4653,7 +6013,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 272
+      "position": 352
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/05_media.jpg",
@@ -4662,7 +6022,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/linkimaster",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Linkimaster — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 24672,
@@ -4670,7 +6030,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 273
+      "position": 353
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/linkimaster",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 84371,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 354
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/linkimaster",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 69161,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 355
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/linkimaster",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 78332,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 356
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/linkimaster",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 189549,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 357
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/linkimaster",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 29092,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 358
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/01_media.jpg",
@@ -4687,7 +6132,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 274
+      "position": 359
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/02_media.jpg",
@@ -4704,7 +6149,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 275
+      "position": 360
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/03_media.jpg",
@@ -4721,7 +6166,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 276
+      "position": 361
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/04_media.jpg",
@@ -4730,7 +6175,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/magical",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Magical — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 21872,
@@ -4738,7 +6183,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 277
+      "position": 362
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/05_media.jpg",
@@ -4747,7 +6192,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/magical",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Magical — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 35202,
@@ -4755,7 +6200,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 278
+      "position": 363
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/magical",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 74863,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 364
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/magical",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 70986,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 365
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/magical",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 67443,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 366
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/magical",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Magical — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 72064,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 367
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/magical",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 32692,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 368
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/01_portret.jpg",
@@ -4772,7 +6302,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 279
+      "position": 369
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/02_media.jpg",
@@ -4789,7 +6319,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 280
+      "position": 370
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/03_walka.jpg",
@@ -4798,7 +6328,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/mini-majk",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Mini Majk — walka",
+      "title": "Walka",
       "type": "image",
       "extension": "jpg",
       "size": 56128,
@@ -4806,7 +6336,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 281
+      "position": 371
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/04_media.jpg",
@@ -4823,7 +6353,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 282
+      "position": 372
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/05_media.jpg",
@@ -4832,7 +6362,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/mini-majk",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Mini Majk — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 43594,
@@ -4840,7 +6370,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 283
+      "position": 373
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/mini-majk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 30769,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 374
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/mini-majk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 43594,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 375
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/mini-majk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 119166,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 376
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/mini-majk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 56128,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 377
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/mini-majk",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mini Majk — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 83276,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 378
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/01_media.jpg",
@@ -4857,7 +6472,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 284
+      "position": 379
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/02_media.jpg",
@@ -4874,7 +6489,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 285
+      "position": 380
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/03_media.jpg",
@@ -4891,7 +6506,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 286
+      "position": 381
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/04_konferencja.jpg",
@@ -4900,7 +6515,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/muran",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Muran — konferencja",
+      "title": "Konferencja",
       "type": "image",
       "extension": "jpg",
       "size": 55910,
@@ -4908,7 +6523,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 287
+      "position": 382
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/05_media.jpg",
@@ -4925,7 +6540,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 288
+      "position": 383
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/muran",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Muran — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 111845,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 384
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/muran",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Muran — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 69317,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 385
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/muran",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Muran — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 15527,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 386
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/muran",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Muran — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 91300,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 387
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/muran",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 78791,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 388
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/01_media.jpg",
@@ -4942,7 +6642,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 289
+      "position": 389
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/02_media.jpg",
@@ -4959,7 +6659,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 290
+      "position": 390
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/03_portret.jpg",
@@ -4976,7 +6676,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 291
+      "position": 391
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/04_portret.jpg",
@@ -4993,7 +6693,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 292
+      "position": 392
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/05_media.jpg",
@@ -5010,7 +6710,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 293
+      "position": 393
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/najman",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Cesarz / El Testosteron — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 76395,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 394
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/najman",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 73993,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 395
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/najman",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 76109,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 396
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/najman",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 56211,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 397
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/najman",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 87007,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 398
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/01_media.jpg",
@@ -5027,7 +6812,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 294
+      "position": 399
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/02_media.jpg",
@@ -5044,7 +6829,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 295
+      "position": 400
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/03_media.jpg",
@@ -5061,7 +6846,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 296
+      "position": 401
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/04_media.jpg",
@@ -5070,7 +6855,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/natan",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Bóg Estetyki — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 70994,
@@ -5078,7 +6863,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 297
+      "position": 402
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/05_media.jpg",
@@ -5095,7 +6880,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 298
+      "position": 403
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/natan",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 53057,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 404
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/natan",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 35754,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 405
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/natan",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Bóg Estetyki — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 33169,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 406
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/natan",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 70994,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 407
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/natan",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 35763,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 408
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/01_media.jpg",
@@ -5112,7 +6982,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 299
+      "position": 409
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/02_media.jpg",
@@ -5129,7 +6999,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 300
+      "position": 410
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/03_konferencja.jpg",
@@ -5146,7 +7016,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 301
+      "position": 411
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/04_media.jpg",
@@ -5163,7 +7033,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 302
+      "position": 412
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/05_media.jpg",
@@ -5180,7 +7050,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 303
+      "position": 413
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/polak",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 119971,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 414
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/polak",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Polak — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 70966,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 415
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/polak",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Polak — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 48992,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 416
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/polak",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 131693,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 417
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/polak",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 27306,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 418
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/01_media.jpg",
@@ -5197,7 +7152,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 304
+      "position": 419
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/02_portret.jpg",
@@ -5214,7 +7169,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 305
+      "position": 420
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/03_media.jpg",
@@ -5231,7 +7186,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 306
+      "position": 421
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/04_walka.jpg",
@@ -5248,7 +7203,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 307
+      "position": 422
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/05_media.jpg",
@@ -5265,7 +7220,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 308
+      "position": 423
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/popek",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Popek Monster — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 129172,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 424
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/popek",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Popek Monster — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 93525,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 425
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/popek",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 68390,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 426
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/popek",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Popek Monster — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 76342,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 427
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/popek",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Popek Monster — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 13343,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 428
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/01_media.jpg",
@@ -5274,7 +7314,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/rafonix",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Rafonix — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 80947,
@@ -5282,7 +7322,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 309
+      "position": 429
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/02_media.jpg",
@@ -5299,7 +7339,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 310
+      "position": 430
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/03_media.jpg",
@@ -5316,7 +7356,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 311
+      "position": 431
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/04_media.jpg",
@@ -5333,7 +7373,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 312
+      "position": 432
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/05_media.jpg",
@@ -5350,7 +7390,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 313
+      "position": 433
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/rafonix",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 63597,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 434
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/rafonix",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Rafonix — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 62189,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 435
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/rafonix",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 80947,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 436
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/rafonix",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 84073,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 437
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/rafonix",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 122855,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 438
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/01_media.jpg",
@@ -5367,7 +7492,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 314
+      "position": 439
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/02_media.jpg",
@@ -5384,7 +7509,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 315
+      "position": 440
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/03_media.jpg",
@@ -5401,7 +7526,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 316
+      "position": 441
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/04_media.jpg",
@@ -5410,7 +7535,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/tromba",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Tromba — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 73148,
@@ -5418,7 +7543,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 317
+      "position": 442
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/05_walka.jpg",
@@ -5435,7 +7560,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 318
+      "position": 443
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/tromba",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Tromba — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 48281,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 444
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/tromba",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 88627,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 445
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/tromba",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Tromba — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 49031,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 446
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/tromba",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 53267,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 447
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/tromba",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Tromba — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 69867,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 448
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/01_walka.jpg",
@@ -5444,7 +7654,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/wampir",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Wampir — walka",
+      "title": "Walka",
       "type": "image",
       "extension": "jpg",
       "size": 157836,
@@ -5452,7 +7662,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 319
+      "position": 449
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/02_walka.jpg",
@@ -5469,7 +7679,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 320
+      "position": 450
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/03_walka.jpg",
@@ -5486,7 +7696,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 321
+      "position": 451
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/04_walka.jpg",
@@ -5503,7 +7713,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 322
+      "position": 452
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/05_walka.jpg",
@@ -5520,7 +7730,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 323
+      "position": 453
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wampir",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 108340,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 454
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wampir",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 74369,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 455
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wampir",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 56623,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 456
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wampir",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Wampir — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 93532,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 457
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wampir",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 149346,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 458
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/01_walka.jpg",
@@ -5537,7 +7832,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 324
+      "position": 459
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/02_walka.jpg",
@@ -5546,7 +7841,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/wiewior",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Wiewiór — walka",
+      "title": "Walka",
       "type": "image",
       "extension": "jpg",
       "size": 137454,
@@ -5554,7 +7849,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 325
+      "position": 460
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/03_portret.jpg",
@@ -5571,7 +7866,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 326
+      "position": 461
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/04_media.jpg",
@@ -5580,7 +7875,7 @@ window.PORTFOLIO_DATA = {
       "folder": "assets/zawodnicy/wiewior",
       "category": "assets",
       "categoryLabel": "Freak Fight Legendy",
-      "title": "Wiewiór — media",
+      "title": "Media",
       "type": "image",
       "extension": "jpg",
       "size": 60449,
@@ -5588,7 +7883,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 327
+      "position": 462
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/05_walka.jpg",
@@ -5605,7 +7900,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 328
+      "position": 463
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wiewior",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Wiewiór — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 123024,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 464
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wiewior",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 60449,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 465
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wiewior",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Wiewiór — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 31979,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 466
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wiewior",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Wiewiór — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 96157,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 467
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/wiewior",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Wiewiór — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 65676,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 468
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/01_walka.jpg",
@@ -5622,7 +8002,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 329
+      "position": 469
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/02_walka.jpg",
@@ -5639,7 +8019,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 330
+      "position": 470
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/03_walka.jpg",
@@ -5656,7 +8036,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 331
+      "position": 471
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/04_walka.jpg",
@@ -5673,7 +8053,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 332
+      "position": 472
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/05_walka.jpg",
@@ -5690,7 +8070,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 333
+      "position": 473
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/xayoo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 93707,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 474
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/xayoo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 35784,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 475
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/xayoo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 67292,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 476
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/xayoo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 83790,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 477
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/xayoo",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Xayoo — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 57526,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 478
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/01_portret.jpg",
@@ -5707,7 +8172,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 334
+      "position": 479
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/02_media.jpg",
@@ -5724,7 +8189,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 335
+      "position": 480
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/03_media.jpg",
@@ -5741,7 +8206,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 336
+      "position": 481
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/04_media.jpg",
@@ -5758,7 +8223,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 337
+      "position": 482
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/05_media.jpg",
@@ -5775,7 +8240,92 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 338
+      "position": 483
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/06_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/zusje",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 58061,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 484
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/07_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/zusje",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Zusje — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 166879,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 485
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/08_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/zusje",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 69888,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 486
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/09_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/zusje",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Zusje — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 116791,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 487
+    },
+    {
+      "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/10_mimika.jpg",
+      "root": "FREAK_FIGHT_POLSKA",
+      "collection": "Polish Freak Fight Legends",
+      "folder": "assets/zawodnicy/zusje",
+      "category": "assets",
+      "categoryLabel": "Freak Fight Legendy",
+      "title": "Zusje — mimika",
+      "type": "image",
+      "extension": "jpg",
+      "size": 183431,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 488
     }
   ],
   "directories": [
@@ -6062,11 +8612,11 @@ window.PORTFOLIO_DATA = {
           "name": "README.md",
           "path": "FREAK_FIGHT_POLSKA/README.md",
           "extension": "md",
-          "size": 3795,
-          "text": "# POLISH FREAK FIGHT LEGENDS\n\nPortal encyklopedyczno-rozrywkowy poświęcony **30 postaciom polskiego świata freak fightów**:\npseudonimy, autorskie humorystyczne opisy, federacje, wyszukiwarka, filtry, losowanie\nzawodnika i galerie zdjęć z zapisanymi źródłami.\n\nAdres publiczny: <https://adrianmikigo-cloud.github.io/02Bielon/FREAK_FIGHT_POLSKA/>\n\n## Funkcje\n\n- baza dokładnie **30 postaci** z podanej listy,\n- wyszukiwanie po nazwisku, pseudonimie i tytule (bez wrażliwości na polskie znaki),\n- filtr po federacji, sortowanie po popularności, nazwisku i pseudonimie,\n- losowanie zawodnika, licznik wyników, komunikat o braku wyników,\n- karta z głównym zdjęciem, pseudonimem, tytułem, opisem i federacjami,\n- podgląd galerii: duże zdjęcie, miniatury, strzałki, klawiatura, ESC, swipe na telefonie,\n- obsługa brakujących i zduplikowanych zdjęć (czytelny placeholder, bez udawania pliku),\n- lazy loading, responsywna siatka, ciemny motyw z czerwono-pomarańczowymi akcentami.\n\n## Struktura\n\n```\nFREAK_FIGHT_POLSKA/\n├── index.html\n├── README.md\n├── assets/\n│   ├── css/style.css\n│   ├── js/app.js\n│   └── zawodnicy/<id>/01_media.jpg … 05_*.jpg\n├── data/\n│   ├── fighters.json\n│   ├── image_sources.json\n│   └── download_report.json\n└── tools/\n    ├── build_data.py\n    └── quality_check.py\n```\n\nNazwy katalogów odpowiadają identyfikatorom: `najman`, `ferrari`, `don-kasjo`, `boxdel`,\n`polak`, `wiewior`, `natan`, `denis-zalecki`, `dawid-zalecki`, `aroy`, `linkimaster`,\n`fagata`, `lexy`, `zusje`, `lil-masti`, `bonus`, `popek`, `muran`, `magical`, `rafonix`,\n`xayoo`, `bandura`, `tromba`, `gimper`, `mini-majk`, `kubanczyk`, `don-diego`, `wampir`,\n`daro-lew`, `alanik`.\n\n## Zdjęcia — metodologia i ograniczenia\n\nZdjęcia pozyskano z **publicznych wyników wyszukiwania obrazów**. Dla każdej postaci\npobrano pięć plików i zapisano adres strony źródłowej w `data/image_sources.json`.\n\n- `downloaded: true` — plik faktycznie znajduje się w repozytorium (150),\n- `available: false` — kadr zbiorowy, kolaż, grafika z podpisami lub osoba\n  niepotwierdzona; slot pozostaje **do uzupełnienia** (31 z 150),\n- `verified: true` — źródłem jest profil zawodnika (FAME, FameLive, Tapology, Wikipedia/Commons),\n- `verified: false` — materiał poglądowy z artykułu lub galerii gali; tożsamość i prawa\n  wymagają ręcznego potwierdzenia,\n- duplikaty wykrywane są przez SHA-256 oraz perceptual hash (dHash, Hamming ≤ 3),\n- brak weryfikacji nie jest ukrywany — karta i podgląd pokazują odpowiedni status,\n- 19 postaci ma obecnie mniej niż 5 użytecznych kadrów; pełna lista w\n  `data/download_report.json` (`fightersNeedingImages`).\n\n**Prawa autorskie:** pliki nie są własnością projektu. Portal używa ich poglądowo i podaje\nlink do źródła. Przed publikacją komercyjną wymagana jest zgoda wydawcy lub zamiana na\nmateriał objęty wolną licencją. Zgłoszenia korekt i usunięć: zgłoszenie (issue) w repozytorium.\n\n## Odtworzenie bazy\n\n```bash\npython3 FREAK_FIGHT_POLSKA/tools/build_data.py     # wymaga Pillow i katalogu image-search/\npython3 FREAK_FIGHT_POLSKA/tools/quality_check.py  # raport i kod wyjścia\n```\n\n`build_data.py` nie pobiera zdjęć z sieci — przetwarza pliki wcześniej zapisane przez\nwyszukiwarkę obrazów i przypisuje im rzeczywiste adresy źródłowe z mapy w skrypcie.\n\n## Zastrzeżenia\n\n- Projekt fanowski, nieoficjalny; nie reprezentuje żadnej federacji ani zawodnika.\n- Opisy są autorską satyrą publicznego wizerunku (konferencje, wejścia, show), bez\n  twierdzeń o zdarzeniach prywatnych i bez niepotwierdzonych zarzutów.\n- Sceny i wydarzenia opisane w tekstach nie dokumentują rzeczywistych osiągnięć.\n"
+          "size": 4160,
+          "text": "# POLISH FREAK FIGHT LEGENDS\n\nPortal encyklopedyczno-rozrywkowy poświęcony **30 postaciom polskiego świata freak fightów**:\npseudonimy, autorskie humorystyczne opisy, federacje, wyszukiwarka, filtry, losowanie\nzawodnika i galerie zdjęć z zapisanymi źródłami.\n\nAdres publiczny: <https://adrianmikigo-cloud.github.io/02Bielon/FREAK_FIGHT_POLSKA/>\n\n## Funkcje\n\n- baza dokładnie **30 postaci** z podanej listy,\n- wyszukiwanie po nazwisku, pseudonimie i tytule (bez wrażliwości na polskie znaki),\n- filtr po federacji, sortowanie po popularności, nazwisku i pseudonimie,\n- losowanie zawodnika, licznik wyników, komunikat o braku wyników,\n- karta z głównym zdjęciem, pseudonimem, tytułem, opisem i federacjami,\n- do 10 kadrów na osobę, w tym osobna partia zbliżeń twarzy i mimiki,\n- podgląd galerii: duże zdjęcie, miniatury, strzałki, klawiatura, ESC, swipe na telefonie,\n- obsługa brakujących i zduplikowanych zdjęć (czytelny placeholder, bez udawania pliku),\n- lazy loading, responsywna siatka, ciemny motyw z czerwono-pomarańczowymi akcentami.\n\n## Struktura\n\n```\nFREAK_FIGHT_POLSKA/\n├── index.html\n├── README.md\n├── assets/\n│   ├── css/style.css\n│   ├── js/app.js\n│   └── zawodnicy/<id>/01_media.jpg … 05_*.jpg\n├── data/\n│   ├── fighters.json\n│   ├── image_sources.json\n│   ├── faces_sources.json\n│   └── download_report.json\n└── tools/\n    ├── build_data.py\n    └── quality_check.py\n```\n\nNazwy katalogów odpowiadają identyfikatorom: `najman`, `ferrari`, `don-kasjo`, `boxdel`,\n`polak`, `wiewior`, `natan`, `denis-zalecki`, `dawid-zalecki`, `aroy`, `linkimaster`,\n`fagata`, `lexy`, `zusje`, `lil-masti`, `bonus`, `popek`, `muran`, `magical`, `rafonix`,\n`xayoo`, `bandura`, `tromba`, `gimper`, `mini-majk`, `kubanczyk`, `don-diego`, `wampir`,\n`daro-lew`, `alanik`.\n\n## Zdjęcia — metodologia i ograniczenia\n\nZdjęcia pozyskano z **publicznych wyników wyszukiwania obrazów** w dwóch turach:\nportret/gala (5 plików) oraz zbliżenia twarzy i mimiki (5 plików). Każdy plik ma zapisany\nadres strony źródłowej w `data/image_sources.json`; adresy dodatkowej tury znajdują się\nw `data/faces_sources.json`.\n\n- `downloaded: true` — plik faktycznie znajduje się w repozytorium (300),\n- `available: false` — kadr zbiorowy, kolaż, grafika z podpisami lub osoba\n  niepotwierdzona; slot pozostaje **do uzupełnienia** (119 z 300),\n- `verified: true` — źródłem jest profil zawodnika (FAME, FameLive, Tapology, Wikipedia/Commons),\n- `verified: false` — materiał poglądowy z artykułu lub galerii gali; tożsamość i prawa\n  wymagają ręcznego potwierdzenia,\n- duplikaty wykrywane są przez SHA-256 oraz perceptual hash (dHash, Hamming ≤ 3),\n- brak weryfikacji nie jest ukrywany — karta i podgląd pokazują odpowiedni status,\n- galeria w portalu pokazuje wyłącznie użyteczne kadry (181 zdjęć), a liczbę\n  pominiętych slotów podaje w podglądzie i w raporcie,\n- 8 postaci ma mniej niż 5 użytecznych kadrów; pełna lista w\n  `data/download_report.json` (`fightersNeedingImages`).\n\n**Prawa autorskie:** pliki nie są własnością projektu. Portal używa ich poglądowo i podaje\nlink do źródła. Przed publikacją komercyjną wymagana jest zgoda wydawcy lub zamiana na\nmateriał objęty wolną licencją. Zgłoszenia korekt i usunięć: zgłoszenie (issue) w repozytorium.\n\n## Odtworzenie bazy\n\n```bash\npython3 FREAK_FIGHT_POLSKA/tools/build_data.py     # wymaga Pillow i katalogu image-search/\npython3 FREAK_FIGHT_POLSKA/tools/quality_check.py  # raport i kod wyjścia\n```\n\n`build_data.py` nie pobiera zdjęć z sieci — przetwarza pliki wcześniej zapisane przez\nwyszukiwarkę obrazów i przypisuje im rzeczywiste adresy źródłowe z mapy w skrypcie.\n\n## Zastrzeżenia\n\n- Projekt fanowski, nieoficjalny; nie reprezentuje żadnej federacji ani zawodnika.\n- Opisy są autorską satyrą publicznego wizerunku (konferencje, wejścia, show), bez\n  twierdzeń o zdarzeniach prywatnych i bez niepotwierdzonych zarzutów.\n- Sceny i wydarzenia opisane w tekstach nie dokumentują rzeczywistych osiągnięć.\n"
         }
       ],
-      "fileCount": 159,
+      "fileCount": 310,
       "directFileCount": 2,
       "directoryCount": 2
     },
@@ -6074,11 +8624,13 @@ window.PORTFOLIO_DATA = {
       "path": "image-search",
       "name": "image-search",
       "title": "image-search",
-      "description": "Katalog image-search: 150 plików i 0 podkatalogów.",
+      "description": "Katalog image-search: 300 plików i 1 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "",
-      "directories": [],
+      "directories": [
+        "image-search/faces"
+      ],
       "files": [
         {
           "name": "adrian-polak-pola-ski-freak-fight-mma-1.png",
@@ -6981,9 +9533,9 @@ window.PORTFOLIO_DATA = {
           "size": 40074
         }
       ],
-      "fileCount": 150,
+      "fileCount": 300,
       "directFileCount": 150,
-      "directoryCount": 0
+      "directoryCount": 1
     },
     {
       "path": "bielon-tiktok-studio/audio_mixes",
@@ -8590,7 +11142,7 @@ window.PORTFOLIO_DATA = {
       "path": "FREAK_FIGHT_POLSKA/data",
       "name": "data",
       "title": "Dane zawodników i źródła zdjęć",
-      "description": "Katalog data: 3 plików i 0 podkatalogów.",
+      "description": "Katalog data: 4 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "FREAK_FIGHT_POLSKA",
@@ -8600,25 +11152,32 @@ window.PORTFOLIO_DATA = {
           "name": "download_report.json",
           "path": "FREAK_FIGHT_POLSKA/data/download_report.json",
           "extension": "json",
-          "size": 1229,
-          "text": "{\n  \"generatedAt\": \"2026-12-03T20:48:59+00:00\",\n  \"status\": \"ok\",\n  \"fighters\": 30,\n  \"descriptions\": 30,\n  \"gallerySlots\": 150,\n  \"downloaded\": 150,\n  \"verified\": 12,\n  \"unverified\": 138,\n  \"linkOnly\": 0,\n  \"duplicates\": 0,\n  \"unusableSlots\": 31,\n  \"missingFiles\": 0,\n  \"fightersNeedingImages\": [\n    \"denis-zalecki\",\n    \"linkimaster\",\n    \"natan\",\n    \"kubanczyk\",\n    \"bonus\",\n    \"lexy\",\n    \"muran\",\n    \"lil-masti\",\n    \"wiewior\",\n    \"gimper\",\n    \"magical\",\n    \"rafonix\",\n    \"fagata\",\n    \"don-diego\",\n    \"mini-majk\",\n    \"bandura\",\n    \"wampir\",\n    \"tromba\",\n    \"alanik\"\n  ],\n  \"categories\": {\n    \"media\": 98,\n    \"portret\": 13,\n    \"walka\": 37,\n    \"do uzupełnienia\": 31,\n    \"konferencja\": 2\n  },\n  \"errors\": [],\n  \"notes\": [\n    \"Wszystkie galerie mają po 5 slotów; slot bez dostępnego zdjęcia jest oznaczony jako do uzupełnienia.\",\n    \"Sloty available=false to kadry zbiorowe, kolaże i osoby niepotwierdzone — celowo nie zostały zastąpione przypadkowym zdjęciem.\",\n    \"Status verified=true dotyczy wyłącznie źródeł profilowych (FAME, FameLive, Tapology, Wikipedia/Commons).\",\n    \"Pozostałe zdjęcia wymagają ręcznej weryfikacji tożsamości i praw przed publikacją komercyjną.\"\n  ]\n}\n"
+          "size": 1061,
+          "text": "{\n  \"generatedAt\": \"2026-12-03T21:08:27+00:00\",\n  \"status\": \"ok\",\n  \"fighters\": 30,\n  \"descriptions\": 30,\n  \"gallerySlots\": 300,\n  \"downloaded\": 300,\n  \"verified\": 27,\n  \"unverified\": 273,\n  \"linkOnly\": 0,\n  \"duplicates\": 38,\n  \"unusableSlots\": 119,\n  \"missingFiles\": 0,\n  \"fightersNeedingImages\": [\n    \"denis-zalecki\",\n    \"linkimaster\",\n    \"kubanczyk\",\n    \"bonus\",\n    \"lexy\",\n    \"magical\",\n    \"mini-majk\",\n    \"bandura\"\n  ],\n  \"categories\": {\n    \"media\": 74,\n    \"portret\": 12,\n    \"mimika\": 62,\n    \"walka\": 32,\n    \"konferencja\": 1\n  },\n  \"errors\": [],\n  \"notes\": [\n    \"Wszystkie galerie mają po 5 slotów; slot bez dostępnego zdjęcia jest oznaczony jako do uzupełnienia.\",\n    \"Sloty available=false to kadry zbiorowe, kolaże i osoby niepotwierdzone — celowo nie zostały zastąpione przypadkowym zdjęciem.\",\n    \"Status verified=true dotyczy wyłącznie źródeł profilowych (FAME, FameLive, Tapology, Wikipedia/Commons).\",\n    \"Pozostałe zdjęcia wymagają ręcznej weryfikacji tożsamości i praw przed publikacją komercyjną.\"\n  ]\n}\n"
+        },
+        {
+          "name": "faces_sources.json",
+          "path": "FREAK_FIGHT_POLSKA/data/faces_sources.json",
+          "extension": "json",
+          "size": 16634,
+          "text": "{\n  \"najman\": [\n    \"https://sport.fakt.pl/sporty-walki/marcin-najman-jako-cesarz-freak-fightow-konferencja-clout-mma-1/kh8xbr6\",\n    \"https://mma.pl/clout-mma-1-najman-uznany-cesarzem-polskich-freak-fightow-obalil-bombe-podczas-konferencji\",\n    \"https://sport.fakt.pl/sporty-walki/marcin-najman-jako-cesarz-freak-fightow-konferencja-clout-mma-1/kh8xbr6\",\n    \"https://www.meczyki.pl/newsy/sporty-walki/marcin-najman-nie-wytrzymal-po-konferencji-clout-mma-zaatakowal-rywala-w-strefie-wywiadow-wideo/224261\",\n    \"https://sport.interia.pl/boks/news-marcin-najman-wraca-do-fame-mma-poznal-rywala-takiego-zestaw,nId,7824242\"\n  ],\n  \"ferrari\": [\n    \"https://meczyki.pl/newsy/sporty-walki/amadeusz-ferrari-roslik-przed-ultimatum-freakfighter-moze-stracic-trenera/232859\",\n    \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n    \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n    \"https://przegladsportowy.onet.pl/ofsajd/demolka-amadeusz-ferrari-roslik-zrownal-z-ziemia-swojego-przeciwnika/b92xj8x\",\n    \"https://supersport.se.pl/sporty-walki/mma/amadeusz-ferrari-blysnal-luksusem-w-programie-fame-mma-na-taki-zegarek-stac-niewielu-uderzajaca-kwota-aa-JFCo-nSKH-LiLf.html\"\n  ],\n  \"don-kasjo\": [\n    \"https://strefamma.pl/video-don-kasjo-otworzyl-wlasna-organizacje-prime-show-mma-planowalem-to-juz-po-mojej-drugiej-walce/\",\n    \"https://sport.fakt.pl/kasjusz-don-kasjo-zycinski-wyrzucony-z-gry-po-awanturze-casino-star/kkh4fs6\",\n    \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n    \"https://fansportu.pl/2021/03/28/don-kasjo-i-norman-parke-na-konferencji-przed-fame-mma-10-wideo\",\n    \"https://przegladsportowy.onet.pl/kasjusz-don-kasjo-zycinski\"\n  ],\n  \"boxdel\": [\n    \"https://se.pl/wiadomosci/po-godzinach/nie-rozpoznalismy-boxdela-po-tym-co-stalo-sie-z-jego-twarza-olbrzymi-szok-nie-do-wiary-jak-teraz-wyglada-aa-BBov-EGLy-AQ9m.html\",\n    \"https://se.pl/wiadomosci/po-godzinach/nie-do-wiary-jak-teraz-wyglada-boxdel-ciezko-poznac-ze-to-on-totalna-przemiana-przed-gala-fame-22-na-pge-narodowym-aa-ott9-EEkA-HtjD.html\",\n    \"https://sport.se.pl/sporty-walki/mma/zatkalo-nas-po-zobaczeniu-jak-boxdel-schudl-do-walki-boxdel-jozwiak-fame-friday-arena-2-zdjecie-szefa-fame-mma-bez-koszulki-trafilo-do-sieci-aa-W3Gq-dDKW-YKTL.html\",\n    \"https://plotkopedia.com/freak-fight/boxdel/kim-jest-michal-boxdel-baron-fame-mma-wiek-i-zycie-prywatne/\",\n    \"https://fighters.pl/artysta/michal-baron/10\"\n  ],\n  \"polak\": [\n    \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-ukarala-adriana-polaka-polanskiego-za-pomowienia-na-konferencji/gyt38bw\",\n    \"https://meskimagazyn.pl/adrian-polanski-popularny-polak-z-fame-mma/\",\n    \"https://sport.fakt.pl/sporty-walki/adrian-polak-polanski-klocil-sie-z-michalem-boxdelem-baronem/91z3h23\",\n    \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-wezwalo-adriana-polaka-polanskiego-do-zaplaty-sporych-pieniedzy/z6qrvq6\",\n    \"https://4influ.pl/adrian-polak-polanski-kontrowersyjny-polski-fighter-freak-fight-i-gwiazda-fame-mma-prime-mma-high-league-oraz-clout-mma/\"\n  ],\n  \"wiewior\": [\n    \"https://eska.pl/news/maksymilian-wiewiorka-potwornie-znokautowany-tak-teraz-wyglada-jego-twarz-aa-wvYS-hWAP-zfzi.html\",\n    \"https://www.mmarocks.pl/fame-20/maksymilian-wiewiorka-wielkim-zwyciezca-osmioosobowego-turnieju-wygrywa-1-500-000-zlotych\",\n    \"https://sportowefakty.wp.pl/sportowybar/910555/fame-mma-8-kto-jest-kim-maksymilian-wiewior-wiewiorka-nie-fame-a-charakter\",\n    \"https://eska.pl/news/maksymilian-wiewiorka-potwornie-znokautowany-tak-teraz-wyglada-jego-twarz-aa-wvYS-hWAP-zfzi.html\",\n    \"https://mma.pl/fame-mma-8-wiewior-niespodziewanie-zdeklasowal-ferrariego-w-stojce/\"\n  ],\n  \"natan\": [\n    \"https://mma.pl/fame-mma-19-natan-marcon-wygrywa-z-duzo-mniejszym-fizycznie-hejterem-pierwsza-wygrana-boga-estetyki/\",\n    \"https://mma.pl/natan-marcon-widziany-na-lotnisku-w-czechach-nie-zawalczy-na-fame-28-zdjecie/\",\n    \"https://fighters.pl/artysta/natan--marcon/1215\",\n    \"https://sport.interia.pl/boks/news-polak-zrobil-furore-w-czechach-niebywale-sceny-padly-kontrow,nId,22424653\",\n    \"https://fighters.pl/artysta/natan--marcon/1215\"\n  ],\n  \"denis-zalecki\": [\n    \"https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki\",\n    \"https://supersport.se.pl/sporty-walki/mma/denis-bad-boy-zalecki-ma-nowego-rywala-na-fame-26-bedzie-wielki-rewanz-ostatnio-byly-kontrowersje-aa-sFmq-hGgf-YZ93.html\",\n    \"https://kanalsportowy.pl/freak-fight/kim-jest-denis-zalecki-kontrowersyjny-bohater-gal-freakowych/\",\n    \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta\",\n    \"https://supersport.se.pl/sporty-walki/mma/szokujaca-walka-denisa-zaleckiego-na-fame-mma-bad-boy-nowym-zawodnikiem-organizacji-to-bedzie-hit-aa-VsHD-cYQc-2bHt.html\"\n  ],\n  \"dawid-zalecki\": [\n    \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta/\",\n    \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta/\",\n    \"https://famemma.com/walka/dawid-zalecki-crazy-vs-kacper-musial-legionista/\",\n    \"https://fansportu.pl/2026/01/25/fame-mma-29-dawid-zalecki-znokautowal-szachte-low-kickami-demolka-w-wykonaniu-crazyego/\",\n    \"https://fightsport.pl/newsy/dawid-crazy-zalecki-nokautuje-legioniste-na-fame-33\"\n  ],\n  \"aroy\": [\n    \"https://www.o2.pl/sport/fame-mma-10-gwiazda-paradokumentow-o-wielu-talentach-kim-jest-arkadiusz-aroy-tancula-6638536459922144a\",\n    \"https://tygodnikkrag.pl/2025/10/arkadiusz-tancula-kim-jest-znany-freak-fighter-dziewczyna-wiek-i-instagram/\",\n    \"https://godzinnik.pl/biznes/ludzie-biznesu/arkadiusz-tancula/\",\n    \"https://krakow.eska.pl/arkadiusz-tancula-fani-zmartwieni-tym-co-sie-z-nim-dzieje-zdjecie-aa-g6bE-j6o1-XQvQ.html\",\n    \"https://mojegizycko.pl/arkadiusz-tancula-kim-jest-znany-freak-fighter-dziewczyna-wiek-i-instagram/\"\n  ],\n  \"linkimaster\": [\n    \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n    \"https://sportowy24.pl/niesamowita-przemiana-marty-linkiewicz-oto-linkimaster-zupelnie-inna-od-debiutu-w-fame-mma-zdjecia/gh/c2-15155244\",\n    \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n    \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n    \"https://mma.pl/marta-linkiewicz-wygrywa-sportowa-walke-swietne-widowisko/\"\n  ],\n  \"fagata\": [\n    \"https://unveilgenius.com/artist/agata-fagata\",\n    \"https://www.fakt.pl/temat/agata-fagata-fak\",\n    \"https://pudelek.pl/fagata-prezentuje-odwazne-fotki-na-instagramie-fani-zalamuja-rece-okropne-co-tak-mloda-dziewczyna-ze-soba-zrobila-zdjecia-6819360766192448a\",\n    \"https://www.tapology.com/fightcenter/fighters/324821-agata-fagata-fak\",\n    \"https://pl.wikipedia.org/wiki/Fagata\"\n  ],\n  \"lexy\": [\n    \"https://www.o2.pl/sport/ale-oberwala-fagata-pokazala-twarz-po-ciosie-lexy-chaplin-6734439066958528a\",\n    \"https://supersport.se.pl/sporty-walki/mma/zmasakrowana-twarz-lexy-chaplin-po-walce-z-linkiewicz-szefowa-clout-mma-pokazala-mocne-zdjecia-aa-L1EY-mkCg-5cHH.html\",\n    \"https://www.o2.pl/sport/pokazala-twarz-po-walce-na-clout-mma-4-stracila-sporo-zdrowia-7004405610232544a\",\n    \"https://patocelebryci.pl/lexy-chaplin/\",\n    \"https://fansportu.pl/2025/09/06/fame-27-lexy-chaplin-przegrala-z-sheeya-niepokonana-freak-fighterka-kontynuuje-serie-zwyciestw\"\n  ],\n  \"zusje\": [\n    \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n    \"https://pudelek.pl/zusje-pokazuje-jak-wyglada-jej-zmasakrowana-twarz-10-dni-po-walce-nie-wygladam-najlepiej-foto-6779664012241632a\",\n    \"https://sport.fakt.pl/zachwyty-nad-polska-gwiazda-freak-fightow-najpiekniejsza-na-swiecie/qgy5wkc\",\n    \"https://www.dailystar.co.uk/sport/other-sports/mma-zusje-onlyfans-kamila-smogulecka-29328544\",\n    \"https://pudelek.pl/zusje-pokazuje-jak-wyglada-jej-zmasakrowana-twarz-10-dni-po-walce-nie-wygladam-najlepiej-foto-6779664012241632a\"\n  ],\n  \"lil-masti\": [\n    \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-15-linkimaster-lil-masti-krolowa-jest-jedna/yb3pvm6\",\n    \"https://sport.interia.pl/sportowe-zycie/news-lil-masti-wkrotce-zostanie-mama-gwiazda-fame-mma-ujawnila-pl,nId,6720997\",\n    \"https://sport.fakt.pl/sporty-walki/lil-masti-zakonczyla-kariere-we-freak-fightach-teraz-macierzynstwo/mgpgyw6\",\n    \"https://strefamma.pl/aniela-lil-masti-bogusz/\",\n    \"https://fighters.pl/artysta/aniela-bogusz/15\"\n  ],\n  \"bonus\": [\n    \"https://4influ.pl/bonus-bgc-piotr-witczak-kontrowersyjny-zawodnik-freak-fightow-w-fame-mma-high-league-prime-i-clout/\",\n    \"https://www.tapology.com/fightcenter/fighters/66951-piotr-witczak-bonus\",\n    \"https://przegladsportowy.onet.pl/esportmania/influencerzy/oto-co-spotkalo-legende-freak-fightow-diagnoza-jak-wyrok/61qr2rt\",\n    \"https://mma.pl/bonus-bgc-oglosil-swoj-powrot-zwrocil-sie-do-fanow-z-nietypowa-propozycja/\",\n    \"https://mma.pl/przyjaciel-odwiedzil-bylego-freak-fightera-w-szpitalu-tak-teraz-wyglada-bonus-bgc\"\n  ],\n  \"popek\": [\n    \"https://se.pl/wiadomosci/po-godzinach/przerazajaca-przemiana-popka-to-co-zrobil-sobie-z-twarza-wywoluje-ogromny-lek-ciarki-przechodza-mowi-o-przeklenstwie-aa-d4x4-9WMU-HA55.html\",\n    \"https://se.pl/wiadomosci/po-godzinach/przerazajaca-przemiana-popka-to-co-zrobil-sobie-z-twarza-wywoluje-ogromny-lek-ciarki-przechodza-mowi-o-przeklenstwie-aa-d4x4-9WMU-HA55.html\",\n    \"https://www.newsy-today.com/popek-unveils-new-visual-aesthetic-for-monster-3-project/\",\n    \"https://przegladsportowy.onet.pl/ofsajd/to-sie-w-glowie-nie-miesci-tak-wygladal-popek-bez-tatuazy-i-zlotych-zebow/lz7b2pe\",\n    \"https://fighttime.ru/fighters/28387/Pawel-Mikolajuw.html\"\n  ],\n  \"muran\": [\n    \"https://se.pl/wiadomosci/po-godzinach/kim-jest-jacek-muranski-sylwetka-aktora-i-freak-fightera-stracil-syna-ikoniczne-kudema-konflikty-w-sieci-aa-DqPZ-BjV6-Cn4N.html\",\n    \"https://ludzie.fakt.pl/aktor-i-freak-fighter-ktory-oskarzyl-nawrockiego-kim-jest-jacek-muranski/v518ysd\",\n    \"https://se.pl/wiadomosci/po-godzinach/kim-jest-jacek-muranski-sylwetka-aktora-i-freak-fightera-stracil-syna-ikoniczne-kudema-konflikty-w-sieci-aa-DqPZ-BjV6-Cn4N.html\",\n    \"https://mma.pl/jacek-muranski-przegrywa-we-freakach-cztery-razy-ladowal-na-deskach\",\n    \"https://przegladsportowy.onet.pl/jacek-muran-muranski\"\n  ],\n  \"magical\": [\n    \"https://blog.etoto.pl/kto-wygral-walke-daniel-magical-zwierzynski-vs-marcin-rafonix-krasucki/\",\n    \"https://sportowefakty.wp.pl/bukmacherzy/1152351/daniel-magical-zwierzynski-marcin-rafonix-krasucki-typy-26102024-prime-mma-10\",\n    \"https://meczyki.pl/newsy/sporty-walki/freakfighter-pokazal-twarz-po-prime-mma-9-zostal-brutalnie-zmasakrowany-wideo/247007\",\n    \"https://www.sport.pl/inne/7,102005,31200051,szokujacy-koniec-walki-wieczoru-prime-mma-juz-po-pierwszej-rundzie.html\",\n    \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\"\n  ],\n  \"rafonix\": [\n    \"https://fansportu.pl/2023/02/03/video-rafonix-miazdzy-rywala-w-pierwszej-rundzie-wystarczyly-44-sekundy\",\n    \"https://mma.pl/rafonix-zawalczy-na-prime-show-mma-9\",\n    \"https://www.sport.pl/inne/7,102005,31199965,co-za-koniec-walki-na-prime-mma-9-rafonix-nie-wiedzial-co.html\",\n    \"https://sportowytemat.pl/zawodnik/rafonix/\",\n    \"https://blog.etoto.pl/o-ktorej-walka-kaczor-brs-vs-rafonix-typy-03-08-2024/\"\n  ],\n  \"xayoo\": [\n    \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n    \"https://supersport.se.pl/sporty-walki/mma/xayoo-pokazal-swoja-poobijana-twarz-po-walce-z-franiem-na-fame-19-tak-streamer-wygladal-po-swoim-kolejnym-zwyciestwie-aa-qRzn-9hLB-CHmW.html\",\n    \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n    \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n    \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\"\n  ],\n  \"bandura\": [\n    \"https://www.tapology.com/fightcenter/fighters/360040-patryk-bandurski\",\n    \"https://supersport.se.pl/sporty-walki/mma/kim-jest-bandura-fame-mma-16-patryk-bandurski-nowa-gwiazda-fame-mma-16-kim-jest-bandura-fame-mma-16-aa-KwwE-gMDW-xukx.html\",\n    \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo\",\n    \"https://sport.fakt.pl/sporty-walki/fame-mma-bandura-czeka-na-pierwsza-walke-wskazuje-jedyny-atut-rywala/wg1bly5\",\n    \"https://sportowefakty.wp.pl/boks/1122656/jest-pewny-siebie-przed-walka-z-adamkiem-ujawnia-co-go-uspokaja\"\n  ],\n  \"tromba\": [\n    \"https://przegladsportowy.onet.pl/mma/tromba-z-ekipy-friza-zapowiada-zmiany-chce-skupic-sie-na-jednej-rzeczy/ytwy2wb\",\n    \"https://przegladsportowy.onet.pl/mma/fame-mma-16-dubiel-vs-tromba-wyniki-gali-relacja-na-zywo/gbhlvvr\",\n    \"https://obcas.pl/tromba-mateusz-trabka-wiek-wzrost-friz-dziewczyna-instagram/\",\n    \"https://sportowefakty.wp.pl/sporty-walki/1000214/niesamowity-pokaz-umiejetnosci-w-walce-wieczoru-fame-mma-14-czlonek-ekipy-friza-\",\n    \"https://www.kobieta.pl/tak-zyjemy/gwiazdy/mateusz-trabka-czlonek-ekipy-i-przyjaciel-friza-sprawdz-kim-jest-tromba-wiek-kariera-dziewczyna-instagram-210413054846/\"\n  ],\n  \"gimper\": [\n    \"https://www.tapology.com/fightcenter/fighters/337065-tomasz-dzialowy\",\n    \"https://supersport.se.pl/sporty-walki/mma/szok-co-gimper-zrobil-ze-swoim-cialem-byly-gwiazdor-fame-potwornie-sie-zmienil-aa-FQFg-znVo-1Cwj.html\",\n    \"https://www.o2.pl/sport/gimper-znow-szokuje-owlosienie-otwarty-zwiazek-a-teraz-to-6905470220946304a\",\n    \"https://sportowefakty.wp.pl/sporty-walki/997457/gimper-powiedzial-o-pieniadzach-w-fame-mma-wlasnie-to-go-przekonalo-do-walki\",\n    \"https://supersport.se.pl/sporty-walki/mma/szok-co-gimper-zrobil-ze-swoim-cialem-byly-gwiazdor-fame-potwornie-sie-zmienil-aa-FQFg-znVo-1Cwj.html\"\n  ],\n  \"mini-majk\": [\n    \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n    \"https://sportowefakty.wp.pl/sportowybar/850806/fame-mma-5-mateusz-mini-majk-krzyzanowski-marek-lord-kruszwil-kruszel-zapowiedz-\",\n    \"https://patocelebryci.pl/mini-majk/\",\n    \"https://mma.pl/mini-majk-ostro-trenuje-szykuje-sie-nastepna-walka-wideo\",\n    \"https://sport.fakt.pl/sporty-walki/mma-3-mini-majk-z-ekipy-przegral-z-lordem-kruszwilem-przez-tko/j8kvmhm\"\n  ],\n  \"kubanczyk\": [\n    \"https://mma.pl/kubanczyk-po-brudnej-walce-pokonal-akopa-szostaka-na-fame-30/\",\n    \"https://www.mmarocks.pl/fame-30/jakub-kubanczyk-flas-jednoglosnie-na-punkty-pokonal-akopa-szostaka-na-fame-30\",\n    \"https://supersport.se.pl/sporty-walki/mma/jakub-kubanczyk-flas-fame-mma-9-walka-aa-yM5e-98E8-rHrJ.html\",\n    \"https://pl.wikipedia.org/wiki/Jakub_Flas\",\n    \"https://meczyki.pl/newsy/Jakub%20%22Kuba%C5%84czyk%22%20Flas/16139-t\"\n  ],\n  \"don-diego\": [\n    \"https://www.mmarocks.pl/fame-26/don-diego-w-polfinale-turnieju-mateusz-kubiszyn-wypunktowal-kamila-minde-po-dwoch-rundach\",\n    \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n    \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n    \"https://fansportu.pl/2025/07/12/fame-26-don-diego-pewnie-pokonal-minde-mistrz-gromdy-w-polfinale-wideo\",\n    \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\"\n  ],\n  \"wampir\": [\n    \"https://mma.pl/majstersztyk-wampira-michal-pasternak-pokonal-skawiana/\",\n    \"https://fansportu.pl/2025/11/22/fame-28-pasternak-porozbijal-minde-wampir-ubil-king-konga/\",\n    \"https://www.tapology.com/fightcenter/fighters/56335-michal-pasternak\",\n    \"https://www.mmarocks.pl/fame-33/michal-pasternak-wypunktowal-erko-juna-wampir-w-polfinale-osmioosobowego-turnieju\",\n    \"https://www.eska.pl/news/michal-wampir-pasternak-wiek-wzrost-waga-walki-fame-mma-aa-GTeN-hVKA-9j3Z.html\"\n  ],\n  \"daro-lew\": [\n    \"https://www.oszustwo.info/blog/ciekawostki/daro-lew/\",\n    \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n    \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n    \"https://www.tapology.com/fightcenter/fighters/63278-dariusz-kamierczuk\",\n    \"https://www.o2.pl/sport/pieklo-zamarzlo-daro-lew-wygral-walke-na-high-league-6-6877872361966368a\"\n  ],\n  \"alanik\": [\n    \"https://www.mmarocks.pl/mma-news/alan-kwiecinski-wielkim-zwyciezca-fight-club-tournament-alanik-niejednoglosna-decyzja-sedziow-pokonal-josefa-bratana\",\n    \"https://sport.fakt.pl/sporty-walki/alan-kwiecinski-pokazywal-wulgarne-gesty-podczas-wywiadu-dla-betclica/g3m5ljm\",\n    \"https://www.tapology.com/fightcenter/fighters/63719-alan-kwieciski\",\n    \"https://patocelebryci.pl/alan-kwiecinski/\",\n    \"https://famemma.com/zawodnicy/alan-kwiecinski/\"\n  ]\n}\n"
         },
         {
           "name": "fighters.json",
           "path": "FREAK_FIGHT_POLSKA/data/fighters.json",
           "extension": "json",
-          "size": 92304,
-          "text": "{\n  \"generatedAt\": \"2026-12-03T20:48:50+00:00\",\n  \"project\": \"POLISH FREAK FIGHT LEGENDS\",\n  \"count\": 30,\n  \"gallerySlots\": 5,\n  \"disclaimer\": \"Sceny, opisy i tytuły są materiałem rozrywkowym. Zdjęcia pochodzą z publicznych wyników wyszukiwania i mają charakter poglądowy — prawa autorskie należą do wydawców wskazanych w image_sources.json.\",\n  \"fighters\": [\n    {\n      \"id\": \"najman\",\n      \"name\": \"Marcin Najman\",\n      \"nickname\": \"Cesarz / El Testosteron\",\n      \"title\": \"Cesarz freak fightowej konferencji\",\n      \"description\": \"Zanim wybrzmi pierwszy dzwonek, Marcin zdąży ogłosić koniec kariery, powrót i jeszcze jedną walkę. Mikrofon traktuje jak pas mistrzowski, a konferencje prasowe jak własny program telewizyjny. W klatce bywa różnie, ale w show nie ma sobie równych.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 98,\n      \"mainImage\": \"assets/zawodnicy/najman/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/najman/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://strefamma.pl/marcin-najman/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 575\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.meczyki.pl/newsy/sporty-walki/najman-wygral-walke-trzech-freak-fighterow-absurdalny-koniec/275136\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 577\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 711,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/04_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://commons.wikimedia.org/wiki/Category:Marcin_Najman\",\n          \"sourceName\": \"commons.wikimedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 768,\n          \"height\": 916\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://kanalsportowy.pl/freak-fight/marcin-najman-przegral-z-bracmi-neffati/\",\n          \"sourceName\": \"kanalsportowy.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 856,\n          \"height\": 502\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Marcin_Najman\",\n        \"https://zawodtyper.pl/kim-jest-marcin-najman/\",\n        \"https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron\"\n      ]\n    },\n    {\n      \"id\": \"ferrari\",\n      \"name\": \"Amadeusz Roślik\",\n      \"nickname\": \"Ferrari\",\n      \"title\": \"Włoski silnik polskiego freak fightu\",\n      \"description\": \"Ferrari wjeżdża na konferencję z miną człowieka, który właśnie wygrał wyścig o uwagę. Gestykulacja, złote dodatki i pewność siebie są tu równie ważne jak prawy prosty. Gdy silnik pracuje, klatka zamienia się w teatr jednego aktora.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 92,\n      \"mainImage\": \"assets/zawodnicy/ferrari/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/ferrari/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\"\n      ]\n    },\n    {\n      \"id\": \"don-kasjo\",\n      \"name\": \"Kasjusz Życiński\",\n      \"nickname\": \"Don Kasjo\",\n      \"title\": \"Król medialnego zamieszania\",\n      \"description\": \"Don Kasjo nie wchodzi na galę — on ją przejmuje. Stylizacje, okulary i konferencyjne monologi tworzą serial, w którym walka jest tylko jednym z odcinków. Nawet gdy przegrywa, wychodzi z klatki jak współproducent wydarzenia.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 90,\n      \"mainImage\": \"assets/zawodnicy/don-kasjo/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 600,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1068667/brutalna-lekcja-pokory-dla-don-kasjo-powracajacy-mistrz-rozbil-influencera\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n          \"sourceName\": \"pl.wikipedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 250,\n          \"height\": 250\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/kasjusz-don-kasjo-zycinski\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 782,\n          \"height\": 440\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 571\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n        \"https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo\",\n        \"https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html\"\n      ]\n    },\n    {\n      \"id\": \"denis-zalecki\",\n      \"name\": \"Denis Załęcki\",\n      \"nickname\": \"Bad Boy\",\n      \"title\": \"Bad boy z sąsiedztwa\",\n      \"description\": \"Denis to chodzący zapalnik konferencji — wystarczy jedno pytanie, by zrobiło się gorąco. Jego kariera to seria mocnych wejść i jeszcze mocniejszych reakcji. Klatka jest dla niego sceną, na której można wszystko powiedzieć bez mikrofonu.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Wotore\"\n      ],\n      \"popularity\": 88,\n      \"mainImage\": \"assets/zawodnicy/denis-zalecki/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy po walce\",\n          \"width\": 533,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/denis-bad-boy-zalecki-ma-nowego-rywala-na-fame-26-bedzie-wielki-rewanz-ostatnio-byly-kontrowersje-aa-sFmq-hGgf-YZ93.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.mmarocks.pl/fame-30/denis-bad-boy-zalecki-bez-zadnych-problemow-wygrywa-z-bartoszem-szachta\",\n          \"sourceName\": \"mmarocks.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch ujęć\",\n          \"width\": 696,\n          \"height\": 400\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki\",\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"linkimaster\",\n      \"name\": \"Marta Linkiewicz\",\n      \"nickname\": \"Linkimaster\",\n      \"title\": \"Królowa freak fightów\",\n      \"description\": \"Marta weszła do świata walk z mikrofonem w ręku i szybko pokazała, że nie jest tu tylko ozdobą. Konferencje wygrywa wzrokiem, a walki — konsekwencją. Nawet gdy rywalki zmieniają się jak trendy, ona zostaje w tej samej lidze.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 87,\n      \"mainImage\": \"assets/zawodnicy/linkimaster/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 450\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/marta-linkiewicz-wicemistrzynia-polski-wielki-sukces-freak-fighterki/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 840,\n          \"height\": 1492\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 840,\n          \"height\": 1049\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/kategoria/marta-linkiewicz/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż trzech zdjęć\",\n          \"width\": 420,\n          \"height\": 315\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://zawodtyper.pl/marta-linkiewicz-fame-mma/\",\n        \"https://mma.pl/kategoria/marta-linkiewicz/\"\n      ]\n    },\n    {\n      \"id\": \"popek\",\n      \"name\": \"Paweł Mikołajuw\",\n      \"nickname\": \"Popek Monster\",\n      \"title\": \"Raper, który zamienił scenę na klatkę\",\n      \"description\": \"Popek przyniósł do freak fightów ciężar prawdziwego sportu i jeszcze cięższy bas. W KSW i FAME walczył z ludźmi, których nazwiska brzmią jak lista płac. Dziś jest bardziej legendą opowieści niż zawodnikiem, ale legendą głośną.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"KSW\"\n      ],\n      \"popularity\": 86,\n      \"mainImage\": \"assets/zawodnicy/popek/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/popek/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/oficjalnie-popek-w-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/15411-popek-rak\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 667,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/mma/781345/ksw-45-erko-jun-pogromca-polskich-gwiazd-pawel-popek-mikolajuw-znokautowany\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://sportowefakty.wp.pl/mma/714154/walka-pawel-popek-monster-mikolajuw-vs-tomasz-strachu-oswiecinski-potwierdzona\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1032911/popek-lezal-na-deskach-i-mial-dosc-ostatni-raz-tak-go-zbil-pudzianowski\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/15411-popek-rak\",\n        \"https://mma.pl/oficjalnie-popek-w-fame-mma/\"\n      ]\n    },\n    {\n      \"id\": \"boxdel\",\n      \"name\": \"Michał Baron\",\n      \"nickname\": \"Boxdel\",\n      \"title\": \"Włodarz, który wszedł do klatki\",\n      \"description\": \"Boxdel potrafi jednego dnia ogłaszać kartę walk, a następnego samemu w niej stanąć. Jego największy pojedynek toczy się między biznesem a mikrofonem. Kiedy zakłada rękawice, cała federacja udaje, że nie patrzy nerwowo.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 85,\n      \"mainImage\": \"assets/zawodnicy/boxdel/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/boxdel/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://plejada.pl/newsy/boxdel-zostal-wyrzucony-z-fame-mma-zabral-glos-w-sprawie-afery-i-pokazal-swiadka/2ph3dhy\",\n          \"sourceName\": \"plejada.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,30264571,boxdel-kontra-wardega-opublikowal-nowe-nagranie-obrzydliwe.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://plotkopedia.com/en/freak-fight/fame-mma/who-is-michal-boxdel-baron-mma-fame-age-and-private-life/\",\n          \"sourceName\": \"plotkopedia.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.pudelek.pl/boxdel-oficjalnie-poza-fame-mma-nie-widzimy-mozliwosci-dalszej-wspolpracy-wiadomo-co-z-jego-udzialami-7073119468563392a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\",\n        \"https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j\"\n      ]\n    },\n    {\n      \"id\": \"natan\",\n      \"name\": \"Natan Marcoń\",\n      \"nickname\": \"Bóg Estetyki\",\n      \"title\": \"Bóg estetyki z twarzą do kamery\",\n      \"description\": \"Natan podchodzi do walki jak do sesji zdjęciowej z konsekwencjami. Dba o kadr, światło i kąt, a przy okazji potrafi zaskoczyć w klatce. Jeśli istnieje nagroda za najlepiej oprawione wejście, on już ma ją w głowie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 84,\n      \"mainImage\": \"assets/zawodnicy/natan/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/natan/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/natan-marcon-widziany-na-lotnisku-w-czechach-nie-zawalczy-na-fame-28-zdjecie/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 420,\n          \"height\": 315\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/fame-mma-z-tajemnicza-wiadomoscia-kraken-uwolniony-natan-marcon-stoczy-kolejny-pojedynek-aa-Pw8T-pa5C-QJRb.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-polak-zrobil-furore-w-czechach-niebywale-sceny-padly-kontrow,nId,22424653\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch ujęć\",\n          \"width\": 900,\n          \"height\": 655\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.meczyki.pl/newsy/sporty-walki/marcon-wraca-do-fame-mma-poznal-rywala/284680\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967\"\n      ]\n    },\n    {\n      \"id\": \"kubanczyk\",\n      \"name\": \"Jakub Flas\",\n      \"nickname\": \"Kubańczyk\",\n      \"title\": \"Raper z pasem mistrzowskim\",\n      \"description\": \"Kubańczyk przyszedł do FAME jako raper, a wyszedł jako mistrz wagi średniej. Jego kariera to dowód, że mikrofon i rękawice mogą pasować do jednej osoby. Konferencje traktuje jak teledysk — z odpowiednim refrenem.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 84,\n      \"mainImage\": \"assets/zawodnicy/kubanczyk/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://zagranie.com/typy/fame-mma-30jakub-kubanczyk-flas-akop-szostak-typykursy-i-zapowiedz-kto-wygra/\",\n          \"sourceName\": \"zagranie.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/kubanczyk-po-brudnej-walce-pokonal-akopa-szostaka-na-fame-30/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/nie-ma-ulgi-dla-gwiazd-kubanczyk-wpadl-w-konflikt-z-prawem-6615955222407712a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy z pasem\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/927535/fame-mma-9-marcin-malczynski-jakub-kubanczyk-flas-deklasacja-w-walce-o-pas\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-wojna-na-wyniszczenie-ale-wygral-tylko-jeden-szostak-i-kuban,nId,23188662\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy\",\n          \"width\": 900,\n          \"height\": 675\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Jakub_Flas\",\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"bonus\",\n      \"name\": \"Piotr Witczak\",\n      \"nickname\": \"Bonus BGC\",\n      \"title\": \"Człowiek, który nie potrzebuje mikrofonu\",\n      \"description\": \"Bonus ma głos, który przebija się przez halę bez nagłośnienia. Zaczynał, gdy freak fighty raczkowały, i do dziś opowiada o nich jak weteran. Jego największy wróg to nie rywal, a własny timing.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"MMA-VIP\"\n      ],\n      \"popularity\": 83,\n      \"mainImage\": \"assets/zawodnicy/bonus/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/bonus/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://4influ.pl/bonus-bgc-piotr-witczak-kontrowersyjny-zawodnik-freak-fightow-w-fame-mma-high-league-prime-i-clout/\",\n          \"sourceName\": \"4influ.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 640,\n          \"height\": 480\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/bonus-bgc-oglosil-swoj-powrot-zwrocil-sie-do-fanow-z-nietypowa-propozycja/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr z drugą osobą\",\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-bonus-bgc-wraca-do-oktagonu-debiut-w-nowej-organizacji-znamy-przeciwnika-aa-XgmV-GJtj-NWrf.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/piotr-bonus-bgc-witczak-konczy-kariere-we-freak-fightach/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"grafika z podpisami\",\n          \"width\": 500,\n          \"height\": 618\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/bonus-bgc\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr z drugą osobą\",\n          \"width\": 782,\n          \"height\": 440\n        }\n      ],\n      \"distinctImages\": 2,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.sherdog.com/fighter/Piotr-Witczak-165457\",\n        \"https://zawodtyper.pl/bonus-bgc-fame-mma/\"\n      ]\n    },\n    {\n      \"id\": \"lexy\",\n      \"name\": \"Lexy Chaplin\",\n      \"nickname\": \"Lexy\",\n      \"title\": \"Współwłaścicielka, która woli być w klatce\",\n      \"description\": \"Lexy współtworzyła federację, a potem stwierdziła, że jednak lepiej czuje się po stronie rękawic. Jej kariera to podróż przez wszystkie najważniejsze organizacje freak fightowe. W konferencjach łączy uśmiech influencerki z chłodem bizneswoman.\",\n      \"federations\": [\n        \"High League\",\n        \"Clout MMA\",\n        \"FAME MMA\"\n      ],\n      \"popularity\": 82,\n      \"mainImage\": \"assets/zawodnicy/lexy/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/lexy/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma\",\n          \"sourceName\": \"mma.info.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwie osoby w kadrze\",\n          \"width\": 640,\n          \"height\": 426\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fansportu.pl/2025/09/06/fame-27-lexy-chaplin-przegrala-z-sheeya-niepokonana-freak-fighterka-kontynuuje-serie-zwyciestw\",\n          \"sourceName\": \"fansportu.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.plotek.pl/plotek/7,154063,30779653,clout-mma-lexy-chaplin-vs-marta-linkiewicz-ten-pojedynek-widzowie.html\",\n          \"sourceName\": \"plotek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwie osoby w kadrze\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://vibez.pl/myimpact/fame-mma-oglosilo-kolejna-walke-poznajcie-rywalke-lexy-7089832479800064a\",\n          \"sourceName\": \"vibez.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwie osoby w kadrze\",\n          \"width\": 408,\n          \"height\": 228\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.pudelek.pl/lexy-chaplin-pokazala-zmasakrowana-twarz-po-walce-z-marta-linkiewicz-na-clout-mma-foto-7004438531398368a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 655,\n          \"height\": 823\n        }\n      ],\n      \"distinctImages\": 2,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma\",\n        \"https://zawodtyper.pl/lexy-chaplin-wiek-walka-pochodzenie-instagram/\"\n      ]\n    },\n    {\n      \"id\": \"muran\",\n      \"name\": \"Jacek Murański\",\n      \"nickname\": \"Muran\",\n      \"title\": \"Król face-to-face\",\n      \"description\": \"Muran potrafi zrobić konferencję z samego stania naprzeciwko rywala. Jego miny mają więcej fanów niż niektóre walki na kartach gal. Kiedyś powiedział, że nie boi się nikogo — i do dziś nikt tego nie podważył publicznie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 81,\n      \"mainImage\": \"assets/zawodnicy/muran/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/muran/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/mma/news-jacek-muranski-zawalczy-na-fame-mma-31-wielki-powrot-po-lata,nId,23472648\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/esportmania/influencerzy/jacek-muranski-mial-wrocic-do-fame-i-nagle-zwrot-ujawniamy-wiesci/feytjvd\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/jacek-muranski-na-fame-mma-12-pokazal-niesamowita-ambicje-ale-skonczyl-jak-marcin-najman-6707019878230816a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/04_konferencja.jpg\",\n          \"category\": \"konferencja\",\n          \"source\": \"https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch zdjęć\",\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/muranski-wylecial-z-fame-znamy-powody-glosnego-rozstania/h7j6d6r\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"polak\",\n      \"name\": \"Adrian Polański\",\n      \"nickname\": \"Polak\",\n      \"title\": \"Człowiek wielkich zapowiedzi\",\n      \"description\": \"Adrian mówi krótko, ale każdy jego komunikat brzmi jak odezwa z wiecu. Konferencyjne wymiany zdań wychodzą mu zwykle lepiej niż niektóre rundy. Za granicą jest Polakiem, w Polsce — instytucją konferencyjną.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 80,\n      \"mainImage\": \"assets/zawodnicy/polak/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/polak/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fighters.pl/artysta/adrian-polanski/188\",\n          \"sourceName\": \"fighters.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 862,\n          \"height\": 862\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/adrian-polak-wraca-do-nielegalnego-kopniecia-ferrariego-wciaz-ma-zal-do-fame/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/03_konferencja.jpg\",\n          \"category\": \"konferencja\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-ukarala-adriana-polaka-polanskiego-za-pomowienia-na-konferencji/gyt38bw\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 603\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1055074/adrian-polak-ukarany-za-nieodpowiedzialne-zachowanie-przez-federacje-fame-mma\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-wezwalo-adriana-polaka-polanskiego-do-zaplaty-sporych-pieniedzy/z6qrvq6\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 606\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://fighters.pl/artysta/adrian-polanski/188\"\n      ]\n    },\n    {\n      \"id\": \"lil-masti\",\n      \"name\": \"Aniela Bogusz\",\n      \"nickname\": \"Lil Masti\",\n      \"title\": \"Pierwsza mistrzyni FAME MMA\",\n      \"description\": \"Lil Masti zapisała się w historii federacji, zanim ktokolwiek zdążył wymyślić nazwę dla żeńskiej dywizji. W klatce jest szybka, w konferencjach — jeszcze szybsza. Kiedy mówi, że coś jest osobiste, lepiej wierzyć.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 79,\n      \"mainImage\": \"assets/zawodnicy/lil-masti/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-15-linkimaster-lil-masti-krolowa-jest-jedna/yb3pvm6\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy w ringu\",\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/lil-masti-wycofuje-pozew-przeciwko-boxdelowi-bogusz-zadowolona-z-postawy-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mmatown.com/fighters/aniela-bogusz-19799\",\n          \"sourceName\": \"mmatown.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 256,\n          \"height\": 256\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://strefamma.pl/lil-masti-pozegnala-sie-z-fame-mma-zawodniczka-wycofala-pozew-niezaleznie-co-moja-przeciwniczka-bedzie-mowila/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 470\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"wiewior\",\n      \"name\": \"Maksymilian Wiewiórka\",\n      \"nickname\": \"Wiewiór\",\n      \"title\": \"Specjalista od wejść z przytupem\",\n      \"description\": \"Wiewiór wchodzi do klatki jakby właśnie wygrał turniej — zresztą czasem naprawdę właśnie go wygrał. Skoczny, zaczepny i zawsze gotowy na dodatkową rundę show. Jego energia wystarczyłaby na zasilenie całej areny.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 78,\n      \"mainImage\": \"assets/zawodnicy/wiewior/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/wiewior/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy po walce\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famelive.pl/zawodnicy/maksymilian-wiewiorka\",\n          \"sourceName\": \"famelive.pl\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.mmarocks.pl/fame-20/maksymilian-wiewiorka-wielkim-zwyciezca-osmioosobowego-turnieju-wygrywa-1-500-000-zlotych\",\n          \"sourceName\": \"mmarocks.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy\",\n          \"width\": 696,\n          \"height\": 391\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://famelive.pl/zawodnicy/maksymilian-wiewiorka\"\n      ]\n    },\n    {\n      \"id\": \"gimper\",\n      \"name\": \"Tomasz Działowy\",\n      \"nickname\": \"Gimper\",\n      \"title\": \"Profesor od Google i mocnych ciosów\",\n      \"description\": \"Gimper przez lata uczył internet, jak szukać informacji, a potem sam sprawdził, jak to jest szukać rywala w klatce. Jego walki są tak samo chaotyczne jak najlepsze odcinki jego kanału. Po gali zawsze ma materiał na kolejny film.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 77,\n      \"mainImage\": \"assets/zawodnicy/gimper/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/gimper/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.tapology.com/fightcenter/events/88154-fame-mma-14\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 124,\n          \"height\": 124\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/997457/gimper-powiedzial-o-pieniadzach-w-fame-mma-wlasnie-to-go-przekonalo-do-walki\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/znamy-kolejne-szczegoly-fame-mma-17-trzy-debiuty-i-wielki-powrot-6850283567704896a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/gwiazda-fame-mma-wyladowala-w-szpitalu-gimper-ma-powazne-problemy-ze-zdrowiem-po-walce-aa-psay-3yXt-XVcr.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"osoba niepotwierdzona\",\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-co-gimper-zrobil-ze-swoim-cialem-byly-gwiazdor-fame-potwornie-sie-zmienil-aa-FQFg-znVo-1Cwj.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"osoba niepotwierdzona\",\n          \"width\": 900,\n          \"height\": 750\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/events/88154-fame-mma-14\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"magical\",\n      \"name\": \"Daniel Zwierzyński\",\n      \"nickname\": \"Magical\",\n      \"title\": \"Magik konferencyjnych mikrofonów\",\n      \"description\": \"Magical zadebiutował w FAME, gdy internetowi twórcy dopiero uczyli się chodzić po klatce. Jego walka z Rafonixem przeszła do historii jako lekcja anatomii i przestroga dla piszczeli. Dziś opowiada o tamtych czasach z miną weterana.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 76,\n      \"mainImage\": \"assets/zawodnicy/magical/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/magical/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/daniel-magical-wyszedl-z-wiezienia-i-ponownie-zobaczymy-go-na-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 485\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://wykop.pl/link/4590443/daniel-magical-opublikowal-zdjecie-ze-szpitala\",\n          \"sourceName\": \"wykop.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 300,\n          \"height\": 194\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 500,\n          \"height\": 333\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/251849,daniel-magical-zlamal-noge-film-z-walki-fame-mma-z-rafonixem\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"grafika z zaznaczeniami\",\n          \"width\": 500,\n          \"height\": 333\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,24040634,fame-mma-wyniki-gali-i-koszmarna-kontuzja-wideo.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"grafika z zaznaczeniami\",\n          \"width\": 647,\n          \"height\": 374\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"xayoo\",\n      \"name\": \"Marcin Majkut\",\n      \"nickname\": \"Xayoo\",\n      \"title\": \"Kolekcjoner rozgrywek i konferencji\",\n      \"description\": \"Xayoo przeniósł do klatki całą energię streama i wszystkie swoje inside-joke. Jego walki są równie nieprzewidywalne jak czat, który je komentuje. Największym rywalem bywa dla niego własny pomysł na wejście.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 75,\n      \"mainImage\": \"assets/zawodnicy/xayoo/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/xayoo/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"zusje\",\n      \"name\": \"Kamila Smogulecka\",\n      \"nickname\": \"Zusje\",\n      \"title\": \"Holenderska zagadka z polskim akcentem\",\n      \"description\": \"Zusje brzmi jak pseudonim z Amsterdamu, a bije jak zawodniczka z Polski. Jej walki i konferencje mają charakterystyczny, lekko ironiczny ton. Publiczność do dziś nie wie, czy bardziej lubi jej ciosy, czy komentarze.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 74,\n      \"mainImage\": \"assets/zawodnicy/zusje/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/zusje/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 600,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 1096\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/kamila-smogulecka\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 288,\n          \"height\": 162\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/\",\n          \"sourceName\": \"4influ.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 860,\n          \"height\": 484\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n        \"https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/\"\n      ]\n    },\n    {\n      \"id\": \"rafonix\",\n      \"name\": \"Marcin Krasucki\",\n      \"nickname\": \"Rafonix\",\n      \"title\": \"Król memów z oktagonu\",\n      \"description\": \"Rafonix jest dowodem na to, że jedna runda może wygenerować dziesięć lat memów. W klatce bywał skuteczny, ale w internecie — nieśmiertelny. Na konferencjach zachowuje spokój człowieka, który wie, że i tak zostanie wyśmiany.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 73,\n      \"mainImage\": \"assets/zawodnicy/rafonix/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/rafonix/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,31199965,co-za-koniec-walki-na-prime-mma-9-rafonix-nie-wiedzial-co.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch zdjęć\",\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://zagranie.com/typy/kaczor-brs-rafonix-typy/\",\n          \"sourceName\": \"zagranie.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-6-wojciech-gola-marcin-rafonix-krasucki-transmisja-online-stream-ppv/7br1m3b\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 750,\n          \"height\": 422\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://faktykaliskie.info/artykul/55338,pomimo-apelu-wladz-kontrowersyjna-gala-freak-fight-odbedzie-sie-obok-kalisza\",\n          \"sourceName\": \"faktykaliskie.info\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 755\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"fagata\",\n      \"name\": \"Agata Fąk\",\n      \"nickname\": \"Fagata\",\n      \"title\": \"Księżniczka ringowego dramatu\",\n      \"description\": \"Fagata potrafi zrobić wydarzenie z jednego spojrzenia w kamerę. Jej konferencyjne wymiany zdań mają własną publiczność, a wejścia — własny montaż. W klatce bywa różnie, ale w budowaniu napięcia jest mistrzynią.\",\n      \"federations\": [\n        \"High League\"\n      ],\n      \"popularity\": 72,\n      \"mainImage\": \"assets/zawodnicy/fagata/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/fagata/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/high-league-odpalilo-prawdziwa-bombe-agata-fagata-fak-kolejna-gwiazda-federacji-aa-Uz8N-tvin-1AKt.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym\",\n          \"sourceName\": \"fightsport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 795\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"osoba niepotwierdzona\",\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://glamrap.pl/fagata-wraca-do-klatki-na-high-league-5/\",\n          \"sourceName\": \"glamrap.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 540\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/natalia-natsu-karczmarczyk-vs-agata-fagata-fak-na-high-league-5/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwie osoby w kadrze\",\n          \"width\": 750,\n          \"height\": 750\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym\",\n        \"https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/\"\n      ]\n    },\n    {\n      \"id\": \"don-diego\",\n      \"name\": \"Mateusz Kubiszyn\",\n      \"nickname\": \"Don Diego\",\n      \"title\": \"Strażak, który w klatce rozpala\",\n      \"description\": \"Don Diego na co dzień gasi pożary, a na galach robi wszystko, by było gorąco. GROMDA i FAME nauczyły go, że siła bez planu to tylko hałas. W konferencjach gra spokojnego profesjonalistę, dopóki ktoś nie wspomni o rewanżu.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"GROMDA\",\n        \"FEN MMA\"\n      ],\n      \"popularity\": 71,\n      \"mainImage\": \"assets/zawodnicy/don-diego/02_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/don-diego/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwóch zawodników i sędzia\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 530,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/boks/mateusz-kubiszyn-z-mocnym-apelem-ws-powodz-w-polsce-gwiazdor-freak-fightow-i-gromdy-jest-strazakiem-aa-NhSR-Ez3m-2kpo.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"aroy\",\n      \"name\": \"Arkadiusz Tańcula\",\n      \"nickname\": \"Aroy\",\n      \"title\": \"Aktor, który gra fightera na serio\",\n      \"description\": \"Aroy potrafi jednego dnia kręcić serial, a następnego wchodzić do klatki bez dublera. W konferencjach gra rolę człowieka spokojnego, dopóki ktoś nie wspomni o rewanżu. Publiczność czeka na jego kolejne sceny — zarówno w serialu, jak i w oktagonie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 70,\n      \"mainImage\": \"assets/zawodnicy/aroy/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/aroy/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/fame-mma-10-gwiazda-paradokumentow-o-wielu-talentach-kim-jest-arkadiusz-aroy-tancula-6638536459922144a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famemma.com/zawodnicy/arkadiusz-tancula/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://godzinnik.pl/biznes/ludzie-biznesu/arkadiusz-tancula\",\n          \"sourceName\": \"godzinnik.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 912\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.se.pl/wiadomosci/po-godzinach/widok-ciala-arkadiusza-tanculi-wywoluje-ciarki-niewiarygodne-co-stalo-sie-z-gwiazdorem-fame-mma-aa-7wv4-UAUE-tA6i.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/938759/fame-mma-10-arkadiusz-aroy-tancula-mateusz-muranski-zapowiedz-walki-wideo\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://strefamma.pl/arkadiusz-tancula/\",\n        \"https://famemma.com/zawodnicy/arkadiusz-tancula/\"\n      ]\n    },\n    {\n      \"id\": \"mini-majk\",\n      \"name\": \"Mateusz Krzyżanowski\",\n      \"nickname\": \"Mini Majk\",\n      \"title\": \"Mały wielki show\",\n      \"description\": \"Mini Majk udowadnia, że rozmiar nie ma znaczenia, gdy ma się odpowiednio dużo odwagi i jeszcze więcej energii. Jego wejścia są krótkie, ale zapadają w pamięć. Publiczność kocha go za to, że nigdy nie udaje kogoś, kim nie jest.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 69,\n      \"mainImage\": \"assets/zawodnicy/mini-majk/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 696,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-mma-5-wyniki-mini-majk-skradl-serce-fanow-ale-to-lord-kruszwil-wygral-przez-tko/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://mma.pl/mini-majk-ostro-trenuje-szykuje-sie-nastepna-walka-wideo\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch selfie\",\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,27932699,to-sie-dzieje-mini-majk-znow-wchodzi-do-oktagonu-absolutny.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 599\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/850806/fame-mma-5-mateusz-mini-majk-krzyzanowski-marek-lord-kruszwil-kruszel-zapowiedz-\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"powtórzenie tego samego ujęcia\",\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"bandura\",\n      \"name\": \"Patryk Bandurski\",\n      \"nickname\": \"Bandura\",\n      \"title\": \"Człowiek z bakiem pomysłów\",\n      \"description\": \"Bandura potrafi zrobić wydarzenie z jednego zdania wypowiedzianego w stronę kamery. Po walce z Adamkiem jego nazwisko brzmi poważniej, choć on sam wciąż traktuje to jak dobrą zabawę. W klatce szuka nokautu, w mediach — nagłówka.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 68,\n      \"mainImage\": \"assets/zawodnicy/bandura/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/bandura/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/kim-jest-bandura-fame-mma-16-patryk-bandurski-nowa-gwiazda-fame-mma-16-kim-jest-bandura-fame-mma-16-aa-KwwE-gMDW-xukx.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"promo z trzema osobami\",\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1021950/fame-mma-odkrywa-nastepna-karte-bedzie-kolejny-debiut-we-freak-fightach\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-bandurski-nie-kryl-tego-po-walce-z-adamkiem-taka-sila-legend,nId,7522029\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/patryk-bandura-bandurski\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch zdjęć\",\n          \"width\": 370,\n          \"height\": 208\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"wampir\",\n      \"name\": \"Michał Pasternak\",\n      \"nickname\": \"Wampir\",\n      \"title\": \"Nocny marek freak fightów\",\n      \"description\": \"Wampir wyspecjalizował się w walkach, które trwają dłużej w komentarzach niż w klatce. Jego pseudonim zobowiązuje do mrocznej miny i odpowiedniej oprawy. Najlepiej czuje się tam, gdzie światło jest przygaszone, a publiczność czujna.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 67,\n      \"mainImage\": \"assets/zawodnicy/wampir/02_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/wampir/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy w ringu\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"tromba\",\n      \"name\": \"Mateusz Trąbka\",\n      \"nickname\": \"Tromba\",\n      \"title\": \"Trąbka, która nie milknie\",\n      \"description\": \"Tromba wyszedł z internetu i wszedł do klatki z miną człowieka, który właśnie wygrał los na loterii. Każda jego walka to mieszanka treningu, przypadku i dobrej miny. Kiedy mówi, że jest gotowy, brzmi to jak zapowiedź nowego sezonu.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 66,\n      \"mainImage\": \"assets/zawodnicy/tromba/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/tromba/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 601\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/mma/fame-mma-16-tromba-zdradzil-ile-kosztowaly-treningi-kwota-zwala-z-nog/klfe5h2\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1000214/niesamowity-pokaz-umiejetnosci-w-walce-wieczoru-fame-mma-14-czlonek-ekipy-friza-\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://gazetakrakowska.pl/fame-mma-16-karta-walk-wyniki-ppv-kto-walczy-poznaj-uczestnikow-gali-freak-fight-w-gliwicach-transmisja-stream-online-na-zywo/gh/c2-17015481\",\n          \"sourceName\": \"gazetakrakowska.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwóch zawodników w kadrze\",\n          \"width\": 852,\n          \"height\": 486\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://www.tapology.com/fightcenter/bouts/705152-fame-mma-16-marcin-dubiel-vs-mateusz-trabka\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 261,\n          \"height\": 261\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"dawid-zalecki\",\n      \"name\": \"Dawid Załęcki\",\n      \"nickname\": \"Crazy\",\n      \"title\": \"Tata, który przyszedł po swoje\",\n      \"description\": \"Dawid dołączył do freak fightów później niż większość rywali i zrobił to z miną człowieka, który nie ma nic do stracenia. Pierwszy nokaut w 28 sekund ustawił całą narrację. Rodzinne porachunki smakują podobno najlepiej na galach.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 65,\n      \"mainImage\": \"assets/zawodnicy/dawid-zalecki/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://zawodtyper.pl/ojciec-denisa-zaleckiego-kim-jest-wiek-walka/\",\n        \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\"\n      ]\n    },\n    {\n      \"id\": \"alanik\",\n      \"name\": \"Alan Kwieciński\",\n      \"nickname\": \"Alanik\",\n      \"title\": \"Serce do walki i mina do zdjęć\",\n      \"description\": \"Alanik zaczął od roli w mediach i został jednym z najbardziej rozpoznawalnych uczestników freak fightów. W klatce idzie do przodu, w konferencjach — jeszcze szybciej. Jego pseudonim brzmi jak nazwa zespołu, a walki jak trasa koncertowa.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 64,\n      \"mainImage\": \"assets/zawodnicy/alanik/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/alanik/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famemma.com/zawodnicy/alan-kwiecinski/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://mma.pl/efektowna-walka-na-fame-31-alan-kwiecinski-pokonal-wroga/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy na scenie\",\n          \"width\": 900,\n          \"height\": 720\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://famemma.com/zawodnicy/alan-kwiecinski/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"daro-lew\",\n      \"name\": \"Dariusz Kaźmierczuk\",\n      \"nickname\": \"Daro Lew\",\n      \"title\": \"Siła, która przyszła z siłowni\",\n      \"description\": \"Daro Lew przeniósł do freak fightów metody z najcięższych siłowni Europy. Jego wejścia mają więcej watów niż niektóre oświetlenie aren. Kiedy podnosi ręce, publiczność nie wie, czy szykuje cios, czy kolejny rekord.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\",\n        \"MMA-VIP\"\n      ],\n      \"popularity\": 62,\n      \"mainImage\": \"assets/zawodnicy/daro-lew/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://o2.pl/sport/daro-lew-nie-poddaje-sie-zaatakowal-burneike-w-sieci-6869674939787904a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/04_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n          \"sourceName\": \"ebilet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 552,\n          \"height\": 552\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowytemat.pl/zawodnik/daro-lew/\",\n          \"sourceName\": \"sportowytemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 800,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    }\n  ]\n}\n"
+          "size": 107416,
+          "text": "{\n  \"generatedAt\": \"2026-12-03T21:08:27+00:00\",\n  \"project\": \"POLISH FREAK FIGHT LEGENDS\",\n  \"count\": 30,\n  \"gallerySlots\": 5,\n  \"maxGallerySlots\": 9,\n  \"disclaimer\": \"Sceny, opisy i tytuły są materiałem rozrywkowym. Zdjęcia pochodzą z publicznych wyników wyszukiwania i mają charakter poglądowy — prawa autorskie należą do wydawców wskazanych w image_sources.json.\",\n  \"fighters\": [\n    {\n      \"id\": \"najman\",\n      \"name\": \"Marcin Najman\",\n      \"nickname\": \"Cesarz / El Testosteron\",\n      \"title\": \"Cesarz freak fightowej konferencji\",\n      \"description\": \"Zanim wybrzmi pierwszy dzwonek, Marcin zdąży ogłosić koniec kariery, powrót i jeszcze jedną walkę. Mikrofon traktuje jak pas mistrzowski, a konferencje prasowe jak własny program telewizyjny. W klatce bywa różnie, ale w show nie ma sobie równych.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 98,\n      \"mainImage\": \"assets/zawodnicy/najman/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/najman/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://strefamma.pl/marcin-najman/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 575\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.meczyki.pl/newsy/sporty-walki/najman-wygral-walke-trzech-freak-fighterow-absurdalny-koniec/275136\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 577\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 711,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/04_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://commons.wikimedia.org/wiki/Category:Marcin_Najman\",\n          \"sourceName\": \"commons.wikimedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 768,\n          \"height\": 916\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://kanalsportowy.pl/freak-fight/marcin-najman-przegral-z-bracmi-neffati/\",\n          \"sourceName\": \"kanalsportowy.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 856,\n          \"height\": 502\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/marcin-najman-jako-cesarz-freak-fightow-konferencja-clout-mma-1/kh8xbr6\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 450\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 4,\n      \"distinctImages\": 6,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Marcin_Najman\",\n        \"https://zawodtyper.pl/kim-jest-marcin-najman/\",\n        \"https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron\"\n      ]\n    },\n    {\n      \"id\": \"ferrari\",\n      \"name\": \"Amadeusz Roślik\",\n      \"nickname\": \"Ferrari\",\n      \"title\": \"Włoski silnik polskiego freak fightu\",\n      \"description\": \"Ferrari wjeżdża na konferencję z miną człowieka, który właśnie wygrał wyścig o uwagę. Gestykulacja, złote dodatki i pewność siebie są tu równie ważne jak prawy prosty. Gdy silnik pracuje, klatka zamienia się w teatr jednego aktora.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 92,\n      \"mainImage\": \"assets/zawodnicy/ferrari/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/ferrari/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://meczyki.pl/newsy/sporty-walki/amadeusz-ferrari-roslik-przed-ultimatum-freakfighter-moze-stracic-trenera/232859\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 614\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/demolka-amadeusz-ferrari-roslik-zrownal-z-ziemia-swojego-przeciwnika/b92xj8x\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 2,\n      \"distinctImages\": 8,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\"\n      ]\n    },\n    {\n      \"id\": \"don-kasjo\",\n      \"name\": \"Kasjusz Życiński\",\n      \"nickname\": \"Don Kasjo\",\n      \"title\": \"Król medialnego zamieszania\",\n      \"description\": \"Don Kasjo nie wchodzi na galę — on ją przejmuje. Stylizacje, okulary i konferencyjne monologi tworzą serial, w którym walka jest tylko jednym z odcinków. Nawet gdy przegrywa, wychodzi z klatki jak współproducent wydarzenia.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 90,\n      \"mainImage\": \"assets/zawodnicy/don-kasjo/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 600,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1068667/brutalna-lekcja-pokory-dla-don-kasjo-powracajacy-mistrz-rozbil-influencera\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n          \"sourceName\": \"pl.wikipedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 250,\n          \"height\": 250\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/kasjusz-don-kasjo-zycinski\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 782,\n          \"height\": 440\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 571\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://strefamma.pl/video-don-kasjo-otworzyl-wlasna-organizacje-prime-show-mma-planowalem-to-juz-po-mojej-drugiej-walce/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 470\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 4,\n      \"distinctImages\": 6,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n        \"https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo\",\n        \"https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html\"\n      ]\n    },\n    {\n      \"id\": \"denis-zalecki\",\n      \"name\": \"Denis Załęcki\",\n      \"nickname\": \"Bad Boy\",\n      \"title\": \"Bad boy z sąsiedztwa\",\n      \"description\": \"Denis to chodzący zapalnik konferencji — wystarczy jedno pytanie, by zrobiło się gorąco. Jego kariera to seria mocnych wejść i jeszcze mocniejszych reakcji. Klatka jest dla niego sceną, na której można wszystko powiedzieć bez mikrofonu.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Wotore\"\n      ],\n      \"popularity\": 88,\n      \"mainImage\": \"assets/zawodnicy/denis-zalecki/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/denis-bad-boy-zalecki-ma-nowego-rywala-na-fame-26-bedzie-wielki-rewanz-ostatnio-byly-kontrowersje-aa-sFmq-hGgf-YZ93.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://kanalsportowy.pl/freak-fight/kim-jest-denis-zalecki-kontrowersyjny-bohater-gal-freakowych/\",\n          \"sourceName\": \"kanalsportowy.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 856,\n          \"height\": 502\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 6,\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki\",\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"linkimaster\",\n      \"name\": \"Marta Linkiewicz\",\n      \"nickname\": \"Linkimaster\",\n      \"title\": \"Królowa freak fightów\",\n      \"description\": \"Marta weszła do świata walk z mikrofonem w ręku i szybko pokazała, że nie jest tu tylko ozdobą. Konferencje wygrywa wzrokiem, a walki — konsekwencją. Nawet gdy rywalki zmieniają się jak trendy, ona zostaje w tej samej lidze.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 87,\n      \"mainImage\": \"assets/zawodnicy/linkimaster/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 450\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/marta-linkiewicz-wicemistrzynia-polski-wielki-sukces-freak-fighterki/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 840,\n          \"height\": 1492\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 840,\n          \"height\": 1049\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 6,\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://zawodtyper.pl/marta-linkiewicz-fame-mma/\",\n        \"https://mma.pl/kategoria/marta-linkiewicz/\"\n      ]\n    },\n    {\n      \"id\": \"popek\",\n      \"name\": \"Paweł Mikołajuw\",\n      \"nickname\": \"Popek Monster\",\n      \"title\": \"Raper, który zamienił scenę na klatkę\",\n      \"description\": \"Popek przyniósł do freak fightów ciężar prawdziwego sportu i jeszcze cięższy bas. W KSW i FAME walczył z ludźmi, których nazwiska brzmią jak lista płac. Dziś jest bardziej legendą opowieści niż zawodnikiem, ale legendą głośną.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"KSW\"\n      ],\n      \"popularity\": 86,\n      \"mainImage\": \"assets/zawodnicy/popek/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/popek/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/oficjalnie-popek-w-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/15411-popek-rak\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 667,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/mma/781345/ksw-45-erko-jun-pogromca-polskich-gwiazd-pawel-popek-mikolajuw-znokautowany\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://sportowefakty.wp.pl/mma/714154/walka-pawel-popek-monster-mikolajuw-vs-tomasz-strachu-oswiecinski-potwierdzona\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1032911/popek-lezal-na-deskach-i-mial-dosc-ostatni-raz-tak-go-zbil-pudzianowski\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://se.pl/wiadomosci/po-godzinach/przerazajaca-przemiana-popka-to-co-zrobil-sobie-z-twarza-wywoluje-ogromny-lek-ciarki-przechodza-mowi-o-przeklenstwie-aa-d4x4-9WMU-HA55.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://se.pl/wiadomosci/po-godzinach/przerazajaca-przemiana-popka-to-co-zrobil-sobie-z-twarza-wywoluje-ogromny-lek-ciarki-przechodza-mowi-o-przeklenstwie-aa-d4x4-9WMU-HA55.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/to-sie-w-glowie-nie-miesci-tak-wygladal-popek-bez-tatuazy-i-zlotych-zebow/lz7b2pe\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://fighttime.ru/fighters/28387/Pawel-Mikolajuw.html\",\n          \"sourceName\": \"fighttime.ru\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 200,\n          \"height\": 300\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 1,\n      \"distinctImages\": 9,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/15411-popek-rak\",\n        \"https://mma.pl/oficjalnie-popek-w-fame-mma/\"\n      ]\n    },\n    {\n      \"id\": \"boxdel\",\n      \"name\": \"Michał Baron\",\n      \"nickname\": \"Boxdel\",\n      \"title\": \"Włodarz, który wszedł do klatki\",\n      \"description\": \"Boxdel potrafi jednego dnia ogłaszać kartę walk, a następnego samemu w niej stanąć. Jego największy pojedynek toczy się między biznesem a mikrofonem. Kiedy zakłada rękawice, cała federacja udaje, że nie patrzy nerwowo.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 85,\n      \"mainImage\": \"assets/zawodnicy/boxdel/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/boxdel/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://plejada.pl/newsy/boxdel-zostal-wyrzucony-z-fame-mma-zabral-glos-w-sprawie-afery-i-pokazal-swiadka/2ph3dhy\",\n          \"sourceName\": \"plejada.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,30264571,boxdel-kontra-wardega-opublikowal-nowe-nagranie-obrzydliwe.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://plotkopedia.com/en/freak-fight/fame-mma/who-is-michal-boxdel-baron-mma-fame-age-and-private-life/\",\n          \"sourceName\": \"plotkopedia.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.pudelek.pl/boxdel-oficjalnie-poza-fame-mma-nie-widzimy-mozliwosci-dalszej-wspolpracy-wiadomo-co-z-jego-udzialami-7073119468563392a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://se.pl/wiadomosci/po-godzinach/nie-rozpoznalismy-boxdela-po-tym-co-stalo-sie-z-jego-twarza-olbrzymi-szok-nie-do-wiary-jak-teraz-wyglada-aa-BBov-EGLy-AQ9m.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://se.pl/wiadomosci/po-godzinach/nie-do-wiary-jak-teraz-wyglada-boxdel-ciezko-poznac-ze-to-on-totalna-przemiana-przed-gala-fame-22-na-pge-narodowym-aa-ott9-EEkA-HtjD.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://sport.se.pl/sporty-walki/mma/zatkalo-nas-po-zobaczeniu-jak-boxdel-schudl-do-walki-boxdel-jozwiak-fame-friday-arena-2-zdjecie-szefa-fame-mma-bez-koszulki-trafilo-do-sieci-aa-W3Gq-dDKW-YKTL.html\",\n          \"sourceName\": \"sport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 2,\n      \"distinctImages\": 8,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\",\n        \"https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j\"\n      ]\n    },\n    {\n      \"id\": \"natan\",\n      \"name\": \"Natan Marcoń\",\n      \"nickname\": \"Bóg Estetyki\",\n      \"title\": \"Bóg estetyki z twarzą do kamery\",\n      \"description\": \"Natan podchodzi do walki jak do sesji zdjęciowej z konsekwencjami. Dba o kadr, światło i kąt, a przy okazji potrafi zaskoczyć w klatce. Jeśli istnieje nagroda za najlepiej oprawione wejście, on już ma ją w głowie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 84,\n      \"mainImage\": \"assets/zawodnicy/natan/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/natan/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/natan-marcon-widziany-na-lotnisku-w-czechach-nie-zawalczy-na-fame-28-zdjecie/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 420,\n          \"height\": 315\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/fame-mma-z-tajemnicza-wiadomoscia-kraken-uwolniony-natan-marcon-stoczy-kolejny-pojedynek-aa-Pw8T-pa5C-QJRb.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.meczyki.pl/newsy/sporty-walki/marcon-wraca-do-fame-mma-poznal-rywala/284680\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://fighters.pl/artysta/natan--marcon/1215\",\n          \"sourceName\": \"fighters.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 480,\n          \"height\": 360\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 5,\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967\"\n      ]\n    },\n    {\n      \"id\": \"kubanczyk\",\n      \"name\": \"Jakub Flas\",\n      \"nickname\": \"Kubańczyk\",\n      \"title\": \"Raper z pasem mistrzowskim\",\n      \"description\": \"Kubańczyk przyszedł do FAME jako raper, a wyszedł jako mistrz wagi średniej. Jego kariera to dowód, że mikrofon i rękawice mogą pasować do jednej osoby. Konferencje traktuje jak teledysk — z odpowiednim refrenem.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 84,\n      \"mainImage\": \"assets/zawodnicy/kubanczyk/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://zagranie.com/typy/fame-mma-30jakub-kubanczyk-flas-akop-szostak-typykursy-i-zapowiedz-kto-wygra/\",\n          \"sourceName\": \"zagranie.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/kubanczyk-po-brudnej-walce-pokonal-akopa-szostaka-na-fame-30/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/927535/fame-mma-9-marcin-malczynski-jakub-kubanczyk-flas-deklasacja-w-walce-o-pas\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://pl.wikipedia.org/wiki/Jakub_Flas\",\n          \"sourceName\": \"pl.wikipedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 6,\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Jakub_Flas\",\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"bonus\",\n      \"name\": \"Piotr Witczak\",\n      \"nickname\": \"Bonus BGC\",\n      \"title\": \"Człowiek, który nie potrzebuje mikrofonu\",\n      \"description\": \"Bonus ma głos, który przebija się przez halę bez nagłośnienia. Zaczynał, gdy freak fighty raczkowały, i do dziś opowiada o nich jak weteran. Jego największy wróg to nie rywal, a własny timing.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"MMA-VIP\"\n      ],\n      \"popularity\": 83,\n      \"mainImage\": \"assets/zawodnicy/bonus/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/bonus/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://4influ.pl/bonus-bgc-piotr-witczak-kontrowersyjny-zawodnik-freak-fightow-w-fame-mma-high-league-prime-i-clout/\",\n          \"sourceName\": \"4influ.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 640,\n          \"height\": 480\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-bonus-bgc-wraca-do-oktagonu-debiut-w-nowej-organizacji-znamy-przeciwnika-aa-XgmV-GJtj-NWrf.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/66951-piotr-witczak-bonus\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 456,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://mma.pl/przyjaciel-odwiedzil-bylego-freak-fightera-w-szpitalu-tak-teraz-wyglada-bonus-bgc\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 420,\n          \"height\": 315\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 6,\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.sherdog.com/fighter/Piotr-Witczak-165457\",\n        \"https://zawodtyper.pl/bonus-bgc-fame-mma/\"\n      ]\n    },\n    {\n      \"id\": \"lexy\",\n      \"name\": \"Lexy Chaplin\",\n      \"nickname\": \"Lexy\",\n      \"title\": \"Współwłaścicielka, która woli być w klatce\",\n      \"description\": \"Lexy współtworzyła federację, a potem stwierdziła, że jednak lepiej czuje się po stronie rękawic. Jej kariera to podróż przez wszystkie najważniejsze organizacje freak fightowe. W konferencjach łączy uśmiech influencerki z chłodem bizneswoman.\",\n      \"federations\": [\n        \"High League\",\n        \"Clout MMA\",\n        \"FAME MMA\"\n      ],\n      \"popularity\": 82,\n      \"mainImage\": \"assets/zawodnicy/lexy/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/lexy/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fansportu.pl/2025/09/06/fame-27-lexy-chaplin-przegrala-z-sheeya-niepokonana-freak-fighterka-kontynuuje-serie-zwyciestw\",\n          \"sourceName\": \"fansportu.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.pudelek.pl/lexy-chaplin-pokazala-zmasakrowana-twarz-po-walce-z-marta-linkiewicz-na-clout-mma-foto-7004438531398368a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 655,\n          \"height\": 823\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.o2.pl/sport/pokazala-twarz-po-walce-na-clout-mma-4-stracila-sporo-zdrowia-7004405610232544a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 7,\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma\",\n        \"https://zawodtyper.pl/lexy-chaplin-wiek-walka-pochodzenie-instagram/\"\n      ]\n    },\n    {\n      \"id\": \"muran\",\n      \"name\": \"Jacek Murański\",\n      \"nickname\": \"Muran\",\n      \"title\": \"Król face-to-face\",\n      \"description\": \"Muran potrafi zrobić konferencję z samego stania naprzeciwko rywala. Jego miny mają więcej fanów niż niektóre walki na kartach gal. Kiedyś powiedział, że nie boi się nikogo — i do dziś nikt tego nie podważył publicznie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 81,\n      \"mainImage\": \"assets/zawodnicy/muran/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/muran/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/mma/news-jacek-muranski-zawalczy-na-fame-mma-31-wielki-powrot-po-lata,nId,23472648\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/esportmania/influencerzy/jacek-muranski-mial-wrocic-do-fame-i-nagle-zwrot-ujawniamy-wiesci/feytjvd\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/jacek-muranski-na-fame-mma-12-pokazal-niesamowita-ambicje-ale-skonczyl-jak-marcin-najman-6707019878230816a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/muranski-wylecial-z-fame-znamy-powody-glosnego-rozstania/h7j6d6r\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://se.pl/wiadomosci/po-godzinach/kim-jest-jacek-muranski-sylwetka-aktora-i-freak-fightera-stracil-syna-ikoniczne-kudema-konflikty-w-sieci-aa-DqPZ-BjV6-Cn4N.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://ludzie.fakt.pl/aktor-i-freak-fighter-ktory-oskarzyl-nawrockiego-kim-jest-jacek-muranski/v518ysd\",\n          \"sourceName\": \"ludzie.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 450\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://se.pl/wiadomosci/po-godzinach/kim-jest-jacek-muranski-sylwetka-aktora-i-freak-fightera-stracil-syna-ikoniczne-kudema-konflikty-w-sieci-aa-DqPZ-BjV6-Cn4N.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 320,\n          \"height\": 213\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://mma.pl/jacek-muranski-przegrywa-we-freakach-cztery-razy-ladowal-na-deskach\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 2,\n      \"distinctImages\": 8,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"polak\",\n      \"name\": \"Adrian Polański\",\n      \"nickname\": \"Polak\",\n      \"title\": \"Człowiek wielkich zapowiedzi\",\n      \"description\": \"Adrian mówi krótko, ale każdy jego komunikat brzmi jak odezwa z wiecu. Konferencyjne wymiany zdań wychodzą mu zwykle lepiej niż niektóre rundy. Za granicą jest Polakiem, w Polsce — instytucją konferencyjną.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 80,\n      \"mainImage\": \"assets/zawodnicy/polak/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/polak/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fighters.pl/artysta/adrian-polanski/188\",\n          \"sourceName\": \"fighters.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 862,\n          \"height\": 862\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/adrian-polak-wraca-do-nielegalnego-kopniecia-ferrariego-wciaz-ma-zal-do-fame/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/03_konferencja.jpg\",\n          \"category\": \"konferencja\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-ukarala-adriana-polaka-polanskiego-za-pomowienia-na-konferencji/gyt38bw\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 603\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1055074/adrian-polak-ukarany-za-nieodpowiedzialne-zachowanie-przez-federacje-fame-mma\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-wezwalo-adriana-polaka-polanskiego-do-zaplaty-sporych-pieniedzy/z6qrvq6\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 606\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://meskimagazyn.pl/adrian-polanski-popularny-polak-z-fame-mma/\",\n          \"sourceName\": \"meskimagazyn.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/adrian-polak-polanski-klocil-sie-z-michalem-boxdelem-baronem/91z3h23\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 450\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 3,\n      \"distinctImages\": 7,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://fighters.pl/artysta/adrian-polanski/188\"\n      ]\n    },\n    {\n      \"id\": \"lil-masti\",\n      \"name\": \"Aniela Bogusz\",\n      \"nickname\": \"Lil Masti\",\n      \"title\": \"Pierwsza mistrzyni FAME MMA\",\n      \"description\": \"Lil Masti zapisała się w historii federacji, zanim ktokolwiek zdążył wymyślić nazwę dla żeńskiej dywizji. W klatce jest szybka, w konferencjach — jeszcze szybsza. Kiedy mówi, że coś jest osobiste, lepiej wierzyć.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 79,\n      \"mainImage\": \"assets/zawodnicy/lil-masti/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/lil-masti-wycofuje-pozew-przeciwko-boxdelowi-bogusz-zadowolona-z-postawy-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mmatown.com/fighters/aniela-bogusz-19799\",\n          \"sourceName\": \"mmatown.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 256,\n          \"height\": 256\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://strefamma.pl/lil-masti-pozegnala-sie-z-fame-mma-zawodniczka-wycofala-pozew-niezaleznie-co-moja-przeciwniczka-bedzie-mowila/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 470\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://sport.interia.pl/sportowe-zycie/news-lil-masti-wkrotce-zostanie-mama-gwiazda-fame-mma-ujawnila-pl,nId,6720997\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 1349\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://strefamma.pl/aniela-lil-masti-bogusz/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 515,\n          \"height\": 640\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://fighters.pl/artysta/aniela-bogusz/15\",\n          \"sourceName\": \"fighters.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 3,\n      \"distinctImages\": 7,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"wiewior\",\n      \"name\": \"Maksymilian Wiewiórka\",\n      \"nickname\": \"Wiewiór\",\n      \"title\": \"Specjalista od wejść z przytupem\",\n      \"description\": \"Wiewiór wchodzi do klatki jakby właśnie wygrał turniej — zresztą czasem naprawdę właśnie go wygrał. Skoczny, zaczepny i zawsze gotowy na dodatkową rundę show. Jego energia wystarczyłaby na zasilenie całej areny.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 78,\n      \"mainImage\": \"assets/zawodnicy/wiewior/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/wiewior/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famelive.pl/zawodnicy/maksymilian-wiewiorka\",\n          \"sourceName\": \"famelive.pl\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://eska.pl/news/maksymilian-wiewiorka-potwornie-znokautowany-tak-teraz-wyglada-jego-twarz-aa-wvYS-hWAP-zfzi.html\",\n          \"sourceName\": \"eska.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/910555/fame-mma-8-kto-jest-kim-maksymilian-wiewior-wiewiorka-nie-fame-a-charakter\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 831,\n          \"height\": 467\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://eska.pl/news/maksymilian-wiewiorka-potwornie-znokautowany-tak-teraz-wyglada-jego-twarz-aa-wvYS-hWAP-zfzi.html\",\n          \"sourceName\": \"eska.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://mma.pl/fame-mma-8-wiewior-niespodziewanie-zdeklasowal-ferrariego-w-stojce/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 3,\n      \"distinctImages\": 7,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://famelive.pl/zawodnicy/maksymilian-wiewiorka\"\n      ]\n    },\n    {\n      \"id\": \"gimper\",\n      \"name\": \"Tomasz Działowy\",\n      \"nickname\": \"Gimper\",\n      \"title\": \"Profesor od Google i mocnych ciosów\",\n      \"description\": \"Gimper przez lata uczył internet, jak szukać informacji, a potem sam sprawdził, jak to jest szukać rywala w klatce. Jego walki są tak samo chaotyczne jak najlepsze odcinki jego kanału. Po gali zawsze ma materiał na kolejny film.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 77,\n      \"mainImage\": \"assets/zawodnicy/gimper/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/gimper/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.tapology.com/fightcenter/events/88154-fame-mma-14\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 124,\n          \"height\": 124\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/997457/gimper-powiedzial-o-pieniadzach-w-fame-mma-wlasnie-to-go-przekonalo-do-walki\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/znamy-kolejne-szczegoly-fame-mma-17-trzy-debiuty-i-wielki-powrot-6850283567704896a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/337065-tomasz-dzialowy\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 494,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-co-gimper-zrobil-ze-swoim-cialem-byly-gwiazdor-fame-potwornie-sie-zmienil-aa-FQFg-znVo-1Cwj.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 1305\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.o2.pl/sport/gimper-znow-szokuje-owlosienie-otwarty-zwiazek-a-teraz-to-6905470220946304a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-co-gimper-zrobil-ze-swoim-cialem-byly-gwiazdor-fame-potwornie-sie-zmienil-aa-FQFg-znVo-1Cwj.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 1305\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 3,\n      \"distinctImages\": 7,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/events/88154-fame-mma-14\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"magical\",\n      \"name\": \"Daniel Zwierzyński\",\n      \"nickname\": \"Magical\",\n      \"title\": \"Magik konferencyjnych mikrofonów\",\n      \"description\": \"Magical zadebiutował w FAME, gdy internetowi twórcy dopiero uczyli się chodzić po klatce. Jego walka z Rafonixem przeszła do historii jako lekcja anatomii i przestroga dla piszczeli. Dziś opowiada o tamtych czasach z miną weterana.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 76,\n      \"mainImage\": \"assets/zawodnicy/magical/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/magical/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/daniel-magical-wyszedl-z-wiezienia-i-ponownie-zobaczymy-go-na-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 485\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://wykop.pl/link/4590443/daniel-magical-opublikowal-zdjecie-ze-szpitala\",\n          \"sourceName\": \"wykop.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 300,\n          \"height\": 194\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 500,\n          \"height\": 333\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,31200051,szokujacy-koniec-walki-wieczoru-prime-mma-juz-po-pierwszej-rundzie.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 6,\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"xayoo\",\n      \"name\": \"Marcin Majkut\",\n      \"nickname\": \"Xayoo\",\n      \"title\": \"Kolekcjoner rozgrywek i konferencji\",\n      \"description\": \"Xayoo przeniósł do klatki całą energię streama i wszystkie swoje inside-joke. Jego walki są równie nieprzewidywalne jak czat, który je komentuje. Największym rywalem bywa dla niego własny pomysł na wejście.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 75,\n      \"mainImage\": \"assets/zawodnicy/xayoo/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/xayoo/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 4,\n      \"distinctImages\": 6,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"zusje\",\n      \"name\": \"Kamila Smogulecka\",\n      \"nickname\": \"Zusje\",\n      \"title\": \"Holenderska zagadka z polskim akcentem\",\n      \"description\": \"Zusje brzmi jak pseudonim z Amsterdamu, a bije jak zawodniczka z Polski. Jej walki i konferencje mają charakterystyczny, lekko ironiczny ton. Publiczność do dziś nie wie, czy bardziej lubi jej ciosy, czy komentarze.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 74,\n      \"mainImage\": \"assets/zawodnicy/zusje/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/zusje/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 600,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 1096\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/kamila-smogulecka\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 288,\n          \"height\": 162\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/\",\n          \"sourceName\": \"4influ.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 860,\n          \"height\": 484\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://pudelek.pl/zusje-pokazuje-jak-wyglada-jej-zmasakrowana-twarz-10-dni-po-walce-nie-wygladam-najlepiej-foto-6779664012241632a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 1116\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-zusje-onlyfans-kamila-smogulecka-29328544\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 1010\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://pudelek.pl/zusje-pokazuje-jak-wyglada-jej-zmasakrowana-twarz-10-dni-po-walce-nie-wygladam-najlepiej-foto-6779664012241632a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 1111\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 2,\n      \"distinctImages\": 8,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n        \"https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/\"\n      ]\n    },\n    {\n      \"id\": \"rafonix\",\n      \"name\": \"Marcin Krasucki\",\n      \"nickname\": \"Rafonix\",\n      \"title\": \"Król memów z oktagonu\",\n      \"description\": \"Rafonix jest dowodem na to, że jedna runda może wygenerować dziesięć lat memów. W klatce bywał skuteczny, ale w internecie — nieśmiertelny. Na konferencjach zachowuje spokój człowieka, który wie, że i tak zostanie wyśmiany.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 73,\n      \"mainImage\": \"assets/zawodnicy/rafonix/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/rafonix/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://zagranie.com/typy/kaczor-brs-rafonix-typy/\",\n          \"sourceName\": \"zagranie.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-6-wojciech-gola-marcin-rafonix-krasucki-transmisja-online-stream-ppv/7br1m3b\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 750,\n          \"height\": 422\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://faktykaliskie.info/artykul/55338,pomimo-apelu-wladz-kontrowersyjna-gala-freak-fight-odbedzie-sie-obok-kalisza\",\n          \"sourceName\": \"faktykaliskie.info\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 755\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://mma.pl/rafonix-zawalczy-na-prime-show-mma-9\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 5,\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"fagata\",\n      \"name\": \"Agata Fąk\",\n      \"nickname\": \"Fagata\",\n      \"title\": \"Księżniczka ringowego dramatu\",\n      \"description\": \"Fagata potrafi zrobić wydarzenie z jednego spojrzenia w kamerę. Jej konferencyjne wymiany zdań mają własną publiczność, a wejścia — własny montaż. W klatce bywa różnie, ale w budowaniu napięcia jest mistrzynią.\",\n      \"federations\": [\n        \"High League\"\n      ],\n      \"popularity\": 72,\n      \"mainImage\": \"assets/zawodnicy/fagata/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/fagata/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/high-league-odpalilo-prawdziwa-bombe-agata-fagata-fak-kolejna-gwiazda-federacji-aa-Uz8N-tvin-1AKt.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym\",\n          \"sourceName\": \"fightsport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 795\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://glamrap.pl/fagata-wraca-do-klatki-na-high-league-5/\",\n          \"sourceName\": \"glamrap.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 540\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://unveilgenius.com/artist/agata-fagata\",\n          \"sourceName\": \"unveilgenius.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 800,\n          \"height\": 1000\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/324821-agata-fagata-fak\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 420,\n          \"height\": 400\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 5,\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym\",\n        \"https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/\"\n      ]\n    },\n    {\n      \"id\": \"don-diego\",\n      \"name\": \"Mateusz Kubiszyn\",\n      \"nickname\": \"Don Diego\",\n      \"title\": \"Strażak, który w klatce rozpala\",\n      \"description\": \"Don Diego na co dzień gasi pożary, a na galach robi wszystko, by było gorąco. GROMDA i FAME nauczyły go, że siła bez planu to tylko hałas. W konferencjach gra spokojnego profesjonalistę, dopóki ktoś nie wspomni o rewanżu.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"GROMDA\",\n        \"FEN MMA\"\n      ],\n      \"popularity\": 71,\n      \"mainImage\": \"assets/zawodnicy/don-diego/02_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/don-diego/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 530,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/boks/mateusz-kubiszyn-z-mocnym-apelem-ws-powodz-w-polsce-gwiazdor-freak-fightow-i-gromdy-jest-strazakiem-aa-NhSR-Ez3m-2kpo.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 5,\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"aroy\",\n      \"name\": \"Arkadiusz Tańcula\",\n      \"nickname\": \"Aroy\",\n      \"title\": \"Aktor, który gra fightera na serio\",\n      \"description\": \"Aroy potrafi jednego dnia kręcić serial, a następnego wchodzić do klatki bez dublera. W konferencjach gra rolę człowieka spokojnego, dopóki ktoś nie wspomni o rewanżu. Publiczność czeka na jego kolejne sceny — zarówno w serialu, jak i w oktagonie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 70,\n      \"mainImage\": \"assets/zawodnicy/aroy/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/aroy/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/fame-mma-10-gwiazda-paradokumentow-o-wielu-talentach-kim-jest-arkadiusz-aroy-tancula-6638536459922144a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famemma.com/zawodnicy/arkadiusz-tancula/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://godzinnik.pl/biznes/ludzie-biznesu/arkadiusz-tancula\",\n          \"sourceName\": \"godzinnik.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 912\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.se.pl/wiadomosci/po-godzinach/widok-ciala-arkadiusza-tanculi-wywoluje-ciarki-niewiarygodne-co-stalo-sie-z-gwiazdorem-fame-mma-aa-7wv4-UAUE-tA6i.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/938759/fame-mma-10-arkadiusz-aroy-tancula-mateusz-muranski-zapowiedz-walki-wideo\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://tygodnikkrag.pl/2025/10/arkadiusz-tancula-kim-jest-znany-freak-fighter-dziewczyna-wiek-i-instagram/\",\n          \"sourceName\": \"tygodnikkrag.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://krakow.eska.pl/arkadiusz-tancula-fani-zmartwieni-tym-co-sie-z-nim-dzieje-zdjecie-aa-g6bE-j6o1-XQvQ.html\",\n          \"sourceName\": \"krakow.eska.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://mojegizycko.pl/arkadiusz-tancula-kim-jest-znany-freak-fighter-dziewczyna-wiek-i-instagram/\",\n          \"sourceName\": \"mojegizycko.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 2,\n      \"distinctImages\": 8,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://strefamma.pl/arkadiusz-tancula/\",\n        \"https://famemma.com/zawodnicy/arkadiusz-tancula/\"\n      ]\n    },\n    {\n      \"id\": \"mini-majk\",\n      \"name\": \"Mateusz Krzyżanowski\",\n      \"nickname\": \"Mini Majk\",\n      \"title\": \"Mały wielki show\",\n      \"description\": \"Mini Majk udowadnia, że rozmiar nie ma znaczenia, gdy ma się odpowiednio dużo odwagi i jeszcze więcej energii. Jego wejścia są krótkie, ale zapadają w pamięć. Publiczność kocha go za to, że nigdy nie udaje kogoś, kim nie jest.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 69,\n      \"mainImage\": \"assets/zawodnicy/mini-majk/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 696,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-mma-5-wyniki-mini-majk-skradl-serce-fanow-ale-to-lord-kruszwil-wygral-przez-tko/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,27932699,to-sie-dzieje-mini-majk-znow-wchodzi-do-oktagonu-absolutny.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 599\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/mma-3-mini-majk-z-ekipy-przegral-z-lordem-kruszwilem-przez-tko/j8kvmhm\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 450\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 6,\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"bandura\",\n      \"name\": \"Patryk Bandurski\",\n      \"nickname\": \"Bandura\",\n      \"title\": \"Człowiek z bakiem pomysłów\",\n      \"description\": \"Bandura potrafi zrobić wydarzenie z jednego zdania wypowiedzianego w stronę kamery. Po walce z Adamkiem jego nazwisko brzmi poważniej, choć on sam wciąż traktuje to jak dobrą zabawę. W klatce szuka nokautu, w mediach — nagłówka.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 68,\n      \"mainImage\": \"assets/zawodnicy/bandura/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/bandura/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1021950/fame-mma-odkrywa-nastepna-karte-bedzie-kolejny-debiut-we-freak-fightach\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-bandurski-nie-kryl-tego-po-walce-z-adamkiem-taka-sila-legend,nId,7522029\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/360040-patryk-bandurski\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 570,\n          \"height\": 400\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 6,\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"wampir\",\n      \"name\": \"Michał Pasternak\",\n      \"nickname\": \"Wampir\",\n      \"title\": \"Nocny marek freak fightów\",\n      \"description\": \"Wampir wyspecjalizował się w walkach, które trwają dłużej w komentarzach niż w klatce. Jego pseudonim zobowiązuje do mrocznej miny i odpowiedniej oprawy. Najlepiej czuje się tam, gdzie światło jest przygaszone, a publiczność czujna.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 67,\n      \"mainImage\": \"assets/zawodnicy/wampir/02_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/wampir/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.mmarocks.pl/fame-33/michal-pasternak-wypunktowal-erko-juna-wampir-w-polfinale-osmioosobowego-turnieju\",\n          \"sourceName\": \"mmarocks.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 444\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 5,\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"tromba\",\n      \"name\": \"Mateusz Trąbka\",\n      \"nickname\": \"Tromba\",\n      \"title\": \"Trąbka, która nie milknie\",\n      \"description\": \"Tromba wyszedł z internetu i wszedł do klatki z miną człowieka, który właśnie wygrał los na loterii. Każda jego walka to mieszanka treningu, przypadku i dobrej miny. Kiedy mówi, że jest gotowy, brzmi to jak zapowiedź nowego sezonu.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 66,\n      \"mainImage\": \"assets/zawodnicy/tromba/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/tromba/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 601\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/mma/fame-mma-16-tromba-zdradzil-ile-kosztowaly-treningi-kwota-zwala-z-nog/klfe5h2\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1000214/niesamowity-pokaz-umiejetnosci-w-walce-wieczoru-fame-mma-14-czlonek-ekipy-friza-\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://www.tapology.com/fightcenter/bouts/705152-fame-mma-16-marcin-dubiel-vs-mateusz-trabka\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 261,\n          \"height\": 261\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://przegladsportowy.onet.pl/mma/tromba-z-ekipy-friza-zapowiada-zmiany-chce-skupic-sie-na-jednej-rzeczy/ytwy2wb\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://obcas.pl/tromba-mateusz-trabka-wiek-wzrost-friz-dziewczyna-instagram/\",\n          \"sourceName\": \"obcas.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.kobieta.pl/tak-zyjemy/gwiazdy/mateusz-trabka-czlonek-ekipy-i-przyjaciel-friza-sprawdz-kim-jest-tromba-wiek-kariera-dziewczyna-instagram-210413054846/\",\n          \"sourceName\": \"kobieta.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 620,\n          \"height\": 620\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 3,\n      \"distinctImages\": 7,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"dawid-zalecki\",\n      \"name\": \"Dawid Załęcki\",\n      \"nickname\": \"Crazy\",\n      \"title\": \"Tata, który przyszedł po swoje\",\n      \"description\": \"Dawid dołączył do freak fightów później niż większość rywali i zrobił to z miną człowieka, który nie ma nic do stracenia. Pierwszy nokaut w 28 sekund ustawił całą narrację. Rodzinne porachunki smakują podobno najlepiej na galach.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 65,\n      \"mainImage\": \"assets/zawodnicy/dawid-zalecki/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-kacper-musial-legionista/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://fansportu.pl/2026/01/25/fame-mma-29-dawid-zalecki-znokautowal-szachte-low-kickami-demolka-w-wykonaniu-crazyego/\",\n          \"sourceName\": \"fansportu.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://fightsport.pl/newsy/dawid-crazy-zalecki-nokautuje-legioniste-na-fame-33\",\n          \"sourceName\": \"fightsport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 606\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 1,\n      \"distinctImages\": 9,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://zawodtyper.pl/ojciec-denisa-zaleckiego-kim-jest-wiek-walka/\",\n        \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\"\n      ]\n    },\n    {\n      \"id\": \"alanik\",\n      \"name\": \"Alan Kwieciński\",\n      \"nickname\": \"Alanik\",\n      \"title\": \"Serce do walki i mina do zdjęć\",\n      \"description\": \"Alanik zaczął od roli w mediach i został jednym z najbardziej rozpoznawalnych uczestników freak fightów. W klatce idzie do przodu, w konferencjach — jeszcze szybciej. Jego pseudonim brzmi jak nazwa zespołu, a walki jak trasa koncertowa.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 64,\n      \"mainImage\": \"assets/zawodnicy/alanik/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/alanik/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famemma.com/zawodnicy/alan-kwiecinski/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://mma.pl/efektowna-walka-na-fame-31-alan-kwiecinski-pokonal-wroga/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/06_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.mmarocks.pl/mma-news/alan-kwiecinski-wielkim-zwyciezca-fight-club-tournament-alanik-niejednoglosna-decyzja-sedziow-pokonal-josefa-bratana\",\n          \"sourceName\": \"mmarocks.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 444\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/08_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/63719-alan-kwieciski\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 320,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/09_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://patocelebryci.pl/alan-kwiecinski/\",\n          \"sourceName\": \"patocelebryci.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 599\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 3,\n      \"distinctImages\": 7,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://famemma.com/zawodnicy/alan-kwiecinski/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"daro-lew\",\n      \"name\": \"Dariusz Kaźmierczuk\",\n      \"nickname\": \"Daro Lew\",\n      \"title\": \"Siła, która przyszła z siłowni\",\n      \"description\": \"Daro Lew przeniósł do freak fightów metody z najcięższych siłowni Europy. Jego wejścia mają więcej watów niż niektóre oświetlenie aren. Kiedy podnosi ręce, publiczność nie wie, czy szykuje cios, czy kolejny rekord.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\",\n        \"MMA-VIP\"\n      ],\n      \"popularity\": 62,\n      \"mainImage\": \"assets/zawodnicy/daro-lew/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://o2.pl/sport/daro-lew-nie-poddaje-sie-zaatakowal-burneike-w-sieci-6869674939787904a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/04_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n          \"sourceName\": \"ebilet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 552,\n          \"height\": 552\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowytemat.pl/zawodnik/daro-lew/\",\n          \"sourceName\": \"sportowytemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 800,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/07_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/10_mimika.jpg\",\n          \"category\": \"mimika\",\n          \"source\": \"https://www.o2.pl/sport/pieklo-zamarzlo-daro-lew-wygral-walke-na-high-league-6-6877872361966368a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        }\n      ],\n      \"galleryTotal\": 10,\n      \"omittedSlots\": 3,\n      \"distinctImages\": 7,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    }\n  ]\n}\n"
         },
         {
           "name": "image_sources.json",
           "path": "FREAK_FIGHT_POLSKA/data/image_sources.json",
           "extension": "json",
-          "size": 134476
+          "size": 271873
         }
       ],
-      "fileCount": 3,
-      "directFileCount": 3,
+      "fileCount": 4,
+      "directFileCount": 4,
       "directoryCount": 0
     },
     {
@@ -8635,17 +11194,932 @@ window.PORTFOLIO_DATA = {
           "name": "build_data.py",
           "path": "FREAK_FIGHT_POLSKA/tools/build_data.py",
           "extension": "py",
-          "size": 47355
+          "size": 50862
         },
         {
           "name": "quality_check.py",
           "path": "FREAK_FIGHT_POLSKA/tools/quality_check.py",
           "extension": "py",
-          "size": 5276
+          "size": 5268
         }
       ],
       "fileCount": 2,
       "directFileCount": 2,
+      "directoryCount": 0
+    },
+    {
+      "path": "image-search/faces",
+      "name": "faces",
+      "title": "faces",
+      "description": "Katalog faces: 150 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "image-search",
+      "directories": [],
+      "files": [
+        {
+          "name": "alanik-01.jpg",
+          "path": "image-search/faces/alanik-01.jpg",
+          "extension": "jpg",
+          "size": 106439
+        },
+        {
+          "name": "alanik-02.jpg",
+          "path": "image-search/faces/alanik-02.jpg",
+          "extension": "jpg",
+          "size": 166982
+        },
+        {
+          "name": "alanik-03.jpg",
+          "path": "image-search/faces/alanik-03.jpg",
+          "extension": "jpg",
+          "size": 23169
+        },
+        {
+          "name": "alanik-04.jpg",
+          "path": "image-search/faces/alanik-04.jpg",
+          "extension": "jpg",
+          "size": 108646
+        },
+        {
+          "name": "alanik-05.webp",
+          "path": "image-search/faces/alanik-05.webp",
+          "extension": "webp",
+          "size": 430692
+        },
+        {
+          "name": "aroy-01.jpg",
+          "path": "image-search/faces/aroy-01.jpg",
+          "extension": "jpg",
+          "size": 103202
+        },
+        {
+          "name": "aroy-02.png",
+          "path": "image-search/faces/aroy-02.png",
+          "extension": "png",
+          "size": 441997
+        },
+        {
+          "name": "aroy-03.jpg",
+          "path": "image-search/faces/aroy-03.jpg",
+          "extension": "jpg",
+          "size": 95620
+        },
+        {
+          "name": "aroy-04.jpg",
+          "path": "image-search/faces/aroy-04.jpg",
+          "extension": "jpg",
+          "size": 145675
+        },
+        {
+          "name": "aroy-05.jpg",
+          "path": "image-search/faces/aroy-05.jpg",
+          "extension": "jpg",
+          "size": 40368
+        },
+        {
+          "name": "bandura-01.jpg",
+          "path": "image-search/faces/bandura-01.jpg",
+          "extension": "jpg",
+          "size": 56325
+        },
+        {
+          "name": "bandura-02.png",
+          "path": "image-search/faces/bandura-02.png",
+          "extension": "png",
+          "size": 413914
+        },
+        {
+          "name": "bandura-03.jpg",
+          "path": "image-search/faces/bandura-03.jpg",
+          "extension": "jpg",
+          "size": 68728
+        },
+        {
+          "name": "bandura-04.jpg",
+          "path": "image-search/faces/bandura-04.jpg",
+          "extension": "jpg",
+          "size": 133142
+        },
+        {
+          "name": "bandura-05.jpg",
+          "path": "image-search/faces/bandura-05.jpg",
+          "extension": "jpg",
+          "size": 102642
+        },
+        {
+          "name": "bonus-01.jpg",
+          "path": "image-search/faces/bonus-01.jpg",
+          "extension": "jpg",
+          "size": 41566
+        },
+        {
+          "name": "bonus-02.png",
+          "path": "image-search/faces/bonus-02.png",
+          "extension": "png",
+          "size": 173397
+        },
+        {
+          "name": "bonus-03.jpg",
+          "path": "image-search/faces/bonus-03.jpg",
+          "extension": "jpg",
+          "size": 323936
+        },
+        {
+          "name": "bonus-04.webp",
+          "path": "image-search/faces/bonus-04.webp",
+          "extension": "webp",
+          "size": 56994
+        },
+        {
+          "name": "bonus-05.jpg",
+          "path": "image-search/faces/bonus-05.jpg",
+          "extension": "jpg",
+          "size": 21776
+        },
+        {
+          "name": "boxdel-01.jpg",
+          "path": "image-search/faces/boxdel-01.jpg",
+          "extension": "jpg",
+          "size": 46234
+        },
+        {
+          "name": "boxdel-02.jpg",
+          "path": "image-search/faces/boxdel-02.jpg",
+          "extension": "jpg",
+          "size": 81901
+        },
+        {
+          "name": "boxdel-03.jpg",
+          "path": "image-search/faces/boxdel-03.jpg",
+          "extension": "jpg",
+          "size": 35277
+        },
+        {
+          "name": "boxdel-04.webp",
+          "path": "image-search/faces/boxdel-04.webp",
+          "extension": "webp",
+          "size": 28752
+        },
+        {
+          "name": "boxdel-05.jpg",
+          "path": "image-search/faces/boxdel-05.jpg",
+          "extension": "jpg",
+          "size": 34724
+        },
+        {
+          "name": "daro-lew-01.jpg",
+          "path": "image-search/faces/daro-lew-01.jpg",
+          "extension": "jpg",
+          "size": 137261
+        },
+        {
+          "name": "daro-lew-02.webp",
+          "path": "image-search/faces/daro-lew-02.webp",
+          "extension": "webp",
+          "size": 261198
+        },
+        {
+          "name": "daro-lew-03.webp",
+          "path": "image-search/faces/daro-lew-03.webp",
+          "extension": "webp",
+          "size": 34068
+        },
+        {
+          "name": "daro-lew-04.jpg",
+          "path": "image-search/faces/daro-lew-04.jpg",
+          "extension": "jpg",
+          "size": 88493
+        },
+        {
+          "name": "daro-lew-05.jpg",
+          "path": "image-search/faces/daro-lew-05.jpg",
+          "extension": "jpg",
+          "size": 72672
+        },
+        {
+          "name": "dawid-zalecki-01.webp",
+          "path": "image-search/faces/dawid-zalecki-01.webp",
+          "extension": "webp",
+          "size": 386076
+        },
+        {
+          "name": "dawid-zalecki-02.webp",
+          "path": "image-search/faces/dawid-zalecki-02.webp",
+          "extension": "webp",
+          "size": 309080
+        },
+        {
+          "name": "dawid-zalecki-03.webp",
+          "path": "image-search/faces/dawid-zalecki-03.webp",
+          "extension": "webp",
+          "size": 376208
+        },
+        {
+          "name": "dawid-zalecki-04.jpg",
+          "path": "image-search/faces/dawid-zalecki-04.jpg",
+          "extension": "jpg",
+          "size": 190723
+        },
+        {
+          "name": "dawid-zalecki-05.jpg",
+          "path": "image-search/faces/dawid-zalecki-05.jpg",
+          "extension": "jpg",
+          "size": 81832
+        },
+        {
+          "name": "denis-zalecki-01.jpg",
+          "path": "image-search/faces/denis-zalecki-01.jpg",
+          "extension": "jpg",
+          "size": 65707
+        },
+        {
+          "name": "denis-zalecki-02.jpg",
+          "path": "image-search/faces/denis-zalecki-02.jpg",
+          "extension": "jpg",
+          "size": 101806
+        },
+        {
+          "name": "denis-zalecki-03.jpg",
+          "path": "image-search/faces/denis-zalecki-03.jpg",
+          "extension": "jpg",
+          "size": 55366
+        },
+        {
+          "name": "denis-zalecki-04.webp",
+          "path": "image-search/faces/denis-zalecki-04.webp",
+          "extension": "webp",
+          "size": 259794
+        },
+        {
+          "name": "denis-zalecki-05.jpg",
+          "path": "image-search/faces/denis-zalecki-05.jpg",
+          "extension": "jpg",
+          "size": 126029
+        },
+        {
+          "name": "don-diego-01.jpg",
+          "path": "image-search/faces/don-diego-01.jpg",
+          "extension": "jpg",
+          "size": 35988
+        },
+        {
+          "name": "don-diego-02.webp",
+          "path": "image-search/faces/don-diego-02.webp",
+          "extension": "webp",
+          "size": 428064
+        },
+        {
+          "name": "don-diego-03.webp",
+          "path": "image-search/faces/don-diego-03.webp",
+          "extension": "webp",
+          "size": 314608
+        },
+        {
+          "name": "don-diego-04.jpg",
+          "path": "image-search/faces/don-diego-04.jpg",
+          "extension": "jpg",
+          "size": 202734
+        },
+        {
+          "name": "don-diego-05.jpg",
+          "path": "image-search/faces/don-diego-05.jpg",
+          "extension": "jpg",
+          "size": 68605
+        },
+        {
+          "name": "don-kasjo-01.png",
+          "path": "image-search/faces/don-kasjo-01.png",
+          "extension": "png",
+          "size": 327301
+        },
+        {
+          "name": "don-kasjo-02.jpg",
+          "path": "image-search/faces/don-kasjo-02.jpg",
+          "extension": "jpg",
+          "size": 156522
+        },
+        {
+          "name": "don-kasjo-03.png",
+          "path": "image-search/faces/don-kasjo-03.png",
+          "extension": "png",
+          "size": 96394
+        },
+        {
+          "name": "don-kasjo-04.jpg",
+          "path": "image-search/faces/don-kasjo-04.jpg",
+          "extension": "jpg",
+          "size": 118212
+        },
+        {
+          "name": "don-kasjo-05.jpg",
+          "path": "image-search/faces/don-kasjo-05.jpg",
+          "extension": "jpg",
+          "size": 34636
+        },
+        {
+          "name": "fagata-01.webp",
+          "path": "image-search/faces/fagata-01.webp",
+          "extension": "webp",
+          "size": 54100
+        },
+        {
+          "name": "fagata-02.jpg",
+          "path": "image-search/faces/fagata-02.jpg",
+          "extension": "jpg",
+          "size": 75789
+        },
+        {
+          "name": "fagata-03.jpg",
+          "path": "image-search/faces/fagata-03.jpg",
+          "extension": "jpg",
+          "size": 56527
+        },
+        {
+          "name": "fagata-04.jpg",
+          "path": "image-search/faces/fagata-04.jpg",
+          "extension": "jpg",
+          "size": 46957
+        },
+        {
+          "name": "fagata-05.png",
+          "path": "image-search/faces/fagata-05.png",
+          "extension": "png",
+          "size": 105761
+        },
+        {
+          "name": "ferrari-01.jpg",
+          "path": "image-search/faces/ferrari-01.jpg",
+          "extension": "jpg",
+          "size": 374483
+        },
+        {
+          "name": "ferrari-02.webp",
+          "path": "image-search/faces/ferrari-02.webp",
+          "extension": "webp",
+          "size": 186914
+        },
+        {
+          "name": "ferrari-03.webp",
+          "path": "image-search/faces/ferrari-03.webp",
+          "extension": "webp",
+          "size": 213314
+        },
+        {
+          "name": "ferrari-04.jpg",
+          "path": "image-search/faces/ferrari-04.jpg",
+          "extension": "jpg",
+          "size": 694027
+        },
+        {
+          "name": "ferrari-05.jpg",
+          "path": "image-search/faces/ferrari-05.jpg",
+          "extension": "jpg",
+          "size": 108020
+        },
+        {
+          "name": "gimper-01.jpg",
+          "path": "image-search/faces/gimper-01.jpg",
+          "extension": "jpg",
+          "size": 57977
+        },
+        {
+          "name": "gimper-02.jpg",
+          "path": "image-search/faces/gimper-02.jpg",
+          "extension": "jpg",
+          "size": 114900
+        },
+        {
+          "name": "gimper-03.jpg",
+          "path": "image-search/faces/gimper-03.jpg",
+          "extension": "jpg",
+          "size": 134328
+        },
+        {
+          "name": "gimper-04.jpg",
+          "path": "image-search/faces/gimper-04.jpg",
+          "extension": "jpg",
+          "size": 62080
+        },
+        {
+          "name": "gimper-05.jpg",
+          "path": "image-search/faces/gimper-05.jpg",
+          "extension": "jpg",
+          "size": 139183
+        },
+        {
+          "name": "kubanczyk-01.webp",
+          "path": "image-search/faces/kubanczyk-01.webp",
+          "extension": "webp",
+          "size": 40924
+        },
+        {
+          "name": "kubanczyk-02.jpg",
+          "path": "image-search/faces/kubanczyk-02.jpg",
+          "extension": "jpg",
+          "size": 47253
+        },
+        {
+          "name": "kubanczyk-03.jpg",
+          "path": "image-search/faces/kubanczyk-03.jpg",
+          "extension": "jpg",
+          "size": 55645
+        },
+        {
+          "name": "kubanczyk-04.jpg",
+          "path": "image-search/faces/kubanczyk-04.jpg",
+          "extension": "jpg",
+          "size": 4182122
+        },
+        {
+          "name": "kubanczyk-05.jpg",
+          "path": "image-search/faces/kubanczyk-05.jpg",
+          "extension": "jpg",
+          "size": 26590
+        },
+        {
+          "name": "lexy-01.jpg",
+          "path": "image-search/faces/lexy-01.jpg",
+          "extension": "jpg",
+          "size": 114558
+        },
+        {
+          "name": "lexy-02.jpg",
+          "path": "image-search/faces/lexy-02.jpg",
+          "extension": "jpg",
+          "size": 117895
+        },
+        {
+          "name": "lexy-03.jpg",
+          "path": "image-search/faces/lexy-03.jpg",
+          "extension": "jpg",
+          "size": 75281
+        },
+        {
+          "name": "lexy-04.png",
+          "path": "image-search/faces/lexy-04.png",
+          "extension": "png",
+          "size": 807029
+        },
+        {
+          "name": "lexy-05.png",
+          "path": "image-search/faces/lexy-05.png",
+          "extension": "png",
+          "size": 1848457
+        },
+        {
+          "name": "lil-masti-01.jpg",
+          "path": "image-search/faces/lil-masti-01.jpg",
+          "extension": "jpg",
+          "size": 404237
+        },
+        {
+          "name": "lil-masti-02.webp",
+          "path": "image-search/faces/lil-masti-02.webp",
+          "extension": "webp",
+          "size": 226870
+        },
+        {
+          "name": "lil-masti-03.jpg",
+          "path": "image-search/faces/lil-masti-03.jpg",
+          "extension": "jpg",
+          "size": 123664
+        },
+        {
+          "name": "lil-masti-04.jpg",
+          "path": "image-search/faces/lil-masti-04.jpg",
+          "extension": "jpg",
+          "size": 55819
+        },
+        {
+          "name": "lil-masti-05.png",
+          "path": "image-search/faces/lil-masti-05.png",
+          "extension": "png",
+          "size": 1928623
+        },
+        {
+          "name": "linkimaster-01.jpg",
+          "path": "image-search/faces/linkimaster-01.jpg",
+          "extension": "jpg",
+          "size": 151006
+        },
+        {
+          "name": "linkimaster-02.jpg",
+          "path": "image-search/faces/linkimaster-02.jpg",
+          "extension": "jpg",
+          "size": 97293
+        },
+        {
+          "name": "linkimaster-03.jpg",
+          "path": "image-search/faces/linkimaster-03.jpg",
+          "extension": "jpg",
+          "size": 76838
+        },
+        {
+          "name": "linkimaster-04.jpg",
+          "path": "image-search/faces/linkimaster-04.jpg",
+          "extension": "jpg",
+          "size": 186215
+        },
+        {
+          "name": "linkimaster-05.jpg",
+          "path": "image-search/faces/linkimaster-05.jpg",
+          "extension": "jpg",
+          "size": 26694
+        },
+        {
+          "name": "magical-01.jpg",
+          "path": "image-search/faces/magical-01.jpg",
+          "extension": "jpg",
+          "size": 90581
+        },
+        {
+          "name": "magical-02.jpg",
+          "path": "image-search/faces/magical-02.jpg",
+          "extension": "jpg",
+          "size": 89488
+        },
+        {
+          "name": "magical-03.jpg",
+          "path": "image-search/faces/magical-03.jpg",
+          "extension": "jpg",
+          "size": 155973
+        },
+        {
+          "name": "magical-04.jpg",
+          "path": "image-search/faces/magical-04.jpg",
+          "extension": "jpg",
+          "size": 63730
+        },
+        {
+          "name": "magical-05.jpg",
+          "path": "image-search/faces/magical-05.jpg",
+          "extension": "jpg",
+          "size": 29881
+        },
+        {
+          "name": "mini-majk-01.jpg",
+          "path": "image-search/faces/mini-majk-01.jpg",
+          "extension": "jpg",
+          "size": 139058
+        },
+        {
+          "name": "mini-majk-02.jpg",
+          "path": "image-search/faces/mini-majk-02.jpg",
+          "extension": "jpg",
+          "size": 42679
+        },
+        {
+          "name": "mini-majk-03.png",
+          "path": "image-search/faces/mini-majk-03.png",
+          "extension": "png",
+          "size": 934799
+        },
+        {
+          "name": "mini-majk-04.jpg",
+          "path": "image-search/faces/mini-majk-04.jpg",
+          "extension": "jpg",
+          "size": 53024
+        },
+        {
+          "name": "mini-majk-05.jpg",
+          "path": "image-search/faces/mini-majk-05.jpg",
+          "extension": "jpg",
+          "size": 150231
+        },
+        {
+          "name": "muran-01.jpg",
+          "path": "image-search/faces/muran-01.jpg",
+          "extension": "jpg",
+          "size": 106245
+        },
+        {
+          "name": "muran-02.jpg",
+          "path": "image-search/faces/muran-02.jpg",
+          "extension": "jpg",
+          "size": 150981
+        },
+        {
+          "name": "muran-03.jpg",
+          "path": "image-search/faces/muran-03.jpg",
+          "extension": "jpg",
+          "size": 14597
+        },
+        {
+          "name": "muran-04.webp",
+          "path": "image-search/faces/muran-04.webp",
+          "extension": "webp",
+          "size": 84594
+        },
+        {
+          "name": "muran-05.jpg",
+          "path": "image-search/faces/muran-05.jpg",
+          "extension": "jpg",
+          "size": 86404
+        },
+        {
+          "name": "najman-01.jpg",
+          "path": "image-search/faces/najman-01.jpg",
+          "extension": "jpg",
+          "size": 132287
+        },
+        {
+          "name": "najman-02.jpg",
+          "path": "image-search/faces/najman-02.jpg",
+          "extension": "jpg",
+          "size": 67830
+        },
+        {
+          "name": "najman-03.jpg",
+          "path": "image-search/faces/najman-03.jpg",
+          "extension": "jpg",
+          "size": 74977
+        },
+        {
+          "name": "najman-04.jpg",
+          "path": "image-search/faces/najman-04.jpg",
+          "extension": "jpg",
+          "size": 327328
+        },
+        {
+          "name": "najman-05.webp",
+          "path": "image-search/faces/najman-05.webp",
+          "extension": "webp",
+          "size": 117960
+        },
+        {
+          "name": "natan-01.jpg",
+          "path": "image-search/faces/natan-01.jpg",
+          "extension": "jpg",
+          "size": 48974
+        },
+        {
+          "name": "natan-02.webp",
+          "path": "image-search/faces/natan-02.webp",
+          "extension": "webp",
+          "size": 23992
+        },
+        {
+          "name": "natan-03.jpg",
+          "path": "image-search/faces/natan-03.jpg",
+          "extension": "jpg",
+          "size": 28681
+        },
+        {
+          "name": "natan-04.webp",
+          "path": "image-search/faces/natan-04.webp",
+          "extension": "webp",
+          "size": 73004
+        },
+        {
+          "name": "natan-05.jpg",
+          "path": "image-search/faces/natan-05.jpg",
+          "extension": "jpg",
+          "size": 31571
+        },
+        {
+          "name": "polak-01.jpg",
+          "path": "image-search/faces/polak-01.jpg",
+          "extension": "jpg",
+          "size": 516621
+        },
+        {
+          "name": "polak-02.jpg",
+          "path": "image-search/faces/polak-02.jpg",
+          "extension": "jpg",
+          "size": 67377
+        },
+        {
+          "name": "polak-03.jpg",
+          "path": "image-search/faces/polak-03.jpg",
+          "extension": "jpg",
+          "size": 101266
+        },
+        {
+          "name": "polak-04.jpg",
+          "path": "image-search/faces/polak-04.jpg",
+          "extension": "jpg",
+          "size": 536874
+        },
+        {
+          "name": "polak-05.webp",
+          "path": "image-search/faces/polak-05.webp",
+          "extension": "webp",
+          "size": 14560
+        },
+        {
+          "name": "popek-01.jpg",
+          "path": "image-search/faces/popek-01.jpg",
+          "extension": "jpg",
+          "size": 124881
+        },
+        {
+          "name": "popek-02.jpg",
+          "path": "image-search/faces/popek-02.jpg",
+          "extension": "jpg",
+          "size": 77160
+        },
+        {
+          "name": "popek-03.jpg",
+          "path": "image-search/faces/popek-03.jpg",
+          "extension": "jpg",
+          "size": 153928
+        },
+        {
+          "name": "popek-04.jpg",
+          "path": "image-search/faces/popek-04.jpg",
+          "extension": "jpg",
+          "size": 474968
+        },
+        {
+          "name": "popek-05.jpg",
+          "path": "image-search/faces/popek-05.jpg",
+          "extension": "jpg",
+          "size": 11199
+        },
+        {
+          "name": "rafonix-01.png",
+          "path": "image-search/faces/rafonix-01.png",
+          "extension": "png",
+          "size": 1472222
+        },
+        {
+          "name": "rafonix-02.jpg",
+          "path": "image-search/faces/rafonix-02.jpg",
+          "extension": "jpg",
+          "size": 59039
+        },
+        {
+          "name": "rafonix-03.jpg",
+          "path": "image-search/faces/rafonix-03.jpg",
+          "extension": "jpg",
+          "size": 71635
+        },
+        {
+          "name": "rafonix-04.jpg",
+          "path": "image-search/faces/rafonix-04.jpg",
+          "extension": "jpg",
+          "size": 72844
+        },
+        {
+          "name": "rafonix-05.png",
+          "path": "image-search/faces/rafonix-05.png",
+          "extension": "png",
+          "size": 1161540
+        },
+        {
+          "name": "tromba-01.jpg",
+          "path": "image-search/faces/tromba-01.jpg",
+          "extension": "jpg",
+          "size": 220038
+        },
+        {
+          "name": "tromba-02.jpg",
+          "path": "image-search/faces/tromba-02.jpg",
+          "extension": "jpg",
+          "size": 721297
+        },
+        {
+          "name": "tromba-03.png",
+          "path": "image-search/faces/tromba-03.png",
+          "extension": "png",
+          "size": 499706
+        },
+        {
+          "name": "tromba-04.jpg",
+          "path": "image-search/faces/tromba-04.jpg",
+          "extension": "jpg",
+          "size": 66467
+        },
+        {
+          "name": "tromba-05.jpg",
+          "path": "image-search/faces/tromba-05.jpg",
+          "extension": "jpg",
+          "size": 86213
+        },
+        {
+          "name": "wampir-01.webp",
+          "path": "image-search/faces/wampir-01.webp",
+          "extension": "webp",
+          "size": 101606
+        },
+        {
+          "name": "wampir-02.jpg",
+          "path": "image-search/faces/wampir-02.jpg",
+          "extension": "jpg",
+          "size": 169532
+        },
+        {
+          "name": "wampir-03.jpg",
+          "path": "image-search/faces/wampir-03.jpg",
+          "extension": "jpg",
+          "size": 64488
+        },
+        {
+          "name": "wampir-04.jpg",
+          "path": "image-search/faces/wampir-04.jpg",
+          "extension": "jpg",
+          "size": 190321
+        },
+        {
+          "name": "wampir-05.jpg",
+          "path": "image-search/faces/wampir-05.jpg",
+          "extension": "jpg",
+          "size": 127678
+        },
+        {
+          "name": "wiewior-01.jpg",
+          "path": "image-search/faces/wiewior-01.jpg",
+          "extension": "jpg",
+          "size": 103895
+        },
+        {
+          "name": "wiewior-02.jpg",
+          "path": "image-search/faces/wiewior-02.jpg",
+          "extension": "jpg",
+          "size": 61465
+        },
+        {
+          "name": "wiewior-03.jpg",
+          "path": "image-search/faces/wiewior-03.jpg",
+          "extension": "jpg",
+          "size": 29082
+        },
+        {
+          "name": "wiewior-04.jpg",
+          "path": "image-search/faces/wiewior-04.jpg",
+          "extension": "jpg",
+          "size": 79905
+        },
+        {
+          "name": "wiewior-05.jpg",
+          "path": "image-search/faces/wiewior-05.jpg",
+          "extension": "jpg",
+          "size": 62287
+        },
+        {
+          "name": "xayoo-01.webp",
+          "path": "image-search/faces/xayoo-01.webp",
+          "extension": "webp",
+          "size": 192530
+        },
+        {
+          "name": "xayoo-02.jpg",
+          "path": "image-search/faces/xayoo-02.jpg",
+          "extension": "jpg",
+          "size": 31808
+        },
+        {
+          "name": "xayoo-03.webp",
+          "path": "image-search/faces/xayoo-03.webp",
+          "extension": "webp",
+          "size": 132364
+        },
+        {
+          "name": "xayoo-04.webp",
+          "path": "image-search/faces/xayoo-04.webp",
+          "extension": "webp",
+          "size": 147952
+        },
+        {
+          "name": "xayoo-05.webp",
+          "path": "image-search/faces/xayoo-05.webp",
+          "extension": "webp",
+          "size": 100796
+        },
+        {
+          "name": "zusje-01.jpg",
+          "path": "image-search/faces/zusje-01.jpg",
+          "extension": "jpg",
+          "size": 60395
+        },
+        {
+          "name": "zusje-02.jpg",
+          "path": "image-search/faces/zusje-02.jpg",
+          "extension": "jpg",
+          "size": 198487
+        },
+        {
+          "name": "zusje-03.jpg",
+          "path": "image-search/faces/zusje-03.jpg",
+          "extension": "jpg",
+          "size": 121683
+        },
+        {
+          "name": "zusje-04.jpg",
+          "path": "image-search/faces/zusje-04.jpg",
+          "extension": "jpg",
+          "size": 136638
+        },
+        {
+          "name": "zusje-05.jpg",
+          "path": "image-search/faces/zusje-05.jpg",
+          "extension": "jpg",
+          "size": 213330
+        }
+      ],
+      "fileCount": 150,
+      "directFileCount": 150,
       "directoryCount": 0
     },
     {
