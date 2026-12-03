@@ -115,7 +115,8 @@ jobs:
         with:
           name: vodlabs-recording
           path: |
-            ${{ env.HOME }}/Downloads/recordings/**
+            /home/runner/Downloads/recordings/**
             recording-result.json
+            report.txt
           if-no-files-found: warn
           retention-days: 7
