@@ -56,6 +56,9 @@ CHARACTER_CATEGORY_LABELS = {
 TITLES = {
     "multimedia bielon": "Multimedia Bielon",
     "BIELON_CHARACTER_STUDIO": "Bielon Character Studio",
+    "FREAK_FIGHT_POLSKA": "Polish Freak Fight Legends",
+    "FREAK_FIGHT_POLSKA/data": "Dane zawodników i źródła zdjęć",
+    "FREAK_FIGHT_POLSKA/tools": "Skrypty generujące i kontrola jakości",
     "multimedia bielon/zdjecia": "Zdjęcia",
     "multimedia bielon/zdjecia/BielonIMG": "BielonIMG — zdjęcia źródłowe",
     "multimedia bielon/zdjecia/web": "Zdjęcia i grafiki z internetu",
@@ -99,6 +102,7 @@ MEDIA_TITLES = {
 DESCRIPTIONS = {
     "multimedia bielon": "Zdjęcia, filmy, gotowe rolki i napisy Łukasza „Lukasa” Bielona w prostej galerii.",
     "BIELON_CHARACTER_STUDIO": "Animowana biblioteka postaci, mimiki, poz i środowisk Bielon Universe.",
+    "FREAK_FIGHT_POLSKA": "Encyklopedia 30 postaci freak fightów — karty, galerie, wyszukiwarka, filtry i losowanie.",
     "BIELON_CHARACTER_STUDIO/01_CHARACTER_SHEET": "Widoki postaci, proporcje i warianty ubioru.",
     "BIELON_CHARACTER_STUDIO/02_FACE_EXPRESSIONS": "Osobne plansze mimiki twarzy do animacji.",
     "BIELON_CHARACTER_STUDIO/03_BODY_POSES": "Pozy, gesty i ruch pełnej sylwetki.",

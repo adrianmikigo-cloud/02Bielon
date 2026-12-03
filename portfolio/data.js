@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T20:49:53.064993+00:00",
+  "generatedAt": "2026-12-03T20:58:00.118609+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
     "directories": 103,
@@ -6042,8 +6042,8 @@ window.PORTFOLIO_DATA = {
     {
       "path": "FREAK_FIGHT_POLSKA",
       "name": "FREAK_FIGHT_POLSKA",
-      "title": "FREAK_FIGHT_POLSKA",
-      "description": "Portal encyklopedyczno-rozrywkowy poświęcony 30 postaciom polskiego świata freak fightów:",
+      "title": "Polish Freak Fight Legends",
+      "description": "Encyklopedia 30 postaci freak fightów — karty, galerie, wyszukiwarka, filtry i losowanie.",
       "kind": "website",
       "hasIndex": true,
       "parent": "",
@@ -8589,7 +8589,7 @@ window.PORTFOLIO_DATA = {
     {
       "path": "FREAK_FIGHT_POLSKA/data",
       "name": "data",
-      "title": "data",
+      "title": "Dane zawodników i źródła zdjęć",
       "description": "Katalog data: 3 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
@@ -8624,7 +8624,7 @@ window.PORTFOLIO_DATA = {
     {
       "path": "FREAK_FIGHT_POLSKA/tools",
       "name": "tools",
-      "title": "tools",
+      "title": "Skrypty generujące i kontrola jakości",
       "description": "Katalog tools: 2 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
