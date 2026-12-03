@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MEDIA_DIR_NAME = "multimedia bielon"
 CHARACTER_DIR_NAME = "BIELON_CHARACTER_STUDIO"
 TIKTOK_DIR_NAME = "bielon-tiktok-studio"
+FREAK_DIR_NAME = "FREAK_FIGHT_POLSKA"
 EXCLUDED_DIRS = {".git", ".agents", ".claude", ".venv", "assets", "portfolio", "node_modules", "__pycache__"}
 TEXT_EXTENSIONS = {".md", ".txt", ".json", ".srt", ".ass", ".csv"}
 MAX_TEXT_PREVIEW = 120_000
@@ -201,9 +202,19 @@ def build_media_feed(media_manifest: dict) -> list[dict]:
         MEDIA_DIR_NAME: "Multimedia Bielon",
         CHARACTER_DIR_NAME: "Bielon Character Studio",
         TIKTOK_DIR_NAME: "BIELON MMA — TikTok Studio",
+        FREAK_DIR_NAME: "Polish Freak Fight Legends",
     }
+    freak_map = {}
+    freak_file = ROOT / FREAK_DIR_NAME / "data" / "fighters.json"
+    if freak_file.is_file():
+        try:
+            for fighter in json.loads(freak_file.read_text(encoding="utf-8")).get("fighters", []):
+                for item in fighter.get("gallery", []):
+                    freak_map[item["file"]] = (fighter["nickname"], item["category"])
+        except (json.JSONDecodeError, KeyError):
+            freak_map = {}
 
-    for root_name in (MEDIA_DIR_NAME, CHARACTER_DIR_NAME, TIKTOK_DIR_NAME):
+    for root_name in (MEDIA_DIR_NAME, CHARACTER_DIR_NAME, TIKTOK_DIR_NAME, FREAK_DIR_NAME):
         root = ROOT / root_name
         if not root.is_dir():
             continue
@@ -237,12 +248,20 @@ def build_media_feed(media_manifest: dict) -> list[dict]:
             elif rel == f"{MEDIA_DIR_NAME}/podglad-zdjec.jpg":
                 title = "Stykówka zdjęć i grafik Bielon"
 
+            if root_name == FREAK_DIR_NAME:
+                rel_freak = path.relative_to(root).as_posix()
+                if rel_freak in freak_map:
+                    nickname, category = freak_map[rel_freak]
+                    title = f"{nickname} — {category}"
+
             relative_to_root = path.relative_to(root)
             folder = relative_to_root.parent.as_posix()
             if folder == ".":
                 folder = ""
             category = relative_to_root.parts[0] if len(relative_to_root.parts) > 1 else ""
             category_label = CHARACTER_CATEGORY_LABELS.get(category, "") if root_name == CHARACTER_DIR_NAME else ""
+            if root_name == FREAK_DIR_NAME:
+                category_label = "Freak Fight Legendy"
             if root_name == CHARACTER_DIR_NAME and folder.startswith("08_PREVIEW/promo"):
                 category_label = "Plakaty i tapety"
             if root_name == CHARACTER_DIR_NAME:
