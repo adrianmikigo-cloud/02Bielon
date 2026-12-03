@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bielon — Archiwum Instagram @lukas.bielon</title>
+  <style>
+    :root {
+      --bg: #080a0f;
+      --surface: #121621;
+      --surface-2: #191f2e;
+      --border: rgba(255,255,255,0.1);
+      --text: #f5f7ff;
+      --muted: #98a2b8;
+      --accent: #e1306c;
+      --accent-2: #f77737;
+      --gold: #f5b938;
+      --cyan: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(225,48,108,0.16), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 28px 18px 64px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .badge {
+      background: linear-gradient(135deg, #833ab4, var(--accent), var(--accent-2));
+      color: #fff; font-weight: 900; font-size: 0.78rem; letter-spacing: 0.06em;
+      padding: 7px 12px; border-radius: 10px;
+    }
+    h1 { font-size: 1.65rem; font-weight: 900; }
+    .sub { color: var(--muted); font-size: 0.92rem; }
+    .nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 14px; border-radius: 10px; text-decoration: none;
+      color: var(--text); background: var(--surface); border: 1px solid var(--border);
+      font-weight: 700; font-size: 0.85rem; transition: 0.15s ease; cursor: pointer;
+    }
+    .btn:hover { background: var(--surface-2); border-color: rgba(255,255,255,0.28); }
+    .btn-ig {
+      background: linear-gradient(135deg, #833ab4, var(--accent), var(--accent-2));
+      border: none; color: #fff;
+    }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px; margin-bottom: 24px;
+    }
+    .stat {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 16px;
+    }
+    .stat .lbl { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .stat .val { font-size: 1.18rem; font-weight: 900; margin-top: 3px; }
+    .banner {
+      background: linear-gradient(135deg, rgba(245,185,56,0.12), rgba(225,48,108,0.1));
+      border: 1px solid rgba(245,185,56,0.35); border-radius: 16px;
+      padding: 18px 20px; margin-bottom: 26px;
+    }
+    .banner h2 { font-size: 1.05rem; margin-bottom: 6px; color: var(--gold); }
+    .banner p { font-size: 0.9rem; color: #dfe4f2; margin-bottom: 10px; }
+    pre {
+      background: #0a0d14; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px 14px; overflow-x: auto; font-size: 0.84rem; color: #7dd3fc;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .fbtn {
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+      padding: 8px 14px; border-radius: 999px; font-weight: 800; font-size: 0.82rem; cursor: pointer;
+    }
+    .fbtn.active { background: var(--accent); color: #fff; border-color: transparent; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 18px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .tag {
+      font-size: 0.72rem; font-weight: 900; padding: 4px 10px; border-radius: 999px;
+      background: rgba(56,189,248,0.14); color: var(--cyan);
+    }
+    .tag.reel { background: rgba(225,48,108,0.18); color: #ff7aa8; }
+    .tag.carousel { background: rgba(245,185,56,0.18); color: var(--gold); }
+    .date { font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+    .author { font-size: 0.8rem; color: var(--muted); }
+    .cap { font-size: 0.9rem; color: #e8ecf7; white-space: pre-line; flex: 1; }
+    .meta { font-size: 0.78rem; color: var(--gold); font-weight: 700; }
+    .target { font-size: 0.76rem; color: var(--muted); font-family: ui-monospace, monospace; }
+    .actions { display: flex; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
+    .actions .btn { padding: 7px 11px; font-size: 0.78rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">INSTAGRAM ARCHIVE</span>
+        <div>
+          <h1>Lukasz Bielon (@lukas.bielon) ✓</h1>
+          <p class="sub">Prime MMA 3-1 • 30 503 obserwujących • 1 003 obserwowanych • Archiwum &amp; Downloader</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a class="btn" href="../index.html">← Portfolio</a>
+        <a class="btn" href="../bielon-tiktok-studio/index.html">TikTok Studio (40)</a>
+        <a class="btn" href="RAPORT/REPORT.txt" target="_blank">📄 REPORT.txt</a>
+        <a class="btn btn-ig" href="https://www.instagram.com/lukas.bielon/" target="_blank" rel="noopener">Otwórz Instagram ↗</a>
+      </nav>
+    </header>
+
+    <section class="stats">
+      <div class="stat"><div class="lbl">Znalezione publicznie</div><div class="val">12 publikacji</div></div>
+      <div class="stat"><div class="lbl">Zapisane opisy (OPISY/)</div><div class="val">12 plików .txt</div></div>
+      <div class="stat"><div class="lbl">Zdjęcia / Karuzele / Reels</div><div class="val">5 / 2 (6 slajdów) / 5</div></div>
+      <div class="stat"><div class="lbl">Pliki binarne w sandboxie</div><div class="val">0 (wymaga uruchomienia lokalnie)</div></div>
+    </section>
+
+    <section class="banner">
+      <h2>Gotowy skrypt pobierający w oryginalnej jakości (bez kompresji, wszystkie slajdy karuzel)</h2>
+      <p>Środowisko chmurowe blokuje bezpośrednie pobieranie plików binarnych z CDN Instagrama. Aby pobrać wszystkie oryginalne zdjęcia, filmy, Reels, karuzele i miniatury bezpośrednio do katalogów <code>Bielon/{ZDJECIA,FILMY,REELS,KARUZELE,MINIATURY}</code>, uruchom lokalnie:</p>
+      <pre>pip install instaloader requests
+python3 Bielon/download_bielon_ig.py
+# (opcjonalnie z własną oficjalną sesją Instagrama dla pełnej historii ~97 postów):
+python3 Bielon/download_bielon_ig.py --login TWOJ_LOGIN</pre>
+    </section>
+
+    <div class="filters" id="filters">
+      <button class="fbtn active" data-f="all">Wszystkie (12)</button>
+      <button class="fbtn" data-f="photo">Zdjęcia (5)</button>
+      <button class="fbtn" data-f="carousel">Karuzele (2 • 6 slajdów)</button>
+      <button class="fbtn" data-f="reel">Reels (5)</button>
+    </div>
+
+    <section class="grid" id="grid"></section>
+  </div>
+
+  <script>
+    const POSTS = [
+      { type: "reel", label: "REEL", date: "2026-11-27", author: "@lukas.bielon", stats: "26 030 odtworzeń · 334 polubienia · 17 kom.", url: "https://www.instagram.com/p/DgQT17_sqGx/", opis: "OPISY/bielon_reel_001_2026-11-27.txt", target: "REELS/bielon_reel_001_2026-11-27.mp4", cap: "#dudek56 #life" },
+      { type: "carousel", label: "KARUZELA • 2 SLAJDY", date: "2026-11-08", author: "@ospstrazak_ + @lukas.bielon", stats: "319 polubień · 17 komentarzy · 2 slajdy", url: "https://www.instagram.com/p/DfeWiAWjX_i/", opis: "OPISY/bielon_carousel_001_2026-11-08.txt", target: "KARUZELE/bielon_carousel_001_01..02_2026-11-08.jpg", cap: "PORUSZYLIŚMY GÓRY I MORZE. POŁĄCZYLIŚMY LUDZI. ZBIÓRKA DLA KAZIKA SROMKA ZOSTAŁA ZAMKNIĘTA! ❤️😭 #KazikSromek #Pomagamy" },
+      { type: "reel", label: "REEL", date: "2026-11-07", author: "@fightsport.pl + @lukas.bielon", stats: "38 883 odtworzeń · 192 polubienia · 15 kom.", url: "https://www.instagram.com/p/DfcbM3pNXv0/", opis: "OPISY/bielon_reel_002_2026-11-07.txt", target: "REELS/bielon_reel_002_2026-11-07.mp4", cap: "Nerwowa sytuacja na PRIME 19 przed media treningiem z udziałem kilku uczestników. Na szczęście obyło się bez incydentów #prime19" },
+      { type: "reel", label: "REEL", date: "2026-11-06", author: "@primemma.pl + @lukas.bielon", stats: "269 237 odtworzeń · 483 polubienia · 58 kom.", url: "https://www.instagram.com/p/DfaetbJM7yo/", opis: "OPISY/bielon_reel_003_2026-11-06.txt", target: "REELS/bielon_reel_003_2026-11-06.mp4", cap: "PRIME 19 – WIDZIMY SIĘ! 🤝 KTO WYJDZIE ZWYCIĘSKO Z TEGO POJEDYNKU?! Bielon czy Scarface? 🦁" },
+      { type: "photo", label: "ZDJĘCIE", date: "2026-11-06", author: "@lukas.bielon", stats: "327 polubień · 40 komentarzy", url: "https://www.instagram.com/p/DfZhjCvNVKa/", opis: "OPISY/bielon_photo_004_2026-11-06.txt", target: "ZDJECIA/bielon_photo_004_2026-11-06.jpg", cap: "Dziękuję za mega wsparcie swoim SPONSOROM ! 👌🫶 Brakuje @dental_dialog , ale NIESTETY NIE MOŻNA umieszczać loga lekarzy, stomatologów itd" },
+      { type: "reel", label: "REEL • VIRAL", date: "2026-11-05", author: "@lukas.bielon", stats: "4 250 638 odtworzeń · 4 961 polubień · 182 kom.", url: "https://www.instagram.com/p/DfYCaLQNTFB/", opis: "OPISY/bielon_reel_004_2026-11-05.txt", target: "REELS/bielon_reel_004_2026-11-05.mp4", cap: "#bomba #scareface #siano #primemma" },
+      { type: "photo", label: "ZDJĘCIE", date: "2026-11-04", author: "@primemma.pl + @lukas.bielon", stats: "498 polubień · 37 komentarzy", url: "https://www.instagram.com/p/DfUXXxxsTQr/", opis: "OPISY/bielon_photo_005_2026-11-04.txt", target: "ZDJECIA/bielon_photo_005_2026-11-04.jpg", cap: "ZOSTAŁY TYLKO 3 DNI DO PRIME 19! 🔥 Wielkie odliczanie trwa! Ostrów Wielkopolski | 3MK Arena Ostrów" },
+      { type: "carousel", label: "KARUZELA • 4 SLAJDY", date: "2026-11-03", author: "@lukas.bielon", stats: "392 polubienia · 22 komentarze · 4 slajdy", url: "https://www.instagram.com/p/DfSWS8zDTfF/", opis: "OPISY/bielon_carousel_002_2026-11-03.txt", target: "KARUZELE/bielon_carousel_002_01..04_2026-11-03.jpg", cap: "Dwie konferencje już za nami. Teraz przyszedł czas, aby żarty odłożyć na bok! W sobotę czeka nas Wojna 🔥🥷 #teamlukas #primemma" },
+      { type: "reel", label: "REEL", date: "2026-10-26", author: "@lukas.bielon", stats: "85 082 odtworzeń · 730 polubień · 98 kom.", url: "https://www.instagram.com/p/De9zuaatsi9/", opis: "OPISY/bielon_reel_005_2026-10-26.txt", target: "REELS/bielon_reel_005_2026-10-26.mp4", cap: "#dc #primemma #bomba" },
+      { type: "photo", label: "ZDJĘCIE • PRZYPIĘTE", date: "2026-06-13", author: "@primemma.pl + @lukas.bielon", stats: "1 189 polubień · 109 komentarzy", url: "https://www.instagram.com/p/DZienhOs_5m/", opis: "OPISY/bielon_photo_001_2026-06-13.txt", target: "ZDJECIA/bielon_photo_001_2026-06-13.jpg", cap: "LUKAS WYGRYWA Z PREZESEM! 🔥 LUKAS wjechał w tę walkę jak taran i nie dał Prezesowi wejść w rytm pojedynku. 💪🏼" },
+      { type: "photo", label: "ZDJĘCIE • PRZYPIĘTE", date: "2025-10-11", author: "@primemma.pl + @lukas.bielon", stats: "3 050 polubień · 228 komentarzy", url: "https://www.instagram.com/p/DPrj6AGjG1W/", opis: "OPISY/bielon_photo_003_2025-10-11.txt", target: "ZDJECIA/bielon_photo_003_2025-10-11.jpg", cap: "CO ZA WYSTĘP! LUKAS WYGRYWA PO MOCNYM STARCIU Z HELLBOYEM! 🔥 Przez duszenie gilotyną wygrywa ten pojedynek! #primemma" },
+      { type: "photo", label: "ZDJĘCIE • PRZYPIĘTE", date: "2025-05-17", author: "@primemma.pl + @lukas.bielon", stats: "3 537 polubień · 153 komentarze", url: "https://www.instagram.com/p/DJxDxkmtw7p/", opis: "OPISY/bielon_photo_002_2025-05-17.txt", target: "ZDJECIA/bielon_photo_002_2025-05-17.jpg", cap: "LUKAS KOŃCZY WAŻKĘ G21 W KILKADZIESIĄT SEKUND! 🔥 Błyskawiczny pokaz siły od pierwszego gongu! 🥊" }
+    ];
+
+    const grid = document.getElementById("grid");
+    const btns = [...document.querySelectorAll(".fbtn")];
+    function render(filter) {
+      const list = filter === "all" ? POSTS : POSTS.filter(p => p.type === filter);
+      grid.innerHTML = list.map(p => `
+        <article class="card">
+          <div class="card-top">
+            <span class="tag ${p.type}">${p.label}</span>
+            <span class="date">${p.date}</span>
+          </div>
+          <div class="author">${p.author}</div>
+          <div class="cap">${p.cap}</div>
+          <div class="meta">${p.stats}</div>
+          <div class="target">Cel: ${p.target}</div>
+          <div class="actions">
+            <a class="btn btn-ig" href="${p.url}" target="_blank" rel="noopener">Post na Instagramie ↗</a>
+            <a class="btn" href="${p.opis}" target="_blank">📄 Opis .txt</a>
+          </div>
+        </article>
+      `).join("");
+    }
+    btns.forEach(b => b.addEventListener("click", () => {
+      btns.forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      render(b.dataset.f);
+    }));
+    render("all");
+  </script>
+</body>
+</html>

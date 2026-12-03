@@ -72,6 +72,14 @@ TITLES = {
     "bielon-tiktok-studio/projects": "Projekty montażowe JSON",
     "bielon-tiktok-studio/audio_mixes": "Ścieżki dźwiękowe MP3",
     "bielon-tiktok-studio/src": "Silnik VFX, animacji i audio (Python)",
+    "Bielon": "Archiwum Instagram — @lukas.bielon",
+    "Bielon/ZDJECIA": "Instagram — Zdjęcia (ZDJECIA)",
+    "Bielon/FILMY": "Instagram — Filmy (FILMY)",
+    "Bielon/REELS": "Instagram — Reels (REELS)",
+    "Bielon/KARUZELE": "Instagram — Karuzele (KARUZELE)",
+    "Bielon/MINIATURY": "Instagram — Miniatury (MINIATURY)",
+    "Bielon/OPISY": "Instagram — Opisy publikacji (12)",
+    "Bielon/RAPORT": "Instagram — Raport końcowy (REPORT.txt)",
 }
 
 MEDIA_TITLES = {
@@ -119,6 +127,14 @@ DESCRIPTIONS = {
     "bielon-tiktok-studio/projects": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 40 montaży.",
     "bielon-tiktok-studio/audio_mixes": "Zmasterowane ścieżki audio MP3 w 40 unikalnych gatunkach muzycznych.",
     "bielon-tiktok-studio/src": "Modularny silnik animacji 2.5D Parallax, typografii kinetycznej, efektów komiksowych i syntezy audio.",
+    "Bielon": "Archiwum i downloader publicznego profilu Instagram @lukas.bielon — 12 przeanalizowanych publikacji, pełne opisy, raport REPORT.txt oraz gotowy skrypt download_bielon_ig.py.",
+    "Bielon/ZDJECIA": "Katalog docelowy na pobrane zdjęcia pojedyncze w oryginalnej rozdzielczości.",
+    "Bielon/FILMY": "Katalog docelowy na pobrane filmy MP4 w oryginalnej jakości.",
+    "Bielon/REELS": "Katalog docelowy na pobrane Instagram Reels MP4.",
+    "Bielon/KARUZELE": "Katalog docelowy na wszystkie slajdy z postów typu karuzela.",
+    "Bielon/MINIATURY": "Katalog docelowy na miniatury filmów i Reels.",
+    "Bielon/OPISY": "Dwanaście pełnych opisów, dat i statystyk publicznych postów z profilu @lukas.bielon.",
+    "Bielon/RAPORT": "Raport końcowy REPORT.txt z analizą profilu, linkami i statusem pobierania.",
 }
 
 
