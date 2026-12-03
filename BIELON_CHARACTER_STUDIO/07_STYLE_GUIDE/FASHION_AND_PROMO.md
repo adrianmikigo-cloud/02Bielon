@@ -100,12 +100,16 @@ Wszystkie pliki są osobnymi ujęciami w `08_PREVIEW/promo/`. Miniatury w
 
 ### Plakaty
 
-| Plik | Rozmiar | Przeznaczenie |
+Każdy plakat to czysta ilustracja plus osobny blok typografii pod nią — napisy
+nigdy nie leżą na twarzy ani sylwetce. Pliki składane są skryptem
+`08_PREVIEW/promo/build_posters.py` z ilustracji lookbooka.
+
+| Plik | Rozmiar | Temat |
 | --- | --- | --- |
-| `posters/bielon-mma-fight-night.png` | 848×1264 (2:3) | Fikcyjna zapowiedź gali MMA |
-| `posters/bielon-comedy-live.png` | 928×1152 (4:5) | Fikcyjny wieczór komediowy |
-| `posters/bielon-ekskluzywny-patus.png` | 848×1264 (2:3) | Character poster premium |
-| `posters/bielon-tiktok-live.png` | 768×1376 (9:16) | Pionowy plakat social |
+| `posters/bielon-sport-luxe.png` | 848×1372 | Sport Luxe — athleisure editorial |
+| `posters/bielon-neon-future.png` | 848×1372 | Neon Future — techwear sci-fi |
+| `posters/bielon-ekskluzywny-patus.png` | 848×1372 | Ekskluzywny Patus — smoking i złoto |
+| `posters/bielon-smart-casual-poster.png` | 848×1372 | Smart Casual — elegancja na co dzień |
 
 ### Lookbook
 
@@ -115,6 +119,9 @@ Wszystkie pliki są osobnymi ujęciami w `08_PREVIEW/promo/`. Miniatury w
 | `lookbook/elegancki-wieczor.png` | 928×1152 (4:5) | Gala Tuxedo |
 | `lookbook/techwear-future.png` | 928×1152 (4:5) | Techwear Future |
 | `lookbook/smart-casual.png` | 928×1152 (4:5) | Smart Casual |
+
+Plakaty mają wysokość 1372 px, ponieważ pod ilustracją znajduje się pas
+typografii o wysokości 372 px.
 
 ## Jak używać
 

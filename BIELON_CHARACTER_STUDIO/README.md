@@ -36,6 +36,25 @@ Bez API przycisk **GENERUJ PROJEKT** tworzy prompt, konfigurację, animatic
 i wpis historii. Nie udaje finalnego renderu AI. Finalny obraz lub wideo
 wymaga skonfigurowanego backendu/modelu zewnętrznego.
 
+## Moda i materiały promocyjne
+
+Kolekcja ubrań liczy 28 pozycji: sportowe i athleisure (Sport Luxe,
+Athleisure Premium, Velour Tracksuit, dres treningowy), eleganckie
+(Smart Casual, Modern Heritage, Monochrome Suit, Gala Tuxedo, golf),
+streetwear i nowoczesność (Techwear, Future, Denim Street, Satin Bomber)
+oraz casual, resort i dodatki. Dwanaście gotowych stylizacji wczytuje
+jednocześnie strój, scenerię, kamerę i efekty.
+
+Materiały promo w `08_PREVIEW/promo/`:
+
+- 2 tapety — desktop 1376×768 i mobile 768×1376,
+- 4 plakaty 848×1372 z typografią w osobnym pasie pod ilustracją,
+- 4 sesje lookbooka 928×1152.
+
+Plakaty składane są skryptem `08_PREVIEW/promo/build_posters.py`. Miniaturki
+interfejsu leżą w `08_PREVIEW/studio-assets/promo-thumbs/` i nie są osobnymi
+pozycjami portfolio. Pełny opis: `07_STYLE_GUIDE/FASHION_AND_PROMO.md`.
+
 Dane projektów są przechowywane lokalnie w przeglądarce. Klucz API nie jest
 zapisywany w repozytorium ani eksporcie; pozostaje wyłącznie w sesji karty.
 

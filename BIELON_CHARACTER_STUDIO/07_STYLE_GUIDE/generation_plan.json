@@ -841,18 +841,18 @@
     {
       "id": "PROMO_03",
       "category": "08_PREVIEW",
-      "file": "08_PREVIEW/promo/posters/bielon-mma-fight-night.png",
+      "file": "08_PREVIEW/promo/posters/bielon-sport-luxe.png",
       "kind": "image",
       "status": "done",
-      "prompt": "Plakat 2:3 fikcyjnej gali MMA — sport luxe, mgła i światła areny. Use the canonical LUKAS BIELON model and BielonIMG 1–9 as strict identity references; preserve face, hair, facial hair, proportions and tattoos. Original adult animation, no logos, no watermark, no copied characters."
+      "prompt": "Plakat 848×1372: Sport Luxe na wybiegu modowym, czysta ilustracja i osobny blok typografii pod nią."
     },
     {
       "id": "PROMO_04",
       "category": "08_PREVIEW",
-      "file": "08_PREVIEW/promo/posters/bielon-comedy-live.png",
+      "file": "08_PREVIEW/promo/posters/bielon-neon-future.png",
       "kind": "image",
       "status": "done",
-      "prompt": "Plakat 4:5 fikcyjnego wieczoru komediowego — satynowa bomberka, mikrofon. Use the canonical LUKAS BIELON model and BielonIMG 1–9 as strict identity references; preserve face, hair, facial hair, proportions and tattoos. Original adult animation, no logos, no watermark, no copied characters."
+      "prompt": "Plakat 848×1372: Techwear Future w futurystycznym mieście, cyanowe światło i typografia poza ilustracją."
     },
     {
       "id": "PROMO_05",
@@ -860,15 +860,15 @@
       "file": "08_PREVIEW/promo/posters/bielon-ekskluzywny-patus.png",
       "kind": "image",
       "status": "done",
-      "prompt": "Character poster 2:3 premium — smoking, czerń i złoto. Use the canonical LUKAS BIELON model and BielonIMG 1–9 as strict identity references; preserve face, hair, facial hair, proportions and tattoos. Original adult animation, no logos, no watermark, no copied characters."
+      "prompt": "Plakat 848×1372: smoking, czerń i złoto; napisy wyłącznie w dolnym pasie, nigdy na twarzy."
     },
     {
       "id": "PROMO_06",
       "category": "08_PREVIEW",
-      "file": "08_PREVIEW/promo/posters/bielon-tiktok-live.png",
+      "file": "08_PREVIEW/promo/posters/bielon-smart-casual-poster.png",
       "kind": "image",
       "status": "done",
-      "prompt": "Plakat social 9:16 — bluza LB, telefon, neonowe studio. Use the canonical LUKAS BIELON model and BielonIMG 1–9 as strict identity references; preserve face, hair, facial hair, proportions and tattoos. Original adult animation, no logos, no watermark, no copied characters."
+      "prompt": "Plakat 848×1372: Smart Casual w studiu fotograficznym, editorial i typografia w dolnym pasie."
     },
     {
       "id": "PROMO_07",

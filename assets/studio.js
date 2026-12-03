@@ -947,6 +947,8 @@
     if (sceneFilter) { state.ui.sceneFilter = sceneFilter.dataset.sceneFilter; return renderScenes(); }
     const conceptFilter = event.target.closest('[data-concept-filter]');
     if (conceptFilter) { state.ui.conceptFilter = conceptFilter.dataset.conceptFilter; return renderConcepts(); }
+    const artworkFilter = event.target.closest('[data-artwork-filter]');
+    if (artworkFilter) { state.ui.artworkFilter = artworkFilter.dataset.artworkFilter; return renderArtworks(); }
     const button = event.target.closest('[data-action]');
     if (!button) return;
     const { action, id } = button.dataset;

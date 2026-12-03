@@ -300,12 +300,12 @@
   const promoRoot = '08_PREVIEW/promo';
   const thumbRoot = '08_PREVIEW/studio-assets/promo-thumbs';
   const artworkRows = [
-    ['future-desktop', 'Future Desktop', 'Tapety', '16:9', 'wallpapers/bielon-future-desktop.png', 'Desktop 1376×768 z miejscem na ikony i typografię.', 'future-city', 'techwear', 'wide', ['neon', 'particles'], ['confidence']],
+    ['future-desktop', 'Future Desktop', 'Tapety', '16:9', 'wallpapers/bielon-future-desktop.png', 'Tapeta desktop 1376×768 z miejscem na ikony i typografię.', 'future-city', 'techwear', 'wide', ['neon', 'particles'], ['confidence']],
     ['city-mobile', 'City Mobile', 'Tapety', '9:16', 'wallpapers/bielon-city-mobile.png', 'Mobilna tapeta 768×1376 z ciemnym polem na zegar.', 'night-street', 'smart-casual', 'full-body', ['neon', 'light-leaks'], ['walk-toward']],
-    ['mma-fight-night', 'MMA Fight Night', 'Plakaty', '2:3', 'posters/bielon-mma-fight-night.png', 'Kinowy plakat MMA 848×1264 z fikcyjną zapowiedzią gali.', 'cage-arena', 'sport-luxe', 'low-angle', ['fog', 'spotlights', 'film-grain'], ['fight-ready']],
-    ['comedy-live', 'Comedy Live', 'Plakaty', '4:5', 'posters/bielon-comedy-live.png', 'Plakat komediowego występu 928×1152.', 'concert-stage', 'satin-bomber', 'medium', ['spotlights', 'light-leaks'], ['laugh']],
-    ['ekskluzywny-patus', 'Ekskluzywny Patus', 'Plakaty', '2:3', 'posters/bielon-ekskluzywny-patus.png', 'Premium character poster 848×1264 w czerni i złocie.', 'photo-studio', 'gala-tuxedo', 'full-body', ['flares', 'film-grain'], ['confidence']],
-    ['tiktok-live', 'LIVE Social Poster', 'Plakaty', '9:16', 'posters/bielon-tiktok-live.png', 'Pionowy plakat social 768×1376.', 'streamer', 'hoodie', 'medium', ['neon', 'particles'], ['hold-phone']],
+    ['sport-luxe-poster', 'Plakat Sport Luxe', 'Plakaty', '2:3', 'posters/bielon-sport-luxe.png', 'Plakat 848×1372: czysta ilustracja i osobny blok typografii.', 'fashion-runway', 'sport-luxe', 'full-body', ['spotlights', 'film-grain'], ['photo-pose']],
+    ['neon-future-poster', 'Plakat Neon Future', 'Plakaty', '2:3', 'posters/bielon-neon-future.png', 'Plakat 848×1372 z techwearowym editorialem sci-fi.', 'future-city', 'techwear', 'full-body', ['neon', 'hologram'], ['confidence']],
+    ['patus-poster', 'Plakat Ekskluzywny Patus', 'Plakaty', '2:3', 'posters/bielon-ekskluzywny-patus.png', 'Plakat 848×1372: smoking, czerń i złoto, bez napisów na twarzy.', 'luxury-hotel', 'gala-tuxedo', 'full-body', ['flares', 'film-grain'], ['confidence']],
+    ['smart-casual-poster', 'Plakat Smart Casual', 'Plakaty', '2:3', 'posters/bielon-smart-casual-poster.png', 'Plakat 848×1372 z editorialem elegancji na co dzień.', 'photo-studio', 'smart-casual', 'full-body', ['spotlights', 'film-grain'], ['photo-pose']],
     ['look-sport-luxe-art', 'Sport Luxe Look', 'Lookbook', '4:5', 'lookbook/sport-luxe.png', 'Pełna sylwetka Sport Luxe 928×1152.', 'photo-studio', 'sport-luxe', 'full-body', ['spotlights'], ['photo-pose']],
     ['look-elegant-art', 'Elegancki Wieczór Look', 'Lookbook', '4:5', 'lookbook/elegancki-wieczor.png', 'Pełna sylwetka Gala Tuxedo 928×1152.', 'luxury-hotel', 'gala-tuxedo', 'full-body', ['flares'], ['confidence']],
     ['look-techwear-art', 'Techwear Look', 'Lookbook', '4:5', 'lookbook/techwear-future.png', 'Pełna sylwetka Techwear Future 928×1152.', 'future-city', 'techwear', 'full-body', ['neon'], ['confidence']],

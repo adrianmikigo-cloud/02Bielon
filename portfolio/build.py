@@ -74,6 +74,19 @@ TITLES = {
     "bielon-tiktok-studio/src": "Silnik VFX, animacji i audio (Python)",
 }
 
+MEDIA_TITLES = {
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/wallpapers/bielon-future-desktop.png": "Tapeta desktop — Future City",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/wallpapers/bielon-city-mobile.png": "Tapeta mobile — City Night",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/posters/bielon-sport-luxe.png": "Plakat — Sport Luxe",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/posters/bielon-neon-future.png": "Plakat — Neon Future",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/posters/bielon-ekskluzywny-patus.png": "Plakat — Ekskluzywny Patus",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/posters/bielon-smart-casual-poster.png": "Plakat — Smart Casual",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/lookbook/sport-luxe.png": "Lookbook — Sport Luxe",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/lookbook/elegancki-wieczor.png": "Lookbook — Elegancki wieczór",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/lookbook/techwear-future.png": "Lookbook — Techwear Future",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/lookbook/smart-casual.png": "Lookbook — Smart Casual",
+}
+
 DESCRIPTIONS = {
     "multimedia bielon": "Zdjęcia, filmy, gotowe rolki i napisy Łukasza „Lukasa” Bielona w prostej galerii.",
     "BIELON_CHARACTER_STUDIO": "Animowana biblioteka postaci, mimiki, poz i środowisk Bielon Universe.",
@@ -86,7 +99,7 @@ DESCRIPTIONS = {
     "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE": "Kanon postaci, paleta, ubrania i zasady spójności.",
     "BIELON_CHARACTER_STUDIO/08_PREVIEW": "Zbiorcze plansze prezentujące bibliotekę postaci.",
     "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo": "Plakaty, tapety i lookbook promocyjny postaci.",
-    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/posters": "Plakaty promocyjne w formatach 2:3, 4:5 i 9:16.",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/posters": "Plakaty 2:3 z ilustracją i osobnym blokiem typografii.",
     "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/wallpapers": "Tapety desktop i mobile z miejscem na typografię.",
     "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/lookbook": "Lookbook mody: Sport Luxe, Techwear, Gala i Smart Casual.",
     "multimedia bielon/zdjecia": "Fotografie, grafiki prasowe, plakaty i plansze referencyjne.",
@@ -208,7 +221,7 @@ def build_media_feed(media_manifest: dict) -> list[dict]:
             rel = posix(path)
             manifest_item = manifest_by_path.get(rel)
             media_type = MEDIA_TYPES[extension]
-            title = humanize_filename(path)
+            title = MEDIA_TITLES.get(rel, humanize_filename(path))
             width = None
             height = None
             duration = None
@@ -235,7 +248,8 @@ def build_media_feed(media_manifest: dict) -> list[dict]:
             if root_name == CHARACTER_DIR_NAME:
                 number = re.match(r"^\d+", path.stem)
                 prefix = f"{category_label} {number.group(0)}" if category_label and number else category_label
-                if prefix:
+                # Plakaty i tapety mają już opisowe tytuły — nie dublujemy prefiksu.
+                if prefix and not folder.startswith("08_PREVIEW/promo"):
                     title = f"{prefix} — {title}"
 
             feed.append({
