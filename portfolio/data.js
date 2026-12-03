@@ -1,8 +1,8 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T19:42:43.760355+00:00",
+  "generatedAt": "2026-12-03T20:31:12.153352+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 87,
+    "directories": 95,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
@@ -17,11 +17,13 @@ window.PORTFOLIO_DATA = {
   "topLevel": [
     "multimedia bielon",
     "skills",
+    "Bielon",
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO"
   ],
   "websites": [
     "multimedia bielon",
+    "Bielon",
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO"
   ],
@@ -3362,6 +3364,41 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 57
     },
     {
+      "path": "Bielon",
+      "name": "Bielon",
+      "title": "Archiwum Instagram — @lukas.bielon",
+      "description": "Archiwum i downloader publicznego profilu Instagram @lukas.bielon — 12 przeanalizowanych publikacji, pełne opisy, raport REPORT.txt oraz gotowy skrypt download_bielon_ig.py.",
+      "kind": "website",
+      "hasIndex": true,
+      "parent": "",
+      "directories": [
+        "Bielon/FILMY",
+        "Bielon/KARUZELE",
+        "Bielon/MINIATURY",
+        "Bielon/OPISY",
+        "Bielon/RAPORT",
+        "Bielon/REELS",
+        "Bielon/ZDJECIA"
+      ],
+      "files": [
+        {
+          "name": "download_bielon_ig.py",
+          "path": "Bielon/download_bielon_ig.py",
+          "extension": "py",
+          "size": 11590
+        },
+        {
+          "name": "index.html",
+          "path": "Bielon/index.html",
+          "extension": "html",
+          "size": 13159
+        }
+      ],
+      "fileCount": 20,
+      "directFileCount": 2,
+      "directoryCount": 7
+    },
+    {
       "path": "bielon-tiktok-studio",
       "name": "bielon-tiktok-studio",
       "title": "BIELON MMA — TikTok Studio (40 montaży 9:16 + 30 EXTRA)",
@@ -4587,6 +4624,197 @@ window.PORTFOLIO_DATA = {
       ],
       "fileCount": 14,
       "directFileCount": 14,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/FILMY",
+      "name": "FILMY",
+      "title": "Instagram — Filmy (FILMY)",
+      "description": "Katalog docelowy na pobrane filmy MP4 w oryginalnej jakości.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/KARUZELE",
+      "name": "KARUZELE",
+      "title": "Instagram — Karuzele (KARUZELE)",
+      "description": "Katalog docelowy na wszystkie slajdy z postów typu karuzela.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/MINIATURY",
+      "name": "MINIATURY",
+      "title": "Instagram — Miniatury (MINIATURY)",
+      "description": "Katalog docelowy na miniatury filmów i Reels.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/OPISY",
+      "name": "OPISY",
+      "title": "Instagram — Opisy publikacji (12)",
+      "description": "Dwanaście pełnych opisów, dat i statystyk publicznych postów z profilu @lukas.bielon.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [
+        {
+          "name": "bielon_carousel_001_2026-11-08.txt",
+          "path": "Bielon/OPISY/bielon_carousel_001_2026-11-08.txt",
+          "extension": "txt",
+          "size": 721,
+          "text": "URL: https://www.instagram.com/p/DfeWiAWjX_i/\nDATA_PUBLIKACJI: 2026-11-08\nTYP: KARUZELA (2 slajdy)\nAUTOR: StrazakOsp (@ospstrazak_) + @lukas.bielon, @parterowe_wnetrzehk26\nSTATYSTYKI: 319 polubień · 17 komentarzy · 2 slajdy\nDOCELOWY_PLIK_MEDIA: KARUZELE/bielon_carousel_001_01..02_2026-11-08.jpg (2 slajdy)\n\n--- OPIS ---\nPORUSZYLIŚMY GÓRY I MORZE. POŁĄCZYLIŚMY LUDZI. A DZIŚ MOŻEMY PRZEKAZAĆ NAJPIĘKNIEJSZĄ WIADOMOŚĆ…\n\nSą rzeczy, które wydają się niemożliwe, dopóki nie pokażemy, jak wielką moc ma wspólne działanie. ❤️\n\nZBIÓRKA DLA KAZIKA SROMKA ZOSTAŁA ZAMKNIĘTA! ❤️😭\n\nDZIĘKUJEMY. Z CAŁEGO SERCA. ❤️\n#KazikSromek #Pomagamy #RazemMożemyWięcej #SiłaPomagania #DobroWraca\n"
+        },
+        {
+          "name": "bielon_carousel_002_2026-11-03.txt",
+          "path": "Bielon/OPISY/bielon_carousel_002_2026-11-03.txt",
+          "extension": "txt",
+          "size": 464,
+          "text": "URL: https://www.instagram.com/p/DfSWS8zDTfF/\nDATA_PUBLIKACJI: 2026-11-03\nTYP: KARUZELA (4 slajdy)\nAUTOR: Lukasz Bielon (@lukas.bielon)\nSTATYSTYKI: 392 polubienia · 22 komentarze · 4 slajdy\nDOCELOWY_PLIK_MEDIA: KARUZELE/bielon_carousel_002_01..04_2026-11-03.jpg (4 slajdy)\n\n--- OPIS ---\nDwie konferencje już za nami . Teraz przyszedł czas , aby żarty odłożyć na bok ! W sobotę czeka nas Wojna 🔥🥷 to jest być albo nie być … #teamlukas  #primemma\n"
+        },
+        {
+          "name": "bielon_photo_001_2026-06-13.txt",
+          "path": "Bielon/OPISY/bielon_photo_001_2026-06-13.txt",
+          "extension": "txt",
+          "size": 555,
+          "text": "URL: https://www.instagram.com/p/DZienhOs_5m/\nDATA_PUBLIKACJI: 2026-06-13\nTYP: ZDJĘCIE (Post współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @lukas.bielon\nSTATYSTYKI: 1,189 polubień · 109 komentarzy\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_001_2026-06-13.jpg\n\n--- OPIS ---\nLUKAS WYGRYWA Z PREZESEM! 🔥\nKUP DOSTĘP do GALI ➡️ PRIMEMMA.TV\n\nLUKAS wjechał w tę walkę jak taran i nie dał Prezesowi wejść w rytm pojedynku. Potężna siła ciosu i ogromne skupienie. Wielkie brawa dla Bielona za widowiskowy styl! 💪🏼\n"
+        },
+        {
+          "name": "bielon_photo_002_2025-05-17.txt",
+          "path": "Bielon/OPISY/bielon_photo_002_2025-05-17.txt",
+          "extension": "txt",
+          "size": 678,
+          "text": "URL: https://www.instagram.com/p/DJxDxkmtw7p/\nDATA_PUBLIKACJI: 2025-05-17\nTYP: ZDJĘCIE (Post współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @lukas.bielon\nSTATYSTYKI: 3,537 polubień · 153 komentarze\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_002_2025-05-17.jpg\n\n--- OPIS ---\nLUKAS KOŃCZY WAŻKĘ G21 W KILKADZIESIĄT SEKUND! 🔥\nKUP PPV na PRIMEMMA.TV 📺\n\nTo był błyskawiczny pokaz siły! 🫡 Bielin nie przyszedł do klatki, by się bawić – od pierwszego gongu ruszył z impetem i zakończył sprawę, zanim widzowie zdążyli dobrze usiąść przed ekranami! 🥊\n\nKogo chcielibyście zobaczyć naprzeciwko Łukaszowi następnym razem? 😈\n"
+        },
+        {
+          "name": "bielon_photo_003_2025-10-11.txt",
+          "path": "Bielon/OPISY/bielon_photo_003_2025-10-11.txt",
+          "extension": "txt",
+          "size": 654,
+          "text": "URL: https://www.instagram.com/p/DPrj6AGjG1W/\nDATA_PUBLIKACJI: 2025-10-11\nTYP: ZDJĘCIE (Post współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @lukas.bielon\nSTATYSTYKI: 3,050 polubień · 228 komentarzy\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_003_2025-10-11.jpg\n\n--- OPIS ---\nCO ZA WYSTĘP! LUKAS WYGRYWA PO MOCNYM STARCIU Z HELLBOYEM! 🔥\nKUP DOSTĘP DO GALI ➡️ PRIMEMMA.TV\n\nByły emocje, były wymiany, była prawdziwa walka! Obaj zostawili serce w oktagonie, ale to Bielon okazał się skuteczniejszy i przez duszenie gilotyną wygrywa ten pojedynek! Szacunek dla obu, bo dali show jakiego oczekiwali fani 👏\n\n#primemma\n"
+        },
+        {
+          "name": "bielon_photo_004_2026-11-06.txt",
+          "path": "Bielon/OPISY/bielon_photo_004_2026-11-06.txt",
+          "extension": "txt",
+          "size": 457,
+          "text": "URL: https://www.instagram.com/p/DfZhjCvNVKa/\nDATA_PUBLIKACJI: 2026-11-06\nTYP: ZDJĘCIE\nAUTOR: Lukasz Bielon (@lukas.bielon) | With: @lucifer_barber_shop, @d_93_gorny, @lionbudpool, @ja_ob_30\nSTATYSTYKI: 327 polubień · 40 komentarzy\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_004_2026-11-06.jpg\n\n--- OPIS ---\nDziękuję za mega wsparcie swoim SPONSOROM ! 👌🫶 Brakuje @dental_dialog , ale NIESTETY NIE MOŻNA umieszczać loga lekarzy,stomatologów itd\n"
+        },
+        {
+          "name": "bielon_photo_005_2026-11-04.txt",
+          "path": "Bielon/OPISY/bielon_photo_005_2026-11-04.txt",
+          "extension": "txt",
+          "size": 877,
+          "text": "URL: https://www.instagram.com/p/DfUXXxxsTQr/\nDATA_PUBLIKACJI: 2026-11-04\nTYP: ZDJĘCIE (Post współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @bombascarface2.0, @lukas.bielon\nSTATYSTYKI: 498 polubień · 37 komentarzy\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_005_2026-11-04.jpg\n\n--- OPIS ---\nZOSTAŁY TYLKO 3 DNI DO PRIME 19! 🔥\n\nWielkie odliczanie trwa! Już za 3 dni zawodnicy wejdą do klatki, żeby rozstrzygnąć swoje konflikty, a przed nami wieczór pełen mocnych pojedynków, emocji i niezapomnianych momentów! 👊\n\nNIE MASZ JESZCZE DOSTĘPU DO GALI? 👀 Za jedyne 39,99 ZŁ możesz obejrzeć PRIME 19, a w ramach oferty CANAL+ otrzymujesz również dostęp do pakietu Seriale i Filmy wraz z Events aż na 2 MIESIĄCE! 📺🔥\n\n⚡️ PRIME SHOW MMA 19\n🗓️ 7 listopada, sobota | 20:00\n🏟️ Ostrów Wielkopolski | 3MK Arena Ostrów\n"
+        },
+        {
+          "name": "bielon_reel_001_2026-11-27.txt",
+          "path": "Bielon/OPISY/bielon_reel_001_2026-11-27.txt",
+          "extension": "txt",
+          "size": 322,
+          "text": "URL: https://www.instagram.com/p/DgQT17_sqGx/\nDATA_PUBLIKACJI: 2026-11-27\nTYP: REEL\nAUTOR: Lukasz Bielon (@lukas.bielon)\nSTATYSTYKI: 334 polubienia · 17 komentarzy · 26,030 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_001_2026-11-27.mp4 + MINIATURY/bielon_reel_001_2026-11-27_thumb.jpg\n\n--- OPIS ---\n#dudek56 #life\n"
+        },
+        {
+          "name": "bielon_reel_002_2026-11-07.txt",
+          "path": "Bielon/OPISY/bielon_reel_002_2026-11-07.txt",
+          "extension": "txt",
+          "size": 537,
+          "text": "URL: https://www.instagram.com/p/DfcbM3pNXv0/\nDATA_PUBLIKACJI: 2026-11-07\nTYP: REEL (współdzielony z @fightsport.pl)\nAUTOR: FIGHTSPORT.PL (@fightsport.pl) + @lukas.bielon\nSTATYSTYKI: 192 polubienia · 15 komentarzy · 38,883 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_002_2026-11-07.mp4 + MINIATURY/bielon_reel_002_2026-11-07_thumb.jpg\n\n--- OPIS ---\nNerwowa sytuacja na PRIME 19 przed media treningiem z udzialem kilku uczestników. Na szczęście obyło się bez incydentów @pawel.jozwiak_official @alan.kwiecinski92 #prime19\n"
+        },
+        {
+          "name": "bielon_reel_003_2026-11-06.txt",
+          "path": "Bielon/OPISY/bielon_reel_003_2026-11-06.txt",
+          "extension": "txt",
+          "size": 458,
+          "text": "URL: https://www.instagram.com/p/DfaetbJM7yo/\nDATA_PUBLIKACJI: 2026-11-06\nTYP: REEL (współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @lukas.bielon\nSTATYSTYKI: 483 polubienia · 58 komentarzy · 269,237 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_003_2026-11-06.mp4 + MINIATURY/bielon_reel_003_2026-11-06_thumb.jpg\n\n--- OPIS ---\nPRIME 19 – WIDZIMY SIĘ! 🤝\n\nKTO WYJDZIE ZWYCIĘSKO Z TEGO POJEDYNKU?! Bielon czy Scarface? 🦁\n"
+        },
+        {
+          "name": "bielon_reel_004_2026-11-05.txt",
+          "path": "Bielon/OPISY/bielon_reel_004_2026-11-05.txt",
+          "extension": "txt",
+          "size": 347,
+          "text": "URL: https://www.instagram.com/p/DfYCaLQNTFB/\nDATA_PUBLIKACJI: 2026-11-05\nTYP: REEL\nAUTOR: Lukasz Bielon (@lukas.bielon)\nSTATYSTYKI: 4,961 polubień · 182 komentarze · 4,250,638 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_004_2026-11-05.mp4 + MINIATURY/bielon_reel_004_2026-11-05_thumb.jpg\n\n--- OPIS ---\n#bomba #scareface #siano #primemma\n"
+        },
+        {
+          "name": "bielon_reel_005_2026-10-26.txt",
+          "path": "Bielon/OPISY/bielon_reel_005_2026-10-26.txt",
+          "extension": "txt",
+          "size": 327,
+          "text": "URL: https://www.instagram.com/p/De9zuaatsi9/\nDATA_PUBLIKACJI: 2026-10-26\nTYP: REEL\nAUTOR: Lukasz Bielon (@lukas.bielon)\nSTATYSTYKI: 730 polubień · 98 komentarzy · 85,082 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_005_2026-10-26.mp4 + MINIATURY/bielon_reel_005_2026-10-26_thumb.jpg\n\n--- OPIS ---\n#dc #primemma #bomba\n"
+        }
+      ],
+      "fileCount": 12,
+      "directFileCount": 12,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/RAPORT",
+      "name": "RAPORT",
+      "title": "Instagram — Raport końcowy (REPORT.txt)",
+      "description": "Raport końcowy REPORT.txt z analizą profilu, linkami i statusem pobierania.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [
+        {
+          "name": "REPORT.txt",
+          "path": "Bielon/RAPORT/REPORT.txt",
+          "extension": "txt",
+          "size": 7419,
+          "text": "========================================================================\nRAPORT ANALIZY I POBIERANIA INSTAGRAM — LUKAS BIELON (@lukas.bielon)\n========================================================================\nData raportu:                  2026-12-03 UTC\nProfil źródłowy:               https://www.instagram.com/lukas.bielon/\nNazwa profilu:                 Lukasz Bielon (@lukas.bielon) [zweryfikowany]\nBio profilu:                   Prime MMa 3-1 | Kick: https://www.kick.com/lukas-bielon\nStatystyki profilu:            30,503 obserwujących · 1,003 obserwowanych (~97 postów ogółem)\nPełna ścieżka katalogu:        /home/user/02Bielon/Bielon\n\n--- PODSUMOWANIE LICZBOWE ---\nLiczba znalezionych publicznie publikacji (bez logowania): 12 (5 zdjęć, 2 karuzele = 6 slajdów, 5 Reels)\nLiczba zapisanych pełnych opisów i metadanych (OPISY/):    12\nLiczba pobranych zdjęć (ZDJECIA/):                         0\nLiczba pobranych filmów (FILMY/):                          0\nLiczba pobranych Reels (REELS/):                           0\nLiczba pobranych karuzel (KARUZELE/):                      0\nLiczba pobranych miniatur (MINIATURY/):                    0\nLiczba pominiętych duplikatów:                             0\nLiczba niedostępnych plików binarnych (foto/wideo):        16 (5 zdjęć + 6 slajdów karuzel + 5 Reels + 5 miniatur)\n\n--- PRZYCZYNY OGRANICZEŃ TECHNICZNYCH (BEZ OMIJANIA ZABEZPIECZEŃ) ---\n1. Ograniczenie sieciowe środowiska uruchomieniowego (sandbox firewall):\n   Bezpośredni ruch wychodzący z powłoki (curl / Python / instaloader / yt-dlp)\n   jest dozwolony wyłącznie do hostów github.com, pypi.org i registry.npmjs.org.\n   Połączenia HTTPS do www.instagram.com oraz CDN mediów (cdninstagram.com / fbcdn.net)\n   są blokowane na poziomie sieci sandboxa (OpenSSL SSL_ERROR_SYSCALL).\n2. Ograniczenia publicznego dostępu Instagrama bez logowania:\n   Narzędzie fetch_page odczytało publiczne metadane profilu i pełne opisy 12 najnowszych/\n   przypiętych publikacji, ale bez oficjalnego zalogowania Instagram nie udostępnia paginacji\n   pozostałych ~85 starszych postów ani bezpośrednich strumieni oryginalnych plików JPG/MP4.\n   Zgodnie z poleceniem nie robiono zrzutów ekranu, nie pobierano obcych miniatur z wyszukiwarki\n   i nie obchodzono zabezpieczeń logowania Instagrama.\n\n--- GOTOWY SKRYPT DO URUCHOMIENIA LOKALNEGO (POZA FIREWALLEM SANDBOXA) ---\nUtworzono gotowy skrypt: /home/user/02Bielon/Bielon/download_bielon_ig.py\nNa własnym komputerze z bezpośrednim dostępem do instagram.com uruchom:\n  pip install instaloader requests\n  python3 Bielon/download_bielon_ig.py\n  (lub z własną oficjalną sesją Instagrama dla starszych postów: --login TWOJ_LOGIN)\n\n--- LINKI DO WSZYSTKICH 12 ZNALEZIONYCH PUBLICZNIE PUBLIKACJI ---\n01. [2026-06-13] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DZienhOs_5m/ | 1,189 polubień · 109 komentarzy\n02. [2025-05-17] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DJxDxkmtw7p/ | 3,537 polubień · 153 komentarze\n03. [2025-10-11] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DPrj6AGjG1W/ | 3,050 polubień · 228 komentarzy\n04. [2026-11-06] ZDJĘCIE | https://www.instagram.com/p/DfZhjCvNVKa/ | 327 polubień · 40 komentarzy\n05. [2026-11-04] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DfUXXxxsTQr/ | 498 polubień · 37 komentarzy\n06. [2026-11-08] KARUZELA (2 slajdy) | https://www.instagram.com/p/DfeWiAWjX_i/ | 319 polubień · 17 komentarzy · 2 slajdy\n07. [2026-11-03] KARUZELA (4 slajdy) | https://www.instagram.com/p/DfSWS8zDTfF/ | 392 polubienia · 22 komentarze · 4 slajdy\n08. [2026-11-27] REEL | https://www.instagram.com/p/DgQT17_sqGx/ | 334 polubienia · 17 komentarzy · 26,030 odtworzeń\n09. [2026-11-07] REEL (współdzielony z @fightsport.pl) | https://www.instagram.com/p/DfcbM3pNXv0/ | 192 polubienia · 15 komentarzy · 38,883 odtworzeń\n10. [2026-11-06] REEL (współdzielony z @primemma.pl) | https://www.instagram.com/p/DfaetbJM7yo/ | 483 polubienia · 58 komentarzy · 269,237 odtworzeń\n11. [2026-11-05] REEL | https://www.instagram.com/p/DfYCaLQNTFB/ | 4,961 polubień · 182 komentarze · 4,250,638 odtworzeń\n12. [2026-10-26] REEL | https://www.instagram.com/p/De9zuaatsi9/ | 730 polubień · 98 komentarzy · 85,082 odtworzeń\n\n--- LISTA MATERIAŁÓW, KTÓRYCH NIE UDAŁO SIĘ POBRAĆ (PLIKI BINARNE) ---\n01. https://www.instagram.com/p/DZienhOs_5m/ -> ZDJECIA/bielon_photo_001_2026-06-13.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n02. https://www.instagram.com/p/DJxDxkmtw7p/ -> ZDJECIA/bielon_photo_002_2025-05-17.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n03. https://www.instagram.com/p/DPrj6AGjG1W/ -> ZDJECIA/bielon_photo_003_2025-10-11.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n04. https://www.instagram.com/p/DfZhjCvNVKa/ -> ZDJECIA/bielon_photo_004_2026-11-06.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n05. https://www.instagram.com/p/DfUXXxxsTQr/ -> ZDJECIA/bielon_photo_005_2026-11-04.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n06. https://www.instagram.com/p/DfeWiAWjX_i/ -> KARUZELE/bielon_carousel_001_01..02_2026-11-08.jpg (2 slajdy) [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n07. https://www.instagram.com/p/DfSWS8zDTfF/ -> KARUZELE/bielon_carousel_002_01..04_2026-11-03.jpg (4 slajdy) [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n08. https://www.instagram.com/p/DgQT17_sqGx/ -> REELS/bielon_reel_001_2026-11-27.mp4 + MINIATURY/bielon_reel_001_2026-11-27_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n09. https://www.instagram.com/p/DfcbM3pNXv0/ -> REELS/bielon_reel_002_2026-11-07.mp4 + MINIATURY/bielon_reel_002_2026-11-07_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n10. https://www.instagram.com/p/DfaetbJM7yo/ -> REELS/bielon_reel_003_2026-11-06.mp4 + MINIATURY/bielon_reel_003_2026-11-06_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n11. https://www.instagram.com/p/DfYCaLQNTFB/ -> REELS/bielon_reel_004_2026-11-05.mp4 + MINIATURY/bielon_reel_004_2026-11-05_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n12. https://www.instagram.com/p/De9zuaatsi9/ -> REELS/bielon_reel_005_2026-10-26.mp4 + MINIATURY/bielon_reel_005_2026-10-26_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n13. Pozostałe starsze publikacje profilu @lukas.bielon (ok. 85 postów poza 12 najnowszymi/przypiętymi) [POWÓD: Instagram wymaga oficjalnego zalogowania do paginacji pełnej historii profilu]\n"
+        }
+      ],
+      "fileCount": 1,
+      "directFileCount": 1,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/REELS",
+      "name": "REELS",
+      "title": "Instagram — Reels (REELS)",
+      "description": "Katalog docelowy na pobrane Instagram Reels MP4.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/ZDJECIA",
+      "name": "ZDJECIA",
+      "title": "Instagram — Zdjęcia (ZDJECIA)",
+      "description": "Katalog docelowy na pobrane zdjęcia pojedyncze w oryginalnej rozdzielczości.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
       "directoryCount": 0
     },
     {
