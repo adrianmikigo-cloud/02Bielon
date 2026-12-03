@@ -1,0 +1,84 @@
+{
+  "id": "28_weather_storm_alert",
+  "title": "EXTRA #18: HURAGAN",
+  "subtitle": "Alert pogodowy RCB z radarem burzowym: HURAGAN BIELON 420 KM/H! (140 BPM)",
+  "style": "Seria 5 EXTRA — TV Storm Radar Alert",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 140.0,
+  "audio_style": "storm_dubstep",
+  "export_file": "exports/28_WEATHER_STORM_ALERT.mp4",
+  "cover_file": "exports/28_WEATHER_STORM_ALERT_cover.jpg",
+  "audio_file": "audio_mixes/28_weather_storm_alert.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–4.4s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Studio alertu pogodowego + wirujący radar + deszcz",
+      "text": "ALERT RCB: NADCIĄGA HURAGAN BIELON!"
+    },
+    {
+      "time": "4.4–8.8s",
+      "photo": "BielonIMG/4.jpg",
+      "fx": "Wiatr 310 KM/H + elektryczne błyskawice",
+      "text": "SIŁA UDERZENIA: KATEGORIA 5!"
+    },
+    {
+      "time": "8.8–13.2s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "395 KM/H + złote pioruny w oktagonie",
+      "text": "OKO CYKLONU: OKTAGON PRIME MMA!"
+    },
+    {
+      "time": "13.2–22.0s",
+      "photo": "BielonIMG/3 → 1",
+      "fx": "420 KM/H → neonowe błyskawice finałowe",
+      "text": "HURAGAN BIELON • ŻYWIOŁ NIE DO ZATRZYMANIA"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "error",
+      "gain": 0.88
+    },
+    {
+      "time_s": 4.4,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 8.8,
+      "sfx": "impact-bass-2",
+      "gain": 0.98
+    },
+    {
+      "time_s": 13.2,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.9
+    },
+    {
+      "time_s": 17.4,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    }
+  ]
+}
