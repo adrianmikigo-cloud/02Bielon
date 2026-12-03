@@ -1,0 +1,141 @@
+[
+  {
+    "id": "01_drama",
+    "title": "FREAK FIGHT DRAMA — Cesarz vs Don Kasjo",
+    "duration_sec": 24.5,
+    "frames": 735,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "size_mb": 7.35,
+    "mean_luma": 82.0,
+    "black_frames_sampled": 0,
+    "shots_count": 13,
+    "fighters": [
+      "Marcin Najman (Cesarz)",
+      "Kasjusz Życiński (Don Kasjo)"
+    ],
+    "tiktok_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/01_drama_tiktok.mp4",
+    "reels_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/01_drama_reels.mp4",
+    "shorts_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/01_drama_shorts.mp4",
+    "ffprobe_qc": {
+      "has_h264_1080x1920": true,
+      "has_aac_48000": true,
+      "has_30fps": true
+    }
+  },
+  {
+    "id": "02_meme",
+    "title": "FREAK FIGHT MEME — Spokojna Konferencja",
+    "duration_sec": 24.6,
+    "frames": 738,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "size_mb": 6.77,
+    "mean_luma": 82.0,
+    "black_frames_sampled": 0,
+    "shots_count": 11,
+    "fighters": [
+      "Boxdel",
+      "Daro Lew",
+      "Bonus BGC",
+      "Natan Marcoń",
+      "Amadeusz Ferrari",
+      "Jacek Murański"
+    ],
+    "tiktok_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/02_meme_tiktok.mp4",
+    "reels_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/02_meme_reels.mp4",
+    "shorts_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/02_meme_shorts.mp4",
+    "ffprobe_qc": {
+      "has_h264_1080x1920": true,
+      "has_aac_48000": true,
+      "has_30fps": true
+    }
+  },
+  {
+    "id": "03_legends",
+    "title": "LEGENDS OF FREAK FIGHTS — Wejście na Galę",
+    "duration_sec": 27.7,
+    "frames": 831,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "size_mb": 8.37,
+    "mean_luma": 82.0,
+    "black_frames_sampled": 0,
+    "shots_count": 11,
+    "fighters": [
+      "Marcin Najman",
+      "Popek Monster",
+      "Jacek Murański",
+      "Amadeusz Ferrari",
+      "Don Diego",
+      "Marta Linkiewicz",
+      "Daro Lew",
+      "Bonus BGC"
+    ],
+    "tiktok_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/03_legends_tiktok.mp4",
+    "reels_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/03_legends_reels.mp4",
+    "shorts_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/03_legends_shorts.mp4",
+    "ffprobe_qc": {
+      "has_h264_1080x1920": true,
+      "has_aac_48000": true,
+      "has_30fps": true
+    }
+  },
+  {
+    "id": "04_boss",
+    "title": "WHO IS THE BOSS? — Ferrari vs Polak (Ego Meter)",
+    "duration_sec": 22.9,
+    "frames": 687,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "size_mb": 7.04,
+    "mean_luma": 82.0,
+    "black_frames_sampled": 0,
+    "shots_count": 10,
+    "fighters": [
+      "Amadeusz Ferrari",
+      "Adrian Polak",
+      "Denis Załęcki",
+      "Don Kasjo"
+    ],
+    "tiktok_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/04_boss_tiktok.mp4",
+    "reels_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/04_boss_reels.mp4",
+    "shorts_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/04_boss_shorts.mp4",
+    "ffprobe_qc": {
+      "has_h264_1080x1920": true,
+      "has_aac_48000": true,
+      "has_30fps": true
+    }
+  },
+  {
+    "id": "05_crazy",
+    "title": "CRAZY FREAK FIGHT SHOW — Poziom Odklejki: MAX",
+    "duration_sec": 22.1,
+    "frames": 663,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "size_mb": 8.74,
+    "mean_luma": 93.9,
+    "black_frames_sampled": 0,
+    "shots_count": 16,
+    "fighters": [
+      "Popek",
+      "Ferrari",
+      "Natan",
+      "Aroy",
+      "Daro Lew",
+      "Najman",
+      "Muran",
+      "Denis Załęcki",
+      "Boxdel"
+    ],
+    "tiktok_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/05_crazy_tiktok.mp4",
+    "reels_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/05_crazy_reels.mp4",
+    "shorts_mp4": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/05_crazy_shorts.mp4",
+    "ffprobe_qc": {
+      "has_h264_1080x1920": true,
+      "has_aac_48000": true,
+      "has_30fps": true
+    }
+  }
+]

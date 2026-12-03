@@ -1,0 +1,266 @@
+{
+  "id": "05_crazy",
+  "title": "CRAZY FREAK FIGHT SHOW — Poziom Odklejki: MAX",
+  "subtitle": "Ekstremalne zoomy, glitch RGB, błyski, szybkie cięcia w rytm 144 BPM Phonk i szalony finał",
+  "format": "9:16 (1080x1920)",
+  "fps": 30,
+  "duration_sec": 22.1,
+  "audio_style": "crazy",
+  "fighters": [
+    "Popek",
+    "Ferrari",
+    "Natan",
+    "Aroy",
+    "Daro Lew",
+    "Najman",
+    "Muran",
+    "Denis Załęcki",
+    "Boxdel"
+  ],
+  "hook": "ALE GO ODKLEIŁO! POZIOM SHOW: MAX!",
+  "cta": "KTO TU NAJBARDZIEJ ODKLEIŁ? NAPISZ!",
+  "exports": {
+    "tiktok": "exports/tiktok/05_crazy_tiktok.mp4",
+    "reels": "exports/reels/05_crazy_reels.mp4",
+    "shorts": "exports/shorts/05_crazy_shorts.mp4"
+  },
+  "audio": "audio/05_crazy_mix.mp3",
+  "captions": "captions/05_crazy.srt",
+  "shots": [
+    {
+      "index": 1,
+      "duration": 1.8,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/10_mimika.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "ALE GO ODKLEIŁO!!",
+      "subtext": "CRAZY FREAK FIGHT SHOW",
+      "effects": [
+        "glitch",
+        "shake",
+        "flash",
+        "stamp"
+      ],
+      "sfx": "airhorn"
+    },
+    {
+      "index": 2,
+      "duration": 1.3,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/01_walka.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "ZERO HAMULCÓW!",
+      "subtext": null,
+      "effects": [
+        "glitch",
+        "shake",
+        "flash",
+        "sparks"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 3,
+      "duration": 1.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/03_media.jpg",
+      "image_b": null,
+      "motion": "comic_zoom",
+      "caption": "SPOJRZENIE Z KOSMOSU!",
+      "subtext": null,
+      "effects": [
+        "glitch",
+        "stamp"
+      ],
+      "sfx": "glitch"
+    },
+    {
+      "index": 4,
+      "duration": 1.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/02_media.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "TRZYMAJCIE GO!!",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash",
+        "stamp"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 5,
+      "duration": 1.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/09_mimika.jpg",
+      "image_b": null,
+      "motion": "comic_zoom",
+      "caption": "CO TU SIĘ DZIEJE?!",
+      "subtext": null,
+      "effects": [
+        "glitch",
+        "stamp"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 6,
+      "duration": 1.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/02_media.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "ENERGIA 1000%!",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash",
+        "sparks"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 7,
+      "duration": 1.3,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg",
+      "image_b": null,
+      "motion": "parallax_25d",
+      "caption": "CESARZ WJEŻDŻA W KORONIE!",
+      "subtext": null,
+      "effects": [
+        "sparks",
+        "stamp"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 8,
+      "duration": 1.1,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/03_media.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "ZERO STRACHU!",
+      "subtext": null,
+      "effects": [
+        "glitch",
+        "shake"
+      ],
+      "sfx": "glitch"
+    },
+    {
+      "index": 9,
+      "duration": 1.1,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/01_media.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "BOMBA NA KAMERĘ!",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash",
+        "stamp"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 10,
+      "duration": 1.1,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/09_mimika.jpg",
+      "image_b": null,
+      "motion": "comic_zoom",
+      "caption": "A POTEM PEŁEN LUZ 😎",
+      "subtext": null,
+      "effects": [
+        "freeze",
+        "bubble"
+      ],
+      "sfx": "scratch"
+    },
+    {
+      "index": 11,
+      "duration": 1.4,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/09_mimika.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/08_mimika.jpg",
+      "motion": "slow_zoom",
+      "caption": "POZIOM ODKLEJKI ROŚNIE!",
+      "subtext": null,
+      "effects": [
+        "glitch",
+        "sparks",
+        "split",
+        "meter"
+      ],
+      "sfx": "glitch"
+    },
+    {
+      "index": 12,
+      "duration": 1.4,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/02_media.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "ARENA OSZALAŁA!!",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash",
+        "sparks",
+        "stamp"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 13,
+      "duration": 1.4,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/03_media.jpg",
+      "image_b": null,
+      "motion": "comic_zoom",
+      "caption": "FORMA NA KONFERENCJĘ GOTOWA!",
+      "subtext": null,
+      "effects": [
+        "glitch",
+        "sparks"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 14,
+      "duration": 1.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/02_portret.jpg",
+      "image_b": null,
+      "motion": "zoom_out",
+      "caption": "TO BĘDZIE GRUBE!",
+      "subtext": null,
+      "effects": [
+        "flash",
+        "sparks"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 15,
+      "duration": 1.4,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/07_mimika.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "KIEDY OGLĄDASZ TEN MONTAŻ…",
+      "subtext": null,
+      "effects": [
+        "freeze",
+        "stamp"
+      ],
+      "sfx": "scratch"
+    },
+    {
+      "index": 16,
+      "duration": 2.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/01_media.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/06_mimika.jpg",
+      "motion": "slow_zoom",
+      "caption": "KTO NAJBARDZIEJ ODKLEIŁ?",
+      "subtext": "OZNACZ FANA FREAK FIGHTÓW! 🔥😂",
+      "effects": [
+        "sparks",
+        "split"
+      ],
+      "sfx": "gong"
+    }
+  ]
+}

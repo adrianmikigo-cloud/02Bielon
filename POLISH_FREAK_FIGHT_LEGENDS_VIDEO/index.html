@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POLISH FREAK FIGHT LEGENDS — 5 Wersji Wideo (TikTok / Reels / Shorts)</title>
+  <style>
+    :root {
+      --bg: #080a11;
+      --surface: #111522;
+      --surface2: #171d2e;
+      --border: rgba(255,255,255,0.1);
+      --text: #f3f6ff;
+      --muted: #8f9bb3;
+      --red: #fe2c55;
+      --cyan: #25f4ee;
+      --gold: #fbbf24;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(254,44,85,0.18), transparent 36%),
+        radial-gradient(circle at 88% 2%, rgba(37,244,238,0.14), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      padding: 24px 16px 64px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; }
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+    }
+    .brand h1 { font-size: 1.65rem; font-weight: 900; letter-spacing: -0.02em; }
+    .brand p { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
+    .nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px;
+      border-radius: 11px; text-decoration: none; font-weight: 700; font-size: 0.84rem;
+      color: var(--text); background: var(--surface); border: 1px solid var(--border);
+      cursor: pointer; transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: rgba(255,255,255,0.28); }
+    .btn-red { background: linear-gradient(135deg, var(--red), #e11d48); border: none; color: #fff; }
+    .btn-cyan { background: rgba(37,244,238,0.12); border-color: rgba(37,244,238,0.4); color: var(--cyan); }
+    .stage {
+      display: grid; grid-template-columns: 360px 1fr; gap: 24px; align-items: start; margin-bottom: 28px;
+    }
+    @media (max-width: 860px) { .stage { grid-template-columns: 1fr; } }
+    .phone {
+      background: #05070c; border: 2px solid rgba(255,255,255,0.16); border-radius: 28px;
+      padding: 10px; box-shadow: 0 24px 60px rgba(0,0,0,0.65); max-width: 360px; margin: 0 auto;
+    }
+    .phone video {
+      width: 100%; aspect-ratio: 9/16; border-radius: 20px; display: block; background: #000;
+    }
+    .panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 22px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab {
+      padding: 9px 14px; border-radius: 11px; border: 1px solid var(--border);
+      background: var(--surface2); color: var(--text); font-weight: 800; font-size: 0.84rem; cursor: pointer;
+    }
+    .tab.active {
+      background: linear-gradient(135deg, var(--red), #e11d48); border-color: transparent;
+      box-shadow: 0 8px 22px rgba(254,44,85,0.35);
+    }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      font-size: 0.76rem; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      background: rgba(37,244,238,0.12); color: var(--cyan); border: 1px solid rgba(37,244,238,0.3);
+    }
+    .pill.gold { background: rgba(251,191,36,0.14); color: var(--gold); border-color: rgba(251,191,36,0.35); }
+    .meta-title { font-size: 1.38rem; font-weight: 900; }
+    .meta-desc { color: #cbd5e1; font-size: 0.94rem; }
+    .fighters { font-size: 0.88rem; color: var(--muted); }
+    .fighters strong { color: var(--text); }
+    .dl-grid { display: flex; flex-wrap: wrap; gap: 9px; }
+    .cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); gap: 14px; margin-bottom: 24px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 15px; overflow: hidden;
+      cursor: pointer; transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .card:hover, .card.active { transform: translateY(-3px); border-color: var(--red); }
+    .card img { width: 100%; aspect-ratio: 9/16; object-fit: cover; display: block; }
+    .card-body { padding: 12px 13px; }
+    .card-body h3 { font-size: 0.92rem; font-weight: 800; margin-bottom: 4px; }
+    .card-body p { font-size: 0.78rem; color: var(--muted); }
+    .note {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px;
+      font-size: 0.86rem; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <h1>🔥 POLISH FREAK FIGHT LEGENDS — 5 Wersji Wideo</h1>
+        <p>TikTok Drama Show • MMA Memes • 1080×1920 (9:16) • 30 fps • Custom Stereo Audio &amp; SFX</p>
+      </div>
+      <nav class="nav">
+        <a class="btn" href="../index.html">← Portfolio</a>
+        <a class="btn" href="../FREAK_FIGHT_POLSKA/">🥊 Galeria Zawodników</a>
+        <a class="btn btn-cyan" href="reports/QUALITY_REPORT.md">📊 Raport QC</a>
+      </nav>
+    </header>
+
+    <section class="stage">
+      <div class="phone">
+        <video id="player" controls playsinline preload="metadata" poster="graphics/cover_01_drama.jpg">
+          <source id="playerSrc" src="exports/tiktok/01_drama_tiktok.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="panel">
+        <div class="tabs" id="tabs"></div>
+        <div class="badge-row" id="badges"></div>
+        <h2 class="meta-title" id="vTitle"></h2>
+        <p class="meta-desc" id="vDesc"></p>
+        <p class="fighters" id="vFighters"></p>
+        <div class="dl-grid" id="dlLinks"></div>
+        <div class="note">
+          <strong>Scenki humorystyczne i rozrywkowe:</strong> Wszystkie 5 filmów powstało wyłącznie z oryginalnych, niezmodyfikowanych fotografii z repozytorium <code>FREAK_FIGHT_POLSKA/assets/zawodnicy/</code> oraz legalnej, wygenerowanej ścieżki dźwiękowej 48 kHz stereo. Zestawienia mają charakter humorystyczny i nie stanowią oficjalnych zapowiedzi walk.
+        </div>
+      </div>
+    </section>
+
+    <section class="cards" id="cards"></section>
+  </div>
+
+  <script>
+    const VIDEOS = [
+      {
+        id: "01_drama",
+        short: "01 • DRAMA",
+        title: "FREAK FIGHT DRAMA — Cesarz vs Don Kasjo",
+        desc: "„Wszystko zaczęło się niewinnie…” — medialny pojedynek na miny, szybkie zbliżenia, freeze frame na koronacji Cesarza z paskiem POZIOM DRAMY: 1000%, efekty BOOM!/WHAT?! i pytanie do widzów.",
+        dur: "24.5 s",
+        audio: "Dark Trap + Record Scratch + Gong",
+        fighters: "Marcin Najman (Cesarz), Kasjusz Życiński (Don Kasjo)",
+        cover: "graphics/cover_01_drama.jpg",
+        tiktok: "exports/tiktok/01_drama_tiktok.mp4",
+        reels: "exports/reels/01_drama_reels.mp4",
+        shorts: "exports/shorts/01_drama_shorts.mp4",
+        mp3: "audio/01_drama_mix.mp3",
+        srt: "captions/01_drama.srt",
+        script: "projects/drama/script.md"
+      },
+      {
+        id: "02_meme",
+        short: "02 • MEME",
+        title: "FREAK FIGHT MEME — Spokojna Konferencja",
+        desc: "Komediowy montaż min z konferencji: dymki komiksowe, Daro Lew vs ochrona w 3. sekundzie, Boxdel na krześle, Bonus BGC, Natan, Ferrari i Muran w nagłych freeze-frame’ach.",
+        dur: "24.6 s",
+        audio: "Comedy Hip-Hop + Beat Stops + Pop/Scratch SFX",
+        fighters: "Boxdel, Daro Lew, Bonus BGC, Natan Marcoń, Amadeusz Ferrari, Jacek Murański, Aroy",
+        cover: "graphics/cover_02_meme.jpg",
+        tiktok: "exports/tiktok/02_meme_tiktok.mp4",
+        reels: "exports/reels/02_meme_reels.mp4",
+        shorts: "exports/shorts/02_meme_shorts.mp4",
+        mp3: "audio/02_meme_mix.mp3",
+        srt: "captions/02_meme.srt",
+        script: "projects/meme/script.md"
+      },
+      {
+        id: "03_legends",
+        short: "03 • LEGENDS",
+        title: "LEGENDS OF FREAK FIGHTS — Wejście na Galę",
+        desc: "Sportowy trailer z czerwonymi reflektorami, unoszącymi się iskrami, ognistą typografią i efektownymi wejściami 8 największych ikon polskich freak fightów.",
+        dur: "27.7 s",
+        audio: "Epic MMA Arena Trailer + Crowd + Airhorn",
+        fighters: "Popek Monster, Cesarz Najman, Linkimaster, Don Diego, Ferrari, Daro Lew, Muran, Bonus BGC, Wampir",
+        cover: "graphics/cover_03_legends.jpg",
+        tiktok: "exports/tiktok/03_legends_tiktok.mp4",
+        reels: "exports/reels/03_legends_reels.mp4",
+        shorts: "exports/shorts/03_legends_shorts.mp4",
+        mp3: "audio/03_legends_mix.mp3",
+        srt: "captions/03_legends.srt",
+        script: "projects/legends/script.md"
+      },
+      {
+        id: "04_boss",
+        short: "04 • BOSS",
+        title: "WHO IS THE BOSS? — Ferrari vs Polak (Ego Meter)",
+        desc: "Podział ekranu 50/50 (góra/dół i lewo/prawo), animowany licznik pewności siebie POZIOM EGO 999% OVERLOAD, komiksowe riposty i bonusowe wejście Denisa Załęckiego & Don Kasjo.",
+        dur: "22.9 s",
+        audio: "Competitive Boss Beat + Boxing Bell + Sub Drops",
+        fighters: "Amadeusz Ferrari, Adrian Polak, Denis Załęcki (Bad Boy), Don Kasjo",
+        cover: "graphics/cover_04_boss.jpg",
+        tiktok: "exports/tiktok/04_boss_tiktok.mp4",
+        reels: "exports/reels/04_boss_reels.mp4",
+        shorts: "exports/shorts/04_boss_shorts.mp4",
+        mp3: "audio/04_boss_mix.mp3",
+        srt: "captions/04_boss.srt",
+        script: "projects/boss/script.md"
+      },
+      {
+        id: "05_crazy",
+        short: "05 • CRAZY",
+        title: "CRAZY FREAK FIGHT SHOW — Poziom Odklejki: MAX",
+        desc: "Najszybszy, najbardziej szalony montaż w rytm 144 BPM Drift Phonk: glitch RGB, ekstremalne zbliżenia, błyski stroboskopowe, plot-twist z Popkiem i finałowe głosowanie.",
+        dur: "22.1 s",
+        audio: "144 BPM Drift Phonk + Glitch Stutters + Airhorn",
+        fighters: "Popek, Ferrari, Natan, Daro Lew, Aroy, Denis Załęcki, Najman, Muran, Bonus BGC, Linkimaster, Don Diego, Boxdel",
+        cover: "graphics/cover_05_crazy.jpg",
+        tiktok: "exports/tiktok/05_crazy_tiktok.mp4",
+        reels: "exports/reels/05_crazy_reels.mp4",
+        shorts: "exports/shorts/05_crazy_shorts.mp4",
+        mp3: "audio/05_crazy_mix.mp3",
+        srt: "captions/05_crazy.srt",
+        script: "projects/crazy/script.md"
+      }
+    ];
+
+    const player = document.getElementById("player");
+    const tabsEl = document.getElementById("tabs");
+    const cardsEl = document.getElementById("cards");
+    let current = 0;
+
+    function selectVideo(idx, autoplay = false) {
+      current = idx;
+      const v = VIDEOS[idx];
+      player.pause();
+      player.poster = v.cover;
+      player.src = v.tiktok;
+      player.load();
+      if (autoplay) player.play().catch(() => {});
+
+      document.getElementById("badges").innerHTML = `
+        <span class="pill">1080×1920 • 9:16 • 30 fps</span>
+        <span class="pill gold">⏱ ${v.dur}</span>
+        <span class="pill">🎵 ${v.audio}</span>
+      `;
+      document.getElementById("vTitle").textContent = v.title;
+      document.getElementById("vDesc").textContent = v.desc;
+      document.getElementById("vFighters").innerHTML = `<strong>Obsada ujęć:</strong> ${v.fighters}`;
+      document.getElementById("dlLinks").innerHTML = `
+        <a class="btn btn-red" href="${v.tiktok}" download>⬇ TikTok Master MP4</a>
+        <a class="btn btn-cyan" href="${v.reels}" download>⬇ Instagram Reels MP4</a>
+        <a class="btn btn-cyan" href="${v.shorts}" download>⬇ YouTube Shorts MP4</a>
+        <a class="btn" href="${v.mp3}" download>🎵 Audio MP3</a>
+        <a class="btn" href="${v.srt}" download>💬 Napisy SRT</a>
+        <a class="btn" href="${v.script}">📄 Scenopis</a>
+      `;
+
+      document.querySelectorAll(".tab").forEach((el, i) => el.classList.toggle("active", i === idx));
+      document.querySelectorAll(".card").forEach((el, i) => el.classList.toggle("active", i === idx));
+    }
+
+    tabsEl.innerHTML = VIDEOS.map((v, i) => `<button class="tab" type="button" data-i="${i}">${v.short}</button>`).join("");
+    cardsEl.innerHTML = VIDEOS.map((v, i) => `
+      <article class="card" data-i="${i}">
+        <img src="${v.cover}" alt="${v.title}" loading="lazy">
+        <div class="card-body">
+          <h3>${v.short}</h3>
+          <p>${v.title}</p>
+        </div>
+      </article>
+    `).join("");
+
+    tabsEl.addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab");
+      if (btn) selectVideo(Number(btn.dataset.i), true);
+    });
+    cardsEl.addEventListener("click", (e) => {
+      const card = e.target.closest(".card");
+      if (card) {
+        selectVideo(Number(card.dataset.i), true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+
+    selectVideo(0, false);
+  </script>
+</body>
+</html>

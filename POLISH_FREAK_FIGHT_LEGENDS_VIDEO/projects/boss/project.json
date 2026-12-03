@@ -1,0 +1,168 @@
+{
+  "id": "04_boss",
+  "title": "WHO IS THE BOSS? — Ferrari vs Polak (Ego Meter)",
+  "subtitle": "Podział ekranu, licznik pewności siebie 999%, szybkie zbliżenia i runda psychologiczna",
+  "format": "9:16 (1080x1920)",
+  "fps": 30,
+  "duration_sec": 22.9,
+  "audio_style": "boss",
+  "fighters": [
+    "Amadeusz Ferrari",
+    "Adrian Polak",
+    "Denis Załęcki",
+    "Don Kasjo"
+  ],
+  "hook": "KTO MA WIĘKSZE EGO? RUNDA 1: PSYCHOLOGICZNA!",
+  "cta": "KTO WYGRYWA TĘ RUNDĘ? FERRARI CZY POLAK?",
+  "exports": {
+    "tiktok": "exports/tiktok/04_boss_tiktok.mp4",
+    "reels": "exports/reels/04_boss_reels.mp4",
+    "shorts": "exports/shorts/04_boss_shorts.mp4"
+  },
+  "audio": "audio/04_boss_mix.mp3",
+  "captions": "captions/04_boss.srt",
+  "shots": [
+    {
+      "index": 1,
+      "duration": 2.4,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/03_walka.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/01_media.jpg",
+      "motion": "slow_zoom",
+      "caption": "KTO MA WIĘKSZE EGO?",
+      "subtext": "RUNDA 1: PSYCHOLOGICZNA",
+      "effects": [
+        "flash",
+        "split"
+      ],
+      "sfx": "bell"
+    },
+    {
+      "index": 2,
+      "duration": 2.1,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/06_mimika.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "FERRARI: PEWNOŚĆ SIEBIE NA FULL!",
+      "subtext": null,
+      "effects": [
+        "meter"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 3,
+      "duration": 2.1,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/01_media.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "POLAK: CHŁODNE SPOJRZENIE BOSSA!",
+      "subtext": null,
+      "effects": [
+        "meter"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 4,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/01_walka.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/08_mimika.jpg",
+      "motion": "slow_zoom",
+      "caption": "KONTRA W POWIETRZU!",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash",
+        "split",
+        "stamp"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 5,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/09_mimika.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/08_mimika.jpg",
+      "motion": "slow_zoom",
+      "caption": "POLAK ODPOWIADA TĄ MINĄ!",
+      "subtext": null,
+      "effects": [
+        "split",
+        "bubble"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 6,
+      "duration": 2.3,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/03_walka.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/05_media.jpg",
+      "motion": "slow_zoom",
+      "caption": "LICZNIK EGO WYBUCHA!",
+      "subtext": "POZA SKALĄ — 999%",
+      "effects": [
+        "glitch",
+        "sparks",
+        "split",
+        "meter"
+      ],
+      "sfx": "scratch"
+    },
+    {
+      "index": 7,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/08_mimika.jpg",
+      "image_b": null,
+      "motion": "comic_zoom",
+      "caption": "BONUS RUNDA: BAD BOY WCHODZI DO GRY!",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash",
+        "stamp"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 8,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/04_walka.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/04_media.jpg",
+      "motion": "slow_zoom",
+      "caption": "BAD BOY vs DON KASJO — SPOJRZENIA!",
+      "subtext": "SCENKA HUMORYSTYCZNA",
+      "effects": [
+        "sparks",
+        "split"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 9,
+      "duration": 2.4,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/04_walka.jpg",
+      "image_b": null,
+      "motion": "parallax_25d",
+      "caption": "DWIE ENERGIE. ZERO KOMPROMISÓW!",
+      "subtext": null,
+      "effects": [
+        "sparks"
+      ],
+      "sfx": "bell"
+    },
+    {
+      "index": 10,
+      "duration": 2.8,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/06_mimika.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/01_media.jpg",
+      "motion": "slow_zoom",
+      "caption": "KTO WYGRYWA TĘ RUNDĘ?",
+      "subtext": "FERRARI CZY POLAK? PISZ! 👇🔥",
+      "effects": [
+        "sparks",
+        "split"
+      ],
+      "sfx": "crowd"
+    }
+  ]
+}
