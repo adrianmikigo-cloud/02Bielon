@@ -1,0 +1,110 @@
+{
+  "id": "07_comic_book_hero",
+  "title": "KAPITAN BIELON",
+  "subtitle": "Komiks Spider-Verse: halftone, skośne kadry, speedlines & KAPOW! (132 BPM)",
+  "style": "Seria 2 — Spider-Verse Pop-Art Comic",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 132.0,
+  "audio_style": "comic_rock",
+  "export_file": "exports/07_COMIC_BOOK_HERO.mp4",
+  "cover_file": "exports/07_COMIC_BOOK_HERO_cover.jpg",
+  "audio_file": "audio_mixes/07_comic_book_hero.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–4.2s",
+      "photo": "BielonIMG/8.jpg",
+      "fx": "Shader komiksowy halftone + żółta ramka narratora + dymek",
+      "text": "ROZDZIAŁ 1: SPOKÓJ PRZED BURZĄ…"
+    },
+    {
+      "time": "4.2–8.8s",
+      "photo": "BielonIMG/6 + 2",
+      "fx": "Skośny dwukadrowy układ strony komiksu + BAM!",
+      "text": "ALE GDY DZWONI PIERWSZY GONG…"
+    },
+    {
+      "time": "8.8–13.2s",
+      "photo": "BielonIMG/4.jpg",
+      "fx": "Promieniste manga speedlines + KAPOW!",
+      "text": "KAPITAN BIELON!"
+    },
+    {
+      "time": "13.2–17.6s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Komiksowy kadr z K.O.! i białymi liniami akcji",
+      "text": "PUBLICZNOŚĆ SZALEJE!"
+    },
+    {
+      "time": "17.6–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Okładka komiksu z konfetti i ramką",
+      "text": "THE BIELON COMICS #1 • CIĄG DALSZY NASTĄPI"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "pop",
+      "gain": 0.85
+    },
+    {
+      "time_s": 4.2,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.88
+    },
+    {
+      "time_s": 4.45,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 8.8,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 8.9,
+      "sfx": "pop",
+      "gain": 0.9
+    },
+    {
+      "time_s": 13.2,
+      "sfx": "whoosh-short",
+      "gain": 0.85
+    },
+    {
+      "time_s": 13.4,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 17.6,
+      "sfx": "chime",
+      "gain": 0.8
+    },
+    {
+      "time_s": 17.7,
+      "sfx": "sparkle",
+      "gain": 0.85
+    }
+  ]
+}

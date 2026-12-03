@@ -1,0 +1,99 @@
+{
+  "id": "11_extra_magazine_3d_cover",
+  "title": "EXTRA #1: MAGAZYN 3D",
+  "subtitle": "Żywa okładka magazynu 3D — Łukasz przed winietą + blask papieru (122 BPM)",
+  "style": "EXTRA #1 — Living 3D Magazine Cover",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 122.0,
+  "audio_style": "fashion_house",
+  "export_file": "exports/11_EXTRA_MAGAZINE_3D_COVER.mp4",
+  "cover_file": "exports/11_EXTRA_MAGAZINE_3D_COVER_cover.jpg",
+  "audio_file": "audio_mixes/11_extra_magazine_3d_cover.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–5.5s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Okładka BIELON #01 z głową Łukasza PRZED tytułem (2.5D) + kod kreskowy",
+      "text": "KRÓL PRIME MMA • OKŁADKA ROKU"
+    },
+    {
+      "time": "5.5–11.0s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Przewrócenie na wydanie FIGHTER #02 + ruchomy połysk okładki",
+      "text": "NIE MA MIĘKKIEJ GRY • LEVEL HARD"
+    },
+    {
+      "time": "11.0–16.5s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Wydanie VIP SHOWMAN #03 + naklejka 1000% PEWNOŚCI",
+      "text": "MAIN CHARACTER"
+    },
+    {
+      "time": "16.5–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Wydanie kolekcjonerskie CHAMPION #04",
+      "text": "LUKAS BIELON • LEGEND MODE"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.02,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.85
+    },
+    {
+      "time_s": 0.3,
+      "sfx": "click",
+      "gain": 0.7
+    },
+    {
+      "time_s": 5.5,
+      "sfx": "whoosh",
+      "gain": 0.9
+    },
+    {
+      "time_s": 5.75,
+      "sfx": "click",
+      "gain": 0.75
+    },
+    {
+      "time_s": 11.0,
+      "sfx": "whoosh",
+      "gain": 0.9
+    },
+    {
+      "time_s": 11.25,
+      "sfx": "click",
+      "gain": 0.75
+    },
+    {
+      "time_s": 16.5,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.92
+    },
+    {
+      "time_s": 16.75,
+      "sfx": "sparkle",
+      "gain": 0.75
+    }
+  ]
+}
