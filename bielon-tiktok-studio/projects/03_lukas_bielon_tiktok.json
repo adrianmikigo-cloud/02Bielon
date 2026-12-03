@@ -1,0 +1,152 @@
+{
+  "id": "03_lukas_bielon_tiktok",
+  "title": "LUKAS BIELON",
+  "subtitle": "Dynamiczny Viral TikTok — Drift Phonk, Glitch & Neon (136 BPM)",
+  "style": "E + F — Glitch & Neon + Viral Edit",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 24.0,
+  "bpm": 136.0,
+  "audio_style": "drift_phonk",
+  "export_file": "exports/03_LUKAS_BIELON_TIKTOK.mp4",
+  "cover_file": "exports/03_LUKAS_BIELON_TIKTOK_cover.jpg",
+  "audio_file": "audio_mixes/03_lukas_bielon_tiktok.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–2.4s",
+      "photo": "BielonIMG/5.jpg",
+      "fx": "Whip-tilt z prawdziwego neonu Lukas Bielon na twarz",
+      "text": "BIELON MODE: ON (czerwony neon)"
+    },
+    {
+      "time": "2.4–5.6s",
+      "photo": "BielonIMG/7.jpg",
+      "fx": "Glitch RGB + scanline HUD + zoom szyja→oczy",
+      "text": "MAIN CHARACTER (cyjanowy neon)"
+    },
+    {
+      "time": "5.6–9.2s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "2.5D Parallax + neon NO LIMIT zza postaci",
+      "text": "NO LIMIT (zza postaci) + LUKAS BIELON"
+    },
+    {
+      "time": "9.2–12.8s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Glitch freeze + iskry + rozpad napisu",
+      "text": "CO TU SIĘ DZIEJE?! (złoty neon + shatter)"
+    },
+    {
+      "time": "12.8–16.8s",
+      "photo": "BielonIMG/2,4,1,6",
+      "fx": "Szybkie cięcia 136 BPM z motion blur i RGB split",
+      "text": "LEVEL HARD / ZERO HAMULCÓW / BIELON ENERGY"
+    },
+    {
+      "time": "16.8–20.4s",
+      "photo": "BielonIMG/8 → 1",
+      "fx": "Viralowy twist: chill fakeout → potężny bass-drop",
+      "text": "CHWILA CHILLU… → ZA CHWILĘ BĘDZIE GRUBO!"
+    },
+    {
+      "time": "20.4–24.0s",
+      "photo": "BielonIMG/5.jpg",
+      "fx": "Oddalenie na pełny kadr z neonem + glitch sting",
+      "text": "LUKAS BIELON / BIELON MMA • TIKTOK"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.02,
+      "sfx": "impact-bass-2",
+      "gain": 0.9
+    },
+    {
+      "time_s": 0.35,
+      "sfx": "whoosh",
+      "gain": 0.8
+    },
+    {
+      "time_s": 2.4,
+      "sfx": "glitch-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 5.6,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 9.2,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.82
+    },
+    {
+      "time_s": 10.6,
+      "sfx": "glitch-2",
+      "gain": 0.9
+    },
+    {
+      "time_s": 12.8,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 13.8,
+      "sfx": "whoosh-short",
+      "gain": 0.8
+    },
+    {
+      "time_s": 14.8,
+      "sfx": "glitch-3",
+      "gain": 0.88
+    },
+    {
+      "time_s": 15.8,
+      "sfx": "whoosh-short",
+      "gain": 0.8
+    },
+    {
+      "time_s": 17.75,
+      "sfx": "riser",
+      "gain": 0.65
+    },
+    {
+      "time_s": 18.0,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    },
+    {
+      "time_s": 18.05,
+      "sfx": "glitch-1",
+      "gain": 0.88
+    },
+    {
+      "time_s": 20.4,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.82
+    },
+    {
+      "time_s": 23.55,
+      "sfx": "glitch-2",
+      "gain": 0.8
+    }
+  ]
+}
