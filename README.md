@@ -12,10 +12,11 @@ Bez frameworka i bez kroku budowania po stronie przeglądarki.
 | Katalog plików | <https://adrianmikigo-cloud.github.io/02Bielon/portfolio/katalog.html> |
 | Repozytorium GitHub | <https://github.com/adrianmikigo-cloud/02Bielon> |
 
-GitHub Pages publikuje katalog główny gałęzi `main`. Plik `.nojekyll` wyłącza
-zbędne przetwarzanie Jekyll, dzięki czemu wszystkie ścieżki działają jako zwykłe
-pliki statyczne. Linki w portfolio są względne, więc działają zarówno lokalnie,
-jak i pod adresem `https://<użytkownik>.github.io/<repozytorium>/`.
+Workflow `.github/workflows/pages.yml` publikuje stronę po każdej zmianie w `main`.
+Przygotowuje statyczny artefakt i rozwiązuje symlinki skilli, dzięki czemu także
+te pliki są dostępne bezpośrednio na GitHub Pages. Linki w portfolio są względne,
+więc działają zarówno lokalnie, jak i pod adresem
+`https://<użytkownik>.github.io/<repozytorium>/`.
 
 ## Najważniejsze strony
 
