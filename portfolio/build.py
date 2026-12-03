@@ -192,7 +192,9 @@ def main() -> None:
             "skills": skills_count,
         },
         "topLevel": [entry["path"] for entry in entries if entry["parent"] == ""],
-        "websites": [entry["path"] for entry in entries if entry["kind"] == "website"],
+        # Każda strona z index.html ma być dostępna w sekcji „Strony WWW”.
+        # Galeria multimediów również jest samodzielną stroną, mimo rodzaju „media”.
+        "websites": [entry["path"] for entry in entries if entry["hasIndex"]],
         "directories": entries,
     }
 

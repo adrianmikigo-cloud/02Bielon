@@ -3,6 +3,20 @@
 Proste, statyczne portfolio multimediów i katalogów Łukasza „Lukasa” Bielona.
 Bez frameworka i bez kroku budowania po stronie przeglądarki.
 
+## Wersja online — GitHub Pages
+
+| Strona | Bezpośredni link |
+|---|---|
+| Portfolio | <https://adrianmikigo-cloud.github.io/02Bielon/> |
+| Galeria multimediów | <https://adrianmikigo-cloud.github.io/02Bielon/multimedia%20bielon/> |
+| Katalog plików | <https://adrianmikigo-cloud.github.io/02Bielon/portfolio/katalog.html> |
+| Repozytorium GitHub | <https://github.com/adrianmikigo-cloud/02Bielon> |
+
+GitHub Pages publikuje katalog główny gałęzi `main`. Plik `.nojekyll` wyłącza
+zbędne przetwarzanie Jekyll, dzięki czemu wszystkie ścieżki działają jako zwykłe
+pliki statyczne. Linki w portfolio są względne, więc działają zarówno lokalnie,
+jak i pod adresem `https://<użytkownik>.github.io/<repozytorium>/`.
+
 ## Najważniejsze strony
 
 | Strona | Adres lokalny | Zawartość |
