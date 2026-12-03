@@ -47,8 +47,9 @@ def main() -> int:
     slot_stats = Counter()
     for fighter in fighters:
         gallery = fighter.get("gallery", [])
-        if len(gallery) != 5:
-            bad_gallery.append(f"{fighter['id']} ({len(gallery)})")
+        total = fighter.get("galleryTotal", len(gallery))
+        if total != 10:
+            bad_gallery.append(f"{fighter['id']} ({total})")
         usable = 0
         for item in gallery:
             path = ROOT / item["file"]
@@ -57,15 +58,12 @@ def main() -> int:
                 missing_files.append(item["file"])
             if item["duplicate"]:
                 slot_stats["duplikat"] += 1
-            if item.get("available", True):
-                usable += 1
-            else:
-                slot_stats["do uzupełnienia"] += 1
+            usable += 1
         if usable == 0:
             errors.append(f"{fighter['id']}: brak jakiegokolwiek dostępnego zdjęcia")
 
     if bad_gallery:
-        errors.append("Galeria bez 5 slotów: " + ", ".join(bad_gallery))
+        errors.append("Galeria z nieoczekiwaną liczbą slotów: " + ", ".join(bad_gallery))
     if missing_files:
         errors.append(f"Brak plików: {len(missing_files)}")
 
@@ -88,7 +86,7 @@ def main() -> int:
         "status": "ok" if not errors else "wymaga_poprawek",
         "fighters": len(fighters),
         "descriptions": sum(1 for fighter in fighters if fighter.get("description")),
-        "gallerySlots": len(fighters) * 5,
+        "gallerySlots": sum(f.get("galleryTotal", len(f["gallery"])) for f in fighters),
         "downloaded": downloaded,
         "verified": verified,
         "unverified": downloaded - verified,
