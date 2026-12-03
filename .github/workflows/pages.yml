@@ -36,8 +36,18 @@ jobs:
         shell: bash
         run: |
           mkdir -p _site
-          cp -a index.html assets portfolio "multimedia bielon" BIELON_CHARACTER_STUDIO .nojekyll _site/
+          # Publikuj całą zapisaną zawartość projektu, nie tylko wybrane katalogi.
+          # Pomijamy wyłącznie konfigurację Gita, CI oraz techniczne katalogi agentów.
+          tar \
+            --exclude='./.git' \
+            --exclude='./.github' \
+            --exclude='./.agents' \
+            --exclude='./.claude' \
+            --exclude='./_site' \
+            --exclude='*/__pycache__' \
+            -cf - . | tar -xf - -C _site
           # W artefakcie skille muszą być zwykłymi plikami, nie symlinkami.
+          rm -rf _site/skills
           cp -rL skills _site/skills
 
       - name: Upload Pages artifact

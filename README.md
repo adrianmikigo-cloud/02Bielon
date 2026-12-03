@@ -16,8 +16,10 @@ Bez frameworka i bez kroku budowania po stronie przeglądarki.
 
 Nowe multimedia są dodawane do sekcji **Wszystkie multimedia** i ładowane
 w kolejnych partiach. Po dodaniu plików należy uruchomić
-`python3 portfolio/build.py`, zacommitować zmiany i wypchnąć je do `main`;
-workflow GitHub Pages publikuje wtedy także `BIELON_CHARACTER_STUDIO`.
+`python3 portfolio/build.py`, zacommitować zmiany i wypchnąć je do `main`.
+Workflow publikuje całą zapisaną zawartość projektu — strony, multimedia,
+character studio, dokumenty i skille — a nie tylko wybrane katalogi.
+Z publikacji wyłączone są jedynie techniczne katalogi Gita, CI i agentów.
 
 Workflow `.github/workflows/pages.yml` publikuje stronę po każdej zmianie w `main`.
 Przygotowuje statyczny artefakt i rozwiązuje symlinki skilli, dzięki czemu także
