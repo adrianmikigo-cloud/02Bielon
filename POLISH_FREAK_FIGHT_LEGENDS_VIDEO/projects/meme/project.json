@@ -1,0 +1,179 @@
+{
+  "id": "02_meme",
+  "title": "FREAK FIGHT MEME — Spokojna Konferencja",
+  "subtitle": "Najzabawniejsze miny, dymki komiksowe, nagłe zatrzymania i ironiczny montaż",
+  "format": "9:16 (1080x1920)",
+  "fps": 30,
+  "duration_sec": 24.6,
+  "audio_style": "meme",
+  "fighters": [
+    "Boxdel",
+    "Daro Lew",
+    "Bonus BGC",
+    "Natan Marcoń",
+    "Amadeusz Ferrari",
+    "Jacek Murański"
+  ],
+  "hook": "KIEDY MIAŁA BYĆ SPOKOJNA KONFERENCJA…",
+  "cta": "KTÓRA MINA WYGRYWA? 1–6 W KOMENTARZU!",
+  "exports": {
+    "tiktok": "exports/tiktok/02_meme_tiktok.mp4",
+    "reels": "exports/reels/02_meme_reels.mp4",
+    "shorts": "exports/shorts/02_meme_shorts.mp4"
+  },
+  "audio": "audio/02_meme_mix.mp3",
+  "captions": "captions/02_meme.srt",
+  "shots": [
+    {
+      "index": 1,
+      "duration": 2.3,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/06_mimika.jpg",
+      "image_b": null,
+      "motion": "slow_zoom",
+      "caption": "KIEDY MIAŁA BYĆ SPOKOJNA KONFERENCJA…",
+      "subtext": "ALE KTOŚ PRZYNIÓSŁ MIKROFON",
+      "effects": [
+        "bubble"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 2,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/02_media.jpg",
+      "image_b": null,
+      "motion": "comic_zoom",
+      "caption": "MINĘŁY DOSŁOWNIE 3 SEKUNDY!",
+      "subtext": "DARO LEW VS OCHRONA",
+      "effects": [
+        "freeze",
+        "shake",
+        "flash",
+        "stamp"
+      ],
+      "sfx": "scratch"
+    },
+    {
+      "index": 3,
+      "duration": 2.1,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/01_media.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "KIEDY ZDAJESZ SOBIE SPRAWĘ, ŻE TO DOPIERO POCZĄTEK",
+      "subtext": null,
+      "effects": [
+        "bubble"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 4,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/01_media.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "KIEDY MÓWISZ, ŻE PRZYSZEDŁEŚ TYLKO POROZMAWIAĆ",
+      "subtext": "BONUS BGC • KLASYKA",
+      "effects": [
+        "stamp"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 5,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/08_mimika.jpg",
+      "image_b": null,
+      "motion": "comic_zoom",
+      "caption": "KIEDY PRZECIWNIK ZACZYNA CZYTAĆ REGULAMIN",
+      "subtext": null,
+      "effects": [
+        "bubble",
+        "stamp"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 6,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/09_mimika.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "KIEDY KAMERA NAGLE ŁAPIE TWOJĄ MINĘ",
+      "subtext": null,
+      "effects": [
+        "freeze",
+        "glitch",
+        "stamp"
+      ],
+      "sfx": "scratch"
+    },
+    {
+      "index": 7,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/07_mimika.jpg",
+      "image_b": null,
+      "motion": "slow_zoom",
+      "caption": "KIEDY OBAJ TWIERDZĄ, ŻE SIĘ NIE BOJĄ",
+      "subtext": "SPOJRZENIE PROSTO W DUSZĘ",
+      "effects": [
+        "bubble"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 8,
+      "duration": 2.1,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/09_mimika.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "KIEDY SŁYSZYSZ, ŻE TO JUŻ W SOBOTĘ!",
+      "subtext": null,
+      "effects": [
+        "stamp"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 9,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/03_media.jpg",
+      "image_b": null,
+      "motion": "pan_bt",
+      "caption": "PLAN BYŁ PROSTY…",
+      "subtext": "ALE RZECZYWISTOŚĆ MIAŁA INNE PLANY!",
+      "effects": [
+        "sparks"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 10,
+      "duration": 2.3,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/08_mimika.jpg",
+      "image_b": null,
+      "motion": "zoom_out",
+      "caption": "I MIAŁO BYĆ SPOKOJNIE…",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash",
+        "meter"
+      ],
+      "sfx": "gong"
+    },
+    {
+      "index": 11,
+      "duration": 2.6,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/04_portret.jpg",
+      "image_b": null,
+      "motion": "parallax_25d",
+      "caption": "KTÓRA MINA NAJLEPSZA?",
+      "subtext": "WPISZ NUMER OD 1 DO 6 W KOMENTARZU! 😂",
+      "effects": [
+        "sparks"
+      ],
+      "sfx": "crowd"
+    }
+  ]
+}

@@ -93,6 +93,13 @@ TITLES = {
     "tiktok-live-downloader/src/preload": "Bezpieczny most IPC (contextBridge)",
     "tiktok-live-downloader/src/renderer": "Interfejs użytkownika Chromium (Dark UI)",
     "tiktok-live-downloader/tests": "Testy automatyczne E2E (MP4, HLS, FFmpeg)",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO": "Polish Freak Fight Legends — 5 Filmów TikTok / Reels / Shorts",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports": "Gotowe eksporty MP4 (TikTok / Reels / Shorts)",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects": "Projekty montażowe i scenopisy (5 wersji)",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/audio": "Ścieżki dźwiękowe 48 kHz stereo + SFX (MP3)",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/captions": "Napisy czasowe (SRT)",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics": "Okładki i baner serii",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/reports": "Raport kontroli jakości (QUALITY_REPORT.md)",
 }
 
 MEDIA_TITLES = {
@@ -152,6 +159,10 @@ DESCRIPTIONS = {
     "tiktok-live-downloader": "Kompletna aplikacja desktopowa Windows 10/11 (Electron, TypeScript, Chromium, FFmpeg, instalator NSIS EXE + Portable EXE) do pobierania nagrań TikTok LIVE jako MP4.",
     "tiktok-live-downloader/src": "Proces główny Electron, silnik pobierania FFmpeg/yt-dlp, preload oraz ciemny interfejs użytkownika.",
     "tiktok-live-downloader/tests": "Automatyczne testy E2E weryfikujące walidację linków, remuksowanie MP4/HLS, pasek postępu, anulowanie i historię.",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO": "5 dynamicznych, humorystycznych filmów pionowych 9:16 (1080×1920) w stylu BIELON MMA: DRAMA, MEME, LEGENDS, BOSS i CRAZY z własnym audio, SFX i odtwarzaczem.",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports": "15 gotowych plików MP4 1080×1920 (po 5 wersji dla TikTok, Instagram Reels i YouTube Shorts).",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects": "Kompletne manifesty project.json, scenopisy script.md i okładki dla 5 wersji montażowych.",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/reports": "Automatyczny raport QC potwierdzający brak czarnych klatek, rozdzielczość 1080×1920 i poprawność audio AAC.",
 }
 
 

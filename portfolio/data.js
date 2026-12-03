@@ -1,8 +1,8 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T21:18:16.428597+00:00",
+  "generatedAt": "2026-12-03T22:02:19.019860+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 107,
+    "directories": 123,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
@@ -21,6 +21,7 @@ window.PORTFOLIO_DATA = {
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
     "FREAK_FIGHT_POLSKA",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
     "tiktok-live-downloader"
   ],
   "websites": [
@@ -29,6 +30,7 @@ window.PORTFOLIO_DATA = {
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
     "FREAK_FIGHT_POLSKA",
+    "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
     "tiktok-live-downloader"
   ],
   "mediaFeed": [
@@ -8618,6 +8620,42 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 2
     },
     {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "name": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "title": "Polish Freak Fight Legends — 5 Filmów TikTok / Reels / Shorts",
+      "description": "5 dynamicznych, humorystycznych filmów pionowych 9:16 (1080×1920) w stylu BIELON MMA: DRAMA, MEME, LEGENDS, BOSS i CRAZY z własnym audio, SFX i odtwarzaczem.",
+      "kind": "website",
+      "hasIndex": true,
+      "parent": "",
+      "directories": [
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/audio",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/captions",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/reports",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/scripts"
+      ],
+      "files": [
+        {
+          "name": "index.html",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/index.html",
+          "extension": "html",
+          "size": 13102
+        },
+        {
+          "name": "README.md",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/README.md",
+          "extension": "md",
+          "size": 2271,
+          "text": "# POLISH FREAK FIGHT LEGENDS — 5 Wersji Wideo (TikTok / Reels / Shorts)\n\nSeria **5 profesjonalnych, dynamicznych filmów pionowych 9:16 (1080×1920, 30 fps, H.264 + AAC 48 kHz stereo)** inspirowanych stylem **BIELON MMA**, zmontowanych wyłącznie z oryginalnych fotografii zawodników w `FREAK_FIGHT_POLSKA/assets/zawodnicy/`.\n\n## 5 gotowych wersji montażowych\n1. **`01_drama` — FREAK FIGHT DRAMA (24.5 s):** Cesarz Najman vs Don Kasjo — *„Wszystko zaczęło się niewinnie…”*, zbliżenia min, freeze frame na koronacji z paskiem **`POZIOM DRAMY: 1000%`**, komiksowe `BOOM!`/`WHAT?!` i split-screen showdown.\n2. **`02_meme` — FREAK FIGHT MEME (24.6 s):** *„Kiedy miała być spokojna konferencja…”* — Boxdel, Daro Lew vs ochrona, Bonus BGC, Natan, Ferrari, Muran i Aroy z komiksowymi dymkami, record-scratchem i nagłymi zatrzymaniami obrazu.\n3. **`03_legends` — LEGENDS OF FREAK FIGHTS (27.7 s):** Sportowy trailer z czerwonymi światłami areny, unoszącymi się iskrami i dynamicznymi wejściami 8 legend (Popek, Najman, Linkimaster, Don Diego, Ferrari, Daro Lew, Muran, Bonus BGC, Wampir).\n4. **`04_boss` — WHO IS THE BOSS? (22.9 s):** Podział ekranu 50/50 (góra/dół i lewo/prawo), Ferrari vs Polak, licznik **`POZIOM EGO: 999% OVERLOAD`**, komiksowe riposty i bonusowy pojedynek Denisa Załęckiego & Don Kasjo.\n5. **`05_crazy` — CRAZY FREAK FIGHT SHOW (22.1 s):** 144 BPM Drift Phonk, glitch RGB, ekstremalne zbliżenia twarzy, błyski stroboskopowe, szybkie cięcia i plot-twist finałowy.\n\n## Organizacja plików\n- `exports/tiktok/` — 5 masterów 1080×1920 MP4 (TikTok)\n- `exports/reels/` — 5 eksportów 1080×1920 MP4 (Instagram Reels)\n- `exports/shorts/` — 5 eksportów 1080×1920 MP4 (YouTube Shorts)\n- `projects/{drama,meme,legends,boss,crazy}/` — `project.json`, `script.md`, `cover.jpg`\n- `audio/` — 5 legalnych, proceduralnie zsyntetyzowanych ścieżek 48 kHz stereo MP3 + SFX\n- `captions/` — 5 plików napisów czasowych `.srt`\n- `graphics/` — okładki wszystkich 5 filmów oraz baner zbiorczy `banner_all_5.jpg`\n- `scripts/` — kompletny, odtwarzalny silnik montażu (`render_freak_legends.py`, `audio_engine.py`)\n- `reports/` — raport kontroli jakości `QUALITY_REPORT.md` oraz `quality_metrics.json`\n"
+        }
+      ],
+      "fileCount": 54,
+      "directFileCount": 2,
+      "directoryCount": 7
+    },
+    {
       "path": "tiktok-live-downloader",
       "name": "tiktok-live-downloader",
       "title": "TikTok LIVE Video Downloader (Windows 10/11 EXE)",
@@ -8637,7 +8675,7 @@ window.PORTFOLIO_DATA = {
           "name": "index.html",
           "path": "tiktok-live-downloader/index.html",
           "extension": "html",
-          "size": 7082
+          "size": 7126
         },
         {
           "name": "package.json",
@@ -10321,6 +10359,246 @@ window.PORTFOLIO_DATA = {
       "fileCount": 24,
       "directFileCount": 0,
       "directoryCount": 3
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/audio",
+      "name": "audio",
+      "title": "Ścieżki dźwiękowe 48 kHz stereo + SFX (MP3)",
+      "description": "Katalog audio: 5 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "directories": [],
+      "files": [
+        {
+          "name": "01_drama_mix.mp3",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/audio/01_drama_mix.mp3",
+          "extension": "mp3",
+          "size": 589292
+        },
+        {
+          "name": "02_meme_mix.mp3",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/audio/02_meme_mix.mp3",
+          "extension": "mp3",
+          "size": 591596
+        },
+        {
+          "name": "03_legends_mix.mp3",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/audio/03_legends_mix.mp3",
+          "extension": "mp3",
+          "size": 666476
+        },
+        {
+          "name": "04_boss_mix.mp3",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/audio/04_boss_mix.mp3",
+          "extension": "mp3",
+          "size": 551276
+        },
+        {
+          "name": "05_crazy_mix.mp3",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/audio/05_crazy_mix.mp3",
+          "extension": "mp3",
+          "size": 531692
+        }
+      ],
+      "fileCount": 5,
+      "directFileCount": 5,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/captions",
+      "name": "captions",
+      "title": "Napisy czasowe (SRT)",
+      "description": "Katalog captions: 5 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "directories": [],
+      "files": [
+        {
+          "name": "01_drama.srt",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/captions/01_drama.srt",
+          "extension": "srt",
+          "size": 914,
+          "text": "1\n00:00:00,000 --> 00:00:02,200\nWSZYSTKO ZACZĘŁO SIĘ NIEWINNIE…\nSCENKA MONTAŻOWA • CESARZ\n\n2\n00:00:02,200 --> 00:00:04,100\nALE ON MUSIAŁ COŚ DORZUCIĆ!\nDON KASJO Z MIKROFONEM\n\n3\n00:00:04,100 --> 00:00:05,800\nSPOKOJNIE… CESARZ PAMIĘTA!\n\n4\n00:00:05,800 --> 00:00:07,600\nTA MINA MÓWI WSZYSTKO!\n\n5\n00:00:07,600 --> 00:00:09,900\nPOZIOM DRAMY: 1000%!\nFREEZE FRAME • KORONACJA\n\n6\n00:00:09,900 --> 00:00:11,400\nNO I SIĘ ZACZĘŁO!\n\n7\n00:00:11,400 --> 00:00:13,000\nOCHRONA JUŻ W GOTOWOŚCI!\n\n8\n00:00:13,000 --> 00:00:14,600\nDON KASJO WCHODZI ALL-IN!\n\n9\n00:00:14,600 --> 00:00:16,100\nCESARZ TEGO NIE ZOSTAWI!\n\n10\n00:00:16,100 --> 00:00:17,500\nKIEDY MIKROFON PŁONIE…\n\n11\n00:00:17,500 --> 00:00:19,000\nDWIE OSOBOWOŚCI. JEDNA SCENA.\n\n12\n00:00:19,000 --> 00:00:21,600\nPOJEDYNEK NA MINY!\nSCENKA HUMORYSTYCZNA (NIEOFICJALNA)\n\n13\n00:00:21,600 --> 00:00:24,500\nKTO TU MA RACJĘ?\nNAPISZ: CESARZ CZY KASJO? 👇\n"
+        },
+        {
+          "name": "02_meme.srt",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/captions/02_meme.srt",
+          "extension": "srt",
+          "size": 956,
+          "text": "1\n00:00:00,000 --> 00:00:02,300\nKIEDY MIAŁA BYĆ SPOKOJNA KONFERENCJA…\nALE KTOŚ PRZYNIÓSŁ MIKROFON\n\n2\n00:00:02,300 --> 00:00:04,500\nMINĘŁY DOSŁOWNIE 3 SEKUNDY!\nDARO LEW VS OCHRONA\n\n3\n00:00:04,500 --> 00:00:06,600\nKIEDY ZDAJESZ SOBIE SPRAWĘ, ŻE TO DOPIERO POCZĄTEK\n\n4\n00:00:06,600 --> 00:00:08,800\nKIEDY MÓWISZ, ŻE PRZYSZEDŁEŚ TYLKO POROZMAWIAĆ\nBONUS BGC • KLASYKA\n\n5\n00:00:08,800 --> 00:00:11,000\nKIEDY PRZECIWNIK ZACZYNA CZYTAĆ REGULAMIN\n\n6\n00:00:11,000 --> 00:00:13,200\nKIEDY KAMERA NAGLE ŁAPIE TWOJĄ MINĘ\n\n7\n00:00:13,200 --> 00:00:15,400\nKIEDY OBAJ TWIERDZĄ, ŻE SIĘ NIE BOJĄ\nSPOJRZENIE PROSTO W DUSZĘ\n\n8\n00:00:15,400 --> 00:00:17,500\nKIEDY SŁYSZYSZ, ŻE TO JUŻ W SOBOTĘ!\n\n9\n00:00:17,500 --> 00:00:19,700\nPLAN BYŁ PROSTY…\nALE RZECZYWISTOŚĆ MIAŁA INNE PLANY!\n\n10\n00:00:19,700 --> 00:00:22,000\nI MIAŁO BYĆ SPOKOJNIE…\n\n11\n00:00:22,000 --> 00:00:24,600\nKTÓRA MINA NAJLEPSZA?\nWPISZ NUMER OD 1 DO 6 W KOMENTARZU! 😂\n"
+        },
+        {
+          "name": "03_legends.srt",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/captions/03_legends.srt",
+          "extension": "srt",
+          "size": 896,
+          "text": "1\n00:00:00,000 --> 00:00:02,300\nŚWIATŁA GASNĄ… ARENA PŁONIE!\nPOLISH FREAK FIGHT LEGENDS\n\n2\n00:00:02,300 --> 00:00:04,900\nPOPEK MONSTER\nWEJŚCIE JAK Z FILMU AKCJI 🔥\n\n3\n00:00:04,900 --> 00:00:07,500\nCESARZ NAJMAN\nKORONA ZAWSZE NA MIEJSCU 👑\n\n4\n00:00:07,500 --> 00:00:10,000\nLINKIMASTER\nOGIEŃ NA SCENIE OD 1. SEKUNDY 🔥\n\n5\n00:00:10,000 --> 00:00:12,500\nDON DIEGO\nSPOKÓJ PRZED BURZĄ • PAS NA RAMIENIU\n\n6\n00:00:12,500 --> 00:00:15,000\nAMADEUSZ FERRARI\nZERO HAMULCÓW, 100% SHOW!\n\n7\n00:00:15,000 --> 00:00:17,500\nDARO LEW\nWEJŚCIE W ŚWIETLE REFLEKTORÓW!\n\n8\n00:00:17,500 --> 00:00:20,000\nJACEK MURAŃSKI\nNIGDY NIE SCHODZI Z RADARU!\n\n9\n00:00:20,000 --> 00:00:22,400\nBONUS BGC\nKLASYKA POLSKIEGO INTERNETU!\n\n10\n00:00:22,400 --> 00:00:24,900\nTO JEST POLSKI FREAK FIGHT!\nEMOCJE • SHOW • MEMY\n\n11\n00:00:24,900 --> 00:00:27,700\nKTÓRA LEGENDA RZĄDZI?\nNAPISZ KSYWKĘ W KOMENTARZU! 🏆\n"
+        },
+        {
+          "name": "04_boss.srt",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/captions/04_boss.srt",
+          "extension": "srt",
+          "size": 719,
+          "text": "1\n00:00:00,000 --> 00:00:02,400\nKTO MA WIĘKSZE EGO?\nRUNDA 1: PSYCHOLOGICZNA\n\n2\n00:00:02,400 --> 00:00:04,500\nFERRARI: PEWNOŚĆ SIEBIE NA FULL!\n\n3\n00:00:04,500 --> 00:00:06,600\nPOLAK: CHŁODNE SPOJRZENIE BOSSA!\n\n4\n00:00:06,600 --> 00:00:08,800\nKONTRA W POWIETRZU!\n\n5\n00:00:08,800 --> 00:00:11,000\nPOLAK ODPOWIADA TĄ MINĄ!\n\n6\n00:00:11,000 --> 00:00:13,300\nLICZNIK EGO WYBUCHA!\nPOZA SKALĄ — 999%\n\n7\n00:00:13,300 --> 00:00:15,500\nBONUS RUNDA: BAD BOY WCHODZI DO GRY!\n\n8\n00:00:15,500 --> 00:00:17,700\nBAD BOY vs DON KASJO — SPOJRZENIA!\nSCENKA HUMORYSTYCZNA\n\n9\n00:00:17,700 --> 00:00:20,100\nDWIE ENERGIE. ZERO KOMPROMISÓW!\n\n10\n00:00:20,100 --> 00:00:22,900\nKTO WYGRYWA TĘ RUNDĘ?\nFERRARI CZY POLAK? PISZ! 👇🔥\n"
+        },
+        {
+          "name": "05_crazy.srt",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/captions/05_crazy.srt",
+          "extension": "srt",
+          "size": 934,
+          "text": "1\n00:00:00,000 --> 00:00:01,800\nALE GO ODKLEIŁO!!\nCRAZY FREAK FIGHT SHOW\n\n2\n00:00:01,800 --> 00:00:03,100\nZERO HAMULCÓW!\n\n3\n00:00:03,100 --> 00:00:04,300\nSPOJRZENIE Z KOSMOSU!\n\n4\n00:00:04,300 --> 00:00:05,500\nTRZYMAJCIE GO!!\n\n5\n00:00:05,500 --> 00:00:06,700\nCO TU SIĘ DZIEJE?!\n\n6\n00:00:06,700 --> 00:00:07,900\nENERGIA 1000%!\n\n7\n00:00:07,900 --> 00:00:09,200\nCESARZ WJEŻDŻA W KORONIE!\n\n8\n00:00:09,200 --> 00:00:10,300\nZERO STRACHU!\n\n9\n00:00:10,300 --> 00:00:11,400\nBOMBA NA KAMERĘ!\n\n10\n00:00:11,400 --> 00:00:12,500\nA POTEM PEŁEN LUZ 😎\n\n11\n00:00:12,500 --> 00:00:13,900\nPOZIOM ODKLEJKI ROŚNIE!\n\n12\n00:00:13,900 --> 00:00:15,300\nARENA OSZALAŁA!!\n\n13\n00:00:15,300 --> 00:00:16,700\nFORMA NA KONFERENCJĘ GOTOWA!\n\n14\n00:00:16,700 --> 00:00:18,200\nTO BĘDZIE GRUBE!\n\n15\n00:00:18,200 --> 00:00:19,600\nKIEDY OGLĄDASZ TEN MONTAŻ…\n\n16\n00:00:19,600 --> 00:00:22,100\nKTO NAJBARDZIEJ ODKLEIŁ?\nOZNACZ FANA FREAK FIGHTÓW! 🔥😂\n"
+        }
+      ],
+      "fileCount": 5,
+      "directFileCount": 5,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports",
+      "name": "exports",
+      "title": "Gotowe eksporty MP4 (TikTok / Reels / Shorts)",
+      "description": "15 gotowych plików MP4 1080×1920 (po 5 wersji dla TikTok, Instagram Reels i YouTube Shorts).",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "directories": [
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok"
+      ],
+      "files": [],
+      "fileCount": 15,
+      "directFileCount": 0,
+      "directoryCount": 3
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics",
+      "name": "graphics",
+      "title": "Okładki i baner serii",
+      "description": "Katalog graphics: 6 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "directories": [],
+      "files": [
+        {
+          "name": "banner_all_5.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics/banner_all_5.jpg",
+          "extension": "jpg",
+          "size": 279589
+        },
+        {
+          "name": "cover_01_drama.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics/cover_01_drama.jpg",
+          "extension": "jpg",
+          "size": 410607
+        },
+        {
+          "name": "cover_02_meme.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics/cover_02_meme.jpg",
+          "extension": "jpg",
+          "size": 231124
+        },
+        {
+          "name": "cover_03_legends.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics/cover_03_legends.jpg",
+          "extension": "jpg",
+          "size": 264010
+        },
+        {
+          "name": "cover_04_boss.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics/cover_04_boss.jpg",
+          "extension": "jpg",
+          "size": 251807
+        },
+        {
+          "name": "cover_05_crazy.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/graphics/cover_05_crazy.jpg",
+          "extension": "jpg",
+          "size": 468619
+        }
+      ],
+      "fileCount": 6,
+      "directFileCount": 6,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects",
+      "name": "projects",
+      "title": "Projekty montażowe i scenopisy (5 wersji)",
+      "description": "Kompletne manifesty project.json, scenopisy script.md i okładki dla 5 wersji montażowych.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "directories": [
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/boss",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/crazy",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/drama",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/legends",
+        "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/meme"
+      ],
+      "files": [],
+      "fileCount": 15,
+      "directFileCount": 0,
+      "directoryCount": 5
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/reports",
+      "name": "reports",
+      "title": "Raport kontroli jakości (QUALITY_REPORT.md)",
+      "description": "Automatyczny raport QC potwierdzający brak czarnych klatek, rozdzielczość 1080×1920 i poprawność audio AAC.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "directories": [],
+      "files": [
+        {
+          "name": "quality_metrics.json",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/reports/quality_metrics.json",
+          "extension": "json",
+          "size": 4036,
+          "text": "[\n  {\n    \"id\": \"01_drama\",\n    \"title\": \"FREAK FIGHT DRAMA — Cesarz vs Don Kasjo\",\n    \"duration_sec\": 24.5,\n    \"frames\": 735,\n    \"resolution\": \"1080x1920\",\n    \"fps\": 30,\n    \"size_mb\": 7.35,\n    \"mean_luma\": 82.0,\n    \"black_frames_sampled\": 0,\n    \"shots_count\": 13,\n    \"fighters\": [\n      \"Marcin Najman (Cesarz)\",\n      \"Kasjusz Życiński (Don Kasjo)\"\n    ],\n    \"tiktok_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/01_drama_tiktok.mp4\",\n    \"reels_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/01_drama_reels.mp4\",\n    \"shorts_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/01_drama_shorts.mp4\",\n    \"ffprobe_qc\": {\n      \"has_h264_1080x1920\": true,\n      \"has_aac_48000\": true,\n      \"has_30fps\": true\n    }\n  },\n  {\n    \"id\": \"02_meme\",\n    \"title\": \"FREAK FIGHT MEME — Spokojna Konferencja\",\n    \"duration_sec\": 24.6,\n    \"frames\": 738,\n    \"resolution\": \"1080x1920\",\n    \"fps\": 30,\n    \"size_mb\": 6.77,\n    \"mean_luma\": 82.0,\n    \"black_frames_sampled\": 0,\n    \"shots_count\": 11,\n    \"fighters\": [\n      \"Boxdel\",\n      \"Daro Lew\",\n      \"Bonus BGC\",\n      \"Natan Marcoń\",\n      \"Amadeusz Ferrari\",\n      \"Jacek Murański\"\n    ],\n    \"tiktok_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/02_meme_tiktok.mp4\",\n    \"reels_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/02_meme_reels.mp4\",\n    \"shorts_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/02_meme_shorts.mp4\",\n    \"ffprobe_qc\": {\n      \"has_h264_1080x1920\": true,\n      \"has_aac_48000\": true,\n      \"has_30fps\": true\n    }\n  },\n  {\n    \"id\": \"03_legends\",\n    \"title\": \"LEGENDS OF FREAK FIGHTS — Wejście na Galę\",\n    \"duration_sec\": 27.7,\n    \"frames\": 831,\n    \"resolution\": \"1080x1920\",\n    \"fps\": 30,\n    \"size_mb\": 8.37,\n    \"mean_luma\": 82.0,\n    \"black_frames_sampled\": 0,\n    \"shots_count\": 11,\n    \"fighters\": [\n      \"Marcin Najman\",\n      \"Popek Monster\",\n      \"Jacek Murański\",\n      \"Amadeusz Ferrari\",\n      \"Don Diego\",\n      \"Marta Linkiewicz\",\n      \"Daro Lew\",\n      \"Bonus BGC\"\n    ],\n    \"tiktok_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/03_legends_tiktok.mp4\",\n    \"reels_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/03_legends_reels.mp4\",\n    \"shorts_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/03_legends_shorts.mp4\",\n    \"ffprobe_qc\": {\n      \"has_h264_1080x1920\": true,\n      \"has_aac_48000\": true,\n      \"has_30fps\": true\n    }\n  },\n  {\n    \"id\": \"04_boss\",\n    \"title\": \"WHO IS THE BOSS? — Ferrari vs Polak (Ego Meter)\",\n    \"duration_sec\": 22.9,\n    \"frames\": 687,\n    \"resolution\": \"1080x1920\",\n    \"fps\": 30,\n    \"size_mb\": 7.04,\n    \"mean_luma\": 82.0,\n    \"black_frames_sampled\": 0,\n    \"shots_count\": 10,\n    \"fighters\": [\n      \"Amadeusz Ferrari\",\n      \"Adrian Polak\",\n      \"Denis Załęcki\",\n      \"Don Kasjo\"\n    ],\n    \"tiktok_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/04_boss_tiktok.mp4\",\n    \"reels_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/04_boss_reels.mp4\",\n    \"shorts_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/04_boss_shorts.mp4\",\n    \"ffprobe_qc\": {\n      \"has_h264_1080x1920\": true,\n      \"has_aac_48000\": true,\n      \"has_30fps\": true\n    }\n  },\n  {\n    \"id\": \"05_crazy\",\n    \"title\": \"CRAZY FREAK FIGHT SHOW — Poziom Odklejki: MAX\",\n    \"duration_sec\": 22.1,\n    \"frames\": 663,\n    \"resolution\": \"1080x1920\",\n    \"fps\": 30,\n    \"size_mb\": 8.74,\n    \"mean_luma\": 93.9,\n    \"black_frames_sampled\": 0,\n    \"shots_count\": 16,\n    \"fighters\": [\n      \"Popek\",\n      \"Ferrari\",\n      \"Natan\",\n      \"Aroy\",\n      \"Daro Lew\",\n      \"Najman\",\n      \"Muran\",\n      \"Denis Załęcki\",\n      \"Boxdel\"\n    ],\n    \"tiktok_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/05_crazy_tiktok.mp4\",\n    \"reels_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/05_crazy_reels.mp4\",\n    \"shorts_mp4\": \"POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/05_crazy_shorts.mp4\",\n    \"ffprobe_qc\": {\n      \"has_h264_1080x1920\": true,\n      \"has_aac_48000\": true,\n      \"has_30fps\": true\n    }\n  }\n]"
+        },
+        {
+          "name": "QUALITY_REPORT.md",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/reports/QUALITY_REPORT.md",
+          "extension": "md",
+          "size": 1688,
+          "text": "# RAPORT KONTROLI JAKOŚCI — POLISH FREAK FIGHT LEGENDS (5 WERSJI WIDEO)\n\nWszystkie 5 filmów zostało wyrenderowanych w natywnym pionowym formacie **1080×1920 (9:16), 30 fps, H.264 + AAC 48 kHz stereo** wyłącznie z rzeczywistych, wizualnie zweryfikowanych zdjęć zawodników z `FREAK_FIGHT_POLSKA/assets/zawodnicy/`.\n\n| # | Wersja | Czas | Rozmiar (TikTok MP4) | Ujęcia | Czarne klatki | H.264 1080×1920 | AAC 48 kHz |\n|---|---|---:|---:|---:|---:|:---:|:---:|\n| 01 | FREAK FIGHT DRAMA — Cesarz vs Don Kasjo | 24.5s | 7.35 MB | 13 | 0 | PASS | PASS |\n| 02 | FREAK FIGHT MEME — Spokojna Konferencja | 24.6s | 6.77 MB | 11 | 0 | PASS | PASS |\n| 03 | LEGENDS OF FREAK FIGHTS — Wejście na Galę | 27.7s | 8.37 MB | 11 | 0 | PASS | PASS |\n| 04 | WHO IS THE BOSS? — Ferrari vs Polak (Ego Meter) | 22.9s | 7.04 MB | 10 | 0 | PASS | PASS |\n| 05 | CRAZY FREAK FIGHT SHOW — Poziom Odklejki: MAX | 22.1s | 8.74 MB | 16 | 0 | PASS | PASS |\n\n## Lista kontrolna jakości (Sekcja 13)\n- Rzeczywiste multimedia z `FREAK_FIGHT_POLSKA/assets/zawodnicy/` (0 obrazów generowanych AI, 0 modyfikacji twarzy/tatuaży).\n- Każda postać wizualnie zweryfikowana na stykówkach przed montażem.\n- Napisy kinetyczne z obrysem umieszczone bezpiecznie poniżej twarzy (`y=1585`) — zero zasłaniania twarzy.\n- 0 czarnych klatek na wszystkich 5 eksportach.\n- 5 odrębnych ścieżek muzycznych (Dark Trap, Comedy Hip-Hop, MMA Trailer, Competitive Boss Beat, 144 BPM Drift Phonk) + zsynchronizowane SFX (gong, dzwonek bokserski, record scratch, comic pop, glitch, airhorn, tłum areny).\n- Humorystyczne scenki oznaczone jako rozrywka / montaż (bez przedstawiania fikcyjnych walk jako oficjalnych).\n"
+        }
+      ],
+      "fileCount": 2,
+      "directFileCount": 2,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/scripts",
+      "name": "scripts",
+      "title": "scripts",
+      "description": "Katalog scripts: 4 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
+      "directories": [],
+      "files": [
+        {
+          "name": "audio_engine.py",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/scripts/audio_engine.py",
+          "extension": "py",
+          "size": 12904
+        },
+        {
+          "name": "render_freak_legends.py",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/scripts/render_freak_legends.py",
+          "extension": "py",
+          "size": 58871
+        }
+      ],
+      "fileCount": 4,
+      "directFileCount": 2,
+      "directoryCount": 0
     },
     {
       "path": "skills/agent-browser",
@@ -12179,7 +12457,7 @@ window.PORTFOLIO_DATA = {
           "name": "e2e.test.mjs",
           "path": "tiktok-live-downloader/tests/e2e.test.mjs",
           "extension": "mjs",
-          "size": 9481
+          "size": 11293
         }
       ],
       "fileCount": 1,
@@ -12547,6 +12825,316 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 0
     },
     {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels",
+      "name": "reels",
+      "title": "reels",
+      "description": "Katalog reels: 5 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports",
+      "directories": [],
+      "files": [
+        {
+          "name": "01_drama_reels.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/01_drama_reels.mp4",
+          "extension": "mp4",
+          "size": 5579262
+        },
+        {
+          "name": "02_meme_reels.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/02_meme_reels.mp4",
+          "extension": "mp4",
+          "size": 5005817
+        },
+        {
+          "name": "03_legends_reels.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/03_legends_reels.mp4",
+          "extension": "mp4",
+          "size": 6210899
+        },
+        {
+          "name": "04_boss_reels.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/04_boss_reels.mp4",
+          "extension": "mp4",
+          "size": 5075880
+        },
+        {
+          "name": "05_crazy_reels.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/reels/05_crazy_reels.mp4",
+          "extension": "mp4",
+          "size": 6235585
+        }
+      ],
+      "fileCount": 5,
+      "directFileCount": 5,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts",
+      "name": "shorts",
+      "title": "shorts",
+      "description": "Katalog shorts: 5 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports",
+      "directories": [],
+      "files": [
+        {
+          "name": "01_drama_shorts.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/01_drama_shorts.mp4",
+          "extension": "mp4",
+          "size": 5579261
+        },
+        {
+          "name": "02_meme_shorts.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/02_meme_shorts.mp4",
+          "extension": "mp4",
+          "size": 5005816
+        },
+        {
+          "name": "03_legends_shorts.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/03_legends_shorts.mp4",
+          "extension": "mp4",
+          "size": 6210898
+        },
+        {
+          "name": "04_boss_shorts.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/04_boss_shorts.mp4",
+          "extension": "mp4",
+          "size": 5075879
+        },
+        {
+          "name": "05_crazy_shorts.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/shorts/05_crazy_shorts.mp4",
+          "extension": "mp4",
+          "size": 6235584
+        }
+      ],
+      "fileCount": 5,
+      "directFileCount": 5,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok",
+      "name": "tiktok",
+      "title": "tiktok",
+      "description": "Katalog tiktok: 5 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports",
+      "directories": [],
+      "files": [
+        {
+          "name": "01_drama_tiktok.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/01_drama_tiktok.mp4",
+          "extension": "mp4",
+          "size": 7711683
+        },
+        {
+          "name": "02_meme_tiktok.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/02_meme_tiktok.mp4",
+          "extension": "mp4",
+          "size": 7096324
+        },
+        {
+          "name": "03_legends_tiktok.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/03_legends_tiktok.mp4",
+          "extension": "mp4",
+          "size": 8773086
+        },
+        {
+          "name": "04_boss_tiktok.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/04_boss_tiktok.mp4",
+          "extension": "mp4",
+          "size": 7385084
+        },
+        {
+          "name": "05_crazy_tiktok.mp4",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/exports/tiktok/05_crazy_tiktok.mp4",
+          "extension": "mp4",
+          "size": 9167924
+        }
+      ],
+      "fileCount": 5,
+      "directFileCount": 5,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/boss",
+      "name": "boss",
+      "title": "boss",
+      "description": "Katalog boss: 3 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects",
+      "directories": [],
+      "files": [
+        {
+          "name": "cover.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/boss/cover.jpg",
+          "extension": "jpg",
+          "size": 251807
+        },
+        {
+          "name": "project.json",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/boss/project.json",
+          "extension": "json",
+          "size": 4567,
+          "text": "{\n  \"id\": \"04_boss\",\n  \"title\": \"WHO IS THE BOSS? — Ferrari vs Polak (Ego Meter)\",\n  \"subtitle\": \"Podział ekranu, licznik pewności siebie 999%, szybkie zbliżenia i runda psychologiczna\",\n  \"format\": \"9:16 (1080x1920)\",\n  \"fps\": 30,\n  \"duration_sec\": 22.9,\n  \"audio_style\": \"boss\",\n  \"fighters\": [\n    \"Amadeusz Ferrari\",\n    \"Adrian Polak\",\n    \"Denis Załęcki\",\n    \"Don Kasjo\"\n  ],\n  \"hook\": \"KTO MA WIĘKSZE EGO? RUNDA 1: PSYCHOLOGICZNA!\",\n  \"cta\": \"KTO WYGRYWA TĘ RUNDĘ? FERRARI CZY POLAK?\",\n  \"exports\": {\n    \"tiktok\": \"exports/tiktok/04_boss_tiktok.mp4\",\n    \"reels\": \"exports/reels/04_boss_reels.mp4\",\n    \"shorts\": \"exports/shorts/04_boss_shorts.mp4\"\n  },\n  \"audio\": \"audio/04_boss_mix.mp3\",\n  \"captions\": \"captions/04_boss.srt\",\n  \"shots\": [\n    {\n      \"index\": 1,\n      \"duration\": 2.4,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/03_walka.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/01_media.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"KTO MA WIĘKSZE EGO?\",\n      \"subtext\": \"RUNDA 1: PSYCHOLOGICZNA\",\n      \"effects\": [\n        \"flash\",\n        \"split\"\n      ],\n      \"sfx\": \"bell\"\n    },\n    {\n      \"index\": 2,\n      \"duration\": 2.1,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/06_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"FERRARI: PEWNOŚĆ SIEBIE NA FULL!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"meter\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 3,\n      \"duration\": 2.1,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/01_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"POLAK: CHŁODNE SPOJRZENIE BOSSA!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"meter\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 4,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/01_walka.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/08_mimika.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"KONTRA W POWIETRZU!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\",\n        \"split\",\n        \"stamp\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 5,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/09_mimika.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/08_mimika.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"POLAK ODPOWIADA TĄ MINĄ!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"split\",\n        \"bubble\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 6,\n      \"duration\": 2.3,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/03_walka.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/05_media.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"LICZNIK EGO WYBUCHA!\",\n      \"subtext\": \"POZA SKALĄ — 999%\",\n      \"effects\": [\n        \"glitch\",\n        \"sparks\",\n        \"split\",\n        \"meter\"\n      ],\n      \"sfx\": \"scratch\"\n    },\n    {\n      \"index\": 7,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/08_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"comic_zoom\",\n      \"caption\": \"BONUS RUNDA: BAD BOY WCHODZI DO GRY!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\",\n        \"stamp\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 8,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/04_walka.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/04_media.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"BAD BOY vs DON KASJO — SPOJRZENIA!\",\n      \"subtext\": \"SCENKA HUMORYSTYCZNA\",\n      \"effects\": [\n        \"sparks\",\n        \"split\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 9,\n      \"duration\": 2.4,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/04_walka.jpg\",\n      \"image_b\": null,\n      \"motion\": \"parallax_25d\",\n      \"caption\": \"DWIE ENERGIE. ZERO KOMPROMISÓW!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": \"bell\"\n    },\n    {\n      \"index\": 10,\n      \"duration\": 2.8,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/06_mimika.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/01_media.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"KTO WYGRYWA TĘ RUNDĘ?\",\n      \"subtext\": \"FERRARI CZY POLAK? PISZ! 👇🔥\",\n      \"effects\": [\n        \"sparks\",\n        \"split\"\n      ],\n      \"sfx\": \"crowd\"\n    }\n  ]\n}"
+        },
+        {
+          "name": "script.md",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/boss/script.md",
+          "extension": "md",
+          "size": 1624,
+          "text": "# 04. WHO IS THE BOSS? — Ferrari vs Polak (Ego Meter)\n\n**Opis:** Podział ekranu, licznik pewności siebie 999%, szybkie zbliżenia i runda psychologiczna  \n**Format:** 1080×1920 (9:16), 30 fps, czas: `22.9s`  \n**Zawodnicy:** Amadeusz Ferrari, Adrian Polak, Denis Załęcki, Don Kasjo  \n**Hook (0–2s):** `KTO MA WIĘKSZE EGO? RUNDA 1: PSYCHOLOGICZNA!`  \n**CTA / Zakończenie:** `KTO WYGRYWA TĘ RUNDĘ? FERRARI CZY POLAK?`  \n\n## Scenopis ujęć\n\n| # | Czas | Zdjęcie źródłowe | Ruch / Efekty | Napis ekranowy |\n|---|---:|---|---|---|\n| 1 | 0.0s–2.4s | `ferrari/03_walka.jpg` | slow_zoom, SPLIT-SCREEN | KTO MA WIĘKSZE EGO? |\n| 2 | 2.4s–4.5s | `ferrari/06_mimika.jpg` | whip_zoom, METER | FERRARI: PEWNOŚĆ SIEBIE NA FULL! |\n| 3 | 4.5s–6.6s | `polak/01_media.jpg` | punch_zoom, METER | POLAK: CHŁODNE SPOJRZENIE BOSSA! |\n| 4 | 6.6s–8.8s | `ferrari/01_walka.jpg` | slow_zoom, SPLIT-SCREEN, STAMP:BOOM! | KONTRA W POWIETRZU! |\n| 5 | 8.8s–11.0s | `ferrari/09_mimika.jpg` | slow_zoom, SPLIT-SCREEN | POLAK ODPOWIADA TĄ MINĄ! |\n| 6 | 11.0s–13.3s | `ferrari/03_walka.jpg` | slow_zoom, SPLIT-SCREEN, GLITCH, SPARKS, METER | LICZNIK EGO WYBUCHA! |\n| 7 | 13.3s–15.5s | `denis-zalecki/08_mimika.jpg` | comic_zoom, STAMP:BOSS! | BONUS RUNDA: BAD BOY WCHODZI DO GRY! |\n| 8 | 15.5s–17.7s | `denis-zalecki/04_walka.jpg` | slow_zoom, SPLIT-SCREEN, SPARKS | BAD BOY vs DON KASJO — SPOJRZENIA! |\n| 9 | 17.7s–20.1s | `ferrari/04_walka.jpg` | parallax_25d, SPARKS | DWIE ENERGIE. ZERO KOMPROMISÓW! |\n| 10 | 20.1s–22.9s | `ferrari/06_mimika.jpg` | slow_zoom, SPLIT-SCREEN, SPARKS | KTO WYGRYWA TĘ RUNDĘ? |\n"
+        }
+      ],
+      "fileCount": 3,
+      "directFileCount": 3,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/crazy",
+      "name": "crazy",
+      "title": "crazy",
+      "description": "Katalog crazy: 3 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects",
+      "directories": [],
+      "files": [
+        {
+          "name": "cover.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/crazy/cover.jpg",
+          "extension": "jpg",
+          "size": 468619
+        },
+        {
+          "name": "project.json",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/crazy/project.json",
+          "extension": "json",
+          "size": 6423,
+          "text": "{\n  \"id\": \"05_crazy\",\n  \"title\": \"CRAZY FREAK FIGHT SHOW — Poziom Odklejki: MAX\",\n  \"subtitle\": \"Ekstremalne zoomy, glitch RGB, błyski, szybkie cięcia w rytm 144 BPM Phonk i szalony finał\",\n  \"format\": \"9:16 (1080x1920)\",\n  \"fps\": 30,\n  \"duration_sec\": 22.1,\n  \"audio_style\": \"crazy\",\n  \"fighters\": [\n    \"Popek\",\n    \"Ferrari\",\n    \"Natan\",\n    \"Aroy\",\n    \"Daro Lew\",\n    \"Najman\",\n    \"Muran\",\n    \"Denis Załęcki\",\n    \"Boxdel\"\n  ],\n  \"hook\": \"ALE GO ODKLEIŁO! POZIOM SHOW: MAX!\",\n  \"cta\": \"KTO TU NAJBARDZIEJ ODKLEIŁ? NAPISZ!\",\n  \"exports\": {\n    \"tiktok\": \"exports/tiktok/05_crazy_tiktok.mp4\",\n    \"reels\": \"exports/reels/05_crazy_reels.mp4\",\n    \"shorts\": \"exports/shorts/05_crazy_shorts.mp4\"\n  },\n  \"audio\": \"audio/05_crazy_mix.mp3\",\n  \"captions\": \"captions/05_crazy.srt\",\n  \"shots\": [\n    {\n      \"index\": 1,\n      \"duration\": 1.8,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/10_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"ALE GO ODKLEIŁO!!\",\n      \"subtext\": \"CRAZY FREAK FIGHT SHOW\",\n      \"effects\": [\n        \"glitch\",\n        \"shake\",\n        \"flash\",\n        \"stamp\"\n      ],\n      \"sfx\": \"airhorn\"\n    },\n    {\n      \"index\": 2,\n      \"duration\": 1.3,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/01_walka.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"ZERO HAMULCÓW!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"glitch\",\n        \"shake\",\n        \"flash\",\n        \"sparks\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 3,\n      \"duration\": 1.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/03_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"comic_zoom\",\n      \"caption\": \"SPOJRZENIE Z KOSMOSU!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"glitch\",\n        \"stamp\"\n      ],\n      \"sfx\": \"glitch\"\n    },\n    {\n      \"index\": 4,\n      \"duration\": 1.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/02_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"TRZYMAJCIE GO!!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\",\n        \"stamp\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 5,\n      \"duration\": 1.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/09_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"comic_zoom\",\n      \"caption\": \"CO TU SIĘ DZIEJE?!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"glitch\",\n        \"stamp\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 6,\n      \"duration\": 1.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/02_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"ENERGIA 1000%!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\",\n        \"sparks\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 7,\n      \"duration\": 1.3,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"parallax_25d\",\n      \"caption\": \"CESARZ WJEŻDŻA W KORONIE!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"sparks\",\n        \"stamp\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 8,\n      \"duration\": 1.1,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/03_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"ZERO STRACHU!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"glitch\",\n        \"shake\"\n      ],\n      \"sfx\": \"glitch\"\n    },\n    {\n      \"index\": 9,\n      \"duration\": 1.1,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/01_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"BOMBA NA KAMERĘ!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\",\n        \"stamp\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 10,\n      \"duration\": 1.1,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/09_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"comic_zoom\",\n      \"caption\": \"A POTEM PEŁEN LUZ 😎\",\n      \"subtext\": null,\n      \"effects\": [\n        \"freeze\",\n        \"bubble\"\n      ],\n      \"sfx\": \"scratch\"\n    },\n    {\n      \"index\": 11,\n      \"duration\": 1.4,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/09_mimika.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/08_mimika.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"POZIOM ODKLEJKI ROŚNIE!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"glitch\",\n        \"sparks\",\n        \"split\",\n        \"meter\"\n      ],\n      \"sfx\": \"glitch\"\n    },\n    {\n      \"index\": 12,\n      \"duration\": 1.4,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/02_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"ARENA OSZALAŁA!!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\",\n        \"sparks\",\n        \"stamp\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 13,\n      \"duration\": 1.4,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/03_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"comic_zoom\",\n      \"caption\": \"FORMA NA KONFERENCJĘ GOTOWA!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"glitch\",\n        \"sparks\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 14,\n      \"duration\": 1.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/02_portret.jpg\",\n      \"image_b\": null,\n      \"motion\": \"zoom_out\",\n      \"caption\": \"TO BĘDZIE GRUBE!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"flash\",\n        \"sparks\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 15,\n      \"duration\": 1.4,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/07_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"KIEDY OGLĄDASZ TEN MONTAŻ…\",\n      \"subtext\": null,\n      \"effects\": [\n        \"freeze\",\n        \"stamp\"\n      ],\n      \"sfx\": \"scratch\"\n    },\n    {\n      \"index\": 16,\n      \"duration\": 2.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/01_media.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/06_mimika.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"KTO NAJBARDZIEJ ODKLEIŁ?\",\n      \"subtext\": \"OZNACZ FANA FREAK FIGHTÓW! 🔥😂\",\n      \"effects\": [\n        \"sparks\",\n        \"split\"\n      ],\n      \"sfx\": \"gong\"\n    }\n  ]\n}"
+        },
+        {
+          "name": "script.md",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/crazy/script.md",
+          "extension": "md",
+          "size": 2140,
+          "text": "# 05. CRAZY FREAK FIGHT SHOW — Poziom Odklejki: MAX\n\n**Opis:** Ekstremalne zoomy, glitch RGB, błyski, szybkie cięcia w rytm 144 BPM Phonk i szalony finał  \n**Format:** 1080×1920 (9:16), 30 fps, czas: `22.1s`  \n**Zawodnicy:** Popek, Ferrari, Natan, Aroy, Daro Lew, Najman, Muran, Denis Załęcki, Boxdel  \n**Hook (0–2s):** `ALE GO ODKLEIŁO! POZIOM SHOW: MAX!`  \n**CTA / Zakończenie:** `KTO TU NAJBARDZIEJ ODKLEIŁ? NAPISZ!`  \n\n## Scenopis ujęć\n\n| # | Czas | Zdjęcie źródłowe | Ruch / Efekty | Napis ekranowy |\n|---|---:|---|---|---|\n| 1 | 0.0s–1.8s | `popek/10_mimika.jpg` | whip_zoom, GLITCH, STAMP:MAX! | ALE GO ODKLEIŁO!! |\n| 2 | 1.8s–3.1s | `ferrari/01_walka.jpg` | punch_zoom, GLITCH, SPARKS | ZERO HAMULCÓW! |\n| 3 | 3.1s–4.3s | `natan/03_media.jpg` | comic_zoom, GLITCH, STAMP:WHAT?! | SPOJRZENIE Z KOSMOSU! |\n| 4 | 4.3s–5.5s | `daro-lew/02_media.jpg` | whip_zoom, STAMP:BOOM! | TRZYMAJCIE GO!! |\n| 5 | 5.5s–6.7s | `aroy/09_mimika.jpg` | comic_zoom, GLITCH, STAMP:OMG! | CO TU SIĘ DZIEJE?! |\n| 6 | 6.7s–7.9s | `denis-zalecki/02_media.jpg` | punch_zoom, SPARKS | ENERGIA 1000%! |\n| 7 | 7.9s–9.2s | `najman/06_mimika.jpg` | parallax_25d, SPARKS, STAMP:KING! | CESARZ WJEŻDŻA W KORONIE! |\n| 8 | 9.2s–10.3s | `muran/03_media.jpg` | whip_zoom, GLITCH | ZERO STRACHU! |\n| 9 | 10.3s–11.4s | `bonus/01_media.jpg` | punch_zoom, STAMP:KO! | BOMBA NA KAMERĘ! |\n| 10 | 11.4s–12.5s | `popek/09_mimika.jpg` | comic_zoom, FREEZE | A POTEM PEŁEN LUZ 😎 |\n| 11 | 12.5s–13.9s | `ferrari/09_mimika.jpg` | slow_zoom, SPLIT-SCREEN, GLITCH, SPARKS, METER | POZIOM ODKLEJKI ROŚNIE! |\n| 12 | 13.9s–15.3s | `linkimaster/02_media.jpg` | punch_zoom, SPARKS, STAMP:BOOM! | ARENA OSZALAŁA!! |\n| 13 | 15.3s–16.7s | `aroy/03_media.jpg` | comic_zoom, GLITCH, SPARKS | FORMA NA KONFERENCJĘ GOTOWA! |\n| 14 | 16.7s–18.2s | `don-diego/02_portret.jpg` | zoom_out, SPARKS | TO BĘDZIE GRUBE! |\n| 15 | 18.2s–19.6s | `boxdel/07_mimika.jpg` | whip_zoom, FREEZE, STAMP:WHAT?! | KIEDY OGLĄDASZ TEN MONTAŻ… |\n| 16 | 19.6s–22.1s | `popek/01_media.jpg` | slow_zoom, SPLIT-SCREEN, SPARKS | KTO NAJBARDZIEJ ODKLEIŁ? |\n"
+        }
+      ],
+      "fileCount": 3,
+      "directFileCount": 3,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/drama",
+      "name": "drama",
+      "title": "drama",
+      "description": "Katalog drama: 3 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects",
+      "directories": [],
+      "files": [
+        {
+          "name": "cover.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/drama/cover.jpg",
+          "extension": "jpg",
+          "size": 410607
+        },
+        {
+          "name": "project.json",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/drama/project.json",
+          "extension": "json",
+          "size": 5244,
+          "text": "{\n  \"id\": \"01_drama\",\n  \"title\": \"FREAK FIGHT DRAMA — Cesarz vs Don Kasjo\",\n  \"subtitle\": \"Wszystko zaczęło się niewinnie… aż wjechał poziom dramy 1000%\",\n  \"format\": \"9:16 (1080x1920)\",\n  \"fps\": 30,\n  \"duration_sec\": 24.5,\n  \"audio_style\": \"drama\",\n  \"fighters\": [\n    \"Marcin Najman (Cesarz)\",\n    \"Kasjusz Życiński (Don Kasjo)\"\n  ],\n  \"hook\": \"WSZYSTKO ZACZĘŁO SIĘ NIEWINNIE…\",\n  \"cta\": \"KTO TU MA RACJĘ? NAPISZ W KOMENTARZU!\",\n  \"exports\": {\n    \"tiktok\": \"exports/tiktok/01_drama_tiktok.mp4\",\n    \"reels\": \"exports/reels/01_drama_reels.mp4\",\n    \"shorts\": \"exports/shorts/01_drama_shorts.mp4\"\n  },\n  \"audio\": \"audio/01_drama_mix.mp3\",\n  \"captions\": \"captions/01_drama.srt\",\n  \"shots\": [\n    {\n      \"index\": 1,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/01_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"WSZYSTKO ZACZĘŁO SIĘ NIEWINNIE…\",\n      \"subtext\": \"SCENKA MONTAŻOWA • CESARZ\",\n      \"effects\": [],\n      \"sfx\": \"crowd\"\n    },\n    {\n      \"index\": 2,\n      \"duration\": 1.9,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/03_portret.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"ALE ON MUSIAŁ COŚ DORZUCIĆ!\",\n      \"subtext\": \"DON KASJO Z MIKROFONEM\",\n      \"effects\": [\n        \"shake\",\n        \"flash\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 3,\n      \"duration\": 1.7,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/03_portret.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"SPOKOJNIE… CESARZ PAMIĘTA!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"bubble\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 4,\n      \"duration\": 1.8,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/06_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"comic_zoom\",\n      \"caption\": \"TA MINA MÓWI WSZYSTKO!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"stamp\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 5,\n      \"duration\": 2.3,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"zoom_in_fast\",\n      \"caption\": \"POZIOM DRAMY: 1000%!\",\n      \"subtext\": \"FREEZE FRAME • KORONACJA\",\n      \"effects\": [\n        \"freeze\",\n        \"glitch\",\n        \"shake\",\n        \"stamp\",\n        \"meter\"\n      ],\n      \"sfx\": \"scratch\"\n    },\n    {\n      \"index\": 6,\n      \"duration\": 1.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/09_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"NO I SIĘ ZACZĘŁO!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 7,\n      \"duration\": 1.6,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/09_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"pan_lr\",\n      \"caption\": \"OCHRONA JUŻ W GOTOWOŚCI!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"sparks\",\n        \"stamp\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 8,\n      \"duration\": 1.6,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/04_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"zoom_out\",\n      \"caption\": \"DON KASJO WCHODZI ALL-IN!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 9,\n      \"duration\": 1.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/10_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"CESARZ TEGO NIE ZOSTAWI!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 10,\n      \"duration\": 1.4,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/10_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"parallax_25d\",\n      \"caption\": \"KIEDY MIKROFON PŁONIE…\",\n      \"subtext\": null,\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 11,\n      \"duration\": 1.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/08_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"DWIE OSOBOWOŚCI. JEDNA SCENA.\",\n      \"subtext\": null,\n      \"effects\": [\n        \"glitch\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 12,\n      \"duration\": 2.6,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/01_media.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/03_portret.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"POJEDYNEK NA MINY!\",\n      \"subtext\": \"SCENKA HUMORYSTYCZNA (NIEOFICJALNA)\",\n      \"effects\": [\n        \"flash\",\n        \"sparks\",\n        \"split\",\n        \"meter\"\n      ],\n      \"sfx\": \"gong\"\n    },\n    {\n      \"index\": 13,\n      \"duration\": 2.9,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg\",\n      \"image_b\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/06_mimika.jpg\",\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"KTO TU MA RACJĘ?\",\n      \"subtext\": \"NAPISZ: CESARZ CZY KASJO? 👇\",\n      \"effects\": [\n        \"sparks\",\n        \"split\"\n      ],\n      \"sfx\": \"crowd\"\n    }\n  ]\n}"
+        },
+        {
+          "name": "script.md",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/drama/script.md",
+          "extension": "md",
+          "size": 1785,
+          "text": "# 01. FREAK FIGHT DRAMA — Cesarz vs Don Kasjo\n\n**Opis:** Wszystko zaczęło się niewinnie… aż wjechał poziom dramy 1000%  \n**Format:** 1080×1920 (9:16), 30 fps, czas: `24.5s`  \n**Zawodnicy:** Marcin Najman (Cesarz), Kasjusz Życiński (Don Kasjo)  \n**Hook (0–2s):** `WSZYSTKO ZACZĘŁO SIĘ NIEWINNIE…`  \n**CTA / Zakończenie:** `KTO TU MA RACJĘ? NAPISZ W KOMENTARZU!`  \n\n## Scenopis ujęć\n\n| # | Czas | Zdjęcie źródłowe | Ruch / Efekty | Napis ekranowy |\n|---|---:|---|---|---|\n| 1 | 0.0s–2.2s | `najman/01_media.jpg` | slow_zoom | WSZYSTKO ZACZĘŁO SIĘ NIEWINNIE… |\n| 2 | 2.2s–4.1s | `don-kasjo/03_portret.jpg` | whip_zoom | ALE ON MUSIAŁ COŚ DORZUCIĆ! |\n| 3 | 4.1s–5.8s | `najman/03_portret.jpg` | punch_zoom | SPOKOJNIE… CESARZ PAMIĘTA! |\n| 4 | 5.8s–7.6s | `don-kasjo/06_mimika.jpg` | comic_zoom, STAMP:WHAT?! | TA MINA MÓWI WSZYSTKO! |\n| 5 | 7.6s–9.9s | `najman/06_mimika.jpg` | zoom_in_fast, FREEZE, GLITCH, METER, STAMP:BOOM! | POZIOM DRAMY: 1000%! |\n| 6 | 9.9s–11.4s | `don-kasjo/09_mimika.jpg` | punch_zoom | NO I SIĘ ZACZĘŁO! |\n| 7 | 11.4s–13.0s | `najman/09_mimika.jpg` | pan_lr, SPARKS, STAMP:WHOA! | OCHRONA JUŻ W GOTOWOŚCI! |\n| 8 | 13.0s–14.6s | `don-kasjo/04_media.jpg` | zoom_out, SPARKS | DON KASJO WCHODZI ALL-IN! |\n| 9 | 14.6s–16.1s | `najman/10_mimika.jpg` | whip_zoom | CESARZ TEGO NIE ZOSTAWI! |\n| 10 | 16.1s–17.5s | `don-kasjo/10_mimika.jpg` | parallax_25d, SPARKS | KIEDY MIKROFON PŁONIE… |\n| 11 | 17.5s–19.0s | `najman/08_mimika.jpg` | punch_zoom, GLITCH | DWIE OSOBOWOŚCI. JEDNA SCENA. |\n| 12 | 19.0s–21.6s | `najman/01_media.jpg` | slow_zoom, SPLIT-SCREEN, SPARKS, METER | POJEDYNEK NA MINY! |\n| 13 | 21.6s–24.5s | `najman/06_mimika.jpg` | slow_zoom, SPLIT-SCREEN, SPARKS | KTO TU MA RACJĘ? |\n"
+        }
+      ],
+      "fileCount": 3,
+      "directFileCount": 3,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/legends",
+      "name": "legends",
+      "title": "legends",
+      "description": "Katalog legends: 3 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects",
+      "directories": [],
+      "files": [
+        {
+          "name": "cover.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/legends/cover.jpg",
+          "extension": "jpg",
+          "size": 264010
+        },
+        {
+          "name": "project.json",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/legends/project.json",
+          "extension": "json",
+          "size": 4716,
+          "text": "{\n  \"id\": \"03_legends\",\n  \"title\": \"LEGENDS OF FREAK FIGHTS — Wejście na Galę\",\n  \"subtitle\": \"Sportowy trailer z czerwonymi światłami, dymem, iskrami i wejściem ikon\",\n  \"format\": \"9:16 (1080x1920)\",\n  \"fps\": 30,\n  \"duration_sec\": 27.7,\n  \"audio_style\": \"legends\",\n  \"fighters\": [\n    \"Marcin Najman\",\n    \"Popek Monster\",\n    \"Jacek Murański\",\n    \"Amadeusz Ferrari\",\n    \"Don Diego\",\n    \"Marta Linkiewicz\",\n    \"Daro Lew\",\n    \"Bonus BGC\"\n  ],\n  \"hook\": \"POLISH FREAK FIGHT LEGENDS — ŚWIATŁA GASNĄ!\",\n  \"cta\": \"KTÓRA LEGENDA MA NAJLEPSZE WEJŚCIE?\",\n  \"exports\": {\n    \"tiktok\": \"exports/tiktok/03_legends_tiktok.mp4\",\n    \"reels\": \"exports/reels/03_legends_reels.mp4\",\n    \"shorts\": \"exports/shorts/03_legends_shorts.mp4\"\n  },\n  \"audio\": \"audio/03_legends_mix.mp3\",\n  \"captions\": \"captions/03_legends.srt\",\n  \"shots\": [\n    {\n      \"index\": 1,\n      \"duration\": 2.3,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/08_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"ŚWIATŁA GASNĄ… ARENA PŁONIE!\",\n      \"subtext\": \"POLISH FREAK FIGHT LEGENDS\",\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": \"crowd\"\n    },\n    {\n      \"index\": 2,\n      \"duration\": 2.6,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/01_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"POPEK MONSTER\",\n      \"subtext\": \"WEJŚCIE JAK Z FILMU AKCJI 🔥\",\n      \"effects\": [\n        \"shake\",\n        \"flash\",\n        \"sparks\",\n        \"stamp\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 3,\n      \"duration\": 2.6,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"parallax_25d\",\n      \"caption\": \"CESARZ NAJMAN\",\n      \"subtext\": \"KORONA ZAWSZE NA MIEJSCU 👑\",\n      \"effects\": [\n        \"sparks\",\n        \"stamp\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 4,\n      \"duration\": 2.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/07_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"zoom_in_fast\",\n      \"caption\": \"LINKIMASTER\",\n      \"subtext\": \"OGIEŃ NA SCENIE OD 1. SEKUNDY 🔥\",\n      \"effects\": [\n        \"flash\",\n        \"sparks\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 5,\n      \"duration\": 2.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/04_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"DON DIEGO\",\n      \"subtext\": \"SPOKÓJ PRZED BURZĄ • PAS NA RAMIENIU\",\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 6,\n      \"duration\": 2.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/01_walka.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"AMADEUSZ FERRARI\",\n      \"subtext\": \"ZERO HAMULCÓW, 100% SHOW!\",\n      \"effects\": [\n        \"glitch\",\n        \"shake\",\n        \"flash\",\n        \"sparks\",\n        \"stamp\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 7,\n      \"duration\": 2.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/06_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"pan_bt\",\n      \"caption\": \"DARO LEW\",\n      \"subtext\": \"WEJŚCIE W ŚWIETLE REFLEKTORÓW!\",\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 8,\n      \"duration\": 2.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/06_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"JACEK MURAŃSKI\",\n      \"subtext\": \"NIGDY NIE SCHODZI Z RADARU!\",\n      \"effects\": [\n        \"shake\",\n        \"sparks\"\n      ],\n      \"sfx\": \"gong\"\n    },\n    {\n      \"index\": 9,\n      \"duration\": 2.4,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/07_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"parallax_25d\",\n      \"caption\": \"BONUS BGC\",\n      \"subtext\": \"KLASYKA POLSKIEGO INTERNETU!\",\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 10,\n      \"duration\": 2.5,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/03_walka.jpg\",\n      \"image_b\": null,\n      \"motion\": \"zoom_out\",\n      \"caption\": \"TO JEST POLSKI FREAK FIGHT!\",\n      \"subtext\": \"EMOCJE • SHOW • MEMY\",\n      \"effects\": [\n        \"flash\",\n        \"sparks\"\n      ],\n      \"sfx\": \"airhorn\"\n    },\n    {\n      \"index\": 11,\n      \"duration\": 2.8,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/04_walka.jpg\",\n      \"image_b\": null,\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"KTÓRA LEGENDA RZĄDZI?\",\n      \"subtext\": \"NAPISZ KSYWKĘ W KOMENTARZU! 🏆\",\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": \"crowd\"\n    }\n  ]\n}"
+        },
+        {
+          "name": "script.md",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/legends/script.md",
+          "extension": "md",
+          "size": 1580,
+          "text": "# 03. LEGENDS OF FREAK FIGHTS — Wejście na Galę\n\n**Opis:** Sportowy trailer z czerwonymi światłami, dymem, iskrami i wejściem ikon  \n**Format:** 1080×1920 (9:16), 30 fps, czas: `27.7s`  \n**Zawodnicy:** Marcin Najman, Popek Monster, Jacek Murański, Amadeusz Ferrari, Don Diego, Marta Linkiewicz, Daro Lew, Bonus BGC  \n**Hook (0–2s):** `POLISH FREAK FIGHT LEGENDS — ŚWIATŁA GASNĄ!`  \n**CTA / Zakończenie:** `KTÓRA LEGENDA MA NAJLEPSZE WEJŚCIE?`  \n\n## Scenopis ujęć\n\n| # | Czas | Zdjęcie źródłowe | Ruch / Efekty | Napis ekranowy |\n|---|---:|---|---|---|\n| 1 | 0.0s–2.3s | `muran/08_mimika.jpg` | slow_zoom, SPARKS | ŚWIATŁA GASNĄ… ARENA PŁONIE! |\n| 2 | 2.3s–4.9s | `popek/01_media.jpg` | punch_zoom, SPARKS, STAMP:MONSTER! | POPEK MONSTER |\n| 3 | 4.9s–7.5s | `najman/06_mimika.jpg` | parallax_25d, SPARKS, STAMP:CESARZ! | CESARZ NAJMAN |\n| 4 | 7.5s–10.0s | `linkimaster/07_mimika.jpg` | zoom_in_fast, SPARKS | LINKIMASTER |\n| 5 | 10.0s–12.5s | `don-diego/04_media.jpg` | slow_zoom, SPARKS | DON DIEGO |\n| 6 | 12.5s–15.0s | `ferrari/01_walka.jpg` | whip_zoom, GLITCH, SPARKS, STAMP:SHOW! | AMADEUSZ FERRARI |\n| 7 | 15.0s–17.5s | `daro-lew/06_mimika.jpg` | pan_bt, SPARKS | DARO LEW |\n| 8 | 17.5s–20.0s | `muran/06_mimika.jpg` | punch_zoom, SPARKS | JACEK MURAŃSKI |\n| 9 | 20.0s–22.4s | `bonus/07_mimika.jpg` | parallax_25d, SPARKS | BONUS BGC |\n| 10 | 22.4s–24.9s | `wampir/03_walka.jpg` | zoom_out, SPARKS | TO JEST POLSKI FREAK FIGHT! |\n| 11 | 24.9s–27.7s | `popek/04_walka.jpg` | slow_zoom, SPARKS | KTÓRA LEGENDA RZĄDZI? |\n"
+        }
+      ],
+      "fileCount": 3,
+      "directFileCount": 3,
+      "directoryCount": 0
+    },
+    {
+      "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/meme",
+      "name": "meme",
+      "title": "meme",
+      "description": "Katalog meme: 3 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects",
+      "directories": [],
+      "files": [
+        {
+          "name": "cover.jpg",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/meme/cover.jpg",
+          "extension": "jpg",
+          "size": 231124
+        },
+        {
+          "name": "project.json",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/meme/project.json",
+          "extension": "json",
+          "size": 4655,
+          "text": "{\n  \"id\": \"02_meme\",\n  \"title\": \"FREAK FIGHT MEME — Spokojna Konferencja\",\n  \"subtitle\": \"Najzabawniejsze miny, dymki komiksowe, nagłe zatrzymania i ironiczny montaż\",\n  \"format\": \"9:16 (1080x1920)\",\n  \"fps\": 30,\n  \"duration_sec\": 24.6,\n  \"audio_style\": \"meme\",\n  \"fighters\": [\n    \"Boxdel\",\n    \"Daro Lew\",\n    \"Bonus BGC\",\n    \"Natan Marcoń\",\n    \"Amadeusz Ferrari\",\n    \"Jacek Murański\"\n  ],\n  \"hook\": \"KIEDY MIAŁA BYĆ SPOKOJNA KONFERENCJA…\",\n  \"cta\": \"KTÓRA MINA WYGRYWA? 1–6 W KOMENTARZU!\",\n  \"exports\": {\n    \"tiktok\": \"exports/tiktok/02_meme_tiktok.mp4\",\n    \"reels\": \"exports/reels/02_meme_reels.mp4\",\n    \"shorts\": \"exports/shorts/02_meme_shorts.mp4\"\n  },\n  \"audio\": \"audio/02_meme_mix.mp3\",\n  \"captions\": \"captions/02_meme.srt\",\n  \"shots\": [\n    {\n      \"index\": 1,\n      \"duration\": 2.3,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/06_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"KIEDY MIAŁA BYĆ SPOKOJNA KONFERENCJA…\",\n      \"subtext\": \"ALE KTOŚ PRZYNIÓSŁ MIKROFON\",\n      \"effects\": [\n        \"bubble\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 2,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/02_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"comic_zoom\",\n      \"caption\": \"MINĘŁY DOSŁOWNIE 3 SEKUNDY!\",\n      \"subtext\": \"DARO LEW VS OCHRONA\",\n      \"effects\": [\n        \"freeze\",\n        \"shake\",\n        \"flash\",\n        \"stamp\"\n      ],\n      \"sfx\": \"scratch\"\n    },\n    {\n      \"index\": 3,\n      \"duration\": 2.1,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/01_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"KIEDY ZDAJESZ SOBIE SPRAWĘ, ŻE TO DOPIERO POCZĄTEK\",\n      \"subtext\": null,\n      \"effects\": [\n        \"bubble\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 4,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/01_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"KIEDY MÓWISZ, ŻE PRZYSZEDŁEŚ TYLKO POROZMAWIAĆ\",\n      \"subtext\": \"BONUS BGC • KLASYKA\",\n      \"effects\": [\n        \"stamp\"\n      ],\n      \"sfx\": \"boom\"\n    },\n    {\n      \"index\": 5,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/08_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"comic_zoom\",\n      \"caption\": \"KIEDY PRZECIWNIK ZACZYNA CZYTAĆ REGULAMIN\",\n      \"subtext\": null,\n      \"effects\": [\n        \"bubble\",\n        \"stamp\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 6,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/09_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"whip_zoom\",\n      \"caption\": \"KIEDY KAMERA NAGLE ŁAPIE TWOJĄ MINĘ\",\n      \"subtext\": null,\n      \"effects\": [\n        \"freeze\",\n        \"glitch\",\n        \"stamp\"\n      ],\n      \"sfx\": \"scratch\"\n    },\n    {\n      \"index\": 7,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/07_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"slow_zoom\",\n      \"caption\": \"KIEDY OBAJ TWIERDZĄ, ŻE SIĘ NIE BOJĄ\",\n      \"subtext\": \"SPOJRZENIE PROSTO W DUSZĘ\",\n      \"effects\": [\n        \"bubble\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 8,\n      \"duration\": 2.1,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/09_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"punch_zoom\",\n      \"caption\": \"KIEDY SŁYSZYSZ, ŻE TO JUŻ W SOBOTĘ!\",\n      \"subtext\": null,\n      \"effects\": [\n        \"stamp\"\n      ],\n      \"sfx\": \"pop\"\n    },\n    {\n      \"index\": 9,\n      \"duration\": 2.2,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/03_media.jpg\",\n      \"image_b\": null,\n      \"motion\": \"pan_bt\",\n      \"caption\": \"PLAN BYŁ PROSTY…\",\n      \"subtext\": \"ALE RZECZYWISTOŚĆ MIAŁA INNE PLANY!\",\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": null\n    },\n    {\n      \"index\": 10,\n      \"duration\": 2.3,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/08_mimika.jpg\",\n      \"image_b\": null,\n      \"motion\": \"zoom_out\",\n      \"caption\": \"I MIAŁO BYĆ SPOKOJNIE…\",\n      \"subtext\": null,\n      \"effects\": [\n        \"shake\",\n        \"flash\",\n        \"meter\"\n      ],\n      \"sfx\": \"gong\"\n    },\n    {\n      \"index\": 11,\n      \"duration\": 2.6,\n      \"image\": \"FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/04_portret.jpg\",\n      \"image_b\": null,\n      \"motion\": \"parallax_25d\",\n      \"caption\": \"KTÓRA MINA NAJLEPSZA?\",\n      \"subtext\": \"WPISZ NUMER OD 1 DO 6 W KOMENTARZU! 😂\",\n      \"effects\": [\n        \"sparks\"\n      ],\n      \"sfx\": \"crowd\"\n    }\n  ]\n}"
+        },
+        {
+          "name": "script.md",
+          "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/projects/meme/script.md",
+          "extension": "md",
+          "size": 1724,
+          "text": "# 02. FREAK FIGHT MEME — Spokojna Konferencja\n\n**Opis:** Najzabawniejsze miny, dymki komiksowe, nagłe zatrzymania i ironiczny montaż  \n**Format:** 1080×1920 (9:16), 30 fps, czas: `24.6s`  \n**Zawodnicy:** Boxdel, Daro Lew, Bonus BGC, Natan Marcoń, Amadeusz Ferrari, Jacek Murański  \n**Hook (0–2s):** `KIEDY MIAŁA BYĆ SPOKOJNA KONFERENCJA…`  \n**CTA / Zakończenie:** `KTÓRA MINA WYGRYWA? 1–6 W KOMENTARZU!`  \n\n## Scenopis ujęć\n\n| # | Czas | Zdjęcie źródłowe | Ruch / Efekty | Napis ekranowy |\n|---|---:|---|---|---|\n| 1 | 0.0s–2.3s | `boxdel/06_mimika.jpg` | slow_zoom | KIEDY MIAŁA BYĆ SPOKOJNA KONFERENCJA… |\n| 2 | 2.3s–4.5s | `daro-lew/02_media.jpg` | comic_zoom, FREEZE, STAMP:WHAT?! | MINĘŁY DOSŁOWNIE 3 SEKUNDY! |\n| 3 | 4.5s–6.6s | `boxdel/01_media.jpg` | whip_zoom | KIEDY ZDAJESZ SOBIE SPRAWĘ, ŻE TO DOPIERO POCZĄTEK |\n| 4 | 6.6s–8.8s | `bonus/01_media.jpg` | punch_zoom, STAMP:BOOM! | KIEDY MÓWISZ, ŻE PRZYSZEDŁEŚ TYLKO POROZMAWIAĆ |\n| 5 | 8.8s–11.0s | `natan/08_mimika.jpg` | comic_zoom, STAMP:WOW! | KIEDY PRZECIWNIK ZACZYNA CZYTAĆ REGULAMIN |\n| 6 | 11.0s–13.2s | `ferrari/09_mimika.jpg` | whip_zoom, FREEZE, GLITCH, STAMP:NO WAY! | KIEDY KAMERA NAGLE ŁAPIE TWOJĄ MINĘ |\n| 7 | 13.2s–15.4s | `muran/07_mimika.jpg` | slow_zoom | KIEDY OBAJ TWIERDZĄ, ŻE SIĘ NIE BOJĄ |\n| 8 | 15.4s–17.5s | `aroy/09_mimika.jpg` | punch_zoom, STAMP:OMG! | KIEDY SŁYSZYSZ, ŻE TO JUŻ W SOBOTĘ! |\n| 9 | 17.5s–19.7s | `bonus/03_media.jpg` | pan_bt, SPARKS | PLAN BYŁ PROSTY… |\n| 10 | 19.7s–22.0s | `boxdel/08_mimika.jpg` | zoom_out, METER | I MIAŁO BYĆ SPOKOJNIE… |\n| 11 | 22.0s–24.6s | `daro-lew/04_portret.jpg` | parallax_25d, SPARKS | KTÓRA MINA NAJLEPSZA? |\n"
+        }
+      ],
+      "fileCount": 3,
+      "directFileCount": 3,
+      "directoryCount": 0
+    },
+    {
       "path": "tiktok-live-downloader/src/main",
       "name": "main",
       "title": "Proces główny Electron & silnik FFmpeg/yt-dlp",
@@ -12560,7 +13148,7 @@ window.PORTFOLIO_DATA = {
           "name": "downloader.ts",
           "path": "tiktok-live-downloader/src/main/downloader.ts",
           "extension": "ts",
-          "size": 21976
+          "size": 26119
         },
         {
           "name": "filename.ts",
@@ -12578,7 +13166,7 @@ window.PORTFOLIO_DATA = {
           "name": "main.ts",
           "path": "tiktok-live-downloader/src/main/main.ts",
           "extension": "ts",
-          "size": 4623
+          "size": 4728
         },
         {
           "name": "types.ts",
@@ -12611,7 +13199,7 @@ window.PORTFOLIO_DATA = {
           "name": "preload.ts",
           "path": "tiktok-live-downloader/src/preload/preload.ts",
           "extension": "ts",
-          "size": 1722
+          "size": 1818
         }
       ],
       "fileCount": 1,
@@ -12638,13 +13226,13 @@ window.PORTFOLIO_DATA = {
           "name": "renderer.ts",
           "path": "tiktok-live-downloader/src/renderer/renderer.ts",
           "extension": "ts",
-          "size": 12365
+          "size": 12971
         },
         {
           "name": "styles.css",
           "path": "tiktok-live-downloader/src/renderer/styles.css",
           "extension": "css",
-          "size": 8698
+          "size": 8811
         }
       ],
       "fileCount": 3,

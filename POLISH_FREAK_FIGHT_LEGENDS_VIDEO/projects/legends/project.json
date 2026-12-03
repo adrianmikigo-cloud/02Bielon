@@ -1,0 +1,184 @@
+{
+  "id": "03_legends",
+  "title": "LEGENDS OF FREAK FIGHTS — Wejście na Galę",
+  "subtitle": "Sportowy trailer z czerwonymi światłami, dymem, iskrami i wejściem ikon",
+  "format": "9:16 (1080x1920)",
+  "fps": 30,
+  "duration_sec": 27.7,
+  "audio_style": "legends",
+  "fighters": [
+    "Marcin Najman",
+    "Popek Monster",
+    "Jacek Murański",
+    "Amadeusz Ferrari",
+    "Don Diego",
+    "Marta Linkiewicz",
+    "Daro Lew",
+    "Bonus BGC"
+  ],
+  "hook": "POLISH FREAK FIGHT LEGENDS — ŚWIATŁA GASNĄ!",
+  "cta": "KTÓRA LEGENDA MA NAJLEPSZE WEJŚCIE?",
+  "exports": {
+    "tiktok": "exports/tiktok/03_legends_tiktok.mp4",
+    "reels": "exports/reels/03_legends_reels.mp4",
+    "shorts": "exports/shorts/03_legends_shorts.mp4"
+  },
+  "audio": "audio/03_legends_mix.mp3",
+  "captions": "captions/03_legends.srt",
+  "shots": [
+    {
+      "index": 1,
+      "duration": 2.3,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/08_mimika.jpg",
+      "image_b": null,
+      "motion": "slow_zoom",
+      "caption": "ŚWIATŁA GASNĄ… ARENA PŁONIE!",
+      "subtext": "POLISH FREAK FIGHT LEGENDS",
+      "effects": [
+        "sparks"
+      ],
+      "sfx": "crowd"
+    },
+    {
+      "index": 2,
+      "duration": 2.6,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/01_media.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "POPEK MONSTER",
+      "subtext": "WEJŚCIE JAK Z FILMU AKCJI 🔥",
+      "effects": [
+        "shake",
+        "flash",
+        "sparks",
+        "stamp"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 3,
+      "duration": 2.6,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg",
+      "image_b": null,
+      "motion": "parallax_25d",
+      "caption": "CESARZ NAJMAN",
+      "subtext": "KORONA ZAWSZE NA MIEJSCU 👑",
+      "effects": [
+        "sparks",
+        "stamp"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 4,
+      "duration": 2.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/07_mimika.jpg",
+      "image_b": null,
+      "motion": "zoom_in_fast",
+      "caption": "LINKIMASTER",
+      "subtext": "OGIEŃ NA SCENIE OD 1. SEKUNDY 🔥",
+      "effects": [
+        "flash",
+        "sparks"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 5,
+      "duration": 2.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/04_media.jpg",
+      "image_b": null,
+      "motion": "slow_zoom",
+      "caption": "DON DIEGO",
+      "subtext": "SPOKÓJ PRZED BURZĄ • PAS NA RAMIENIU",
+      "effects": [
+        "sparks"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 6,
+      "duration": 2.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/01_walka.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "AMADEUSZ FERRARI",
+      "subtext": "ZERO HAMULCÓW, 100% SHOW!",
+      "effects": [
+        "glitch",
+        "shake",
+        "flash",
+        "sparks",
+        "stamp"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 7,
+      "duration": 2.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/06_mimika.jpg",
+      "image_b": null,
+      "motion": "pan_bt",
+      "caption": "DARO LEW",
+      "subtext": "WEJŚCIE W ŚWIETLE REFLEKTORÓW!",
+      "effects": [
+        "sparks"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 8,
+      "duration": 2.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/06_mimika.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "JACEK MURAŃSKI",
+      "subtext": "NIGDY NIE SCHODZI Z RADARU!",
+      "effects": [
+        "shake",
+        "sparks"
+      ],
+      "sfx": "gong"
+    },
+    {
+      "index": 9,
+      "duration": 2.4,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/07_mimika.jpg",
+      "image_b": null,
+      "motion": "parallax_25d",
+      "caption": "BONUS BGC",
+      "subtext": "KLASYKA POLSKIEGO INTERNETU!",
+      "effects": [
+        "sparks"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 10,
+      "duration": 2.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/03_walka.jpg",
+      "image_b": null,
+      "motion": "zoom_out",
+      "caption": "TO JEST POLSKI FREAK FIGHT!",
+      "subtext": "EMOCJE • SHOW • MEMY",
+      "effects": [
+        "flash",
+        "sparks"
+      ],
+      "sfx": "airhorn"
+    },
+    {
+      "index": 11,
+      "duration": 2.8,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/04_walka.jpg",
+      "image_b": null,
+      "motion": "slow_zoom",
+      "caption": "KTÓRA LEGENDA RZĄDZI?",
+      "subtext": "NAPISZ KSYWKĘ W KOMENTARZU! 🏆",
+      "effects": [
+        "sparks"
+      ],
+      "sfx": "crowd"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "01_drama",
+  "title": "FREAK FIGHT DRAMA — Cesarz vs Don Kasjo",
+  "subtitle": "Wszystko zaczęło się niewinnie… aż wjechał poziom dramy 1000%",
+  "format": "9:16 (1080x1920)",
+  "fps": 30,
+  "duration_sec": 24.5,
+  "audio_style": "drama",
+  "fighters": [
+    "Marcin Najman (Cesarz)",
+    "Kasjusz Życiński (Don Kasjo)"
+  ],
+  "hook": "WSZYSTKO ZACZĘŁO SIĘ NIEWINNIE…",
+  "cta": "KTO TU MA RACJĘ? NAPISZ W KOMENTARZU!",
+  "exports": {
+    "tiktok": "exports/tiktok/01_drama_tiktok.mp4",
+    "reels": "exports/reels/01_drama_reels.mp4",
+    "shorts": "exports/shorts/01_drama_shorts.mp4"
+  },
+  "audio": "audio/01_drama_mix.mp3",
+  "captions": "captions/01_drama.srt",
+  "shots": [
+    {
+      "index": 1,
+      "duration": 2.2,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/01_media.jpg",
+      "image_b": null,
+      "motion": "slow_zoom",
+      "caption": "WSZYSTKO ZACZĘŁO SIĘ NIEWINNIE…",
+      "subtext": "SCENKA MONTAŻOWA • CESARZ",
+      "effects": [],
+      "sfx": "crowd"
+    },
+    {
+      "index": 2,
+      "duration": 1.9,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/03_portret.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "ALE ON MUSIAŁ COŚ DORZUCIĆ!",
+      "subtext": "DON KASJO Z MIKROFONEM",
+      "effects": [
+        "shake",
+        "flash"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 3,
+      "duration": 1.7,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/03_portret.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "SPOKOJNIE… CESARZ PAMIĘTA!",
+      "subtext": null,
+      "effects": [
+        "bubble"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 4,
+      "duration": 1.8,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/06_mimika.jpg",
+      "image_b": null,
+      "motion": "comic_zoom",
+      "caption": "TA MINA MÓWI WSZYSTKO!",
+      "subtext": null,
+      "effects": [
+        "stamp"
+      ],
+      "sfx": "pop"
+    },
+    {
+      "index": 5,
+      "duration": 2.3,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg",
+      "image_b": null,
+      "motion": "zoom_in_fast",
+      "caption": "POZIOM DRAMY: 1000%!",
+      "subtext": "FREEZE FRAME • KORONACJA",
+      "effects": [
+        "freeze",
+        "glitch",
+        "shake",
+        "stamp",
+        "meter"
+      ],
+      "sfx": "scratch"
+    },
+    {
+      "index": 6,
+      "duration": 1.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/09_mimika.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "NO I SIĘ ZACZĘŁO!",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 7,
+      "duration": 1.6,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/09_mimika.jpg",
+      "image_b": null,
+      "motion": "pan_lr",
+      "caption": "OCHRONA JUŻ W GOTOWOŚCI!",
+      "subtext": null,
+      "effects": [
+        "sparks",
+        "stamp"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 8,
+      "duration": 1.6,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/04_media.jpg",
+      "image_b": null,
+      "motion": "zoom_out",
+      "caption": "DON KASJO WCHODZI ALL-IN!",
+      "subtext": null,
+      "effects": [
+        "sparks"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 9,
+      "duration": 1.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/10_mimika.jpg",
+      "image_b": null,
+      "motion": "whip_zoom",
+      "caption": "CESARZ TEGO NIE ZOSTAWI!",
+      "subtext": null,
+      "effects": [
+        "shake",
+        "flash"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 10,
+      "duration": 1.4,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/10_mimika.jpg",
+      "image_b": null,
+      "motion": "parallax_25d",
+      "caption": "KIEDY MIKROFON PŁONIE…",
+      "subtext": null,
+      "effects": [
+        "sparks"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 11,
+      "duration": 1.5,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/08_mimika.jpg",
+      "image_b": null,
+      "motion": "punch_zoom",
+      "caption": "DWIE OSOBOWOŚCI. JEDNA SCENA.",
+      "subtext": null,
+      "effects": [
+        "glitch"
+      ],
+      "sfx": null
+    },
+    {
+      "index": 12,
+      "duration": 2.6,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/01_media.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/03_portret.jpg",
+      "motion": "slow_zoom",
+      "caption": "POJEDYNEK NA MINY!",
+      "subtext": "SCENKA HUMORYSTYCZNA (NIEOFICJALNA)",
+      "effects": [
+        "flash",
+        "sparks",
+        "split",
+        "meter"
+      ],
+      "sfx": "gong"
+    },
+    {
+      "index": 13,
+      "duration": 2.9,
+      "image": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/06_mimika.jpg",
+      "image_b": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/06_mimika.jpg",
+      "motion": "slow_zoom",
+      "caption": "KTO TU MA RACJĘ?",
+      "subtext": "NAPISZ: CESARZ CZY KASJO? 👇",
+      "effects": [
+        "sparks",
+        "split"
+      ],
+      "sfx": "crowd"
+    }
+  ]
+}
