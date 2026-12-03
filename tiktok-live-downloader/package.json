@@ -1,0 +1,90 @@
+{
+  "name": "tiktok-live-video-downloader",
+  "productName": "TikTok LIVE Video Downloader",
+  "version": "1.0.0",
+  "description": "Aplikacja Windows 10/11 (Electron + TypeScript + FFmpeg) do pobierania i zapisywania publicznych nagrań i transmisji TikTok LIVE w formacie MP4.",
+  "author": "Bielon Studio",
+  "license": "MIT",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build:ts": "tsc -p tsconfig.json && tsc -p tsconfig.renderer.json && node scripts/copy-assets.mjs",
+    "start": "npm run build:ts && electron .",
+    "test": "npm run build:ts && node --test tests/e2e.test.mjs",
+    "dist:win": "npm run build:ts && electron-builder --win nsis portable --x64",
+    "dist:win:nsis": "npm run build:ts && electron-builder --win nsis --x64"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.7.2"
+  },
+  "build": {
+    "appId": "pl.bielon.tiktoklivedownloader",
+    "productName": "TikTok LIVE Video Downloader",
+    "copyright": "Copyright © 2026 Bielon Studio",
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "build/icon.png",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "**/node_modules/ffmpeg-static/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/",
+        "to": "bin",
+        "filter": [
+          "yt-dlp.exe",
+          "yt-dlp",
+          "README.txt"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "TikTok-LIVE-Downloader-${target}-${version}-win-x64.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "TikTok LIVE Video Downloader",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerLanguages": [
+        "pl_PL",
+        "en_US"
+      ],
+      "language": "1045"
+    },
+    "portable": {
+      "artifactName": "TikTok-LIVE-Downloader-Portable-${version}-win-x64.exe"
+    }
+  }
+}

@@ -1,8 +1,8 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T21:08:41.071563+00:00",
+  "generatedAt": "2026-12-03T21:10:13.729735+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 104,
+    "directories": 107,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
@@ -21,14 +21,16 @@ window.PORTFOLIO_DATA = {
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
     "FREAK_FIGHT_POLSKA",
-    "image-search"
+    "tiktok-live-downloader"
   ],
   "websites": [
     "multimedia bielon",
     "Bielon",
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
-    "FREAK_FIGHT_POLSKA"
+    "FREAK_FIGHT_POLSKA",
+    "tiktok-live-downloader",
+    "tiktok-live-downloader/src/renderer"
   ],
   "mediaFeed": [
     {
@@ -8545,10 +8547,6 @@ window.PORTFOLIO_DATA = {
       "directories": [
         "BIELON_CHARACTER_STUDIO/01_CHARACTER_SHEET",
         "BIELON_CHARACTER_STUDIO/02_FACE_EXPRESSIONS",
-        "BIELON_CHARACTER_STUDIO/03_BODY_POSES",
-        "BIELON_CHARACTER_STUDIO/04_ACTION_SEQUENCES",
-        "BIELON_CHARACTER_STUDIO/05_ENVIRONMENTS",
-        "BIELON_CHARACTER_STUDIO/06_GOOGLE_FLOW_REFERENCES",
         "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE",
         "BIELON_CHARACTER_STUDIO/08_PREVIEW"
       ],
@@ -8587,7 +8585,7 @@ window.PORTFOLIO_DATA = {
       ],
       "fileCount": 59,
       "directFileCount": 5,
-      "directoryCount": 8
+      "directoryCount": 4
     },
     {
       "path": "FREAK_FIGHT_POLSKA",
@@ -8621,921 +8619,59 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 2
     },
     {
-      "path": "image-search",
-      "name": "image-search",
-      "title": "image-search",
-      "description": "Katalog image-search: 300 plików i 1 podkatalogów.",
-      "kind": "directory",
-      "hasIndex": false,
+      "path": "tiktok-live-downloader",
+      "name": "tiktok-live-downloader",
+      "title": "TikTok LIVE Video Downloader (Windows 10/11 EXE)",
+      "description": "Kompletna aplikacja desktopowa Windows 10/11 (Electron, TypeScript, Chromium, FFmpeg, instalator NSIS EXE + Portable EXE) do pobierania nagrań TikTok LIVE jako MP4.",
+      "kind": "website",
+      "hasIndex": true,
       "parent": "",
       "directories": [
-        "image-search/faces"
+        "tiktok-live-downloader/build",
+        "tiktok-live-downloader/resources",
+        "tiktok-live-downloader/scripts",
+        "tiktok-live-downloader/src",
+        "tiktok-live-downloader/tests"
       ],
       "files": [
         {
-          "name": "adrian-polak-pola-ski-freak-fight-mma-1.png",
-          "path": "image-search/adrian-polak-pola-ski-freak-fight-mma-1.png",
-          "extension": "png",
-          "size": 544379
+          "name": "index.html",
+          "path": "tiktok-live-downloader/index.html",
+          "extension": "html",
+          "size": 7082
         },
         {
-          "name": "adrian-polak-pola-ski-freak-fight-mma-2.webp",
-          "path": "image-search/adrian-polak-pola-ski-freak-fight-mma-2.webp",
-          "extension": "webp",
-          "size": 34120
+          "name": "package.json",
+          "path": "tiktok-live-downloader/package.json",
+          "extension": "json",
+          "size": 2492,
+          "text": "{\n  \"name\": \"tiktok-live-video-downloader\",\n  \"productName\": \"TikTok LIVE Video Downloader\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Aplikacja Windows 10/11 (Electron + TypeScript + FFmpeg) do pobierania i zapisywania publicznych nagrań i transmisji TikTok LIVE w formacie MP4.\",\n  \"author\": \"Bielon Studio\",\n  \"license\": \"MIT\",\n  \"main\": \"dist/main/main.js\",\n  \"scripts\": {\n    \"build:ts\": \"tsc -p tsconfig.json && tsc -p tsconfig.renderer.json && node scripts/copy-assets.mjs\",\n    \"start\": \"npm run build:ts && electron .\",\n    \"test\": \"npm run build:ts && node --test tests/e2e.test.mjs\",\n    \"dist:win\": \"npm run build:ts && electron-builder --win nsis portable --x64\",\n    \"dist:win:nsis\": \"npm run build:ts && electron-builder --win nsis --x64\"\n  },\n  \"dependencies\": {\n    \"ffmpeg-static\": \"^5.2.0\"\n  },\n  \"devDependencies\": {\n    \"@types/node\": \"^22.10.0\",\n    \"electron\": \"^33.2.1\",\n    \"electron-builder\": \"^25.1.8\",\n    \"typescript\": \"^5.7.2\"\n  },\n  \"build\": {\n    \"appId\": \"pl.bielon.tiktoklivedownloader\",\n    \"productName\": \"TikTok LIVE Video Downloader\",\n    \"copyright\": \"Copyright © 2026 Bielon Studio\",\n    \"directories\": {\n      \"buildResources\": \"build\",\n      \"output\": \"release\"\n    },\n    \"files\": [\n      \"dist/**/*\",\n      \"build/icon.png\",\n      \"build/icon.ico\",\n      \"package.json\"\n    ],\n    \"asarUnpack\": [\n      \"**/node_modules/ffmpeg-static/**/*\"\n    ],\n    \"extraResources\": [\n      {\n        \"from\": \"resources/\",\n        \"to\": \"bin\",\n        \"filter\": [\n          \"yt-dlp.exe\",\n          \"yt-dlp\",\n          \"README.txt\"\n        ]\n      }\n    ],\n    \"win\": {\n      \"target\": [\n        {\n          \"target\": \"nsis\",\n          \"arch\": [\n            \"x64\"\n          ]\n        },\n        {\n          \"target\": \"portable\",\n          \"arch\": [\n            \"x64\"\n          ]\n        }\n      ],\n      \"icon\": \"build/icon.ico\",\n      \"artifactName\": \"TikTok-LIVE-Downloader-${target}-${version}-win-x64.${ext}\"\n    },\n    \"nsis\": {\n      \"oneClick\": false,\n      \"perMachine\": false,\n      \"allowToChangeInstallationDirectory\": true,\n      \"createDesktopShortcut\": true,\n      \"createStartMenuShortcut\": true,\n      \"shortcutName\": \"TikTok LIVE Video Downloader\",\n      \"installerIcon\": \"build/icon.ico\",\n      \"uninstallerIcon\": \"build/icon.ico\",\n      \"installerLanguages\": [\n        \"pl_PL\",\n        \"en_US\"\n      ],\n      \"language\": \"1045\"\n    },\n    \"portable\": {\n      \"artifactName\": \"TikTok-LIVE-Downloader-Portable-${version}-win-x64.exe\"\n    }\n  }\n}\n"
         },
         {
-          "name": "adrian-polak-pola-ski-freak-fight-mma-3.jpg",
-          "path": "image-search/adrian-polak-pola-ski-freak-fight-mma-3.jpg",
-          "extension": "jpg",
-          "size": 516621
+          "name": "README.md",
+          "path": "tiktok-live-downloader/README.md",
+          "extension": "md",
+          "size": 2293,
+          "text": "# TikTok LIVE Video Downloader — Windows 10/11 (Electron + TypeScript + FFmpeg)\n\nKompletna aplikacja desktopowa dla **Windows 10/11** służąca do legalnego pobierania i zapisywania publicznie dostępnych transmisji **TikTok LIVE** oraz nagrań wideo w oryginalnym formacie **MP4** (obraz + dźwięk bez utraty jakości).\n\n## Najważniejsze funkcje\n- **WKLEJAM LINK → DOWNLOAD → GOTOWY PLIK MP4** — prosta obsługa w nowoczesnym ciemnym interfejsie.\n- **Automatyczne rozpoznawanie linków** — TikTok LIVE (`/@user/live`), nagrania VOD (`/@user/video/...`), krótkie linki (`vm.tiktok.com`, `vt.tiktok.com`) oraz bezpośrednie strumienie MP4/HLS (`.m3u8`).\n- **Wybór jakości** — automatyczne wykrywanie dostępnych rozdzielczości (`Najlepsza / Oryginał MP4`, `1080p`, `720p`, `480p`).\n- **FFmpeg + yt-dlp wbudowane w instalator EXE** — remuksowanie strumieni bez utraty jakości (`-c copy -movflags +faststart`), zero ręcznej konfiguracji.\n- **Obsługa wielu pobrań równolegle** — kolejka do 3 aktywnych pobrań naraz, pasek postępu (`0–100%`), prędkość (`MB/s`), pozostały czas (`ETA`) i przycisk **Anuluj** (z automatycznym sprzątaniem plików tymczasowych).\n- **Automatyczne zapisywanie** — wybór własnego katalogu, nazwy z nazwą użytkownika i datą (`tiktok_<user>_live_YYYY-MM-DD_HH-mm-ss.mp4`), ochrona przed nadpisywaniem (`_2.mp4`, `_3.mp4`), trwała historia pobierania oraz przycisk **OPEN FOLDER**.\n- **Zgodność z prawem** — aplikacja korzysta wyłącznie z oficjalnie dostępnych publicznych zasobów; nie obchodzi logowania ani zabezpieczeń TikToka.\n\n## Pobieranie gotowego instalatora Windows (.EXE)\nGotowy instalator **NSIS `.exe`** oraz wersja **Portable `.exe`** (budowane natywnie na `windows-latest` z wbudowanym `ffmpeg` i `yt-dlp.exe`) dostępne są w sekcji **GitHub Releases**:\n- https://github.com/adrianmikigo-cloud/02Bielon/releases/tag/tiktok-live-downloader-v1.0.0\n\n## Uruchomienie i budowanie ze źródeł (Windows 10/11)\n```bash\ncd tiktok-live-downloader\nnpm install\nnpm test          # kompilacja TypeScript + pełne testy E2E (MP4, HLS, FFmpeg, kolejka, anulowanie)\nnpm start         # uruchomienie aplikacji Electron\nnpm run dist:win  # zbudowanie instalatora NSIS EXE oraz wersji Portable EXE w folderze release/\n```\n"
         },
         {
-          "name": "adrian-polak-pola-ski-freak-fight-mma-4.jpg",
-          "path": "image-search/adrian-polak-pola-ski-freak-fight-mma-4.jpg",
-          "extension": "jpg",
-          "size": 65474
+          "name": "tsconfig.json",
+          "path": "tiktok-live-downloader/tsconfig.json",
+          "extension": "json",
+          "size": 468,
+          "text": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"module\": \"CommonJS\",\n    \"moduleResolution\": \"Node\",\n    \"outDir\": \"dist\",\n    \"rootDir\": \"src\",\n    \"strict\": true,\n    \"esModuleInterop\": true,\n    \"skipLibCheck\": true,\n    \"forceConsistentCasingInFileNames\": true,\n    \"resolveJsonModule\": true,\n    \"sourceMap\": false\n  },\n  \"include\": [\n    \"src/main/**/*.ts\",\n    \"src/preload/**/*.ts\"\n  ],\n  \"exclude\": [\n    \"node_modules\",\n    \"dist\",\n    \"release\"\n  ]\n}\n"
         },
         {
-          "name": "adrian-polak-pola-ski-freak-fight-mma-5.jpg",
-          "path": "image-search/adrian-polak-pola-ski-freak-fight-mma-5.jpg",
-          "extension": "jpg",
-          "size": 536874
-        },
-        {
-          "name": "agata-fagata-f-k-freak-fight-high-league-1.png",
-          "path": "image-search/agata-fagata-f-k-freak-fight-high-league-1.png",
-          "extension": "png",
-          "size": 234019
-        },
-        {
-          "name": "agata-fagata-f-k-freak-fight-high-league-2.jpg",
-          "path": "image-search/agata-fagata-f-k-freak-fight-high-league-2.jpg",
-          "extension": "jpg",
-          "size": 57267
-        },
-        {
-          "name": "agata-fagata-f-k-freak-fight-high-league-3.webp",
-          "path": "image-search/agata-fagata-f-k-freak-fight-high-league-3.webp",
-          "extension": "webp",
-          "size": 61022
-        },
-        {
-          "name": "agata-fagata-f-k-freak-fight-high-league-4.jpg",
-          "path": "image-search/agata-fagata-f-k-freak-fight-high-league-4.jpg",
-          "extension": "jpg",
-          "size": 119004
-        },
-        {
-          "name": "agata-fagata-f-k-freak-fight-high-league-5.webp",
-          "path": "image-search/agata-fagata-f-k-freak-fight-high-league-5.webp",
-          "extension": "webp",
-          "size": 75268
-        },
-        {
-          "name": "alan-alanik-kwieci-ski-freak-fight-fame-1.webp",
-          "path": "image-search/alan-alanik-kwieci-ski-freak-fight-fame-1.webp",
-          "extension": "webp",
-          "size": 430692
-        },
-        {
-          "name": "alan-alanik-kwieci-ski-freak-fight-fame-2.webp",
-          "path": "image-search/alan-alanik-kwieci-ski-freak-fight-fame-2.webp",
-          "extension": "webp",
-          "size": 356268
-        },
-        {
-          "name": "alan-alanik-kwieci-ski-freak-fight-fame-3.webp",
-          "path": "image-search/alan-alanik-kwieci-ski-freak-fight-fame-3.webp",
-          "extension": "webp",
-          "size": 276006
-        },
-        {
-          "name": "alan-alanik-kwieci-ski-freak-fight-fame-4.webp",
-          "path": "image-search/alan-alanik-kwieci-ski-freak-fight-fame-4.webp",
-          "extension": "webp",
-          "size": 39708
-        },
-        {
-          "name": "alan-alanik-kwieci-ski-freak-fight-fame-5.webp",
-          "path": "image-search/alan-alanik-kwieci-ski-freak-fight-fame-5.webp",
-          "extension": "webp",
-          "size": 316406
-        },
-        {
-          "name": "amadeusz-ferrari-ro-lik-freak-fight-fame-1.webp",
-          "path": "image-search/amadeusz-ferrari-ro-lik-freak-fight-fame-1.webp",
-          "extension": "webp",
-          "size": 213314
-        },
-        {
-          "name": "amadeusz-ferrari-ro-lik-freak-fight-fame-2.webp",
-          "path": "image-search/amadeusz-ferrari-ro-lik-freak-fight-fame-2.webp",
-          "extension": "webp",
-          "size": 142688
-        },
-        {
-          "name": "amadeusz-ferrari-ro-lik-freak-fight-fame-3.webp",
-          "path": "image-search/amadeusz-ferrari-ro-lik-freak-fight-fame-3.webp",
-          "extension": "webp",
-          "size": 285530
-        },
-        {
-          "name": "amadeusz-ferrari-ro-lik-freak-fight-fame-4.webp",
-          "path": "image-search/amadeusz-ferrari-ro-lik-freak-fight-fame-4.webp",
-          "extension": "webp",
-          "size": 181716
-        },
-        {
-          "name": "amadeusz-ferrari-ro-lik-freak-fight-fame-5.webp",
-          "path": "image-search/amadeusz-ferrari-ro-lik-freak-fight-fame-5.webp",
-          "extension": "webp",
-          "size": 270448
-        },
-        {
-          "name": "aniela-lil-masti-bogusz-fame-mma-1.jpg",
-          "path": "image-search/aniela-lil-masti-bogusz-fame-mma-1.jpg",
-          "extension": "jpg",
-          "size": 404237
-        },
-        {
-          "name": "aniela-lil-masti-bogusz-fame-mma-2.jpg",
-          "path": "image-search/aniela-lil-masti-bogusz-fame-mma-2.jpg",
-          "extension": "jpg",
-          "size": 45341
-        },
-        {
-          "name": "aniela-lil-masti-bogusz-fame-mma-3.png",
-          "path": "image-search/aniela-lil-masti-bogusz-fame-mma-3.png",
-          "extension": "png",
-          "size": 111341
-        },
-        {
-          "name": "aniela-lil-masti-bogusz-fame-mma-4.jpg",
-          "path": "image-search/aniela-lil-masti-bogusz-fame-mma-4.jpg",
-          "extension": "jpg",
-          "size": 53707
-        },
-        {
-          "name": "aniela-lil-masti-bogusz-fame-mma-5.png",
-          "path": "image-search/aniela-lil-masti-bogusz-fame-mma-5.png",
-          "extension": "png",
-          "size": 528504
-        },
-        {
-          "name": "arkadiusz-aroy-ta-cula-fame-mma-1.jpg",
-          "path": "image-search/arkadiusz-aroy-ta-cula-fame-mma-1.jpg",
-          "extension": "jpg",
-          "size": 103202
-        },
-        {
-          "name": "arkadiusz-aroy-ta-cula-fame-mma-2.webp",
-          "path": "image-search/arkadiusz-aroy-ta-cula-fame-mma-2.webp",
-          "extension": "webp",
-          "size": 299670
-        },
-        {
-          "name": "arkadiusz-aroy-ta-cula-fame-mma-3.jpg",
-          "path": "image-search/arkadiusz-aroy-ta-cula-fame-mma-3.jpg",
-          "extension": "jpg",
-          "size": 95620
-        },
-        {
-          "name": "arkadiusz-aroy-ta-cula-fame-mma-4.jpg",
-          "path": "image-search/arkadiusz-aroy-ta-cula-fame-mma-4.jpg",
-          "extension": "jpg",
-          "size": 106663
-        },
-        {
-          "name": "arkadiusz-aroy-ta-cula-fame-mma-5.jpg",
-          "path": "image-search/arkadiusz-aroy-ta-cula-fame-mma-5.jpg",
-          "extension": "jpg",
-          "size": 49202
-        },
-        {
-          "name": "daniel-magical-zwierzy-ski-freak-fight-f-1.png",
-          "path": "image-search/daniel-magical-zwierzy-ski-freak-fight-f-1.png",
-          "extension": "png",
-          "size": 110701
-        },
-        {
-          "name": "daniel-magical-zwierzy-ski-freak-fight-f-2.webp",
-          "path": "image-search/daniel-magical-zwierzy-ski-freak-fight-f-2.webp",
-          "extension": "webp",
-          "size": 12244
-        },
-        {
-          "name": "daniel-magical-zwierzy-ski-freak-fight-f-3.jpg",
-          "path": "image-search/daniel-magical-zwierzy-ski-freak-fight-f-3.jpg",
-          "extension": "jpg",
-          "size": 29881
-        },
-        {
-          "name": "daniel-magical-zwierzy-ski-freak-fight-f-4.jpg",
-          "path": "image-search/daniel-magical-zwierzy-ski-freak-fight-f-4.jpg",
-          "extension": "jpg",
-          "size": 19955
-        },
-        {
-          "name": "daniel-magical-zwierzy-ski-freak-fight-f-5.jpg",
-          "path": "image-search/daniel-magical-zwierzy-ski-freak-fight-f-5.jpg",
-          "extension": "jpg",
-          "size": 30872
-        },
-        {
-          "name": "dariusz-daro-lew-ka-mierczuk-freak-fight-1.webp",
-          "path": "image-search/dariusz-daro-lew-ka-mierczuk-freak-fight-1.webp",
-          "extension": "webp",
-          "size": 309490
-        },
-        {
-          "name": "dariusz-daro-lew-ka-mierczuk-freak-fight-2.jpg",
-          "path": "image-search/dariusz-daro-lew-ka-mierczuk-freak-fight-2.jpg",
-          "extension": "jpg",
-          "size": 52079
-        },
-        {
-          "name": "dariusz-daro-lew-ka-mierczuk-freak-fight-3.webp",
-          "path": "image-search/dariusz-daro-lew-ka-mierczuk-freak-fight-3.webp",
-          "extension": "webp",
-          "size": 302418
-        },
-        {
-          "name": "dariusz-daro-lew-ka-mierczuk-freak-fight-4.webp",
-          "path": "image-search/dariusz-daro-lew-ka-mierczuk-freak-fight-4.webp",
-          "extension": "webp",
-          "size": 34068
-        },
-        {
-          "name": "dariusz-daro-lew-ka-mierczuk-freak-fight-5.jpg",
-          "path": "image-search/dariusz-daro-lew-ka-mierczuk-freak-fight-5.jpg",
-          "extension": "jpg",
-          "size": 81129
-        },
-        {
-          "name": "dawid-crazy-za-cki-freak-fight-fame-1.webp",
-          "path": "image-search/dawid-crazy-za-cki-freak-fight-fame-1.webp",
-          "extension": "webp",
-          "size": 386076
-        },
-        {
-          "name": "dawid-crazy-za-cki-freak-fight-fame-2.webp",
-          "path": "image-search/dawid-crazy-za-cki-freak-fight-fame-2.webp",
-          "extension": "webp",
-          "size": 278546
-        },
-        {
-          "name": "dawid-crazy-za-cki-freak-fight-fame-3.webp",
-          "path": "image-search/dawid-crazy-za-cki-freak-fight-fame-3.webp",
-          "extension": "webp",
-          "size": 246110
-        },
-        {
-          "name": "dawid-crazy-za-cki-freak-fight-fame-4.webp",
-          "path": "image-search/dawid-crazy-za-cki-freak-fight-fame-4.webp",
-          "extension": "webp",
-          "size": 222528
-        },
-        {
-          "name": "dawid-crazy-za-cki-freak-fight-fame-5.webp",
-          "path": "image-search/dawid-crazy-za-cki-freak-fight-fame-5.webp",
-          "extension": "webp",
-          "size": 288582
-        },
-        {
-          "name": "denis-bad-boy-za-cki-freak-fight-1.jpg",
-          "path": "image-search/denis-bad-boy-za-cki-freak-fight-1.jpg",
-          "extension": "jpg",
-          "size": 65707
-        },
-        {
-          "name": "denis-bad-boy-za-cki-freak-fight-2.jpg",
-          "path": "image-search/denis-bad-boy-za-cki-freak-fight-2.jpg",
-          "extension": "jpg",
-          "size": 101806
-        },
-        {
-          "name": "denis-bad-boy-za-cki-freak-fight-3.webp",
-          "path": "image-search/denis-bad-boy-za-cki-freak-fight-3.webp",
-          "extension": "webp",
-          "size": 267916
-        },
-        {
-          "name": "denis-bad-boy-za-cki-freak-fight-4.webp",
-          "path": "image-search/denis-bad-boy-za-cki-freak-fight-4.webp",
-          "extension": "webp",
-          "size": 319628
-        },
-        {
-          "name": "denis-bad-boy-za-cki-freak-fight-5.jpg",
-          "path": "image-search/denis-bad-boy-za-cki-freak-fight-5.jpg",
-          "extension": "jpg",
-          "size": 50817
-        },
-        {
-          "name": "jacek-muran-mura-ski-freak-fight-fame-1.webp",
-          "path": "image-search/jacek-muran-mura-ski-freak-fight-fame-1.webp",
-          "extension": "webp",
-          "size": 87046
-        },
-        {
-          "name": "jacek-muran-mura-ski-freak-fight-fame-2.jpg",
-          "path": "image-search/jacek-muran-mura-ski-freak-fight-fame-2.jpg",
-          "extension": "jpg",
-          "size": 470824
-        },
-        {
-          "name": "jacek-muran-mura-ski-freak-fight-fame-3.jpg",
-          "path": "image-search/jacek-muran-mura-ski-freak-fight-fame-3.jpg",
-          "extension": "jpg",
-          "size": 69334
-        },
-        {
-          "name": "jacek-muran-mura-ski-freak-fight-fame-4.png",
-          "path": "image-search/jacek-muran-mura-ski-freak-fight-fame-4.png",
-          "extension": "png",
-          "size": 125785
-        },
-        {
-          "name": "jacek-muran-mura-ski-freak-fight-fame-5.jpg",
-          "path": "image-search/jacek-muran-mura-ski-freak-fight-fame-5.jpg",
-          "extension": "jpg",
-          "size": 397984
-        },
-        {
-          "name": "jakub-kuba-czyk-flas-freak-fight-fame-1.webp",
-          "path": "image-search/jakub-kuba-czyk-flas-freak-fight-fame-1.webp",
-          "extension": "webp",
-          "size": 69042
-        },
-        {
-          "name": "jakub-kuba-czyk-flas-freak-fight-fame-2.webp",
-          "path": "image-search/jakub-kuba-czyk-flas-freak-fight-fame-2.webp",
-          "extension": "webp",
-          "size": 40924
-        },
-        {
-          "name": "jakub-kuba-czyk-flas-freak-fight-fame-3.jpg",
-          "path": "image-search/jakub-kuba-czyk-flas-freak-fight-fame-3.jpg",
-          "extension": "jpg",
-          "size": 208072
-        },
-        {
-          "name": "jakub-kuba-czyk-flas-freak-fight-fame-4.jpg",
-          "path": "image-search/jakub-kuba-czyk-flas-freak-fight-fame-4.jpg",
-          "extension": "jpg",
-          "size": 84850
-        },
-        {
-          "name": "jakub-kuba-czyk-flas-freak-fight-fame-5.webp",
-          "path": "image-search/jakub-kuba-czyk-flas-freak-fight-fame-5.webp",
-          "extension": "webp",
-          "size": 105442
-        },
-        {
-          "name": "kamila-zusje-smogulecka-freak-fight-1.jpg",
-          "path": "image-search/kamila-zusje-smogulecka-freak-fight-1.jpg",
-          "extension": "jpg",
-          "size": 60395
-        },
-        {
-          "name": "kamila-zusje-smogulecka-freak-fight-2.jpg",
-          "path": "image-search/kamila-zusje-smogulecka-freak-fight-2.jpg",
-          "extension": "jpg",
-          "size": 74409
-        },
-        {
-          "name": "kamila-zusje-smogulecka-freak-fight-3.jpg",
-          "path": "image-search/kamila-zusje-smogulecka-freak-fight-3.jpg",
-          "extension": "jpg",
-          "size": 295697
-        },
-        {
-          "name": "kamila-zusje-smogulecka-freak-fight-4.jpg",
-          "path": "image-search/kamila-zusje-smogulecka-freak-fight-4.jpg",
-          "extension": "jpg",
-          "size": 11658
-        },
-        {
-          "name": "kamila-zusje-smogulecka-freak-fight-5.jpg",
-          "path": "image-search/kamila-zusje-smogulecka-freak-fight-5.jpg",
-          "extension": "jpg",
-          "size": 55299
-        },
-        {
-          "name": "kasjusz-don-kasjo-yci-ski-freak-fight-1.jpg",
-          "path": "image-search/kasjusz-don-kasjo-yci-ski-freak-fight-1.jpg",
-          "extension": "jpg",
-          "size": 57194
-        },
-        {
-          "name": "kasjusz-don-kasjo-yci-ski-freak-fight-2.jpg",
-          "path": "image-search/kasjusz-don-kasjo-yci-ski-freak-fight-2.jpg",
-          "extension": "jpg",
-          "size": 96587
-        },
-        {
-          "name": "kasjusz-don-kasjo-yci-ski-freak-fight-3.png",
-          "path": "image-search/kasjusz-don-kasjo-yci-ski-freak-fight-3.png",
-          "extension": "png",
-          "size": 96394
-        },
-        {
-          "name": "kasjusz-don-kasjo-yci-ski-freak-fight-4.jpg",
-          "path": "image-search/kasjusz-don-kasjo-yci-ski-freak-fight-4.jpg",
-          "extension": "jpg",
-          "size": 57325
-        },
-        {
-          "name": "kasjusz-don-kasjo-yci-ski-freak-fight-5.jpg",
-          "path": "image-search/kasjusz-don-kasjo-yci-ski-freak-fight-5.jpg",
-          "extension": "jpg",
-          "size": 74162
-        },
-        {
-          "name": "lexy-chaplin-freak-fight-fame-clout-1.jpg",
-          "path": "image-search/lexy-chaplin-freak-fight-fame-clout-1.jpg",
-          "extension": "jpg",
-          "size": 38500
-        },
-        {
-          "name": "lexy-chaplin-freak-fight-fame-clout-2.png",
-          "path": "image-search/lexy-chaplin-freak-fight-fame-clout-2.png",
-          "extension": "png",
-          "size": 1848457
-        },
-        {
-          "name": "lexy-chaplin-freak-fight-fame-clout-3.jpg",
-          "path": "image-search/lexy-chaplin-freak-fight-fame-clout-3.jpg",
-          "extension": "jpg",
-          "size": 66653
-        },
-        {
-          "name": "lexy-chaplin-freak-fight-fame-clout-4.jpg",
-          "path": "image-search/lexy-chaplin-freak-fight-fame-clout-4.jpg",
-          "extension": "jpg",
-          "size": 20729
-        },
-        {
-          "name": "lexy-chaplin-freak-fight-fame-clout-5.jpg",
-          "path": "image-search/lexy-chaplin-freak-fight-fame-clout-5.jpg",
-          "extension": "jpg",
-          "size": 67386
-        },
-        {
-          "name": "maksymilian-wiewi-r-wiewi-rka-freak-figh-1.webp",
-          "path": "image-search/maksymilian-wiewi-r-wiewi-rka-freak-figh-1.webp",
-          "extension": "webp",
-          "size": 121424
-        },
-        {
-          "name": "maksymilian-wiewi-r-wiewi-rka-freak-figh-2.webp",
-          "path": "image-search/maksymilian-wiewi-r-wiewi-rka-freak-figh-2.webp",
-          "extension": "webp",
-          "size": 245512
-        },
-        {
-          "name": "maksymilian-wiewi-r-wiewi-rka-freak-figh-3.jpg",
-          "path": "image-search/maksymilian-wiewi-r-wiewi-rka-freak-figh-3.jpg",
-          "extension": "jpg",
-          "size": 393911
-        },
-        {
-          "name": "maksymilian-wiewi-r-wiewi-rka-freak-figh-4.jpg",
-          "path": "image-search/maksymilian-wiewi-r-wiewi-rka-freak-figh-4.jpg",
-          "extension": "jpg",
-          "size": 61465
-        },
-        {
-          "name": "maksymilian-wiewi-r-wiewi-rka-freak-figh-5.webp",
-          "path": "image-search/maksymilian-wiewi-r-wiewi-rka-freak-figh-5.webp",
-          "extension": "webp",
-          "size": 166322
-        },
-        {
-          "name": "marcin-najman-freak-fight-portret-1.png",
-          "path": "image-search/marcin-najman-freak-fight-portret-1.png",
-          "extension": "png",
-          "size": 1143898
-        },
-        {
-          "name": "marcin-najman-freak-fight-portret-2.jpg",
-          "path": "image-search/marcin-najman-freak-fight-portret-2.jpg",
-          "extension": "jpg",
-          "size": 622569
-        },
-        {
-          "name": "marcin-najman-freak-fight-portret-3.jpg",
-          "path": "image-search/marcin-najman-freak-fight-portret-3.jpg",
-          "extension": "jpg",
-          "size": 33774
-        },
-        {
-          "name": "marcin-najman-freak-fight-portret-4.jpg",
-          "path": "image-search/marcin-najman-freak-fight-portret-4.jpg",
-          "extension": "jpg",
-          "size": 293739
-        },
-        {
-          "name": "marcin-najman-freak-fight-portret-5.jpg",
-          "path": "image-search/marcin-najman-freak-fight-portret-5.jpg",
-          "extension": "jpg",
-          "size": 45541
-        },
-        {
-          "name": "marcin-rafonix-krasucki-freak-fight-1.jpg",
-          "path": "image-search/marcin-rafonix-krasucki-freak-fight-1.jpg",
-          "extension": "jpg",
-          "size": 71635
-        },
-        {
-          "name": "marcin-rafonix-krasucki-freak-fight-2.jpg",
-          "path": "image-search/marcin-rafonix-krasucki-freak-fight-2.jpg",
-          "extension": "jpg",
-          "size": 189668
-        },
-        {
-          "name": "marcin-rafonix-krasucki-freak-fight-3.jpg",
-          "path": "image-search/marcin-rafonix-krasucki-freak-fight-3.jpg",
-          "extension": "jpg",
-          "size": 48586
-        },
-        {
-          "name": "marcin-rafonix-krasucki-freak-fight-4.jpg",
-          "path": "image-search/marcin-rafonix-krasucki-freak-fight-4.jpg",
-          "extension": "jpg",
-          "size": 48358
-        },
-        {
-          "name": "marcin-rafonix-krasucki-freak-fight-5.png",
-          "path": "image-search/marcin-rafonix-krasucki-freak-fight-5.png",
-          "extension": "png",
-          "size": 2289512
-        },
-        {
-          "name": "marcin-xayoo-majkut-freak-fight-fame-1.webp",
-          "path": "image-search/marcin-xayoo-majkut-freak-fight-fame-1.webp",
-          "extension": "webp",
-          "size": 192530
-        },
-        {
-          "name": "marcin-xayoo-majkut-freak-fight-fame-2.webp",
-          "path": "image-search/marcin-xayoo-majkut-freak-fight-fame-2.webp",
-          "extension": "webp",
-          "size": 132364
-        },
-        {
-          "name": "marcin-xayoo-majkut-freak-fight-fame-3.webp",
-          "path": "image-search/marcin-xayoo-majkut-freak-fight-fame-3.webp",
-          "extension": "webp",
-          "size": 261668
-        },
-        {
-          "name": "marcin-xayoo-majkut-freak-fight-fame-4.webp",
-          "path": "image-search/marcin-xayoo-majkut-freak-fight-fame-4.webp",
-          "extension": "webp",
-          "size": 147952
-        },
-        {
-          "name": "marcin-xayoo-majkut-freak-fight-fame-5.webp",
-          "path": "image-search/marcin-xayoo-majkut-freak-fight-fame-5.webp",
-          "extension": "webp",
-          "size": 228152
-        },
-        {
-          "name": "marta-linkimaster-linkiewicz-freak-fight-1.jpg",
-          "path": "image-search/marta-linkimaster-linkiewicz-freak-fight-1.jpg",
-          "extension": "jpg",
-          "size": 151006
-        },
-        {
-          "name": "marta-linkimaster-linkiewicz-freak-fight-2.webp",
-          "path": "image-search/marta-linkimaster-linkiewicz-freak-fight-2.webp",
-          "extension": "webp",
-          "size": 60424
-        },
-        {
-          "name": "marta-linkimaster-linkiewicz-freak-fight-3.jpg",
-          "path": "image-search/marta-linkimaster-linkiewicz-freak-fight-3.jpg",
-          "extension": "jpg",
-          "size": 186215
-        },
-        {
-          "name": "marta-linkimaster-linkiewicz-freak-fight-4.jpg",
-          "path": "image-search/marta-linkimaster-linkiewicz-freak-fight-4.jpg",
-          "extension": "jpg",
-          "size": 213743
-        },
-        {
-          "name": "marta-linkimaster-linkiewicz-freak-fight-5.webp",
-          "path": "image-search/marta-linkimaster-linkiewicz-freak-fight-5.webp",
-          "extension": "webp",
-          "size": 13182
-        },
-        {
-          "name": "mateusz-don-diego-kubiszyn-freak-fight-1.webp",
-          "path": "image-search/mateusz-don-diego-kubiszyn-freak-fight-1.webp",
-          "extension": "webp",
-          "size": 383270
-        },
-        {
-          "name": "mateusz-don-diego-kubiszyn-freak-fight-2.jpg",
-          "path": "image-search/mateusz-don-diego-kubiszyn-freak-fight-2.jpg",
-          "extension": "jpg",
-          "size": 68605
-        },
-        {
-          "name": "mateusz-don-diego-kubiszyn-freak-fight-3.webp",
-          "path": "image-search/mateusz-don-diego-kubiszyn-freak-fight-3.webp",
-          "extension": "webp",
-          "size": 369742
-        },
-        {
-          "name": "mateusz-don-diego-kubiszyn-freak-fight-4.jpg",
-          "path": "image-search/mateusz-don-diego-kubiszyn-freak-fight-4.jpg",
-          "extension": "jpg",
-          "size": 109147
-        },
-        {
-          "name": "mateusz-don-diego-kubiszyn-freak-fight-5.webp",
-          "path": "image-search/mateusz-don-diego-kubiszyn-freak-fight-5.webp",
-          "extension": "webp",
-          "size": 281194
-        },
-        {
-          "name": "mateusz-mini-majk-krzy-anowski-freak-fig-1.jpg",
-          "path": "image-search/mateusz-mini-majk-krzy-anowski-freak-fig-1.jpg",
-          "extension": "jpg",
-          "size": 139058
-        },
-        {
-          "name": "mateusz-mini-majk-krzy-anowski-freak-fig-2.png",
-          "path": "image-search/mateusz-mini-majk-krzy-anowski-freak-fig-2.png",
-          "extension": "png",
-          "size": 136017
-        },
-        {
-          "name": "mateusz-mini-majk-krzy-anowski-freak-fig-3.jpg",
-          "path": "image-search/mateusz-mini-majk-krzy-anowski-freak-fig-3.jpg",
-          "extension": "jpg",
-          "size": 53024
-        },
-        {
-          "name": "mateusz-mini-majk-krzy-anowski-freak-fig-4.jpg",
-          "path": "image-search/mateusz-mini-majk-krzy-anowski-freak-fig-4.jpg",
-          "extension": "jpg",
-          "size": 125443
-        },
-        {
-          "name": "mateusz-mini-majk-krzy-anowski-freak-fig-5.jpg",
-          "path": "image-search/mateusz-mini-majk-krzy-anowski-freak-fig-5.jpg",
-          "extension": "jpg",
-          "size": 42679
-        },
-        {
-          "name": "mateusz-tromba-tr-bka-freak-fight-fame-1.webp",
-          "path": "image-search/mateusz-tromba-tr-bka-freak-fight-fame-1.webp",
-          "extension": "webp",
-          "size": 68074
-        },
-        {
-          "name": "mateusz-tromba-tr-bka-freak-fight-fame-2.jpg",
-          "path": "image-search/mateusz-tromba-tr-bka-freak-fight-fame-2.jpg",
-          "extension": "jpg",
-          "size": 207131
-        },
-        {
-          "name": "mateusz-tromba-tr-bka-freak-fight-fame-3.jpg",
-          "path": "image-search/mateusz-tromba-tr-bka-freak-fight-fame-3.jpg",
-          "extension": "jpg",
-          "size": 66467
-        },
-        {
-          "name": "mateusz-tromba-tr-bka-freak-fight-fame-4.jpg",
-          "path": "image-search/mateusz-tromba-tr-bka-freak-fight-fame-4.jpg",
-          "extension": "jpg",
-          "size": 97333
-        },
-        {
-          "name": "mateusz-tromba-tr-bka-freak-fight-fame-5.jpg",
-          "path": "image-search/mateusz-tromba-tr-bka-freak-fight-fame-5.jpg",
-          "extension": "jpg",
-          "size": 12033
-        },
-        {
-          "name": "micha-boxdel-baron-fame-mma-1.jpg",
-          "path": "image-search/micha-boxdel-baron-fame-mma-1.jpg",
-          "extension": "jpg",
-          "size": 161287
-        },
-        {
-          "name": "micha-boxdel-baron-fame-mma-2.jpg",
-          "path": "image-search/micha-boxdel-baron-fame-mma-2.jpg",
-          "extension": "jpg",
-          "size": 35743
-        },
-        {
-          "name": "micha-boxdel-baron-fame-mma-3.webp",
-          "path": "image-search/micha-boxdel-baron-fame-mma-3.webp",
-          "extension": "webp",
-          "size": 28752
-        },
-        {
-          "name": "micha-boxdel-baron-fame-mma-4.jpg",
-          "path": "image-search/micha-boxdel-baron-fame-mma-4.jpg",
-          "extension": "jpg",
-          "size": 255927
-        },
-        {
-          "name": "micha-boxdel-baron-fame-mma-5.jpg",
-          "path": "image-search/micha-boxdel-baron-fame-mma-5.jpg",
-          "extension": "jpg",
-          "size": 140435
-        },
-        {
-          "name": "micha-wampir-pasternak-freak-fight-fame-1.webp",
-          "path": "image-search/micha-wampir-pasternak-freak-fight-fame-1.webp",
-          "extension": "webp",
-          "size": 407746
-        },
-        {
-          "name": "micha-wampir-pasternak-freak-fight-fame-2.webp",
-          "path": "image-search/micha-wampir-pasternak-freak-fight-fame-2.webp",
-          "extension": "webp",
-          "size": 263250
-        },
-        {
-          "name": "micha-wampir-pasternak-freak-fight-fame-3.webp",
-          "path": "image-search/micha-wampir-pasternak-freak-fight-fame-3.webp",
-          "extension": "webp",
-          "size": 290554
-        },
-        {
-          "name": "micha-wampir-pasternak-freak-fight-fame-4.webp",
-          "path": "image-search/micha-wampir-pasternak-freak-fight-fame-4.webp",
-          "extension": "webp",
-          "size": 352408
-        },
-        {
-          "name": "micha-wampir-pasternak-freak-fight-fame-5.webp",
-          "path": "image-search/micha-wampir-pasternak-freak-fight-fame-5.webp",
-          "extension": "webp",
-          "size": 317730
-        },
-        {
-          "name": "natan-marco-freak-fight-fame-mma-1.webp",
-          "path": "image-search/natan-marco-freak-fight-fame-mma-1.webp",
-          "extension": "webp",
-          "size": 178772
-        },
-        {
-          "name": "natan-marco-freak-fight-fame-mma-2.webp",
-          "path": "image-search/natan-marco-freak-fight-fame-mma-2.webp",
-          "extension": "webp",
-          "size": 23992
-        },
-        {
-          "name": "natan-marco-freak-fight-fame-mma-3.jpg",
-          "path": "image-search/natan-marco-freak-fight-fame-mma-3.jpg",
-          "extension": "jpg",
-          "size": 84079
-        },
-        {
-          "name": "natan-marco-freak-fight-fame-mma-4.webp",
-          "path": "image-search/natan-marco-freak-fight-fame-mma-4.webp",
-          "extension": "webp",
-          "size": 73004
-        },
-        {
-          "name": "natan-marco-freak-fight-fame-mma-5.jpg",
-          "path": "image-search/natan-marco-freak-fight-fame-mma-5.jpg",
-          "extension": "jpg",
-          "size": 1032809
-        },
-        {
-          "name": "patryk-bandura-bandurski-freak-fight-fam-1.png",
-          "path": "image-search/patryk-bandura-bandurski-freak-fight-fam-1.png",
-          "extension": "png",
-          "size": 413914
-        },
-        {
-          "name": "patryk-bandura-bandurski-freak-fight-fam-2.jpg",
-          "path": "image-search/patryk-bandura-bandurski-freak-fight-fam-2.jpg",
-          "extension": "jpg",
-          "size": 111549
-        },
-        {
-          "name": "patryk-bandura-bandurski-freak-fight-fam-3.jpg",
-          "path": "image-search/patryk-bandura-bandurski-freak-fight-fam-3.jpg",
-          "extension": "jpg",
-          "size": 68728
-        },
-        {
-          "name": "patryk-bandura-bandurski-freak-fight-fam-4.webp",
-          "path": "image-search/patryk-bandura-bandurski-freak-fight-fam-4.webp",
-          "extension": "webp",
-          "size": 129720
-        },
-        {
-          "name": "patryk-bandura-bandurski-freak-fight-fam-5.jpg",
-          "path": "image-search/patryk-bandura-bandurski-freak-fight-fam-5.jpg",
-          "extension": "jpg",
-          "size": 15974
-        },
-        {
-          "name": "pawe-popek-miko-ajuw-mma-freak-fight-1.jpg",
-          "path": "image-search/pawe-popek-miko-ajuw-mma-freak-fight-1.jpg",
-          "extension": "jpg",
-          "size": 73436
-        },
-        {
-          "name": "pawe-popek-miko-ajuw-mma-freak-fight-2.jpg",
-          "path": "image-search/pawe-popek-miko-ajuw-mma-freak-fight-2.jpg",
-          "extension": "jpg",
-          "size": 141277
-        },
-        {
-          "name": "pawe-popek-miko-ajuw-mma-freak-fight-3.jpg",
-          "path": "image-search/pawe-popek-miko-ajuw-mma-freak-fight-3.jpg",
-          "extension": "jpg",
-          "size": 104633
-        },
-        {
-          "name": "pawe-popek-miko-ajuw-mma-freak-fight-4.jpg",
-          "path": "image-search/pawe-popek-miko-ajuw-mma-freak-fight-4.jpg",
-          "extension": "jpg",
-          "size": 94721
-        },
-        {
-          "name": "pawe-popek-miko-ajuw-mma-freak-fight-5.jpg",
-          "path": "image-search/pawe-popek-miko-ajuw-mma-freak-fight-5.jpg",
-          "extension": "jpg",
-          "size": 65751
-        },
-        {
-          "name": "piotr-bonus-bgc-witczak-freak-fight-1.jpg",
-          "path": "image-search/piotr-bonus-bgc-witczak-freak-fight-1.jpg",
-          "extension": "jpg",
-          "size": 41566
-        },
-        {
-          "name": "piotr-bonus-bgc-witczak-freak-fight-2.webp",
-          "path": "image-search/piotr-bonus-bgc-witczak-freak-fight-2.webp",
-          "extension": "webp",
-          "size": 56994
-        },
-        {
-          "name": "piotr-bonus-bgc-witczak-freak-fight-3.jpg",
-          "path": "image-search/piotr-bonus-bgc-witczak-freak-fight-3.jpg",
-          "extension": "jpg",
-          "size": 31418
-        },
-        {
-          "name": "piotr-bonus-bgc-witczak-freak-fight-4.jpg",
-          "path": "image-search/piotr-bonus-bgc-witczak-freak-fight-4.jpg",
-          "extension": "jpg",
-          "size": 66689
-        },
-        {
-          "name": "piotr-bonus-bgc-witczak-freak-fight-5.jpg",
-          "path": "image-search/piotr-bonus-bgc-witczak-freak-fight-5.jpg",
-          "extension": "jpg",
-          "size": 52558
-        },
-        {
-          "name": "tomasz-gimper-dzia-owy-freak-fight-fame-1.jpg",
-          "path": "image-search/tomasz-gimper-dzia-owy-freak-fight-fame-1.jpg",
-          "extension": "jpg",
-          "size": 7253
-        },
-        {
-          "name": "tomasz-gimper-dzia-owy-freak-fight-fame-2.jpg",
-          "path": "image-search/tomasz-gimper-dzia-owy-freak-fight-fame-2.jpg",
-          "extension": "jpg",
-          "size": 62080
-        },
-        {
-          "name": "tomasz-gimper-dzia-owy-freak-fight-fame-3.jpg",
-          "path": "image-search/tomasz-gimper-dzia-owy-freak-fight-fame-3.jpg",
-          "extension": "jpg",
-          "size": 42423
-        },
-        {
-          "name": "tomasz-gimper-dzia-owy-freak-fight-fame-4.png",
-          "path": "image-search/tomasz-gimper-dzia-owy-freak-fight-fame-4.png",
-          "extension": "png",
-          "size": 242204
-        },
-        {
-          "name": "tomasz-gimper-dzia-owy-freak-fight-fame-5.jpg",
-          "path": "image-search/tomasz-gimper-dzia-owy-freak-fight-fame-5.jpg",
-          "extension": "jpg",
-          "size": 40074
+          "name": "tsconfig.renderer.json",
+          "path": "tiktok-live-downloader/tsconfig.renderer.json",
+          "extension": "json",
+          "size": 350,
+          "text": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"module\": \"ES2022\",\n    \"moduleResolution\": \"Bundler\",\n    \"lib\": [\"ES2022\", \"DOM\"],\n    \"outDir\": \"dist\",\n    \"rootDir\": \"src\",\n    \"strict\": true,\n    \"skipLibCheck\": true,\n    \"forceConsistentCasingInFileNames\": true,\n    \"sourceMap\": false\n  },\n  \"include\": [\n    \"src/renderer/**/*.ts\"\n  ]\n}\n"
         }
       ],
-      "fileCount": 300,
-      "directFileCount": 150,
-      "directoryCount": 1
+      "fileCount": 7439,
+      "directFileCount": 5,
+      "directoryCount": 5
     },
     {
       "path": "bielon-tiktok-studio/audio_mixes",
@@ -11023,62 +10159,6 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 0
     },
     {
-      "path": "BIELON_CHARACTER_STUDIO/03_BODY_POSES",
-      "name": "03_BODY_POSES",
-      "title": "03_BODY_POSES",
-      "description": "Pozy, gesty i ruch pełnej sylwetki.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
-      "files": [],
-      "fileCount": 0,
-      "directFileCount": 0,
-      "directoryCount": 0
-    },
-    {
-      "path": "BIELON_CHARACTER_STUDIO/04_ACTION_SEQUENCES",
-      "name": "04_ACTION_SEQUENCES",
-      "title": "04_ACTION_SEQUENCES",
-      "description": "Kluczowe fazy ruchu: start, środek i zakończenie.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
-      "files": [],
-      "fileCount": 0,
-      "directFileCount": 0,
-      "directoryCount": 0
-    },
-    {
-      "path": "BIELON_CHARACTER_STUDIO/05_ENVIRONMENTS",
-      "name": "05_ENVIRONMENTS",
-      "title": "05_ENVIRONMENTS",
-      "description": "Fikcyjne środowiska MMA, TikTok Live, przygody i akcje charytatywne.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
-      "files": [],
-      "fileCount": 0,
-      "directFileCount": 0,
-      "directoryCount": 0
-    },
-    {
-      "path": "BIELON_CHARACTER_STUDIO/06_GOOGLE_FLOW_REFERENCES",
-      "name": "06_GOOGLE_FLOW_REFERENCES",
-      "title": "06_GOOGLE_FLOW_REFERENCES",
-      "description": "Osobne ujęcia referencyjne przygotowane dla Google Flow.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
-      "files": [],
-      "fileCount": 0,
-      "directFileCount": 0,
-      "directoryCount": 0
-    },
-    {
       "path": "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE",
       "name": "07_STYLE_GUIDE",
       "title": "07_STYLE_GUIDE",
@@ -11205,921 +10285,6 @@ window.PORTFOLIO_DATA = {
       ],
       "fileCount": 2,
       "directFileCount": 2,
-      "directoryCount": 0
-    },
-    {
-      "path": "image-search/faces",
-      "name": "faces",
-      "title": "faces",
-      "description": "Katalog faces: 150 plików i 0 podkatalogów.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "image-search",
-      "directories": [],
-      "files": [
-        {
-          "name": "alanik-01.jpg",
-          "path": "image-search/faces/alanik-01.jpg",
-          "extension": "jpg",
-          "size": 106439
-        },
-        {
-          "name": "alanik-02.jpg",
-          "path": "image-search/faces/alanik-02.jpg",
-          "extension": "jpg",
-          "size": 166982
-        },
-        {
-          "name": "alanik-03.jpg",
-          "path": "image-search/faces/alanik-03.jpg",
-          "extension": "jpg",
-          "size": 23169
-        },
-        {
-          "name": "alanik-04.jpg",
-          "path": "image-search/faces/alanik-04.jpg",
-          "extension": "jpg",
-          "size": 108646
-        },
-        {
-          "name": "alanik-05.webp",
-          "path": "image-search/faces/alanik-05.webp",
-          "extension": "webp",
-          "size": 430692
-        },
-        {
-          "name": "aroy-01.jpg",
-          "path": "image-search/faces/aroy-01.jpg",
-          "extension": "jpg",
-          "size": 103202
-        },
-        {
-          "name": "aroy-02.png",
-          "path": "image-search/faces/aroy-02.png",
-          "extension": "png",
-          "size": 441997
-        },
-        {
-          "name": "aroy-03.jpg",
-          "path": "image-search/faces/aroy-03.jpg",
-          "extension": "jpg",
-          "size": 95620
-        },
-        {
-          "name": "aroy-04.jpg",
-          "path": "image-search/faces/aroy-04.jpg",
-          "extension": "jpg",
-          "size": 145675
-        },
-        {
-          "name": "aroy-05.jpg",
-          "path": "image-search/faces/aroy-05.jpg",
-          "extension": "jpg",
-          "size": 40368
-        },
-        {
-          "name": "bandura-01.jpg",
-          "path": "image-search/faces/bandura-01.jpg",
-          "extension": "jpg",
-          "size": 56325
-        },
-        {
-          "name": "bandura-02.png",
-          "path": "image-search/faces/bandura-02.png",
-          "extension": "png",
-          "size": 413914
-        },
-        {
-          "name": "bandura-03.jpg",
-          "path": "image-search/faces/bandura-03.jpg",
-          "extension": "jpg",
-          "size": 68728
-        },
-        {
-          "name": "bandura-04.jpg",
-          "path": "image-search/faces/bandura-04.jpg",
-          "extension": "jpg",
-          "size": 133142
-        },
-        {
-          "name": "bandura-05.jpg",
-          "path": "image-search/faces/bandura-05.jpg",
-          "extension": "jpg",
-          "size": 102642
-        },
-        {
-          "name": "bonus-01.jpg",
-          "path": "image-search/faces/bonus-01.jpg",
-          "extension": "jpg",
-          "size": 41566
-        },
-        {
-          "name": "bonus-02.png",
-          "path": "image-search/faces/bonus-02.png",
-          "extension": "png",
-          "size": 173397
-        },
-        {
-          "name": "bonus-03.jpg",
-          "path": "image-search/faces/bonus-03.jpg",
-          "extension": "jpg",
-          "size": 323936
-        },
-        {
-          "name": "bonus-04.webp",
-          "path": "image-search/faces/bonus-04.webp",
-          "extension": "webp",
-          "size": 56994
-        },
-        {
-          "name": "bonus-05.jpg",
-          "path": "image-search/faces/bonus-05.jpg",
-          "extension": "jpg",
-          "size": 21776
-        },
-        {
-          "name": "boxdel-01.jpg",
-          "path": "image-search/faces/boxdel-01.jpg",
-          "extension": "jpg",
-          "size": 46234
-        },
-        {
-          "name": "boxdel-02.jpg",
-          "path": "image-search/faces/boxdel-02.jpg",
-          "extension": "jpg",
-          "size": 81901
-        },
-        {
-          "name": "boxdel-03.jpg",
-          "path": "image-search/faces/boxdel-03.jpg",
-          "extension": "jpg",
-          "size": 35277
-        },
-        {
-          "name": "boxdel-04.webp",
-          "path": "image-search/faces/boxdel-04.webp",
-          "extension": "webp",
-          "size": 28752
-        },
-        {
-          "name": "boxdel-05.jpg",
-          "path": "image-search/faces/boxdel-05.jpg",
-          "extension": "jpg",
-          "size": 34724
-        },
-        {
-          "name": "daro-lew-01.jpg",
-          "path": "image-search/faces/daro-lew-01.jpg",
-          "extension": "jpg",
-          "size": 137261
-        },
-        {
-          "name": "daro-lew-02.webp",
-          "path": "image-search/faces/daro-lew-02.webp",
-          "extension": "webp",
-          "size": 261198
-        },
-        {
-          "name": "daro-lew-03.webp",
-          "path": "image-search/faces/daro-lew-03.webp",
-          "extension": "webp",
-          "size": 34068
-        },
-        {
-          "name": "daro-lew-04.jpg",
-          "path": "image-search/faces/daro-lew-04.jpg",
-          "extension": "jpg",
-          "size": 88493
-        },
-        {
-          "name": "daro-lew-05.jpg",
-          "path": "image-search/faces/daro-lew-05.jpg",
-          "extension": "jpg",
-          "size": 72672
-        },
-        {
-          "name": "dawid-zalecki-01.webp",
-          "path": "image-search/faces/dawid-zalecki-01.webp",
-          "extension": "webp",
-          "size": 386076
-        },
-        {
-          "name": "dawid-zalecki-02.webp",
-          "path": "image-search/faces/dawid-zalecki-02.webp",
-          "extension": "webp",
-          "size": 309080
-        },
-        {
-          "name": "dawid-zalecki-03.webp",
-          "path": "image-search/faces/dawid-zalecki-03.webp",
-          "extension": "webp",
-          "size": 376208
-        },
-        {
-          "name": "dawid-zalecki-04.jpg",
-          "path": "image-search/faces/dawid-zalecki-04.jpg",
-          "extension": "jpg",
-          "size": 190723
-        },
-        {
-          "name": "dawid-zalecki-05.jpg",
-          "path": "image-search/faces/dawid-zalecki-05.jpg",
-          "extension": "jpg",
-          "size": 81832
-        },
-        {
-          "name": "denis-zalecki-01.jpg",
-          "path": "image-search/faces/denis-zalecki-01.jpg",
-          "extension": "jpg",
-          "size": 65707
-        },
-        {
-          "name": "denis-zalecki-02.jpg",
-          "path": "image-search/faces/denis-zalecki-02.jpg",
-          "extension": "jpg",
-          "size": 101806
-        },
-        {
-          "name": "denis-zalecki-03.jpg",
-          "path": "image-search/faces/denis-zalecki-03.jpg",
-          "extension": "jpg",
-          "size": 55366
-        },
-        {
-          "name": "denis-zalecki-04.webp",
-          "path": "image-search/faces/denis-zalecki-04.webp",
-          "extension": "webp",
-          "size": 259794
-        },
-        {
-          "name": "denis-zalecki-05.jpg",
-          "path": "image-search/faces/denis-zalecki-05.jpg",
-          "extension": "jpg",
-          "size": 126029
-        },
-        {
-          "name": "don-diego-01.jpg",
-          "path": "image-search/faces/don-diego-01.jpg",
-          "extension": "jpg",
-          "size": 35988
-        },
-        {
-          "name": "don-diego-02.webp",
-          "path": "image-search/faces/don-diego-02.webp",
-          "extension": "webp",
-          "size": 428064
-        },
-        {
-          "name": "don-diego-03.webp",
-          "path": "image-search/faces/don-diego-03.webp",
-          "extension": "webp",
-          "size": 314608
-        },
-        {
-          "name": "don-diego-04.jpg",
-          "path": "image-search/faces/don-diego-04.jpg",
-          "extension": "jpg",
-          "size": 202734
-        },
-        {
-          "name": "don-diego-05.jpg",
-          "path": "image-search/faces/don-diego-05.jpg",
-          "extension": "jpg",
-          "size": 68605
-        },
-        {
-          "name": "don-kasjo-01.png",
-          "path": "image-search/faces/don-kasjo-01.png",
-          "extension": "png",
-          "size": 327301
-        },
-        {
-          "name": "don-kasjo-02.jpg",
-          "path": "image-search/faces/don-kasjo-02.jpg",
-          "extension": "jpg",
-          "size": 156522
-        },
-        {
-          "name": "don-kasjo-03.png",
-          "path": "image-search/faces/don-kasjo-03.png",
-          "extension": "png",
-          "size": 96394
-        },
-        {
-          "name": "don-kasjo-04.jpg",
-          "path": "image-search/faces/don-kasjo-04.jpg",
-          "extension": "jpg",
-          "size": 118212
-        },
-        {
-          "name": "don-kasjo-05.jpg",
-          "path": "image-search/faces/don-kasjo-05.jpg",
-          "extension": "jpg",
-          "size": 34636
-        },
-        {
-          "name": "fagata-01.webp",
-          "path": "image-search/faces/fagata-01.webp",
-          "extension": "webp",
-          "size": 54100
-        },
-        {
-          "name": "fagata-02.jpg",
-          "path": "image-search/faces/fagata-02.jpg",
-          "extension": "jpg",
-          "size": 75789
-        },
-        {
-          "name": "fagata-03.jpg",
-          "path": "image-search/faces/fagata-03.jpg",
-          "extension": "jpg",
-          "size": 56527
-        },
-        {
-          "name": "fagata-04.jpg",
-          "path": "image-search/faces/fagata-04.jpg",
-          "extension": "jpg",
-          "size": 46957
-        },
-        {
-          "name": "fagata-05.png",
-          "path": "image-search/faces/fagata-05.png",
-          "extension": "png",
-          "size": 105761
-        },
-        {
-          "name": "ferrari-01.jpg",
-          "path": "image-search/faces/ferrari-01.jpg",
-          "extension": "jpg",
-          "size": 374483
-        },
-        {
-          "name": "ferrari-02.webp",
-          "path": "image-search/faces/ferrari-02.webp",
-          "extension": "webp",
-          "size": 186914
-        },
-        {
-          "name": "ferrari-03.webp",
-          "path": "image-search/faces/ferrari-03.webp",
-          "extension": "webp",
-          "size": 213314
-        },
-        {
-          "name": "ferrari-04.jpg",
-          "path": "image-search/faces/ferrari-04.jpg",
-          "extension": "jpg",
-          "size": 694027
-        },
-        {
-          "name": "ferrari-05.jpg",
-          "path": "image-search/faces/ferrari-05.jpg",
-          "extension": "jpg",
-          "size": 108020
-        },
-        {
-          "name": "gimper-01.jpg",
-          "path": "image-search/faces/gimper-01.jpg",
-          "extension": "jpg",
-          "size": 57977
-        },
-        {
-          "name": "gimper-02.jpg",
-          "path": "image-search/faces/gimper-02.jpg",
-          "extension": "jpg",
-          "size": 114900
-        },
-        {
-          "name": "gimper-03.jpg",
-          "path": "image-search/faces/gimper-03.jpg",
-          "extension": "jpg",
-          "size": 134328
-        },
-        {
-          "name": "gimper-04.jpg",
-          "path": "image-search/faces/gimper-04.jpg",
-          "extension": "jpg",
-          "size": 62080
-        },
-        {
-          "name": "gimper-05.jpg",
-          "path": "image-search/faces/gimper-05.jpg",
-          "extension": "jpg",
-          "size": 139183
-        },
-        {
-          "name": "kubanczyk-01.webp",
-          "path": "image-search/faces/kubanczyk-01.webp",
-          "extension": "webp",
-          "size": 40924
-        },
-        {
-          "name": "kubanczyk-02.jpg",
-          "path": "image-search/faces/kubanczyk-02.jpg",
-          "extension": "jpg",
-          "size": 47253
-        },
-        {
-          "name": "kubanczyk-03.jpg",
-          "path": "image-search/faces/kubanczyk-03.jpg",
-          "extension": "jpg",
-          "size": 55645
-        },
-        {
-          "name": "kubanczyk-04.jpg",
-          "path": "image-search/faces/kubanczyk-04.jpg",
-          "extension": "jpg",
-          "size": 4182122
-        },
-        {
-          "name": "kubanczyk-05.jpg",
-          "path": "image-search/faces/kubanczyk-05.jpg",
-          "extension": "jpg",
-          "size": 26590
-        },
-        {
-          "name": "lexy-01.jpg",
-          "path": "image-search/faces/lexy-01.jpg",
-          "extension": "jpg",
-          "size": 114558
-        },
-        {
-          "name": "lexy-02.jpg",
-          "path": "image-search/faces/lexy-02.jpg",
-          "extension": "jpg",
-          "size": 117895
-        },
-        {
-          "name": "lexy-03.jpg",
-          "path": "image-search/faces/lexy-03.jpg",
-          "extension": "jpg",
-          "size": 75281
-        },
-        {
-          "name": "lexy-04.png",
-          "path": "image-search/faces/lexy-04.png",
-          "extension": "png",
-          "size": 807029
-        },
-        {
-          "name": "lexy-05.png",
-          "path": "image-search/faces/lexy-05.png",
-          "extension": "png",
-          "size": 1848457
-        },
-        {
-          "name": "lil-masti-01.jpg",
-          "path": "image-search/faces/lil-masti-01.jpg",
-          "extension": "jpg",
-          "size": 404237
-        },
-        {
-          "name": "lil-masti-02.webp",
-          "path": "image-search/faces/lil-masti-02.webp",
-          "extension": "webp",
-          "size": 226870
-        },
-        {
-          "name": "lil-masti-03.jpg",
-          "path": "image-search/faces/lil-masti-03.jpg",
-          "extension": "jpg",
-          "size": 123664
-        },
-        {
-          "name": "lil-masti-04.jpg",
-          "path": "image-search/faces/lil-masti-04.jpg",
-          "extension": "jpg",
-          "size": 55819
-        },
-        {
-          "name": "lil-masti-05.png",
-          "path": "image-search/faces/lil-masti-05.png",
-          "extension": "png",
-          "size": 1928623
-        },
-        {
-          "name": "linkimaster-01.jpg",
-          "path": "image-search/faces/linkimaster-01.jpg",
-          "extension": "jpg",
-          "size": 151006
-        },
-        {
-          "name": "linkimaster-02.jpg",
-          "path": "image-search/faces/linkimaster-02.jpg",
-          "extension": "jpg",
-          "size": 97293
-        },
-        {
-          "name": "linkimaster-03.jpg",
-          "path": "image-search/faces/linkimaster-03.jpg",
-          "extension": "jpg",
-          "size": 76838
-        },
-        {
-          "name": "linkimaster-04.jpg",
-          "path": "image-search/faces/linkimaster-04.jpg",
-          "extension": "jpg",
-          "size": 186215
-        },
-        {
-          "name": "linkimaster-05.jpg",
-          "path": "image-search/faces/linkimaster-05.jpg",
-          "extension": "jpg",
-          "size": 26694
-        },
-        {
-          "name": "magical-01.jpg",
-          "path": "image-search/faces/magical-01.jpg",
-          "extension": "jpg",
-          "size": 90581
-        },
-        {
-          "name": "magical-02.jpg",
-          "path": "image-search/faces/magical-02.jpg",
-          "extension": "jpg",
-          "size": 89488
-        },
-        {
-          "name": "magical-03.jpg",
-          "path": "image-search/faces/magical-03.jpg",
-          "extension": "jpg",
-          "size": 155973
-        },
-        {
-          "name": "magical-04.jpg",
-          "path": "image-search/faces/magical-04.jpg",
-          "extension": "jpg",
-          "size": 63730
-        },
-        {
-          "name": "magical-05.jpg",
-          "path": "image-search/faces/magical-05.jpg",
-          "extension": "jpg",
-          "size": 29881
-        },
-        {
-          "name": "mini-majk-01.jpg",
-          "path": "image-search/faces/mini-majk-01.jpg",
-          "extension": "jpg",
-          "size": 139058
-        },
-        {
-          "name": "mini-majk-02.jpg",
-          "path": "image-search/faces/mini-majk-02.jpg",
-          "extension": "jpg",
-          "size": 42679
-        },
-        {
-          "name": "mini-majk-03.png",
-          "path": "image-search/faces/mini-majk-03.png",
-          "extension": "png",
-          "size": 934799
-        },
-        {
-          "name": "mini-majk-04.jpg",
-          "path": "image-search/faces/mini-majk-04.jpg",
-          "extension": "jpg",
-          "size": 53024
-        },
-        {
-          "name": "mini-majk-05.jpg",
-          "path": "image-search/faces/mini-majk-05.jpg",
-          "extension": "jpg",
-          "size": 150231
-        },
-        {
-          "name": "muran-01.jpg",
-          "path": "image-search/faces/muran-01.jpg",
-          "extension": "jpg",
-          "size": 106245
-        },
-        {
-          "name": "muran-02.jpg",
-          "path": "image-search/faces/muran-02.jpg",
-          "extension": "jpg",
-          "size": 150981
-        },
-        {
-          "name": "muran-03.jpg",
-          "path": "image-search/faces/muran-03.jpg",
-          "extension": "jpg",
-          "size": 14597
-        },
-        {
-          "name": "muran-04.webp",
-          "path": "image-search/faces/muran-04.webp",
-          "extension": "webp",
-          "size": 84594
-        },
-        {
-          "name": "muran-05.jpg",
-          "path": "image-search/faces/muran-05.jpg",
-          "extension": "jpg",
-          "size": 86404
-        },
-        {
-          "name": "najman-01.jpg",
-          "path": "image-search/faces/najman-01.jpg",
-          "extension": "jpg",
-          "size": 132287
-        },
-        {
-          "name": "najman-02.jpg",
-          "path": "image-search/faces/najman-02.jpg",
-          "extension": "jpg",
-          "size": 67830
-        },
-        {
-          "name": "najman-03.jpg",
-          "path": "image-search/faces/najman-03.jpg",
-          "extension": "jpg",
-          "size": 74977
-        },
-        {
-          "name": "najman-04.jpg",
-          "path": "image-search/faces/najman-04.jpg",
-          "extension": "jpg",
-          "size": 327328
-        },
-        {
-          "name": "najman-05.webp",
-          "path": "image-search/faces/najman-05.webp",
-          "extension": "webp",
-          "size": 117960
-        },
-        {
-          "name": "natan-01.jpg",
-          "path": "image-search/faces/natan-01.jpg",
-          "extension": "jpg",
-          "size": 48974
-        },
-        {
-          "name": "natan-02.webp",
-          "path": "image-search/faces/natan-02.webp",
-          "extension": "webp",
-          "size": 23992
-        },
-        {
-          "name": "natan-03.jpg",
-          "path": "image-search/faces/natan-03.jpg",
-          "extension": "jpg",
-          "size": 28681
-        },
-        {
-          "name": "natan-04.webp",
-          "path": "image-search/faces/natan-04.webp",
-          "extension": "webp",
-          "size": 73004
-        },
-        {
-          "name": "natan-05.jpg",
-          "path": "image-search/faces/natan-05.jpg",
-          "extension": "jpg",
-          "size": 31571
-        },
-        {
-          "name": "polak-01.jpg",
-          "path": "image-search/faces/polak-01.jpg",
-          "extension": "jpg",
-          "size": 516621
-        },
-        {
-          "name": "polak-02.jpg",
-          "path": "image-search/faces/polak-02.jpg",
-          "extension": "jpg",
-          "size": 67377
-        },
-        {
-          "name": "polak-03.jpg",
-          "path": "image-search/faces/polak-03.jpg",
-          "extension": "jpg",
-          "size": 101266
-        },
-        {
-          "name": "polak-04.jpg",
-          "path": "image-search/faces/polak-04.jpg",
-          "extension": "jpg",
-          "size": 536874
-        },
-        {
-          "name": "polak-05.webp",
-          "path": "image-search/faces/polak-05.webp",
-          "extension": "webp",
-          "size": 14560
-        },
-        {
-          "name": "popek-01.jpg",
-          "path": "image-search/faces/popek-01.jpg",
-          "extension": "jpg",
-          "size": 124881
-        },
-        {
-          "name": "popek-02.jpg",
-          "path": "image-search/faces/popek-02.jpg",
-          "extension": "jpg",
-          "size": 77160
-        },
-        {
-          "name": "popek-03.jpg",
-          "path": "image-search/faces/popek-03.jpg",
-          "extension": "jpg",
-          "size": 153928
-        },
-        {
-          "name": "popek-04.jpg",
-          "path": "image-search/faces/popek-04.jpg",
-          "extension": "jpg",
-          "size": 474968
-        },
-        {
-          "name": "popek-05.jpg",
-          "path": "image-search/faces/popek-05.jpg",
-          "extension": "jpg",
-          "size": 11199
-        },
-        {
-          "name": "rafonix-01.png",
-          "path": "image-search/faces/rafonix-01.png",
-          "extension": "png",
-          "size": 1472222
-        },
-        {
-          "name": "rafonix-02.jpg",
-          "path": "image-search/faces/rafonix-02.jpg",
-          "extension": "jpg",
-          "size": 59039
-        },
-        {
-          "name": "rafonix-03.jpg",
-          "path": "image-search/faces/rafonix-03.jpg",
-          "extension": "jpg",
-          "size": 71635
-        },
-        {
-          "name": "rafonix-04.jpg",
-          "path": "image-search/faces/rafonix-04.jpg",
-          "extension": "jpg",
-          "size": 72844
-        },
-        {
-          "name": "rafonix-05.png",
-          "path": "image-search/faces/rafonix-05.png",
-          "extension": "png",
-          "size": 1161540
-        },
-        {
-          "name": "tromba-01.jpg",
-          "path": "image-search/faces/tromba-01.jpg",
-          "extension": "jpg",
-          "size": 220038
-        },
-        {
-          "name": "tromba-02.jpg",
-          "path": "image-search/faces/tromba-02.jpg",
-          "extension": "jpg",
-          "size": 721297
-        },
-        {
-          "name": "tromba-03.png",
-          "path": "image-search/faces/tromba-03.png",
-          "extension": "png",
-          "size": 499706
-        },
-        {
-          "name": "tromba-04.jpg",
-          "path": "image-search/faces/tromba-04.jpg",
-          "extension": "jpg",
-          "size": 66467
-        },
-        {
-          "name": "tromba-05.jpg",
-          "path": "image-search/faces/tromba-05.jpg",
-          "extension": "jpg",
-          "size": 86213
-        },
-        {
-          "name": "wampir-01.webp",
-          "path": "image-search/faces/wampir-01.webp",
-          "extension": "webp",
-          "size": 101606
-        },
-        {
-          "name": "wampir-02.jpg",
-          "path": "image-search/faces/wampir-02.jpg",
-          "extension": "jpg",
-          "size": 169532
-        },
-        {
-          "name": "wampir-03.jpg",
-          "path": "image-search/faces/wampir-03.jpg",
-          "extension": "jpg",
-          "size": 64488
-        },
-        {
-          "name": "wampir-04.jpg",
-          "path": "image-search/faces/wampir-04.jpg",
-          "extension": "jpg",
-          "size": 190321
-        },
-        {
-          "name": "wampir-05.jpg",
-          "path": "image-search/faces/wampir-05.jpg",
-          "extension": "jpg",
-          "size": 127678
-        },
-        {
-          "name": "wiewior-01.jpg",
-          "path": "image-search/faces/wiewior-01.jpg",
-          "extension": "jpg",
-          "size": 103895
-        },
-        {
-          "name": "wiewior-02.jpg",
-          "path": "image-search/faces/wiewior-02.jpg",
-          "extension": "jpg",
-          "size": 61465
-        },
-        {
-          "name": "wiewior-03.jpg",
-          "path": "image-search/faces/wiewior-03.jpg",
-          "extension": "jpg",
-          "size": 29082
-        },
-        {
-          "name": "wiewior-04.jpg",
-          "path": "image-search/faces/wiewior-04.jpg",
-          "extension": "jpg",
-          "size": 79905
-        },
-        {
-          "name": "wiewior-05.jpg",
-          "path": "image-search/faces/wiewior-05.jpg",
-          "extension": "jpg",
-          "size": 62287
-        },
-        {
-          "name": "xayoo-01.webp",
-          "path": "image-search/faces/xayoo-01.webp",
-          "extension": "webp",
-          "size": 192530
-        },
-        {
-          "name": "xayoo-02.jpg",
-          "path": "image-search/faces/xayoo-02.jpg",
-          "extension": "jpg",
-          "size": 31808
-        },
-        {
-          "name": "xayoo-03.webp",
-          "path": "image-search/faces/xayoo-03.webp",
-          "extension": "webp",
-          "size": 132364
-        },
-        {
-          "name": "xayoo-04.webp",
-          "path": "image-search/faces/xayoo-04.webp",
-          "extension": "webp",
-          "size": 147952
-        },
-        {
-          "name": "xayoo-05.webp",
-          "path": "image-search/faces/xayoo-05.webp",
-          "extension": "webp",
-          "size": 100796
-        },
-        {
-          "name": "zusje-01.jpg",
-          "path": "image-search/faces/zusje-01.jpg",
-          "extension": "jpg",
-          "size": 60395
-        },
-        {
-          "name": "zusje-02.jpg",
-          "path": "image-search/faces/zusje-02.jpg",
-          "extension": "jpg",
-          "size": 198487
-        },
-        {
-          "name": "zusje-03.jpg",
-          "path": "image-search/faces/zusje-03.jpg",
-          "extension": "jpg",
-          "size": 121683
-        },
-        {
-          "name": "zusje-04.jpg",
-          "path": "image-search/faces/zusje-04.jpg",
-          "extension": "jpg",
-          "size": 136638
-        },
-        {
-          "name": "zusje-05.jpg",
-          "path": "image-search/faces/zusje-05.jpg",
-          "extension": "jpg",
-          "size": 213330
-        }
-      ],
-      "fileCount": 150,
-      "directFileCount": 150,
       "directoryCount": 0
     },
     {
@@ -13914,6 +12079,115 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 3
     },
     {
+      "path": "tiktok-live-downloader/build",
+      "name": "build",
+      "title": "build",
+      "description": "Katalog build: 2 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "tiktok-live-downloader",
+      "directories": [],
+      "files": [
+        {
+          "name": "icon.ico",
+          "path": "tiktok-live-downloader/build/icon.ico",
+          "extension": "ico",
+          "size": 56693
+        },
+        {
+          "name": "icon.png",
+          "path": "tiktok-live-downloader/build/icon.png",
+          "extension": "png",
+          "size": 7899
+        }
+      ],
+      "fileCount": 2,
+      "directFileCount": 2,
+      "directoryCount": 0
+    },
+    {
+      "path": "tiktok-live-downloader/resources",
+      "name": "resources",
+      "title": "resources",
+      "description": "Katalog resources: 1 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "tiktok-live-downloader",
+      "directories": [],
+      "files": [
+        {
+          "name": "README.txt",
+          "path": "tiktok-live-downloader/resources/README.txt",
+          "extension": "txt",
+          "size": 302,
+          "text": "Katalog na binaria pomocnicze (yt-dlp.exe dla Windows 10/11).\nPodczas budowania instalatora EXE przez GitHub Actions (windows-latest),\noficjalny plik yt-dlp.exe jest automatycznie pobierany z https://github.com/yt-dlp/yt-dlp/releases\ni pakowany bezpośrednio w instalatorze Windows obok ffmpeg-static.\n"
+        }
+      ],
+      "fileCount": 1,
+      "directFileCount": 1,
+      "directoryCount": 0
+    },
+    {
+      "path": "tiktok-live-downloader/scripts",
+      "name": "scripts",
+      "title": "scripts",
+      "description": "Katalog scripts: 1 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "tiktok-live-downloader",
+      "directories": [],
+      "files": [
+        {
+          "name": "copy-assets.mjs",
+          "path": "tiktok-live-downloader/scripts/copy-assets.mjs",
+          "extension": "mjs",
+          "size": 452
+        }
+      ],
+      "fileCount": 1,
+      "directFileCount": 1,
+      "directoryCount": 0
+    },
+    {
+      "path": "tiktok-live-downloader/src",
+      "name": "src",
+      "title": "Kod źródłowy Electron + TypeScript + FFmpeg",
+      "description": "Proces główny Electron, silnik pobierania FFmpeg/yt-dlp, preload oraz ciemny interfejs użytkownika.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "tiktok-live-downloader",
+      "directories": [
+        "tiktok-live-downloader/src/main",
+        "tiktok-live-downloader/src/preload",
+        "tiktok-live-downloader/src/renderer"
+      ],
+      "files": [],
+      "fileCount": 10,
+      "directFileCount": 0,
+      "directoryCount": 3
+    },
+    {
+      "path": "tiktok-live-downloader/tests",
+      "name": "tests",
+      "title": "Testy automatyczne E2E (MP4, HLS, FFmpeg)",
+      "description": "Automatyczne testy E2E weryfikujące walidację linków, remuksowanie MP4/HLS, pasek postępu, anulowanie i historię.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "tiktok-live-downloader",
+      "directories": [],
+      "files": [
+        {
+          "name": "e2e.test.mjs",
+          "path": "tiktok-live-downloader/tests/e2e.test.mjs",
+          "extension": "mjs",
+          "size": 9481
+        }
+      ],
+      "fileCount": 1,
+      "directFileCount": 1,
+      "directoryCount": 0
+    },
+    {
       "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo",
       "name": "promo",
       "title": "promo",
@@ -14271,6 +12545,111 @@ window.PORTFOLIO_DATA = {
       ],
       "fileCount": 14,
       "directFileCount": 14,
+      "directoryCount": 0
+    },
+    {
+      "path": "tiktok-live-downloader/src/main",
+      "name": "main",
+      "title": "main",
+      "description": "Katalog main: 6 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "tiktok-live-downloader/src",
+      "directories": [],
+      "files": [
+        {
+          "name": "downloader.ts",
+          "path": "tiktok-live-downloader/src/main/downloader.ts",
+          "extension": "ts",
+          "size": 21976
+        },
+        {
+          "name": "filename.ts",
+          "path": "tiktok-live-downloader/src/main/filename.ts",
+          "extension": "ts",
+          "size": 1624
+        },
+        {
+          "name": "history-store.ts",
+          "path": "tiktok-live-downloader/src/main/history-store.ts",
+          "extension": "ts",
+          "size": 2221
+        },
+        {
+          "name": "main.ts",
+          "path": "tiktok-live-downloader/src/main/main.ts",
+          "extension": "ts",
+          "size": 4623
+        },
+        {
+          "name": "types.ts",
+          "path": "tiktok-live-downloader/src/main/types.ts",
+          "extension": "ts",
+          "size": 1548
+        },
+        {
+          "name": "url-parser.ts",
+          "path": "tiktok-live-downloader/src/main/url-parser.ts",
+          "extension": "ts",
+          "size": 3851
+        }
+      ],
+      "fileCount": 6,
+      "directFileCount": 6,
+      "directoryCount": 0
+    },
+    {
+      "path": "tiktok-live-downloader/src/preload",
+      "name": "preload",
+      "title": "preload",
+      "description": "Katalog preload: 1 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "tiktok-live-downloader/src",
+      "directories": [],
+      "files": [
+        {
+          "name": "preload.ts",
+          "path": "tiktok-live-downloader/src/preload/preload.ts",
+          "extension": "ts",
+          "size": 1722
+        }
+      ],
+      "fileCount": 1,
+      "directFileCount": 1,
+      "directoryCount": 0
+    },
+    {
+      "path": "tiktok-live-downloader/src/renderer",
+      "name": "renderer",
+      "title": "renderer",
+      "description": "Katalog renderer: 3 plików i 0 podkatalogów.",
+      "kind": "website",
+      "hasIndex": true,
+      "parent": "tiktok-live-downloader/src",
+      "directories": [],
+      "files": [
+        {
+          "name": "index.html",
+          "path": "tiktok-live-downloader/src/renderer/index.html",
+          "extension": "html",
+          "size": 4029
+        },
+        {
+          "name": "renderer.ts",
+          "path": "tiktok-live-downloader/src/renderer/renderer.ts",
+          "extension": "ts",
+          "size": 12365
+        },
+        {
+          "name": "styles.css",
+          "path": "tiktok-live-downloader/src/renderer/styles.css",
+          "extension": "css",
+          "size": 8698
+        }
+      ],
+      "fileCount": 3,
+      "directFileCount": 3,
       "directoryCount": 0
     },
     {

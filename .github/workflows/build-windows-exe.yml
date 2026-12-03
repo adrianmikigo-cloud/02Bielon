@@ -1,0 +1,73 @@
+name: Build Windows EXE (TikTok LIVE Downloader)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tiktok-live-downloader/**'
+      - '.github/workflows/build-windows-exe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: tiktok-live-downloader
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies (Electron + TypeScript + FFmpeg Windows)
+        run: npm install
+
+      - name: Download official yt-dlp.exe for Windows
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path resources | Out-Null
+          Invoke-WebRequest -Uri "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe" -OutFile "resources\yt-dlp.exe"
+          Get-Item "resources\yt-dlp.exe" | Select-Object Name, Length
+
+      - name: Compile TypeScript & Run End-to-End Tests on Windows
+        run: npm test
+
+      - name: Build Windows 10/11 NSIS Installer (.exe) & Portable (.exe)
+        run: npm run dist:win
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+
+      - name: List built Windows EXE artifacts
+        shell: pwsh
+        run: Get-ChildItem release\*.exe | Select-Object Name, Length
+
+      - name: Upload Windows EXE Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: TikTok-LIVE-Downloader-Windows-EXE
+          path: tiktok-live-downloader/release/*.exe
+          retention-days: 90
+
+      - name: Publish GitHub Release with EXE Installer
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "tiktok-live-downloader-v1.0.0"
+          $files = Get-ChildItem release\*.exe | ForEach-Object { $_.FullName }
+          $exists = gh release view $tag 2>$null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload $tag @files --clobber
+          } else {
+            gh release create $tag @files `
+              --title "TikTok LIVE Video Downloader v1.0.0 (Windows 10/11 EXE)" `
+              --notes "Gotowy instalator Windows 10/11 (NSIS .exe) oraz wersja przenośna (Portable .exe) aplikacji TikTok LIVE Video Downloader (Electron + TypeScript + Chromium + FFmpeg + yt-dlp)."
+          }
