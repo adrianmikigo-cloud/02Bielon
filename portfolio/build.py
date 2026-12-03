@@ -176,6 +176,10 @@ def build_media_feed(media_manifest: dict) -> list[dict]:
         for path in sorted(root.rglob("*"), key=lambda item: item.as_posix().lower()):
             if not path.is_file() or path.name.startswith("."):
                 continue
+            # Robocze cutouty studia są zasobami renderera, nie osobnymi
+            # pozycjami portfolio. Oryginalne ujęcia pozostają w feedzie.
+            if "studio-assets" in path.parts:
+                continue
             extension = path.suffix.lower()
             if extension not in MEDIA_TYPES:
                 continue

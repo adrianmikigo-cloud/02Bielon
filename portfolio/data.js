@@ -1,8 +1,8 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T15:58:43.402161+00:00",
+  "generatedAt": "2026-12-03T18:57:50.428712+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 76,
+    "directories": 78,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
@@ -1172,24 +1172,36 @@ window.PORTFOLIO_DATA = {
           "name": "index.html",
           "path": "BIELON_CHARACTER_STUDIO/index.html",
           "extension": "html",
-          "size": 4438
+          "size": 4741
         },
         {
           "name": "media-data.js",
           "path": "BIELON_CHARACTER_STUDIO/media-data.js",
           "extension": "js",
-          "size": 10329
+          "size": 10690
         },
         {
           "name": "README.md",
           "path": "BIELON_CHARACTER_STUDIO/README.md",
           "extension": "md",
-          "size": 1560,
-          "text": "# BIELON CHARACTER STUDIO\n\nBiblioteka produkcyjna oryginalnej animowanej postaci **Lukas Bielon —\nEkskluzywny Patus**, przygotowywana z dziewięciu fotografii `BielonIMG`.\n\n## Publiczny adres\n\n<https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/>\n\nStrona jest publikowana razem z portfolio przez workflow GitHub Pages.\nKażde nowe ujęcie dodane do katalogów character studio jest również wpisywane\ndo sekcji **Wszystkie multimedia** na stronie głównej portfolio.\n\n## Gotowe w pierwszych partiach\n\n- 9 widoków postaci w `01_CHARACTER_SHEET`,\n- 11 mimik w `02_FACE_EXPRESSIONS`,\n- publiczna galeria `index.html`,\n- style guide: `07_STYLE_GUIDE/STYLE_GUIDE.md`,\n- plan wszystkich assetów: `07_STYLE_GUIDE/generation_plan.json`,\n- dane galerii: `media-data.js`.\n\n## Aktualizacja po nowej partii\n\n1. Zapisz nowe obrazy w odpowiednim katalogu.\n2. Oznacz asset jako `done` w `07_STYLE_GUIDE/generation_plan.json`.\n3. Uruchom z katalogu głównego:\n\n   ```bash\n   python3 portfolio/build.py\n   ```\n\n4. Zacommituj obrazy, `media-data.js` oraz `portfolio/data.js`.\n5. Wypchnij zmianę do `main` — GitHub Actions od razu opublikuje nową wersję.\n\nNie zastępować brakujących assetów jednym zbiorczym obrazem. Plansze zbiorcze\nnależą wyłącznie do `08_PREVIEW`; pliki robocze dla Google Flow pozostają\nosobnymi ujęciami.\n\n## Ważne\n\nSceny z kategorii charytatywnej, luksusowej i futurystycznej są fikcyjnymi\nprojektami animowanymi. Nie dokumentują prawdziwych wydarzeń, sponsorów,\norganizacji ani osiągnięć Łukasza Bielona.\n"
+          "size": 2766,
+          "text": "# BIELON CHARACTER STUDIO\n\nBiblioteka produkcyjna oryginalnej animowanej postaci **Lukas Bielon —\nEkskluzywny Patus**, przygotowywana z dziewięciu fotografii `BielonIMG`.\n\n## Publiczny adres\n\n<https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/>\n\nStrona jest publikowana razem z portfolio przez workflow GitHub Pages.\nKażde nowe ujęcie dodane do katalogów character studio jest również wpisywane\ndo sekcji **Wszystkie multimedia** na stronie głównej portfolio.\n\n## Studio kreatywne\n\nAdres: <https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/studio.html>\n\nDziałające moduły:\n\n- 24 scenerie z miniaturem i opisami,\n- 28 ruchów i póz z sekwencją do ośmiu beatów,\n- 21 efektów oraz 12 ustawień kamery,\n- 12 strojów i dodatków z aktywnym identity lock,\n- 58 edytowalnych koncepcji z promptami i ulubionymi,\n- 9 szablonów intro/promo,\n- generatory promptów dla Google Flow, Kling, Runway, Veo, Seedance,\n  Leonardo AI, Krea AI i modelu uniwersalnego,\n- własny CUSTOM SCENE GENERATOR, RANDOM SCENE i RANDOM PROMPT,\n- lokalny animatic na kanonicznych cutoutach z odtwarzaniem,\n- eksport klatki PNG i animatyku WebM,\n- historia, zapisane projekty, ulubione, import/eksport JSON i prompt TXT,\n- opcjonalny endpoint zewnętrznego AI opisany w `07_STYLE_GUIDE/API_INTEGRATION.md`.\n\nBez API przycisk **GENERUJ PROJEKT** tworzy prompt, konfigurację, animatic\ni wpis historii. Nie udaje finalnego renderu AI. Finalny obraz lub wideo\nwymaga skonfigurowanego backendu/modelu zewnętrznego.\n\nDane projektów są przechowywane lokalnie w przeglądarce. Klucz API nie jest\nzapisywany w repozytorium ani eksporcie; pozostaje wyłącznie w sesji karty.\n\n## Gotowe w pierwszych partiach\n\n- 9 widoków postaci w `01_CHARACTER_SHEET`,\n- 11 mimik w `02_FACE_EXPRESSIONS`,\n- publiczna galeria `index.html`,\n- style guide: `07_STYLE_GUIDE/STYLE_GUIDE.md`,\n- plan wszystkich assetów: `07_STYLE_GUIDE/generation_plan.json`,\n- dane galerii: `media-data.js`.\n\n## Aktualizacja po nowej partii\n\n1. Zapisz nowe obrazy w odpowiednim katalogu.\n2. Oznacz asset jako `done` w `07_STYLE_GUIDE/generation_plan.json`.\n3. Uruchom z katalogu głównego:\n\n   ```bash\n   python3 portfolio/build.py\n   ```\n\n4. Zacommituj obrazy, `media-data.js` oraz `portfolio/data.js`.\n5. Wypchnij zmianę do `main` — GitHub Actions od razu opublikuje nową wersję.\n\nNie zastępować brakujących assetów jednym zbiorczym obrazem. Plansze zbiorcze\nnależą wyłącznie do `08_PREVIEW`; pliki robocze dla Google Flow pozostają\nosobnymi ujęciami.\n\n## Ważne\n\nSceny z kategorii charytatywnej, luksusowej i futurystycznej są fikcyjnymi\nprojektami animowanymi. Nie dokumentują prawdziwych wydarzeń, sponsorów,\norganizacji ani osiągnięć Łukasza Bielona.\n"
+        },
+        {
+          "name": "studio-data.js",
+          "path": "BIELON_CHARACTER_STUDIO/studio-data.js",
+          "extension": "js",
+          "size": 30493
+        },
+        {
+          "name": "studio.html",
+          "path": "BIELON_CHARACTER_STUDIO/studio.html",
+          "extension": "html",
+          "size": 17547
         }
       ],
-      "fileCount": 25,
-      "directFileCount": 3,
+      "fileCount": 37,
+      "directFileCount": 5,
       "directoryCount": 8
     },
     {
@@ -1409,6 +1421,13 @@ window.PORTFOLIO_DATA = {
       "directories": [],
       "files": [
         {
+          "name": "API_INTEGRATION.md",
+          "path": "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE/API_INTEGRATION.md",
+          "extension": "md",
+          "size": 2960,
+          "text": "# Integracja zewnętrznego generatora AI\n\nStudio działa lokalnie bez klucza API: buduje prompt, spina referencje,\nrenderuje animatic, zapisuje projekty oraz eksportuje PNG, WebM, JSON i TXT.\nFinalne generowanie obrazu lub wideo AI wymaga osobnego modelu.\n\n## Bezpieczeństwo\n\n- Nie umieszczaj kluczy dostawców w `studio.js`, `studio-data.js` ani w repozytorium.\n- W produkcji użyj własnego backendu, który przechowuje klucz po stronie serwera.\n- Endpoint musi obsługiwać HTTPS i CORS dla domeny GitHub Pages.\n- Klucz wpisany w panelu studia jest wysyłany jako `Authorization: Bearer …`\n  tylko do wskazanego endpointu i jest pamiętany wyłącznie w `sessionStorage`.\n- Endpoint jest zapisywany lokalnie; konfiguracja i eksport projektu nie zawierają klucza.\n\n## Żądanie\n\nStudio wysyła `POST` z `Content-Type: application/json`:\n\n```json\n{\n  \"prompt\": \"Pełny prompt produkcyjny z IDENTITY LOCK\",\n  \"negative_prompt\": \"Ograniczenia deformacji i zmiany tożsamości\",\n  \"references\": [\n    \"https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/01_CHARACTER_SHEET/01_front_full_body_everyday.png\",\n    \"https://adrianmikigo-cloud.github.io/02Bielon/multimedia%20bielon/zdjecia/BielonIMG/1.jpg\"\n  ],\n  \"config\": {\n    \"name\": \"Nowa scena Bielona\",\n    \"sceneId\": \"mma-studio\",\n    \"reference\": \"01_CHARACTER_SHEET/01_front_full_body_everyday.png\",\n    \"model\": \"google-flow\",\n    \"ratio\": \"16:9\",\n    \"duration\": 6,\n    \"custom\": \"Własny opis\",\n    \"motions\": [\"talk-camera\"],\n    \"effects\": [\"particles\"],\n    \"camera\": \"medium\",\n    \"outfit\": \"everyday\",\n    \"conceptId\": null\n  }\n}\n```\n\nTablica `references` zawiera model kanoniczny oraz wszystkie dziewięć zdjęć.\nBackend powinien pobrać te pliki i przekazać je do wybranego modelu jako\nreferencje postaci. Nie wolno zastępować ich samym opisem tekstowym.\n\n## Odpowiedź\n\nZalecany format:\n\n```json\n{\n  \"id\": \"job-123\",\n  \"status\": \"completed\",\n  \"url\": \"https://cdn.example.com/result.mp4\"\n}\n```\n\nStudio rozpoznaje także:\n\n- `{ \"image\": \"https://…/result.png\" }`,\n- `{ \"video\": \"https://…/result.mp4\" }`,\n- `{ \"output\": \"https://…/result\" }`,\n- `{ \"data\": [{ \"url\": \"https://…/result.png\" }] }`.\n\nDla zadań asynchronicznych backend powinien odpytywać dostawcę po swojej\nstronie i zwrócić gotowy URL dopiero po zakończeniu pracy. Nie należy zwracać\nklucza API ani prywatnych danych w odpowiedzi.\n\n## Minimalny przepływ backendu\n\n1. Zweryfikuj origin, użytkownika, limit żądań i rozmiar żądania.\n2. Pobierz prompt, negative prompt oraz listę referencji.\n3. Pobierz referencje wyłącznie z dozwolonych hostów.\n4. Wywołaj API wybranego dostawcy z kluczem zapisanym w sekrecie serwera.\n5. Zwróć publiczny lub podpisany URL wyniku.\n6. Dodaj moderację, logi błędów i politykę retencji zgodną z dostawcą.\n\nNazwy modeli w generatorze określają format i strukturę promptu. Nie oznaczają\nautomatycznie aktywnej integracji z danym dostawcą."
+        },
+        {
           "name": "generation_plan.json",
           "path": "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE/generation_plan.json",
           "extension": "json",
@@ -1419,12 +1438,12 @@ window.PORTFOLIO_DATA = {
           "name": "STYLE_GUIDE.md",
           "path": "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE/STYLE_GUIDE.md",
           "extension": "md",
-          "size": 4416,
-          "text": "# BIELON UNIVERSE — Character Style Guide\n\n## 1. Kanon postaci\n\n**Nazwa główna:** LUKAS BIELON  \n**Nazwa alternatywna:** BIELON MMA  \n**Hasło:** EKSKLUZYWNY PATUS\n\nŹródłem tożsamości jest dziewięć fotografii:\n\n- `multimedia bielon/zdjecia/BielonIMG/1.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/2.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/3.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/4.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/5.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/6.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/7.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/8.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/9.jpg`\n\nKanoniczny model:\n`01_CHARACTER_SHEET/01_front_full_body_everyday.png`\n\nKażde kolejne ujęcie musi używać modelu kanonicznego oraz fotografii jako\nreferencji. Nie wolno zastępować Łukasza genericznym mężczyzną, wyszczuplać go,\nodmładzać ani zmieniać fryzury, zarostu, tatuaży lub proporcji.\n\n## 2. Kierunek artystyczny\n\nOryginalny, profesjonalny serial animowany dla dorosłych:\n\n- ekspresyjna mimika i czytelny język sylwetki znane z sitcomów animowanych,\n- lekko futurystyczne akcenty graficzne i scenografia,\n- ciepły, komediowy charakter bez kopiowania istniejących postaci,\n- wyraźny kontur, kontrolowane деформаacje wyłącznie w mimice i kluczowych pozach,\n- naturalna anatomia dłoni, stóp, stawów i uzębienia,\n- bez realistycznego renderu skóry i bez efektu plástico/3D.\n\nNie kopiować bohaterów, kadrowania, strojów, scen ani znaków The Simpsons,\nFuturama lub innych istniejących produkcji.\n\n## 3. Paleta identyfikacyjna\n\n| Rola | Kolor | HEX |\n|---|---|---|\n| Bielon Red | czerwień energii i akcentów | `#E5322D` |\n| Midnight Ink | kontur i ciemne ubrania | `#17171C` |\n| Warm White | światło i sneakersy | `#F5F0E8` |\n| Future Cyan | technologia i TikTok Live | `#20C9D4` |\n| Championship Gold | zwycięstwo i detale premium | `#F5B942` |\n| Studio Gray | neutralne tło modeli | `#B9B5AE` |\n\nKolory skóry, włosów, zarostu i tatuaży pochodzą z referencji oraz modelu\nkanonicznego. Nie stosować żółtej skóry ani zmieniać kolorystyki między ujęciami.\n\n## 4. Ubiory\n\n1. **Everyday:** czarny T-shirt z małym czerwono-białym LB, grafitowe joggery,\n   biało-czerwone sneakersy, czarny wristband.\n2. **MMA:** czerwono-czarne spodenki bojowe bez marek, rękawice, ochraniacz,\n   stabilny wrestling/boxing footwork; bez krwi i kontuzji.\n3. **Training:** ciemny bezrękawnik, legginsy lub szorty, bandaże, butelka wody.\n4. **Party:** bordowa/czarna koszula, złoty łańcuch z LB, eleganckie spodnie.\n5. **Future:** grafitowy kombinezon z cyanowymi liniami, czerwony akcent LB.\n6. **Elegant:** dobrze skrojony czarny garnitur, ciemny T-shirt, czerwona poszetka.\n\n## 5. Osobowość w ruchu\n\nPozytywny showman i człowiek od zadań specjalnych: spontaniczny, towarzyski,\nenergiczny, odważny i autoironiczny. Ruch jest szeroki, czytelny i rytmiczny.\nBohater nigdy nie jest przedstawiany jako agresywny przestępca ani przedmiot\nwyśmiewania. W scenach sportowych jest zdyscyplinowany; w charytatywnych —\nserdeczny, spokojny i uważny.\n\n## 6. Zasady Google Flow\n\n- Jedno ujęcie = jeden osobny plik.\n- Nie doklejać podpisów, logo ani ramek do plików referencyjnych.\n- Zachować twarz, fryzurę, zarost, tatuaże, proporcje i kostium.\n- Mimika: ten sam kadr head-and-shoulders i neutralne tło.\n- Pozy: cała sylwetka, bez ucinania stóp i dłoni.\n- Storyboard: trzy osobne pliki — start, środek, koniec ruchu.\n- Sceny charytatywne są fikcyjnymi projektami, nie dokumentacją prawdziwych\n  wydarzeń ani deklaracją współpracy z realnymi organizacjami.\n- Obrazy referencyjne nie zawierają tekstu; typografię dodaje się w postprodukcji.\n\n## 7. Struktura\n\n- `01_CHARACTER_SHEET` — widoki i sylwetka.\n- `02_FACE_EXPRESSIONS` — 16 mimik.\n- `03_BODY_POSES` — 20 poz.\n- `04_ACTION_SEQUENCES` — fazy ruchu.\n- `05_ENVIRONMENTS` — MMA, TikTok, luksus, przygoda, charytatywność.\n- `06_GOOGLE_FLOW_REFERENCES` — 18 ujęć produkcyjnych.\n- `07_STYLE_GUIDE` — kanon, paleta i plan assetów.\n- `08_PREVIEW` — plansze zbiorcze i przeglądarka projektu.\n\n## 8. Status produkcji\n\nLimit generatora wynosi 10 obrazów AI na turę. Assety są dlatego produkowane\nw partiach. Plik `generation_plan.json` zawiera pełną listę, prompty i statusy.\nNie należy traktować niewygenerowanych pozycji jako ukończonych.\n"
+          "size": 5216,
+          "text": "# BIELON UNIVERSE — Character Style Guide\n\n## 1. Kanon postaci\n\n**Nazwa główna:** LUKAS BIELON  \n**Nazwa alternatywna:** BIELON MMA  \n**Hasło:** EKSKLUZYWNY PATUS\n\nŹródłem tożsamości jest dziewięć fotografii:\n\n- `multimedia bielon/zdjecia/BielonIMG/1.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/2.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/3.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/4.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/5.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/6.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/7.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/8.jpg`\n- `multimedia bielon/zdjecia/BielonIMG/9.jpg`\n\nKanoniczny model:\n`01_CHARACTER_SHEET/01_front_full_body_everyday.png`\n\nKażde kolejne ujęcie musi używać modelu kanonicznego oraz fotografii jako\nreferencji. Nie wolno zastępować Łukasza genericznym mężczyzną, wyszczuplać go,\nodmładzać ani zmieniać fryzury, zarostu, tatuaży lub proporcji.\n\n## 2. Kierunek artystyczny\n\nOryginalny, profesjonalny serial animowany dla dorosłych:\n\n- ekspresyjna mimika i czytelny język sylwetki znane z sitcomów animowanych,\n- lekko futurystyczne akcenty graficzne i scenografia,\n- ciepły, komediowy charakter bez kopiowania istniejących postaci,\n- wyraźny kontur, kontrolowane деформаacje wyłącznie w mimice i kluczowych pozach,\n- naturalna anatomia dłoni, stóp, stawów i uzębienia,\n- bez realistycznego renderu skóry i bez efektu plástico/3D.\n\nNie kopiować bohaterów, kadrowania, strojów, scen ani znaków The Simpsons,\nFuturama lub innych istniejących produkcji.\n\n## 3. Paleta identyfikacyjna\n\n| Rola | Kolor | HEX |\n|---|---|---|\n| Bielon Red | czerwień energii i akcentów | `#E5322D` |\n| Midnight Ink | kontur i ciemne ubrania | `#17171C` |\n| Warm White | światło i sneakersy | `#F5F0E8` |\n| Future Cyan | technologia i TikTok Live | `#20C9D4` |\n| Championship Gold | zwycięstwo i detale premium | `#F5B942` |\n| Studio Gray | neutralne tło modeli | `#B9B5AE` |\n\nKolory skóry, włosów, zarostu i tatuaży pochodzą z referencji oraz modelu\nkanonicznego. Nie stosować żółtej skóry ani zmieniać kolorystyki między ujęciami.\n\n## 4. Ubiory\n\n1. **Everyday:** czarny T-shirt z małym czerwono-białym LB, grafitowe joggery,\n   biało-czerwone sneakersy, czarny wristband.\n2. **MMA:** czerwono-czarne spodenki bojowe bez marek, rękawice, ochraniacz,\n   stabilny wrestling/boxing footwork; bez krwi i kontuzji.\n3. **Training:** ciemny bezrękawnik, legginsy lub szorty, bandaże, butelka wody.\n4. **Party:** bordowa/czarna koszula, złoty łańcuch z LB, eleganckie spodnie.\n5. **Future:** grafitowy kombinezon z cyanowymi liniami, czerwony akcent LB.\n6. **Elegant:** dobrze skrojony czarny garnitur, ciemny T-shirt, czerwona poszetka.\n\n## 5. Osobowość w ruchu\n\nPozytywny showman i człowiek od zadań specjalnych: spontaniczny, towarzyski,\nenergiczny, odważny i autoironiczny. Ruch jest szeroki, czytelny i rytmiczny.\nBohater nigdy nie jest przedstawiany jako agresywny przestępca ani przedmiot\nwyśmiewania. W scenach sportowych jest zdyscyplinowany; w charytatywnych —\nserdeczny, spokojny i uważny.\n\n## 6. Zasady Google Flow\n\n- Jedno ujęcie = jeden osobny plik.\n- Nie doklejać podpisów, logo ani ramek do plików referencyjnych.\n- Zachować twarz, fryzurę, zarost, tatuaże, proporcje i kostium.\n- Mimika: ten sam kadr head-and-shoulders i neutralne tło.\n- Pozy: cała sylwetka, bez ucinania stóp i dłoni.\n- Storyboard: trzy osobne pliki — start, środek, koniec ruchu.\n- Sceny charytatywne są fikcyjnymi projektami, nie dokumentacją prawdziwych\n  wydarzeń ani deklaracją współpracy z realnymi organizacjami.\n- Obrazy referencyjne nie zawierają tekstu; typografię dodaje się w postprodukcji.\n\n## 7. Struktura\n\n- `01_CHARACTER_SHEET` — widoki i sylwetka.\n- `02_FACE_EXPRESSIONS` — 16 mimik.\n- `03_BODY_POSES` — 20 poz.\n- `04_ACTION_SEQUENCES` — fazy ruchu.\n- `05_ENVIRONMENTS` — MMA, TikTok, luksus, przygoda, charytatywność.\n- `06_GOOGLE_FLOW_REFERENCES` — 18 ujęć produkcyjnych.\n- `07_STYLE_GUIDE` — kanon, paleta i plan assetów.\n- `08_PREVIEW` — plansze zbiorcze i przeglądarka projektu.\n- `08_PREVIEW/studio-assets/cutouts` — techniczne cutouty do lokalnego\n  animatyku. Nie są osobnymi pozycjami portfolio ani zamiennikami plików Flow.\n- `studio.html`, `studio-data.js` — interaktywne studio scen i promptów.\n\n## 8. Studio kreatywne i identity lock\n\nKreator używa kanonicznego modelu i dziewięciu fotografii jako pakietu\nreferencyjnego. Zmiana sceny, ruchu, kamery lub ubioru nie może zmieniać\ntożsamości. Lokalny renderer jest animatikiem kompozycyjnym — nie zastępuje\nfinalnego renderu AI i nie może tworzyć zastępczej, generycznej postaci.\n\nKażdy prompt zawiera identity lock, opis sceny, sekwencję ruchu, zasady mimiki\ni anatomii, garderobę, kamerę, światło, efekty, czas, format oraz negative prompt.\nSceny charytatywne są zawsze oznaczane jako fikcyjne.\n\n## 9. Status produkcji\n\nLimit generatora wynosi 10 obrazów AI na turę. Assety są dlatego produkowane\nw partiach. Plik `generation_plan.json` zawiera pełną listę, prompty i statusy.\nNie należy traktować niewygenerowanych pozycji jako ukończonych.\n"
         }
       ],
-      "fileCount": 2,
-      "directFileCount": 2,
+      "fileCount": 3,
+      "directFileCount": 3,
       "directoryCount": 0
     },
     {
@@ -1435,11 +1454,13 @@ window.PORTFOLIO_DATA = {
       "kind": "directory",
       "hasIndex": false,
       "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
+      "directories": [
+        "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets"
+      ],
       "files": [],
-      "fileCount": 0,
+      "fileCount": 9,
       "directFileCount": 0,
-      "directoryCount": 0
+      "directoryCount": 1
     },
     {
       "path": "multimedia bielon/wideo",
@@ -3233,6 +3254,22 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 3
     },
     {
+      "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets",
+      "name": "studio-assets",
+      "title": "studio-assets",
+      "description": "Katalog studio-assets: 9 plików i 1 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "BIELON_CHARACTER_STUDIO/08_PREVIEW",
+      "directories": [
+        "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts"
+      ],
+      "files": [],
+      "fileCount": 9,
+      "directFileCount": 0,
+      "directoryCount": 1
+    },
+    {
       "path": "multimedia bielon/wideo/animacje-zdjec",
       "name": "animacje-zdjec",
       "title": "Animacje zdjęć",
@@ -3548,6 +3585,75 @@ window.PORTFOLIO_DATA = {
       ],
       "fileCount": 14,
       "directFileCount": 14,
+      "directoryCount": 0
+    },
+    {
+      "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts",
+      "name": "cutouts",
+      "title": "cutouts",
+      "description": "Katalog cutouts: 9 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets",
+      "directories": [],
+      "files": [
+        {
+          "name": "01_front_full_body_everyday.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/01_front_full_body_everyday.png",
+          "extension": "png",
+          "size": 829532
+        },
+        {
+          "name": "02_back_full_body.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/02_back_full_body.png",
+          "extension": "png",
+          "size": 894216
+        },
+        {
+          "name": "03_left_profile.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/03_left_profile.png",
+          "extension": "png",
+          "size": 921472
+        },
+        {
+          "name": "04_right_profile.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/04_right_profile.png",
+          "extension": "png",
+          "size": 866093
+        },
+        {
+          "name": "05_three_quarter_view.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/05_three_quarter_view.png",
+          "extension": "png",
+          "size": 918818
+        },
+        {
+          "name": "06_high_angle_top_view.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/06_high_angle_top_view.png",
+          "extension": "png",
+          "size": 701868
+        },
+        {
+          "name": "07_low_angle_bottom_view.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/07_low_angle_bottom_view.png",
+          "extension": "png",
+          "size": 928164
+        },
+        {
+          "name": "08_natural_stance.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/08_natural_stance.png",
+          "extension": "png",
+          "size": 919575
+        },
+        {
+          "name": "09_dynamic_silhouette.png",
+          "path": "BIELON_CHARACTER_STUDIO/08_PREVIEW/studio-assets/cutouts/09_dynamic_silhouette.png",
+          "extension": "png",
+          "size": 1157815
+        }
+      ],
+      "fileCount": 9,
+      "directFileCount": 9,
       "directoryCount": 0
     }
   ]
