@@ -1,0 +1,95 @@
+{
+  "id": "24_gta_mission_passed",
+  "title": "EXTRA #14: GTA MISJA",
+  "subtitle": "Styl plakatu GTA: 5 gwiazdek, licznik $999 999 & MISJA ZALICZONA! (96 BPM)",
+  "style": "Seria 4 EXTRA — GTA 5-Star Respect Edit",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 96.0,
+  "audio_style": "gta_westcoast",
+  "export_file": "exports/24_GTA_MISSION_PASSED.mp4",
+  "cover_file": "exports/24_GTA_MISSION_PASSED_cover.jpg",
+  "audio_file": "audio_mixes/24_gta_mission_passed.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–4.2s",
+      "photo": "BielonIMG/9.jpg",
+      "fx": "Malarski filtr GTA + 1 gwiazdka + licznik gotówki",
+      "text": "MISJA: PRZEJĄĆ GALĘ"
+    },
+    {
+      "time": "4.2–8.4s",
+      "photo": "BielonIMG/4.jpg",
+      "fx": "3 gwiazdki poszukiwań + $450 000",
+      "text": "POZIOM POSZUKIWAŃ: 3 GWIAZDKI"
+    },
+    {
+      "time": "8.4–12.6s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Pełne 5 ZŁOTYCH GWIAZDEK + $999 999",
+      "text": "5 GWIAZDEK • MAX HYPE!"
+    },
+    {
+      "time": "12.6–16.8s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Kadr plakatu GTA na gali",
+      "text": "CAŁE MIASTO PATRZY!"
+    },
+    {
+      "time": "16.8–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Kultowe złote zakończenie misji!",
+      "text": "MISJA ZALICZONA! • SZACUNEK +9999"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "ping",
+      "gain": 0.85
+    },
+    {
+      "time_s": 4.2,
+      "sfx": "impact-bass-1",
+      "gain": 0.9
+    },
+    {
+      "time_s": 8.4,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 12.6,
+      "sfx": "whoosh",
+      "gain": 0.85
+    },
+    {
+      "time_s": 16.8,
+      "sfx": "chime",
+      "gain": 0.98
+    },
+    {
+      "time_s": 16.9,
+      "sfx": "sparkle",
+      "gain": 0.9
+    }
+  ]
+}

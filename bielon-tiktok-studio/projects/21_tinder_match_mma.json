@@ -1,0 +1,100 @@
+{
+  "id": "21_tinder_match_mma",
+  "title": "EXTRA #11: FIGHTMATCH",
+  "subtitle": "Apka swipe: odrzucenie chillu → SUPER LIKE → IT'S A FIGHT!! (126 BPM)",
+  "style": "Seria 4 EXTRA — Swipe App Match UI",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 126.0,
+  "audio_style": "match_pop",
+  "export_file": "exports/21_TINDER_MATCH_MMA.mp4",
+  "cover_file": "exports/21_TINDER_MATCH_MMA_cover.jpg",
+  "audio_file": "audio_mixes/21_tinder_match_mma.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–3.6s",
+      "photo": "BielonIMG/8.jpg",
+      "fx": "Przesunięcie w lewo (NIE DZIŚ!) na spokojnym wieczorze",
+      "text": "FIGHTMATCH: SPOKOJNY WIECZÓR → NIE DZIŚ!"
+    },
+    {
+      "time": "3.6–7.2s",
+      "photo": "BielonIMG/9.jpg",
+      "fx": "Przesunięcie w lewo na lekkim sparingu",
+      "text": "LEKKI SPARING → NIE DZIŚ!"
+    },
+    {
+      "time": "7.2–10.6s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Niebieski SUPER LIKE! na karcie Lukas Bielon",
+      "text": "LUKAS BIELON, 99 → SUPER LIKE!"
+    },
+    {
+      "time": "10.6–18.2s",
+      "photo": "BielonIMG/2 → 3",
+      "fx": "Fala uderzeniowa + 100% dopasowania do klatki",
+      "text": "IT'S A FIGHT!! • 100% DOPASOWANIA"
+    },
+    {
+      "time": "18.2–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Konfetti + finał Main Event",
+      "text": "LUKAS BIELON • SUPER LIKE MAIN EVENT"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 2.1,
+      "sfx": "whoosh-short",
+      "gain": 0.9
+    },
+    {
+      "time_s": 5.7,
+      "sfx": "whoosh-short",
+      "gain": 0.9
+    },
+    {
+      "time_s": 9.3,
+      "sfx": "sparkle",
+      "gain": 0.95
+    },
+    {
+      "time_s": 10.6,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    },
+    {
+      "time_s": 14.5,
+      "sfx": "pop",
+      "gain": 0.9
+    },
+    {
+      "time_s": 18.2,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 18.4,
+      "sfx": "chime",
+      "gain": 0.85
+    }
+  ]
+}

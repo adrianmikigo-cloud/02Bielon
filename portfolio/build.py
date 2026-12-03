@@ -67,7 +67,7 @@ TITLES = {
     "skills/strony-www": "Skill: strony WWW",
     "skills/web-deploy": "Skill: publikacja stron",
     "skills/web-quality": "Skill: jakość stron",
-    "bielon-tiktok-studio": "BIELON MMA — TikTok Studio (20 montaży 9:16 + 10 EXTRA)",
+    "bielon-tiktok-studio": "BIELON MMA — TikTok Studio (30 montaży 9:16 + 20 EXTRA)",
     "bielon-tiktok-studio/exports": "Gotowe eksporty MP4 (1080×1920)",
     "bielon-tiktok-studio/projects": "Projekty montażowe JSON",
     "bielon-tiktok-studio/audio_mixes": "Ścieżki dźwiękowe MP3",
@@ -101,10 +101,10 @@ DESCRIPTIONS = {
     "skills/strony-www": "Instrukcje budowy responsywnych stron i portfolio w HTML, CSS i JavaScript.",
     "skills/web-deploy": "Publikacja statycznych stron na GitHub Pages i Vercelu.",
     "skills/web-quality": "Audyt HTML, CSS, JavaScript, dostępności, SEO i responsywności.",
-    "bielon-tiktok-studio": "20 gotowych montaży pionowych 1080×1920 — Seria 1 (01–05), Seria 2 (06–10) oraz 10 niespodzianek EXTRA (11–20): Magazyn 3D, iPhone POV, Wanted, Winyl, Multiwersum, Karta 99 OVR, Serial BIELON+, Kamery CCTV, Jackpot 777 i Gazeta Dnia.",
-    "bielon-tiktok-studio/exports": "Dwadzieścia gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
-    "bielon-tiktok-studio/projects": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 20 montaży.",
-    "bielon-tiktok-studio/audio_mixes": "Zmasterowane ścieżki audio MP3 w 20 unikalnych gatunkach muzycznych.",
+    "bielon-tiktok-studio": "30 gotowych montaży pionowych 1080×1920 — 5 serii (w tym 20 niespodzianek EXTRA: Magazyn 3D, iPhone POV, Wanted, Winyl, Multiwersum, Karta 99 OVR, Serial BIELON+, CCTV, Jackpot 777, Gazeta, FightMatch, Blue Screen, Paszport VIP, GTA Misja, Polaroidy, Termowizja, TikTok LIVE, Huragan, Matrix i Muzeum #30).",
+    "bielon-tiktok-studio/exports": "Trzydzieści gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
+    "bielon-tiktok-studio/projects": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 30 montaży.",
+    "bielon-tiktok-studio/audio_mixes": "Zmasterowane ścieżki audio MP3 w 30 unikalnych gatunkach muzycznych.",
     "bielon-tiktok-studio/src": "Modularny silnik animacji 2.5D Parallax, typografii kinetycznej, efektów komiksowych i syntezy audio.",
 }
 
