@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Bielon — multimedia, strony i katalogi</title>
+  <meta name="description" content="Proste portfolio Łukasza „Lukasa” Bielona: multimedia, gotowe rolki, strony internetowe i katalogi projektów w jednym miejscu.">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Portfolio Bielon — wszystko w jednym miejscu">
+  <meta property="og:description" content="Multimedia, strony internetowe i kolejne katalogi przedstawione jako czytelne karty portfolio.">
+  <meta property="og:image" content="multimedia%20bielon/podglad-zdjec.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e5322d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' font-family='Arial' font-weight='700' fill='white'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="portfolio/data.js"></script>
+  <script defer src="assets/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#kolekcje">Przejdź do katalogu portfolio</a>
+
+  <header class="site-header" id="top">
+    <div class="shell site-header__inner">
+      <a class="brand" href="#top" aria-label="Portfolio Bielon — strona główna">
+        <span class="brand__mark" aria-hidden="true">B</span>
+        <span class="brand__text">PORTFOLIO <b>BIELON</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Otwórz menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Nawigacja główna">
+        <a href="#kolekcje">Kolekcje</a>
+        <a href="#katalog">Katalogi</a>
+        <a href="#strony">Strony WWW</a>
+        <a class="site-nav__cta" href="multimedia%20bielon/index.html">Multimedia <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span></span> KATALOG PROJEKTÓW · 02BIELON</p>
+          <h1 id="hero-title">Wszystko.<br><em>W jednym miejscu.</em></h1>
+          <p class="hero__lead">Proste portfolio bez zbędnych zakładek. Multimedia otwierają czytelną galerię, strony internetowe uruchamiają się jako strony, a każdy kolejny katalog ma własny podgląd.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="multimedia%20bielon/index.html">Zobacz multimedia <span aria-hidden="true">→</span></a>
+            <a class="button button--ghost" href="#katalog">Przeglądaj katalogi</a>
+          </div>
+        </div>
+        <a class="hero__visual" href="multimedia%20bielon/index.html" aria-label="Otwórz galerię multimediów Bielon">
+          <img src="multimedia%20bielon/podglad-zdjec.jpg" alt="Stykówka zdjęć i grafik Łukasza Bielona" width="1264" height="1504">
+          <span class="hero__visual-shade" aria-hidden="true"></span>
+          <span class="hero__visual-top"><span class="status-dot"></span> KOLEKCJA GŁÓWNA</span>
+          <span class="hero__visual-caption">
+            <span>MULTIMEDIA BIELON</span>
+            <strong>Zdjęcia · wideo · rolki</strong>
+            <span class="hero__visual-link">Otwórz galerię <b aria-hidden="true">↗</b></span>
+          </span>
+        </a>
+      </div>
+      <div class="shell hero__stats" aria-label="Statystyki portfolio">
+        <div><strong id="stat-media">37</strong><span>pozycji multimedialnych</span></div>
+        <div><strong id="stat-videos">5</strong><span>plików wideo</span></div>
+        <div><strong id="stat-directories">—</strong><span>katalogów w portfolio</span></div>
+        <div><strong id="stat-skills">77</strong><span>skilli i dodatków</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="kolekcje" aria-labelledby="collections-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> NAJWAŻNIEJSZE</p>
+            <h2 id="collections-title">Kolekcje</h2>
+          </div>
+          <p>Każda kolekcja otwiera się jako osobna, prosta strona.</p>
+        </div>
+        <div class="collection-grid" id="collectionGrid"></div>
+        <noscript><p class="notice">Włącz JavaScript, aby zobaczyć automatycznie wygenerowany katalog.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section--line" id="katalog" aria-labelledby="catalog-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> KOLEJNO</p>
+            <h2 id="catalog-title">Wszystkie katalogi</h2>
+          </div>
+          <p>Od głównych kolekcji po pojedyncze foldery z materiałami.</p>
+        </div>
+        <div class="directory-list" id="directoryList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="strony" aria-labelledby="websites-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> URUCHOM</p>
+            <h2 id="websites-title">Strony internetowe</h2>
+          </div>
+          <p>Katalog z plikiem <code>index.html</code> otwiera się bezpośrednio jako strona.</p>
+        </div>
+        <div class="website-grid" id="websiteGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__inner">
+      <a class="brand brand--footer" href="#top">
+        <span class="brand__mark" aria-hidden="true">B</span>
+        <span class="brand__text">PORTFOLIO <b>BIELON</b></span>
+      </a>
+      <p>Multimedia, strony i katalogi projektów.</p>
+      <p>© <span id="year"></span> · <a href="https://github.com/adrianmikigo-cloud/02Bielon">02Bielon</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

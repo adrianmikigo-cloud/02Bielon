@@ -1,0 +1,112 @@
+[Script Info]
+; Wygenerowane automatycznie przez w10/scripts/caption_core.py
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Roll,Oswald,132,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1.2,0,1,7.0,2.8,5,54,54,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.82,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}NO{\c&H00FFFFFF&} {\c&H00FFFFFF&}NIC{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.80,0:00:01.96,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}CZAS{\c&H00FFFFFF&} {\c&H00FFFFFF&}WYJAŚNIĆ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.94,0:00:03.53,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}PEWNĄ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.94,0:00:03.53,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}CIEKAWOSTKĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.34,0:00:05.19,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}PAWEŁEK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.34,0:00:05.19,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}BOMBA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.84,0:00:06.58,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KOLEGO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.56,0:00:07.49,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H002D2DFF&}{\fscx118\fscy118\t(0,150,\fscx100\fscy100)}BOISZ{\c&H00FFFFFF&} {\c&H00FFFFFF&}SIĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.47,0:00:08.51,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&} {\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}MMA?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.52,0:00:10.26,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}NIE{\c&H00FFFFFF&} {\c&H00FFFFFF&}CHCESZ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.24,0:00:11.18,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.24,0:00:11.18,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H002D2DFF&}{\fscx118\fscy118\t(0,150,\fscx100\fscy100)}WALCZYĆ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.16,0:00:12.03,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}W{\c&H00FFFFFF&} {\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}MMA{\c&H00FFFFFF&} {\c&H00FFFFFF&}GDZIE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.01,0:00:13.29,Roll,,0,0,0,,{\pos(540,1379)\fs128\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}BYŁO{\c&H00FFFFFF&} {\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}DOGADANE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.01,0:00:13.29,Roll,,0,0,0,,{\pos(540,1501)\fs128\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}MMA?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.94,0:00:15.49,Roll,,0,0,0,,{\pos(540,1378)\fs130\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}6{\c&H00FFFFFF&} {\c&H00FFFFFF&}PAŹDZIERNIKA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.94,0:00:15.49,Roll,,0,0,0,,{\pos(540,1502)\fs130\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.47,0:00:17.03,Roll,,0,0,0,,{\pos(540,1383)\fs120\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}MIAŁEM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.47,0:00:17.03,Roll,,0,0,0,,{\pos(540,1497)\fs120\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ROZMOWĘ{\c&H00FFFFFF&} {\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.01,0:00:18.36,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}Z{\c&H00FFFFFF&} {\c&H00FFFFFF&}PREZESEM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.01,0:00:18.36,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}BEZIM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.43,0:00:20.30,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}WRZUCĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.43,0:00:20.30,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}SCREENY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.28,0:00:21.10,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ŻEBY{\c&H00FFFFFF&} {\c&H00FFFFFF&}NIE{\c&H00FFFFFF&} {\c&H00FFFFFF&}BYŁO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.08,0:00:21.37,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ŻE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.24,0:00:22.35,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}Z{\c&H00FFFFFF&} {\c&H00FFFFFF&}MORDY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.24,0:00:22.35,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ROBIĘ{\c&H00FFFFFF&} {\c&H00FFFFFF&}DUPĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.13,0:00:32.85,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}TAKŻE{\c&H00FFFFFF&} {\c&H00FFFFFF&}MAM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.83,0:00:33.85,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}DOGADANE{\c&H00FFFFFF&} {\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}MMA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.81,0:00:34.67,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}RZUCAŁEŚ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.65,0:00:35.26,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.24,0:00:36.35,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}KILOGRAMAMI{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.33,0:00:37.13,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}RZUCAŁEŚ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.09,0:00:37.60,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}TYM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.58,0:00:38.67,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}FORMUŁAMI{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.65,0:00:40.62,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}WIĘC{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.65,0:00:40.62,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ZGODZIŁEM{\c&H00FFFFFF&} {\c&H00FFFFFF&}SIĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.60,0:00:41.33,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.33,0:00:42.96,Roll,,0,0,0,,{\pos(540,1384)\fs118\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}NA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.33,0:00:42.96,Roll,,0,0,0,,{\pos(540,1496)\fs118\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}DZIEWIĘĆDZIESIĄT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.94,0:00:43.79,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}KILO{\c&H00FFFFFF&} {\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}MMA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.45,0:00:45.91,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}A{\c&H00FFFFFF&} {\c&H00FFFFFF&}TERAZ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.89,0:00:46.26,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.24,0:00:46.70,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}NAGLE{\c&H00FFFFFF&} {\c&H00FFFFFF&}CI{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.68,0:00:47.54,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}SIĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.68,0:00:47.54,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ODWIEDZIAŁO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.52,0:00:48.40,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}BO{\c&H00FFFFFF&} {\c&H00FFFFFF&}SIĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.52,0:00:48.40,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H002D2DFF&}{\fscx118\fscy118\t(0,150,\fscx100\fscy100)}OBSRAŁEŚ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.33,0:00:49.73,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}TAKŻE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.71,0:00:50.48,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}NIE{\c&H00FFFFFF&} {\c&H00FFFFFF&}MAM{\c&H00FFFFFF&} {\c&H00FFFFFF&}NIC{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.46,0:00:51.96,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}WIĘCEJ{\c&H00FFFFFF&} {\c&H00FFFFFF&}DO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.46,0:00:51.96,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}POWIEDZENIA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:52.34,0:00:53.63,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}JESTEŚ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:52.34,0:00:53.63,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ZWYKŁYM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:53.61,0:00:54.19,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:54.17,0:00:55.73,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H002D2DFF&}{\fscx118\fscy118\t(0,150,\fscx100\fscy100)}WYDYGAŃCEM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:54.17,0:00:55.73,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}I{\c&H00FFFFFF&} {\c&H00FFFFFF&}TYLE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:56.03,0:00:56.83,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H002D2DFF&}{\fscx118\fscy118\t(0,150,\fscx100\fscy100)}BOISZ{\c&H00FFFFFF&} {\c&H00FFFFFF&}SIĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:56.81,0:00:57.33,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:57.31,0:00:58.99,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}FORMUŁY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:57.31,0:00:58.99,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}MMA{\c&H00FFFFFF&} {\c&H00FFFFFF&}DZIĘKUJĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:59.50,0:01:00.67,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}POWIEDZIAŁEŚ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:59.50,0:01:00.67,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}DZISIAJ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:00.65,0:01:01.03,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:01:01.01,0:01:01.66,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ZADZWONIŁEŚ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:01.64,0:01:03.19,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}DO{\c&H00FFFFFF&} {\c&H00FFFFFF&}FEDERACJI{\c&H00FFFFFF&} {\c&H00FFFFFF&}I{\c&H00FFFFFF&}
+Dialogue: 0,0:01:01.64,0:01:03.19,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}POWIEDZIAŁEŚ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:03.15,0:01:03.78,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ŻE{\c&H00FFFFFF&} {\c&H00FFFFFF&}JEŚLI{\c&H00FFFFFF&}
+Dialogue: 0,0:01:03.76,0:01:04.26,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}MA{\c&H00FFFFFF&} {\c&H00FFFFFF&}BYĆ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:04.24,0:01:05.03,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H0000D4FF&}{\fscx112\fscy112\t(0,140,\fscx100\fscy100)}MMA{\c&H00FFFFFF&} {\c&H00FFFFFF&}TO{\c&H00FFFFFF&} {\c&H00FFFFFF&}TY{\c&H00FFFFFF&}
+Dialogue: 0,0:01:05.57,0:01:06.61,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ODMAWIASZ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:05.57,0:01:06.61,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}WALKI{\c&H00FFFFFF&}
+Dialogue: 0,0:01:06.59,0:01:06.99,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}TAKŻE{\c&H00FFFFFF&}
+Dialogue: 0,0:01:06.95,0:01:07.98,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}DZIĘKUJEMY{\c&H00FFFFFF&} {\c&H00FFFFFF&}CI{\c&H00FFFFFF&}
+Dialogue: 0,0:01:07.96,0:01:08.72,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}POKAZAŁEŚ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:08.70,0:01:08.95,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ŻE{\c&H00FFFFFF&}
+Dialogue: 0,0:01:08.91,0:01:09.71,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}WYDMUSZKI{\c&H00FFFFFF&}
+Dialogue: 0,0:01:08.91,0:01:09.71,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:01:09.69,0:01:10.56,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}MASZ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:09.69,0:01:10.56,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ZAMIAST{\c&H00FFFFFF&} {\c&H002D2DFF&}{\fscx118\fscy118\t(0,150,\fscx100\fscy100)}JAJ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:11.00,0:01:11.59,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}I{\c&H00FFFFFF&} {\c&H00FFFFFF&}TYLE{\c&H00FFFFFF&}
+Dialogue: 0,0:01:11.56,0:01:12.71,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}BAW{\c&H00FFFFFF&} {\c&H00FFFFFF&}SIĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:11.56,0:01:12.71,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}DOBRZE{\c&H00FFFFFF&}
+Dialogue: 0,0:01:12.69,0:01:13.01,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}MAM{\c&H00FFFFFF&}
+Dialogue: 0,0:01:12.97,0:01:13.39,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}NADZIEJĘ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:13.36,0:01:13.86,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}ŻE{\c&H00FFFFFF&} {\c&H00FFFFFF&}JUŻ{\c&H00FFFFFF&} {\c&H00FFFFFF&}NIKT{\c&H00FFFFFF&}
+Dialogue: 0,0:01:13.84,0:01:14.38,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&} {\c&H00FFFFFF&}Z{\c&H00FFFFFF&} {\c&H00FFFFFF&}TOBĄ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:14.36,0:01:15.16,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}NIE{\c&H00FFFFFF&} {\c&H00FFFFFF&}BĘDZIE{\c&H00FFFFFF&}
+Dialogue: 0,0:01:14.36,0:01:15.16,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H002D2DFF&}{\fscx118\fscy118\t(0,150,\fscx100\fscy100)}WALCZYŁ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:15.48,0:01:16.27,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}A{\c&H00FFFFFF&} {\c&H00FFFFFF&}JEDYNE{\c&H00FFFFFF&} {\c&H00FFFFFF&}WALKI{\c&H00FFFFFF&}
+Dialogue: 0,0:01:16.25,0:01:16.91,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}CO{\c&H00FFFFFF&} {\c&H00FFFFFF&}SE{\c&H00FFFFFF&} {\c&H00FFFFFF&}MOŻESZ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:16.87,0:01:17.51,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&} {\c&H00FFFFFF&}ZROBIĆ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:17.49,0:01:17.78,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}TO{\c&H00FFFFFF&}
+Dialogue: 0,0:01:17.62,0:01:18.28,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}W{\c&H00FFFFFF&} {\c&H00FFFFFF&}KIŚLU{\c&H00FFFFFF&} {\c&H00FFFFFF&}KURWA{\c&H00FFFFFF&}
+Dialogue: 0,0:01:18.62,0:01:19.04,Roll,,0,0,0,,{\pos(540,1440)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}I{\c&H00FFFFFF&} {\c&H00FFFFFF&}TYLE{\c&H00FFFFFF&}
+Dialogue: 0,0:01:19.02,0:01:19.80,Roll,,0,0,0,,{\pos(540,1377)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}NIE{\c&H00FFFFFF&}
+Dialogue: 0,0:01:19.02,0:01:19.80,Roll,,0,0,0,,{\pos(540,1503)\fs132\fad(90,70)\fscx107\fscy107\t(0,120,\fscx100\fscy100)}{\c&H00FFFFFF&}POZDRAWIAM{\c&H00FFFFFF&}
