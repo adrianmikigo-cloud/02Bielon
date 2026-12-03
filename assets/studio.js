@@ -47,7 +47,7 @@
     saved: storage.get(KEYS.saved, []),
     history: storage.get(KEYS.history, []),
     favorites: new Set(storage.get(KEYS.favorites, [])),
-    ui: { sceneFilter: 'Wszystkie', conceptFilter: 'Wszystkie', favoritesOnly: false, sceneSearch: '', motionSearch: '', conceptSearch: '' },
+    ui: { sceneFilter: 'Wszystkie', conceptFilter: 'Wszystkie', artworkFilter: 'Wszystkie', favoritesOnly: false, sceneSearch: '', motionSearch: '', conceptSearch: '' },
     playing: false, recording: false, playOffset: 0, playStarted: 0, currentView: 'builder', dirty: true
   };
   if (!state.prompt) state.prompt = buildPrompt(state.config);
@@ -62,7 +62,7 @@
     if (!byId(data.scenes, config.sceneId)) config.sceneId = defaultConfig.sceneId;
     if (!data.references.views.some((item) => item.file === config.reference)) config.reference = defaultConfig.reference;
     if (!byId(data.models, config.model)) config.model = defaultConfig.model;
-    if (!['16:9', '9:16', '1:1', '4:5'].includes(config.ratio)) config.ratio = '16:9';
+    if (!['16:9', '9:16', '1:1', '4:5', '2:3'].includes(config.ratio)) config.ratio = '16:9';
     config.duration = clamp(Number(config.duration) || 6, 2, 20);
     config.name = String(config.name || defaultConfig.name).slice(0, 80);
     config.custom = String(config.custom || '').slice(0, 4000);
@@ -195,9 +195,10 @@
       motion: ['MODUŁ 03 · CHOREOGRAFIA', 'Ruch i pozy', 'Łącz do ośmiu ruchów w jedną sekwencję. Kolejność steruje beatami i promptem.'],
       effects: ['MODUŁ 04 · OBRAZ', 'Efekty i kamera', 'Włączaj efekty, sprawdzaj je w podglądzie i wybierz filmowy sposób kadrowania.'],
       outfits: ['MODUŁ 05 · GARDEROBA', 'Ubrania i dodatki', 'Zmieniaj strój bez naruszania kanonu twarzy, sylwetki i tatuaży.'],
-      concepts: ['MODUŁ 06 · BIBLIOTEKA', '58 gotowych koncepcji', 'Filtruj, edytuj, kopiuj i zapisuj ulubione sceny. Każda ma własny prompt i konfigurację.'],
-      promos: ['MODUŁ 07 · FORMATY', 'Intro i sceny promocyjne', 'Dziewięć edytowalnych formatów: wejścia, zapowiedzi, intro, treningi, humor, wywiady i pionowe social video.'],
-      projects: ['MODUŁ 08 · PROJEKTY', 'Historia i eksport', 'Zapisuj konfiguracje, przywracaj projekty, eksportuj JSON i prompt. Dane pozostają w tej przeglądarce.']
+      concepts: ['MODUŁ 06 · BIBLIOTEKA', '80 gotowych koncepcji', 'Filtruj, edytuj, kopiuj i zapisuj ulubione sceny. Każda ma własny prompt i konfigurację.'],
+      promos: ['MODUŁ 07 · FORMATY', 'Intro i sceny promocyjne', 'Piętnaście edytowalnych formatów: wejścia, intro, treningi, humor, wywiady, tapety, plakaty i lookbook.'],
+      artworks: ['MODUŁ 08 · KOLEKCJA PROMO', 'Plakaty, tapety i lookbook', 'Dziesięć gotowych materiałów high-res. Pobieraj osobne pliki albo wczytaj ich konfigurację do kreatora.'],
+      projects: ['MODUŁ 09 · PROJEKTY', 'Historia i eksport', 'Zapisuj konfiguracje, przywracaj projekty, eksportuj JSON i prompt. Dane pozostają w tej przeglądarce.']
     }[view];
     $('#viewKicker').textContent = copy[0];
     $('#viewTitle').textContent = copy[1];
@@ -265,7 +266,7 @@
   }
 
   function renderCameras() {
-    const icons = ['◉', '◐', '▯', '▱', '△', '▽', 'FRONT', 'SIDE', 'TRACK', 'ZOOM', '360°', 'CINEMA'];
+    const icons = ['◉', '◐', '▯', '▱', '△', '▽', 'FRONT', 'SIDE', 'TRACK', 'ZOOM', '360°', 'CINEMA', 'DRONE', 'OTS', 'MACRO'];
     $('#cameraGrid').innerHTML = data.cameras.map((camera, index) => `<article class="asset-card camera-card" aria-selected="${state.config.camera === camera.id}">
       <div class="camera-card__frame" aria-hidden="true">${icons[index]}</div><h3>${escapeHtml(camera.name)}</h3><p>${escapeHtml(camera.description)}</p>
       <div class="asset-card__actions"><button class="studio-button ${state.config.camera === camera.id ? 'studio-button--primary' : ''}" type="button" data-action="select-camera" data-id="${camera.id}">${state.config.camera === camera.id ? 'Aktywna kamera' : 'Wybierz ujęcie'}</button></div>
@@ -277,6 +278,14 @@
       <div class="outfit-card__swatch" aria-hidden="true"></div><div><h3>${escapeHtml(outfit.name)}</h3><p>${escapeHtml(outfit.description)}</p>
       <div class="asset-card__actions"><button class="studio-button ${state.config.outfit === outfit.id ? 'studio-button--primary' : ''}" type="button" data-action="select-outfit" data-id="${outfit.id}">${state.config.outfit === outfit.id ? 'Wybrany' : 'Wybierz'}</button></div></div>
     </article>`).join('');
+  }
+
+  function renderLooks() {
+    $('#lookGrid').innerHTML = data.looks.map((look) => {
+      const outfit = byId(data.outfits, look.outfit);
+      return `<article class="asset-card look-card"><div class="asset-card__body"><p class="asset-card__eyebrow">${escapeHtml(look.category)} · ${escapeHtml(outfit.name)}</p><h3>${escapeHtml(look.name)}</h3><p>${escapeHtml(look.description)}</p>
+        <div class="asset-card__actions"><button class="studio-button" type="button" data-action="use-look" data-id="${look.id}">Wczytaj look</button></div></div></article>`;
+    }).join('');
   }
 
   function renderConcepts() {
@@ -307,6 +316,18 @@
       return `<article class="asset-card">${sceneThumb(scene)}<div class="asset-card__body"><p class="asset-card__eyebrow">${escapeHtml(promo.category)} · ${promo.duration}s · ${promo.ratio}</p><h3>${escapeHtml(promo.name)}</h3><p>${promo.motion.length} beaty ruchu · ${promo.effect.length} efekty · ${escapeHtml(cameraFor({ camera: promo.camera }).name)}</p>
         <div class="asset-card__actions"><button class="studio-button studio-button--primary" type="button" data-action="use-promo" data-id="${promo.id}">Użyj szablonu</button></div></div></article>`;
     }).join('');
+  }
+
+  function renderArtworks() {
+    const categories = ['Wszystkie', ...new Set(data.artworks.map((artwork) => artwork.category))];
+    $('#artworkFilters').innerHTML = categories.map((category) => `<button class="filter-chip" type="button" data-artwork-filter="${escapeHtml(category)}" aria-pressed="${state.ui.artworkFilter === category}">${escapeHtml(category)}</button>`).join('');
+    const artworks = data.artworks.filter((artwork) => state.ui.artworkFilter === 'Wszystkie' || artwork.category === state.ui.artworkFilter);
+    $('#artworkStatus').textContent = `${artworks.length} materiałów · osobne pliki high-res`;
+    $('#artworkGrid').innerHTML = artworks.map((artwork) => `<article class="asset-card artwork-card">
+      <a class="artwork-card__image" href="${encodePath(artwork.file)}" target="_blank" rel="noopener" aria-label="Otwórz: ${escapeHtml(artwork.name)}"><img src="${encodePath(artwork.thumb)}" alt="${escapeHtml(artwork.name)}" loading="lazy"></a>
+      <div class="asset-card__body"><p class="asset-card__eyebrow">${escapeHtml(artwork.category)} · ${escapeHtml(artwork.ratio)}</p><h3>${escapeHtml(artwork.name)}</h3><p>${escapeHtml(artwork.description)}</p>
+      <div class="asset-card__actions"><a class="studio-button studio-button--primary" href="${encodePath(artwork.file)}" download>Pobierz</a><button class="studio-button" type="button" data-action="use-artwork" data-id="${artwork.id}">Do kreatora</button><button class="studio-button" type="button" data-action="copy-artwork" data-id="${artwork.id}">Prompt</button></div></div>
+    </article>`).join('');
   }
 
   function projectItem(item, source) {
@@ -359,8 +380,10 @@
     renderEffects();
     renderCameras();
     renderOutfits();
+    renderLooks();
     renderConcepts();
     renderPromos();
+    renderArtworks();
     renderProjects();
     renderSequences();
     renderInspector();
@@ -480,7 +503,7 @@
   }
 
   function resizeCanvas() {
-    const sizes = { '16:9': [960, 540], '9:16': [540, 960], '1:1': [720, 720], '4:5': [720, 900] };
+    const sizes = { '16:9': [960, 540], '9:16': [540, 960], '1:1': [720, 720], '4:5': [720, 900], '2:3': [720, 1080] };
     const [width, height] = sizes[state.config.ratio];
     if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
   }
@@ -610,8 +633,9 @@
     let targetW = targetH * ratio;
     let x = (w - targetW) / 2;
     let y = h * .94 - targetH;
-    if (camera === 'medium') y = h * 1.18 - targetH;
-    if (camera === 'close-up') y = h * .67 - targetH;
+    if (camera === 'medium' || camera === 'over-shoulder') y = h * 1.18 - targetH;
+    if (camera === 'close-up' || camera === 'macro') y = h * .67 - targetH;
+    if (camera === 'over-shoulder') x += w * .09;
     let rotation = 0;
     let scale = 1;
     const phase = (t % Math.max(1, state.config.duration)) / Math.max(1, state.config.duration);
@@ -762,7 +786,7 @@
     const h = canvas.height;
     const scene = sceneFor(state.config);
     ctx.save();
-    drawEnvironment(ctx, scene, w, h, time);
+  drawEnvironment(ctx, scene, w, h, time);
     drawEffects(ctx, w, h, time, false);
     drawCharacter(ctx, w, h, time);
     drawEffects(ctx, w, h, time, true);
@@ -923,6 +947,8 @@
     if (sceneFilter) { state.ui.sceneFilter = sceneFilter.dataset.sceneFilter; return renderScenes(); }
     const conceptFilter = event.target.closest('[data-concept-filter]');
     if (conceptFilter) { state.ui.conceptFilter = conceptFilter.dataset.conceptFilter; return renderConcepts(); }
+    const artworkFilter = event.target.closest('[data-artwork-filter]');
+    if (artworkFilter) { state.ui.artworkFilter = artworkFilter.dataset.artworkFilter; return renderArtworks(); }
     const button = event.target.closest('[data-action]');
     if (!button) return;
     const { action, id } = button.dataset;
@@ -947,6 +973,32 @@
     }
     if (action === 'select-camera') return updateConfig({ camera: id, conceptId: null });
     if (action === 'select-outfit') return updateConfig({ outfit: id, conceptId: null });
+    if (action === 'use-look') {
+      const look = byId(data.looks, id);
+      if (!look) return;
+      state.config = normalizeConfig({
+        ...defaultConfig, name: `Look: ${look.name}`, sceneId: look.scene, outfit: look.outfit,
+        camera: look.camera, effects: look.effects, motions: ['photo-pose'], ratio: '4:5',
+        model: state.config.model, custom: look.description
+      });
+      refreshPrompt(); render();
+      return toastAndGo('Stylizacja wczytana do kreatora.');
+    }
+    if (action === 'use-artwork') {
+      const artwork = byId(data.artworks, id);
+      if (!artwork) return;
+      state.config = normalizeConfig({
+        ...defaultConfig, name: artwork.name, sceneId: artwork.scene, outfit: artwork.outfit,
+        camera: artwork.camera, effects: artwork.effects, motions: artwork.motions,
+        ratio: artwork.ratio, model: state.config.model, custom: artwork.description
+      });
+      refreshPrompt(); render();
+      return toastAndGo('Konfiguracja materiału wczytana do kreatora.');
+    }
+    if (action === 'copy-artwork') {
+      const artwork = byId(data.artworks, id);
+      return artwork ? copyText(artwork.prompt, 'Prompt materiału skopiowany.') : undefined;
+    }
     if (action === 'use-concept') {
       const concept = byId(data.concepts, id);
       if (!concept) return;
