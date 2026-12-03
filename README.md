@@ -74,6 +74,10 @@ Z indeksu portfolio wyłączone są katalogi techniczne `.git`, `.agents`, `.cla
 ├── index.html                  # strona główna portfolio
 ├── assets/                     # wspólne CSS i JavaScript
 ├── multimedia bielon/          # multimedia + samodzielna galeria
+├── BIELON_CHARACTER_STUDIO/    # biblioteka postaci + studio kreatywne
+│   ├── studio.html             # scenerie, ruch, efekty, kamera, prompty
+│   ├── studio-data.js          # 24 scenerie, 58 koncepcji i presety
+│   └── 07_STYLE_GUIDE/         # kanon postaci i integracja API
 ├── portfolio/
 │   ├── build.py                # generator indeksu
 │   ├── data.js                 # wygenerowane dane katalogów

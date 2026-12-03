@@ -11,6 +11,33 @@ Strona jest publikowana razem z portfolio przez workflow GitHub Pages.
 Każde nowe ujęcie dodane do katalogów character studio jest również wpisywane
 do sekcji **Wszystkie multimedia** na stronie głównej portfolio.
 
+## Studio kreatywne
+
+Adres: <https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/studio.html>
+
+Działające moduły:
+
+- 24 scenerie z miniaturem i opisami,
+- 28 ruchów i póz z sekwencją do ośmiu beatów,
+- 21 efektów oraz 12 ustawień kamery,
+- 12 strojów i dodatków z aktywnym identity lock,
+- 58 edytowalnych koncepcji z promptami i ulubionymi,
+- 9 szablonów intro/promo,
+- generatory promptów dla Google Flow, Kling, Runway, Veo, Seedance,
+  Leonardo AI, Krea AI i modelu uniwersalnego,
+- własny CUSTOM SCENE GENERATOR, RANDOM SCENE i RANDOM PROMPT,
+- lokalny animatic na kanonicznych cutoutach z odtwarzaniem,
+- eksport klatki PNG i animatyku WebM,
+- historia, zapisane projekty, ulubione, import/eksport JSON i prompt TXT,
+- opcjonalny endpoint zewnętrznego AI opisany w `07_STYLE_GUIDE/API_INTEGRATION.md`.
+
+Bez API przycisk **GENERUJ PROJEKT** tworzy prompt, konfigurację, animatic
+i wpis historii. Nie udaje finalnego renderu AI. Finalny obraz lub wideo
+wymaga skonfigurowanego backendu/modelu zewnętrznego.
+
+Dane projektów są przechowywane lokalnie w przeglądarce. Klucz API nie jest
+zapisywany w repozytorium ani eksporcie; pozostaje wyłącznie w sesji karty.
+
 ## Gotowe w pierwszych partiach
 
 - 9 widoków postaci w `01_CHARACTER_SHEET`,
