@@ -1,0 +1,115 @@
+{
+  "id": "18_cctv_arena_breach",
+  "title": "EXTRA #8: KAMERY CCTV",
+  "subtitle": "4 kamery ochrony hali + noktowizja + zbicie obiektywu i D&B drop! (164 BPM)",
+  "style": "Seria 3 EXTRA — Arena Security CCTV Breach",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 164.0,
+  "audio_style": "tactical_dnb",
+  "export_file": "exports/18_CCTV_ARENA_BREACH.mp4",
+  "cover_file": "exports/18_CCTV_ARENA_BREACH_cover.jpg",
+  "audio_file": "audio_mixes/18_cctv_arena_breach.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–4.4s",
+      "photo": "BielonIMG/5,4,6,2",
+      "fx": "4-kanałowy podgląd kamer ochrony hali (CAM-01..04) z migającym alarmem",
+      "text": "ALARM OCHRONY HALI"
+    },
+    {
+      "time": "4.4–8.6s",
+      "photo": "BielonIMG/5.jpg",
+      "fx": "Pełny ekran CAM-01 noktowizja + zielona ramka śledzenia celu",
+      "text": "⚠ WYKRYTO RUCH — BIELON OPUSZCZA SZATNIĘ"
+    },
+    {
+      "time": "8.6–12.8s",
+      "photo": "BielonIMG/4.jpg",
+      "fx": "CAM-02 Korytarz ważenia + glitch na bicie 164 BPM D&B",
+      "text": "⚠ CEL NAMIERZONY • POZIOM ADRENALINY MAX"
+    },
+    {
+      "time": "12.8–17.0s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "CAM-04 Oktagon → zbliżenie w obiektyw + utrata sygnału!",
+      "text": "⚠ ZBLIŻENIE DO OBIEKTYWU → BRAK SYGNAŁU!"
+    },
+    {
+      "time": "17.0–22.0s",
+      "photo": "BielonIMG/6 → 1",
+      "fx": "Przebicie z noktowizji w pełny kolor, iskry i płomienie",
+      "text": "OKTAGON PRZEJĘTY! • MISSION COMPLETE"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "error",
+      "gain": 0.85
+    },
+    {
+      "time_s": 1.1,
+      "sfx": "ping",
+      "gain": 0.8
+    },
+    {
+      "time_s": 2.2,
+      "sfx": "ping",
+      "gain": 0.8
+    },
+    {
+      "time_s": 3.3,
+      "sfx": "error",
+      "gain": 0.88
+    },
+    {
+      "time_s": 4.4,
+      "sfx": "glitch-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 8.6,
+      "sfx": "glitch-2",
+      "gain": 0.92
+    },
+    {
+      "time_s": 12.8,
+      "sfx": "glitch-3",
+      "gain": 0.92
+    },
+    {
+      "time_s": 16.35,
+      "sfx": "error",
+      "gain": 0.95
+    },
+    {
+      "time_s": 17.0,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    },
+    {
+      "time_s": 17.1,
+      "sfx": "sparkle",
+      "gain": 0.82
+    }
+  ]
+}

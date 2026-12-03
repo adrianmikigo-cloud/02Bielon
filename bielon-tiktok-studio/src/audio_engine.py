@@ -492,6 +492,116 @@ def build_soundtrack(style: str, duration: float, bpm: float,
             if td < duration:
                 _add_mono(buf, synth_braaam(49.0, 1.8), td, gain=0.58)
 
+    elif style == "walkout_anthem":
+        # 128 BPM FIFA/UFC Stadium Walkout Electronic Anthem (tension build -> HUGE pack drop at 4.0s!)
+        crowd = synth_arena_crowd(duration, seed=99)
+        _add_stereo(buf, crowd, 0.0, gain=0.16)
+        chords = [[261.6, 329.6, 392.0], [293.7, 349.2, 440.0], [246.9, 293.7, 392.0], [220.0, 261.6, 329.6]]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if ts < 3.9:
+                # Rising snare roll build during booster pack cracking!
+                if step % (4 if ts < 2.2 else (2 if ts < 3.2 else 1)) == 0:
+                    _add_mono(buf, snare, ts, gain=0.30 + 0.45 * (ts / 3.9))
+                continue
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.88)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.72)
+            if s16 % 2 == 1:
+                _add_mono(buf, hat_o if s16 == 15 else hat_c, ts, gain=0.25, pan=0.22 if s16 % 4 == 1 else -0.22)
+            if s16 in (0, 6, 10):
+                _add_mono(buf, synth_brass_stab(chords[bar % 4], 0.28), ts, gain=0.42)
+                _add_mono(buf, synth_808(chords[bar % 4][0] * 0.25, beat * 0.85, drive=2.6), ts, gain=0.58)
+        for tb in (4.0, 10.5, 16.5):
+            if tb < duration:
+                _add_mono(buf, synth_braaam(65.4, 1.9), tb, gain=0.62)
+
+    elif style == "netflix_trailer":
+        # 112 BPM Streaming Documentary Trailer (signature double-boom intro -> intense percussion & brass!)
+        _add_mono(buf, synth_braaam(55.0, 1.6), 0.15, gain=0.72)
+        _add_mono(buf, synth_braaam(49.0, 2.2), 0.70, gain=0.80)
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if ts < 4.6:
+                if s16 == 0:
+                    _add_mono(buf, kick, ts, gain=0.55)
+                continue
+            if s16 in (0, 3, 8, 11):
+                _add_mono(buf, kick, ts, gain=0.85)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.78)
+            if s16 % 2 == 0:
+                _add_mono(buf, hat_c, ts, gain=0.20)
+            if s16 == 0:
+                _add_mono(buf, synth_808(43.65 if bar % 2 == 0 else 49.0, beat * 2.0, drive=2.2), ts, gain=0.55)
+        for tb in (4.8, 9.6, 14.4, 18.8):
+            if tb < duration:
+                _add_mono(buf, synth_braaam(43.65, 1.8), tb, gain=0.60)
+
+    elif style == "tactical_dnb":
+        # 164 BPM High-Adrenaline Tactical Drum & Bass (Security Breach Chase!)
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 10):
+                _add_mono(buf, kick, ts, gain=0.86)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.82)
+            _add_mono(buf, hat_c, ts, gain=0.26 if s16 % 2 == 0 else 0.14, pan=-0.25 if s16 % 2 else 0.25)
+            if s16 in (0, 6, 10, 14):
+                fn = [41.2, 41.2, 43.65, 49.0][bar % 4]
+                _add_mono(buf, synth_808(fn, sixteenth * 2.0, drive=3.8), ts, gain=0.58)
+            # Subtle radar sonar ping every 2 bars
+            if bar % 2 == 0 and s16 == 0:
+                t_p = np.arange(int(0.25 * SR), dtype=np.float32) / SR
+                ping = np.sin(2.0 * np.pi * 1480.0 * t_p) * np.exp(-t_p * 14.0) * 0.16
+                _add_mono(buf, ping, ts, gain=0.85, pan=0.25)
+
+    elif style == "vegas_electro":
+        # 128 BPM Funky Vegas Casino Electro-Swing + Rising Jackpot Energy!
+        arp = [523.2, 659.2, 784.0, 1046.5, 784.0, 659.2, 587.3, 659.2]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.82)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.72)
+            if s16 in (2, 6, 10, 14):
+                _add_mono(buf, hat_o, ts, gain=0.28)
+            if s16 in (0, 3, 6, 10, 14):
+                _add_mono(buf, synth_808(65.4 if bar % 2 == 0 else 73.4, sixteenth * 1.4, drive=2.0), ts, gain=0.52)
+            if s16 % 2 == 0:
+                f = arp[(s16 // 2) % len(arp)] * (1.0 if ts < 14.0 else 1.122)
+                _add_mono(buf, synth_cowbell(f, 0.12), ts, gain=0.24, pan=0.24 if s16 % 4 == 0 else -0.24)
+        if duration > 14.2:
+            _add_mono(buf, synth_brass_stab([523.2, 659.2, 784.0, 1046.5], 0.9), 14.0, gain=0.65)
+
+    elif style == "brass_funk":
+        # 124 BPM Punchy Newsroom Big-Band Brass & Hip-Hop Groove!
+        stabs = [
+            [293.7, 349.2, 440.0, 587.3],
+            [261.6, 329.6, 392.0, 523.2],
+            [233.1, 293.7, 349.2, 466.2],
+            [220.0, 277.2, 329.6, 440.0],
+        ]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 7, 10):
+                _add_mono(buf, kick, ts, gain=0.84)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.76)
+            if s16 % 2 == 0:
+                _add_mono(buf, hat_c, ts, gain=0.24, pan=0.2 if s16 % 4 else -0.2)
+            if s16 in (0, 6, 10):
+                _add_mono(buf, synth_brass_stab(stabs[bar % 4], 0.24), ts, gain=0.46)
+            if s16 in (0, 10):
+                _add_mono(buf, synth_808(stabs[bar % 4][0] * 0.25, beat * 0.95, drive=2.2), ts, gain=0.56)
+
     else:  # "crazy_trap" — 145 BPM Hyper-Trap / Festival MMA Drop!
         crowd = synth_arena_crowd(duration, seed=55)
         _add_stereo(buf, crowd, 0.0, gain=0.14)

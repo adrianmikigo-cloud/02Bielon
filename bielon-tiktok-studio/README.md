@@ -1,6 +1,6 @@
-# BIELON MMA — TikTok & Reels Entertainment Studio (15 Montaży 9:16)
+# BIELON MMA — TikTok & Reels Entertainment Studio (20 Montaży 9:16)
 
-Kompletny pakiet **15 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.
+Kompletny pakiet **20 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.
 
 Podgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.html`.
 
@@ -39,6 +39,18 @@ Podgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.
 | **13** | `13_EXTRA_WANTED_BOUNTY.mp4` | **List Gończy `WANTED` (Dziki Zachód / Anime)** — postarzany pergamin, nakręcający się licznik nagrody do **99 999 999 $**, pieczęcie i przebicie w pełny kolor! | 22.0 s | 114 BPM | 4.6 MB |
 | **14** | `14_EXTRA_SPOTIFY_VINYL.mp4` | **Premiera Płyty: Kręcący się Winyl 3D & Spotify Canvas** — obracająca się płyta winylowa, pulsujący na bicie okrągły spektrometr audio i szklany odtwarzacz | 22.0 s | 134 BPM | 2.3 MB |
 | **15** | `15_EXTRA_MULTIVERSE_PORTAL.mp4` | **BIELON-VERSE: Multiwersum Ognistych Portali** — wirujące portale iskier + elektryczne błyskawice otwierające finałową **żywą ścianę 3×3 wszystkich 9 zdjęć Bielona!** | 23.0 s | 142 BPM | 7.5 MB |
+
+---
+
+## 🔥 Seria 3 — NOWE EXTRA #6–10 (16–20)
+
+| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |
+|---|---|---|---|---|---|
+| **16** | `16_FIFA_ULTIMATE_CARD.mp4` | **Karta Legendy `99 OVR` (FIFA/UFC Pack Opening)** — pękająca złota paczka Legend Pack → ewolucja kart **Gold 94 → TOTY Diamond 98 → Prime Icon 99 OVR** z flagą Polski i hologramem! | 22.0 s | 128 BPM | 6.6 MB |
+| **17** | `17_NETFLIX_DOCU_TRAILER.mp4` | **Serial Dokumentalny `BIELON+: KRÓL KLATKI`** — autentyczny ekran platformy streamingowej (`99% trafności · 4K`), kliknięcie `▶ Odtwórz zwiastun` i kinowy trailer dokumentalny! | 23.0 s | 112 BPM | 4.9 MB |
+| **18** | `18_CCTV_ARENA_BREACH.mp4` | **Kamery Ochrony Hali (`CAM-01..04`)** — 4-kanałowy podgląd CCTV w noktowizji, alarm ochrony, śledzenie celu w szatni i tunelu, utrata sygnału i pełnokolorowy D&B drop! | 22.0 s | 164 BPM | 5.8 MB |
+| **19** | `19_CASINO_JACKPOT_777.mp4` | **Jednoręki Bandyta `777 BIELON CASINO`** — 3 wirujące bębny automatu Vegas ze zdjęciami Bielona blokujące się na **7-7-7 MEGA JACKPOT!!** z deszczem złotych monet 3D! | 22.0 s | 128 BPM | 7.2 MB |
+| **20** | `20_NEWSPAPER_FRONT_PAGE.mp4` | **Gazeta Dnia „PRZEGLĄD KLATKI”** — wirujące pierwsze strony prasy z sensacyjnymi nagłówkami, z których czarno-białe zdjęcia ożywają w pełny kolor i wyskakują na cały ekran! | 22.0 s | 124 BPM | 7.0 MB |
 
 ---
 
