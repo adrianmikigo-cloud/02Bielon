@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MEDIA_DIR_NAME = "multimedia bielon"
 CHARACTER_DIR_NAME = "BIELON_CHARACTER_STUDIO"
 TIKTOK_DIR_NAME = "bielon-tiktok-studio"
-EXCLUDED_DIRS = {".git", ".agents", ".claude", ".venv", "assets", "portfolio", "node_modules", "__pycache__"}
+EXCLUDED_DIRS = {".git", ".agents", ".claude", ".venv", "assets", "portfolio", "node_modules", "__pycache__", "dist", "release"}
 TEXT_EXTENSIONS = {".md", ".txt", ".json", ".srt", ".ass", ".csv"}
 MAX_TEXT_PREVIEW = 120_000
 MEDIA_TYPES = {
@@ -80,6 +80,9 @@ TITLES = {
     "Bielon/MINIATURY": "Instagram — Miniatury (MINIATURY)",
     "Bielon/OPISY": "Instagram — Opisy publikacji (12)",
     "Bielon/RAPORT": "Instagram — Raport końcowy (REPORT.txt)",
+    "tiktok-live-downloader": "TikTok LIVE Video Downloader (Windows 10/11 EXE)",
+    "tiktok-live-downloader/src": "Kod źródłowy Electron + TypeScript + FFmpeg",
+    "tiktok-live-downloader/tests": "Testy automatyczne E2E (MP4, HLS, FFmpeg)",
 }
 
 MEDIA_TITLES = {
@@ -135,6 +138,9 @@ DESCRIPTIONS = {
     "Bielon/MINIATURY": "Katalog docelowy na miniatury filmów i Reels.",
     "Bielon/OPISY": "Dwanaście pełnych opisów, dat i statystyk publicznych postów z profilu @lukas.bielon.",
     "Bielon/RAPORT": "Raport końcowy REPORT.txt z analizą profilu, linkami i statusem pobierania.",
+    "tiktok-live-downloader": "Kompletna aplikacja desktopowa Windows 10/11 (Electron, TypeScript, Chromium, FFmpeg, instalator NSIS EXE + Portable EXE) do pobierania nagrań TikTok LIVE jako MP4.",
+    "tiktok-live-downloader/src": "Proces główny Electron, silnik pobierania FFmpeg/yt-dlp, preload oraz ciemny interfejs użytkownika.",
+    "tiktok-live-downloader/tests": "Automatyczne testy E2E weryfikujące walidację linków, remuksowanie MP4/HLS, pasek postępu, anulowanie i historię.",
 }
 
 

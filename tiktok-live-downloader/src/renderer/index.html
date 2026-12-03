@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>TikTok LIVE Video Downloader</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <span class="dot cyan"></span>
+          <span class="dot pink"></span>
+          <span class="arrow">↓</span>
+        </div>
+        <div>
+          <h1>TikTok LIVE Video Downloader</h1>
+          <p class="subtitle">Windows 10/11 • Electron + Chromium + FFmpeg • Oryginalny format MP4</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div id="toolBadge" class="tool-badge">Sprawdzanie FFmpeg…</div>
+        <button id="changeFolderBtn" class="btn btn-secondary" type="button">📁 Zmień folder</button>
+        <button id="openFolderBtn" class="btn btn-outline" type="button">📂 OPEN FOLDER</button>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="card hero-card">
+        <label class="field-label" for="urlInput">LINK DO TIKTOK (LIVE lub nagranie wideo)</label>
+        <div class="input-row">
+          <input
+            id="urlInput"
+            type="url"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="https://www.tiktok.com/@lukas.bielon/live  lub  https://www.tiktok.com/@user/video/..."
+          >
+          <button id="pasteBtn" class="btn btn-secondary" type="button" title="Wklej ze schowka">📋 Wklej</button>
+          <button id="probeBtn" class="btn btn-secondary" type="button" title="Sprawdź dostępne jakości">🔍 Wykryj jakość</button>
+        </div>
+
+        <div class="controls-row">
+          <div class="quality-box">
+            <label class="mini-label" for="qualitySelect">Jakość wideo</label>
+            <select id="qualitySelect">
+              <option value="best">Najlepsza (Oryginał MP4)</option>
+              <option value="1080p">1080p Full HD</option>
+              <option value="720p">720p HD</option>
+              <option value="480p">480p SD</option>
+            </select>
+          </div>
+
+          <div class="folder-box">
+            <span class="mini-label">Katalog zapisu MP4</span>
+            <div id="folderPath" class="folder-path" title="">Ładowanie…</div>
+          </div>
+
+          <button id="downloadBtn" class="btn btn-download" type="button">
+            <span class="dl-icon">⬇</span>
+            <span>DOWNLOAD</span>
+          </button>
+        </div>
+
+        <div id="probeBanner" class="probe-banner hidden"></div>
+      </section>
+
+      <section class="panels-grid">
+        <div class="card panel">
+          <div class="panel-head">
+            <h2>Aktywne pobierania <span id="activeCount" class="count-pill">0</span></h2>
+            <span class="hint">Obsługa wielu pobrań równolegle (maks. 3 naraz)</span>
+          </div>
+          <div id="activeList" class="list-container">
+            <div class="empty-state">Wklej link powyżej i kliknij <strong>DOWNLOAD</strong>, aby zapisać nagranie MP4.</div>
+          </div>
+        </div>
+
+        <div class="card panel">
+          <div class="panel-head">
+            <h2>Historia pobierania <span id="historyCount" class="count-pill">0</span></h2>
+            <button id="clearHistoryBtn" class="btn-link" type="button">Wyczyść historię</button>
+          </div>
+          <div id="historyList" class="list-container">
+            <div class="empty-state">Brak pobranych nagrań. Wszystkie ukończone pliki MP4 pojawią się tutaj.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="renderer.js"></script>
+</body>
+</html>
