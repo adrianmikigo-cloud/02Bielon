@@ -1,0 +1,78 @@
+{
+  "id": "37_time_travel_delorean_88mph",
+  "title": "MEGA #27: WEHIKUŁ 88 MPH",
+  "subtitle": "Panel LED Time Circuits + 88 MPH + płonące ślady opon do 2026! (126 BPM)",
+  "style": "Seria 7 MEGA — 88 MPH Time Machine HUD",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 126.0,
+  "audio_style": "retrowave_88",
+  "export_file": "exports/37_TIME_TRAVEL_DELOREAN_88MPH.mp4",
+  "cover_file": "exports/37_TIME_TRAVEL_DELOREAN_88MPH_cover.jpg",
+  "audio_file": "audio_mixes/37_time_travel_delorean_88mph.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–6.8s",
+      "photo": "BielonIMG/5,8",
+      "fx": "Licznik LED rozpędza się z 32 do 88 MPH + narastające błyskawice",
+      "text": "CEL: MAIN EVENT 2026 • 88 MPH!"
+    },
+    {
+      "time": "6.8–17.0s",
+      "photo": "BielonIMG/4,3,1",
+      "fx": "Płonące ślady opon + skok przez epoki 1985 → 2005 → 2026",
+      "text": "1985 KLASYK → 2005 ULICA → 2026 MAIN EVENT"
+    },
+    {
+      "time": "17.0–22.0s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Finał przyszłości mistrza",
+      "text": "POWRÓT MISTRZA • 88 MPH"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 4.8,
+      "sfx": "riser",
+      "gain": 0.85
+    },
+    {
+      "time_s": 6.8,
+      "sfx": "impact-bass-1",
+      "gain": 0.98
+    },
+    {
+      "time_s": 10.2,
+      "sfx": "glitch-1",
+      "gain": 0.85
+    },
+    {
+      "time_s": 13.6,
+      "sfx": "glitch-2",
+      "gain": 0.85
+    },
+    {
+      "time_s": 17.0,
+      "sfx": "impact-bass-2",
+      "gain": 0.94
+    }
+  ]
+}

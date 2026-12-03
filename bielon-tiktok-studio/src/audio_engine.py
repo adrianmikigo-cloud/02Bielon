@@ -773,6 +773,175 @@ def build_soundtrack(style: str, duration: float, bpm: float,
             if s16 % 4 == 2:
                 _add_mono(buf, hat_c, ts, gain=0.16)
 
+    elif style == "pokemon_chiptune":
+        # 132 BPM Retro 8-Bit Holo Battle Chiptune + Heroic Arps!
+        arp = [523.3, 659.3, 784.0, 1046.5, 784.0, 659.3, 587.3, 880.0]
+        bass = [130.8, 130.8, 146.8, 164.8]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.78)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.68)
+            if s16 % 2 == 0:
+                _add_mono(buf, synth_cowbell(arp[(step // 2) % 8], 0.11), ts, gain=0.28, pan=0.25 if s16 % 4 == 0 else -0.25)
+            if s16 in (0, 6, 8, 14):
+                _add_mono(buf, synth_808(bass[bar % 4] * 0.5, beat * 0.7, drive=2.6), ts, gain=0.58)
+
+    elif style == "apple_tech":
+        # 122 BPM Sleek Minimalist Tech-House + Crisp Plucks!
+        chords = [[196.0, 246.9, 293.7], [174.6, 220.0, 261.6], [164.8, 196.0, 246.9], [146.8, 196.0, 220.0]]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 % 4 == 0:
+                _add_mono(buf, kick, ts, gain=0.84)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.52)
+            if s16 % 4 == 2:
+                _add_mono(buf, hat_o if s16 == 10 else hat_c, ts, gain=0.28)
+            if s16 in (0, 6, 12):
+                _add_mono(buf, synth_brass_stab(chords[bar % 4], 0.22), ts, gain=0.32, pan=-0.18 if s16 == 6 else 0.18)
+            if s16 in (2, 10):
+                _add_mono(buf, synth_808(chords[bar % 4][0] * 0.25, beat * 0.7, drive=1.9), ts, gain=0.56)
+
+    elif style == "monopoly_swing":
+        # 124 BPM Upbeat Electro-Swing Brass & Walking Bass!
+        walk = [65.4, 73.4, 82.4, 87.3, 98.0, 87.3, 82.4, 73.4]
+        chords = [[261.6, 329.6, 392.0], [220.0, 261.6, 329.6], [174.6, 220.0, 261.6], [196.0, 246.9, 293.7]]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.76)
+                _add_mono(buf, synth_808(walk[(step // 4) % 8], beat * 0.8, drive=1.8), ts, gain=0.54)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.62)
+            if s16 in (0, 3, 6, 10, 14):
+                _add_mono(buf, hat_c, ts, gain=0.22)
+            if s16 in (0, 6, 11):
+                _add_mono(buf, synth_brass_stab(chords[bar % 4], 0.26), ts, gain=0.40)
+
+    elif style == "space_synthwave":
+        # 128 BPM Cosmic NASA Rocket Synthwave + Thrust Arpeggio!
+        notes = [110.0, 164.8, 220.0, 261.6, 196.0, 146.8, 196.0, 246.9]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.82)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.72)
+            if s16 % 2 == 0:
+                f = notes[(step // 2) % 8] * (1.0 if bar % 2 == 0 else 1.122)
+                _add_mono(buf, synth_808(f * 0.5, sixteenth * 1.9, drive=2.4), ts, gain=0.44)
+            if s16 == 0:
+                _add_mono(buf, synth_brass_stab([110.0, 164.8, 220.0, 329.6], beat * 2.2), ts, gain=0.38)
+        _add_mono(buf, synth_braaam(46.0, 2.2), 5.0, gain=0.68)
+
+    elif style == "anime_rock":
+        # 148 BPM High-Speed Shonen Anime Power-Rock + Double Kick!
+        riff = [82.4, 82.4, 98.0, 110.0, 73.4, 73.4, 82.4, 65.4]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 2, 6, 8, 10, 14):
+                _add_mono(buf, kick, ts, gain=0.84)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.82)
+            if s16 % 2 == 0:
+                _add_mono(buf, hat_c if s16 != 8 else hat_o, ts, gain=0.28)
+            if s16 in (0, 4, 8, 12):
+                fn = riff[(bar * 2 + (s16 // 8)) % 8]
+                _add_mono(buf, synth_808(fn, beat * 0.85, drive=4.2), ts, gain=0.64)
+            if s16 in (0, 6, 10) and ts > 6.5:
+                _add_mono(buf, synth_brass_stab([329.6, 440.0, 493.9], 0.24), ts, gain=0.36)
+
+    elif style == "club_edm":
+        # 130 BPM Big-Room VIP Club EDM Buildup & Massive Festival Drop!
+        bass = [55.0, 55.0, 65.4, 49.0]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if 5.5 <= ts < 7.5:
+                # Rising snare roll into drop!
+                if s16 % (2 if ts < 6.5 else 1) == 0:
+                    _add_mono(buf, snare, ts, gain=0.45 + 0.45 * ((ts - 5.5) / 2.0))
+                continue
+            if s16 % 4 == 0:
+                _add_mono(buf, kick, ts, gain=0.90)
+                _add_mono(buf, synth_808(bass[bar % 4], beat * 0.9, drive=3.4), ts, gain=0.66)
+            if s16 % 4 == 2:
+                _add_mono(buf, hat_o, ts, gain=0.30)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.62)
+            if s16 in (0, 3, 6, 10, 14) and ts >= 7.5:
+                _add_mono(buf, synth_cowbell(587.3 if s16 != 14 else 659.3, 0.14), ts, gain=0.30, pan=0.22 if s16 % 2 == 0 else -0.22)
+        _add_mono(buf, synth_braaam(55.0, 1.8), 7.5, gain=0.70)
+
+    elif style == "retrowave_88":
+        # 126 BPM 1985 Outrun Synth + Gated Snare Time-Travel Energy!
+        chords = [[130.8, 196.0, 261.6], [116.5, 174.6, 233.1], [103.8, 155.6, 207.7], [116.5, 174.6, 233.1]]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.84)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.82)
+            if s16 % 2 == 0:
+                _add_mono(buf, synth_808(chords[bar % 4][0] * 0.5, sixteenth * 1.8, drive=2.6), ts, gain=0.50)
+            if s16 in (0, 8):
+                _add_mono(buf, synth_brass_stab(chords[bar % 4], beat * 1.4), ts, gain=0.40)
+
+    elif style == "cooking_funk":
+        # 116 BPM Funky MasterChef Kitchen Groove + Syncopated Cowbell!
+        bass = [73.4, 87.3, 98.0, 65.4]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 6, 8, 14):
+                _add_mono(buf, kick, ts, gain=0.78)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.70)
+            if s16 % 2 == 0:
+                _add_mono(buf, hat_c, ts, gain=0.22, pan=-0.2 if s16 % 4 == 0 else 0.2)
+            if s16 in (0, 3, 6, 10, 12):
+                _add_mono(buf, synth_808(bass[bar % 4], beat * 0.65, drive=2.0), ts, gain=0.56)
+            if s16 in (2, 7, 11, 15):
+                _add_mono(buf, synth_cowbell(698.5 if s16 != 15 else 784.0, 0.12), ts, gain=0.26, pan=0.28)
+
+    elif style == "pirate_epic":
+        # 122 BPM Swashbuckler Adventure Brass & War Drums!
+        chords = [[146.8, 220.0, 293.7], [116.5, 174.6, 233.1], [130.8, 196.0, 261.6], [146.8, 220.0, 293.7]]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 3, 6, 8, 12, 14):
+                _add_mono(buf, kick, ts, gain=0.82 if s16 in (0, 8) else 0.58)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.68)
+            if s16 in (0, 6, 12):
+                _add_mono(buf, synth_brass_stab(chords[bar % 4], beat * 1.15), ts, gain=0.48)
+                _add_mono(buf, synth_808(chords[bar % 4][0] * 0.5, beat * 1.2, drive=1.9), ts, gain=0.52)
+
+    elif style == "oscar_orchestra":
+        # 94 BPM Academy Awards Grand Golden Gala Symphony!
+        chords = [[130.8, 196.0, 261.6, 329.6], [146.8, 220.0, 293.7, 349.2], [196.0, 246.9, 293.7, 392.0], [130.8, 196.0, 261.6, 392.0]]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 == 0:
+                _add_mono(buf, kick, ts, gain=0.74)
+                _add_mono(buf, synth_brass_stab(chords[bar % 4], beat * 3.0), ts, gain=0.54)
+                _add_mono(buf, synth_808(chords[bar % 4][0] * 0.5, beat * 3.4, drive=1.3), ts, gain=0.46)
+            if s16 == 8:
+                _add_mono(buf, snare, ts, gain=0.54)
+            if s16 in (4, 12):
+                _add_mono(buf, hat_c, ts, gain=0.14)
+        _add_mono(buf, synth_braaam(65.4, 2.5), 6.2, gain=0.58)
+
     else:  # "crazy_trap" — 145 BPM Hyper-Trap / Festival MMA Drop!
         crowd = synth_arena_crowd(duration, seed=55)
         _add_stereo(buf, crowd, 0.0, gain=0.14)
