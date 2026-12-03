@@ -1,0 +1,83 @@
+{
+  "id": "35_anime_manga_speedlines",
+  "title": "MEGA #25: MANGA & ANIME",
+  "subtitle": "Czarno-biała Manga pęka od aury → SHONEN OVERDRIVE!! (148 BPM)",
+  "style": "Seria 6 MEGA — B&W Manga to Anime Burst",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 148.0,
+  "audio_style": "anime_rock",
+  "export_file": "exports/35_ANIME_MANGA_SPEEDLINES.mp4",
+  "cover_file": "exports/35_ANIME_MANGA_SPEEDLINES_cover.jpg",
+  "audio_file": "audio_mixes/35_anime_manga_speedlines.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–8.0s",
+      "photo": "BielonIMG/1,4,2",
+      "fx": "Japoński tusz, raster halftone i czarno-białe linie prędkości",
+      "text": "BUM!! • CIOS!! • MOC 9000!!"
+    },
+    {
+      "time": "8.0–18.4s",
+      "photo": "BielonIMG/1,6,3,4",
+      "fx": "Złota aura błyskawic rozrywa stronę w hiper-nasycone Anime!",
+      "text": "OVERDRIVE!!"
+    },
+    {
+      "time": "18.4–22.0s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Finał Shonen Legendary z paralaksą 2.5D",
+      "text": "SHONEN BIELON • POZIOM MOCY ∞"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.2,
+      "sfx": "impact-bass-1",
+      "gain": 0.82
+    },
+    {
+      "time_s": 2.7,
+      "sfx": "impact-bass-1",
+      "gain": 0.85
+    },
+    {
+      "time_s": 5.3,
+      "sfx": "riser",
+      "gain": 0.82
+    },
+    {
+      "time_s": 8.0,
+      "sfx": "impact-bass-2",
+      "gain": 0.98
+    },
+    {
+      "time_s": 13.2,
+      "sfx": "whoosh-short",
+      "gain": 0.82
+    },
+    {
+      "time_s": 18.4,
+      "sfx": "sparkle",
+      "gain": 0.88
+    }
+  ]
+}

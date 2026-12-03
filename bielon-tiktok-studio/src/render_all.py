@@ -34,6 +34,7 @@ from scenes import EditSpec, get_all_edits
 from scenes_pack2 import get_pack2_edits
 from scenes_pack3 import get_pack3_edits
 from scenes_pack4 import get_pack4_edits
+from scenes_pack5 import get_pack5_edits
 from vfx_engine import W, H, FPS
 
 
@@ -145,7 +146,7 @@ def render_one_edit(spec: EditSpec, photos: dict) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--qa-only", action="store_true", help="Only render 6-frame QA contact sheets")
-    parser.add_argument("--pack", choices=["1", "2", "3", "4", "all"], default="all", help="Which pack to render")
+    parser.add_argument("--pack", choices=["1", "2", "3", "4", "5", "all"], default="all", help="Which pack to render")
     parser.add_argument("--only", nargs="*", help="Specific edit IDs to render")
     args = parser.parse_args()
 
@@ -159,8 +160,10 @@ def main() -> None:
         edits = get_pack3_edits()
     elif args.pack == "4":
         edits = get_pack4_edits()
+    elif args.pack == "5":
+        edits = get_pack5_edits()
     else:
-        edits = get_all_edits() + get_pack2_edits() + get_pack3_edits() + get_pack4_edits()
+        edits = get_all_edits() + get_pack2_edits() + get_pack3_edits() + get_pack4_edits() + get_pack5_edits()
     if args.only:
         edits = [e for e in edits if e.id in args.only]
 

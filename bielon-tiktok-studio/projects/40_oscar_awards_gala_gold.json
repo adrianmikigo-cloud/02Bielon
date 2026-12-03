@@ -1,0 +1,88 @@
+{
+  "id": "40_oscar_awards_gala_gold",
+  "title": "MEGA #30: GALA OSCARÓW #40",
+  "subtitle": "Wielki jubileusz #40! Złota koperta: I Statuetkę Otrzymuje… LUKAS BIELON! (94 BPM)",
+  "style": "Seria 7 MEGA — Oscar Gold Gala #40 Finale",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 23.0,
+  "bpm": 94.0,
+  "audio_style": "oscar_orchestra",
+  "export_file": "exports/40_OSCAR_AWARDS_GALA_GOLD.mp4",
+  "cover_file": "exports/40_OSCAR_AWARDS_GALA_GOLD_cover.jpg",
+  "audio_file": "audio_mixes/40_oscar_awards_gala_gold.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–6.4s",
+      "photo": "Złota Koperta",
+      "fx": "Rozsuwająca się bordowa kurtyna i otwierana złota koperta z pieczęcią #40",
+      "text": "I STATUETKĘ OTRZYMUJE… LUKAS BIELON"
+    },
+    {
+      "time": "6.4–17.8s",
+      "photo": "BielonIMG/5,3,1",
+      "fx": "Scena Art-Deco w złotych reflektorach i deszczu konfetti",
+      "text": "CHARYZMA ROKU • KRÓL SHOW • MAIN EVENT"
+    },
+    {
+      "time": "17.8–23.0s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Wielki jubileuszowy finał #40",
+      "text": "ABSOLUTNA LEGENDA • EDYCJA #40"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 1.2,
+      "sfx": "riser",
+      "gain": 0.78
+    },
+    {
+      "time_s": 4.6,
+      "sfx": "sparkle",
+      "gain": 0.9
+    },
+    {
+      "time_s": 6.4,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 10.2,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.72
+    },
+    {
+      "time_s": 14.0,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.72
+    },
+    {
+      "time_s": 17.8,
+      "sfx": "chime",
+      "gain": 0.92
+    },
+    {
+      "time_s": 17.9,
+      "sfx": "impact-bass-2",
+      "gain": 0.92
+    }
+  ]
+}

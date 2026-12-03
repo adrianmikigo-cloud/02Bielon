@@ -1,6 +1,6 @@
-# BIELON MMA — TikTok & Reels Entertainment Studio (30 Montaży 9:16)
+# BIELON MMA — TikTok & Reels Entertainment Studio (40 Montaży 9:16)
 
-Kompletny pakiet **30 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.
+Kompletny pakiet **40 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.
 
 Podgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.html`.
 
@@ -68,6 +68,23 @@ Podgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.
 | **28** | `28_WEATHER_STORM_ALERT.mp4` | **Alert Pogodowy RCB: `HURAGAN BIELON`** — studio burzowe z wirującym radarem, deszczem, piorunami i siłą uderzenia `420 KM/H`! | 22.0 s | 140 BPM | 7.2 MB |
 | **29** | `29_MATRIX_CODE_BULLET.mp4` | **Kod Matrixa: `WYBRANIEC`** — zielony deszcz kodu, wybór czerwonej pigułki i fala uderzeniowa rozrywająca kod w żywy kolor! | 22.0 s | 144 BPM | 7.1 MB |
 | **30** | `30_HALL_OF_FAME_MUSEUM.mp4` | **Galeria Sław 3D: `MUZEUM LEGENDY #30`** — luksusowe złote ramy muzealne z reflektorami i mosiężnymi tabliczkami + finał Hall of Fame! | 23.0 s | 92 BPM | 3.0 MB |
+
+---
+
+## 🌟 Seria 6 & 7 — MEGA 10-TKA EXTRA #21–30 (31–40)
+
+| # | Plik wideo (`exports/`) | Koncept & Efekt „WOW” | Czas | BPM | Rozmiar |
+|---|---|---|---|---|---|
+| **31** | `31_POKEMON_CARD_HOLO.mp4` | **Karta Holo `BIELON EX` (9999 HP!)** — srebrna paczka rozrywa się na ekranie → tęczowa karta 3D Secret Rare #031! | 22.0 s | 132 BPM | 6.9 MB |
+| **32** | `32_APPLE_FACEID_UNLOCK.mp4` | **iPhone Face ID: `ZBYT DUŻA AURA!`** — ekran blokady iOS z powiadomieniami → błąd czujnika → zielone odblokowanie Trybu Bestii! | 22.0 s | 122 BPM | 4.0 MB |
+| **33** | `33_MONOPOLY_MILLIONAIRE_DEED.mp4` | **MONOPOLY: `AKT WŁASNOŚCI KLATKI`** — pomarańczowa Karta Szansy, latające banknoty `$1000`, dublet `6+6` i Akt Własności Areny! | 22.0 s | 124 BPM | 4.1 MB |
+| **34** | `34_SPACE_ROCKET_LAUNCH_NASA.mp4` | **Start Rakiety NASA: `APOLLO BIELON`** — odliczanie `T-3..2..1 ZAPŁON!!`, ogień silników i lot na `420 KM` z prędkością `MACH 25`! | 22.0 s | 128 BPM | 5.7 MB |
+| **35** | `35_ANIME_MANGA_SPEEDLINES.mp4` | **Manga & Anime: `SHONEN OVERDRIVE!!`** — japońskie czarno-białe kadry Mangi pękają od złotej aury w pełny kolor Anime! | 22.0 s | 148 BPM | 7.2 MB |
+| **36** | `36_DJ_CLUB_VINYL_EQUALIZER.mp4` | **Klub VIP DJ Booth: `BASS DROP 100%`** — konsola DJ z deckami A/B, 24-pasmowy equalizer i lasery klubowe! | 22.0 s | 130 BPM | 7.2 MB |
+| **37** | `37_TIME_TRAVEL_DELOREAN_88MPH.mp4` | **Wehikuł Czasu: `88 MPH — POWRÓT MISTRZA`** — panel LED Time Circuits, licznik `88 MPH`, płonące ślady opon i skok do 2026! | 22.0 s | 126 BPM | 6.6 MB |
+| **38** | `38_COOKING_SHOW_CHEF_MENU.mp4` | **Kuchnia Mistrza: `PRZEPIS NA NOKAUT`** — parodia MasterChef z odhaczaną kartą składników i finałem `5 GWIAZDEK MICHELIN`! | 22.0 s | 116 BPM | 6.0 MB |
+| **39** | `39_PIRATE_TREASURE_MAP_LEGEND.mp4` | **Mapa Skarbów: `LEGENDA ZŁOTEJ KLATKI`** — pergaminowy szlak z różą wiatrów prowadzący do znaku `X` i złotego skarbu! | 22.0 s | 122 BPM | 4.5 MB |
+| **40** | `40_OSCAR_AWARDS_GALA_GOLD.mp4` | **Gala Oscarów #40: `I STATUETKĘ OTRZYMUJE…`** — bordowa kurtyna, złota koperta z pieczęcią `#40` i królewska gala Art-Deco! | 23.0 s | 94 BPM | 6.8 MB |
 
 ---
 
