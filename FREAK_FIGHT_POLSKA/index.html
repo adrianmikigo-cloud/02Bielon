@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POLISH FREAK FIGHT LEGENDS — 30 postaci, setki historii</title>
+<meta name="description" content="Encyklopedia 30 najbardziej rozpoznawalnych postaci polskiego świata freak fightów: pseudonimy, humorystyczne opisy, federacje i galerie zdjęć ze źródłami.">
+<meta property="og:title" content="POLISH FREAK FIGHT LEGENDS">
+<meta property="og:description" content="30 postaci. Setki historii. Jedna klatka i milion emocji.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#fighters">Przejdź do zawodników</a>
+
+<header class="site-header" id="top">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="Polish Freak Fight Legends — strona główna">
+      <span class="brand-mark" aria-hidden="true">PFF</span>
+      <span class="brand-text">POLISH <b>FREAK FIGHT</b> LEGENDS</span>
+    </a>
+    <nav class="top-nav" aria-label="Nawigacja">
+      <a href="#featured">Postać dnia</a>
+      <a href="#fighters">Zawodnicy</a>
+      <a href="#random">Losowanie</a>
+      <a href="#about">O projekcie</a>
+    </nav>
+    <a class="button button-outline" href="../index.html">Portfolio</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="shell hero-inner">
+      <p class="eyebrow"><span></span> ENCYKLOPEDIA FREAK FIGHTÓW</p>
+      <h1>POLISH FREAK FIGHT <em>LEGENDS</em></h1>
+      <p class="hero-sub">30 postaci. Setki historii. Jedna klatka i milion emocji.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#fighters">Zobacz wszystkich <span aria-hidden="true">→</span></a>
+        <button class="button button-ghost" type="button" data-action="random">Wylosuj zawodnika</button>
+      </div>
+      <dl class="hero-stats" aria-label="Statystyki bazy">
+        <div><dt>Postaci</dt><dd id="statFighters">—</dd></div>
+        <div><dt>Zdjęć</dt><dd id="statPhotos">—</dd></div>
+        <div><dt>Federacje</dt><dd id="statFeds">—</dd></div>
+        <div><dt>Opisy</dt><dd id="statDescriptions">—</dd></div>
+      </dl>
+      <p class="hero-note">Materiał rozrywkowy. Zdjęcia pochodzą z publicznych źródeł i mają charakter poglądowy — linki znajdziesz na każdej karcie.</p>
+    </div>
+  </section>
+
+  <section class="featured shell" id="featured" aria-labelledby="featured-title">
+    <div class="section-head">
+      <div>
+        <p class="kicker">WYRÓŻNIENIE DNIA</p>
+        <h2 id="featured-title">Postać dnia</h2>
+      </div>
+      <button class="button button-ghost button-small" type="button" data-action="random">Losuj inną</button>
+    </div>
+    <article class="featured-card" id="featuredCard" aria-live="polite"></article>
+  </section>
+
+  <section class="shell controls" aria-label="Wyszukiwarka i filtry">
+    <div class="control-bar">
+      <label class="search">
+        <span class="sr-only">Szukaj po nazwisku lub pseudonimie</span>
+        <input id="searchInput" type="search" placeholder="Szukaj: nazwisko, pseudonim, np. Ferrari…" autocomplete="off">
+      </label>
+      <label class="select">
+        <span class="sr-only">Federacja</span>
+        <select id="federationSelect"><option value="">Wszystkie federacje</option></select>
+      </label>
+      <label class="select">
+        <span class="sr-only">Sortowanie</span>
+        <select id="sortSelect">
+          <option value="popularity">Popularność: od najwyższej</option>
+          <option value="name">Nazwisko: A–Z</option>
+          <option value="nickname">Pseudonim: A–Z</option>
+        </select>
+      </label>
+      <button class="button button-primary" type="button" data-action="random">Losuj</button>
+      <button class="button button-ghost" type="button" id="resetBtn">Pokaż wszystkich</button>
+    </div>
+    <div class="active-filters" id="activeFilters" hidden></div>
+    <div class="results-bar">
+      <p id="resultCount" aria-live="polite">Ładowanie bazy…</p>
+      <p class="results-bar__hint">Kliknij kartę, aby otworzyć galerię</p>
+    </div>
+  </section>
+
+  <section class="shell" id="fighters" aria-labelledby="fighters-title">
+    <h2 class="sr-only" id="fighters-title">Wszyscy zawodnicy</h2>
+    <div class="grid" id="fighterGrid"></div>
+    <div class="empty-state" id="emptyState" hidden>
+      <h3>Brak wyników</h3>
+      <p>Spróbuj innego nazwiska, pseudonimu lub wyczyść filtry.</p>
+      <button class="button button-primary" type="button" id="emptyReset">Pokaż wszystkich</button>
+    </div>
+    <p class="load-error" id="loadError" hidden>Nie udało się wczytać bazy zawodników. Otwórz stronę przez serwer HTTP (GitHub Pages), aby JSON był dostępny.</p>
+  </section>
+
+  <section class="random-band" id="random">
+    <div class="shell random-inner">
+      <div>
+        <p class="kicker">NIE MOŻESZ SIĘ ZDECYDOWAĆ?</p>
+        <h2>Losowanie zawodnika</h2>
+        <p>Jedno kliknięcie i dostajesz postać do przeczytania, obejrzenia i zapamiętania. Bez konferencji prasowej.</p>
+      </div>
+      <button class="button button-primary button-large" type="button" data-action="random">Losuj postać <span aria-hidden="true">🎲</span></button>
+      <div class="random-result" id="randomResult" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="shell about" id="about" aria-labelledby="about-title">
+    <div class="section-head">
+      <div>
+        <p class="kicker">O PROJEKCIE</p>
+        <h2 id="about-title">Encyklopedia z przymrużeniem oka</h2>
+      </div>
+    </div>
+    <div class="about-grid">
+      <article>
+        <h3>30 postaci</h3>
+        <p>Baza obejmuje wskazaną listę zawodników i zawodniczek freak fightów — bez postaci zastępczych.</p>
+      </article>
+      <article>
+        <h3>Opisy autorskie</h3>
+        <p>Każdy bohater ma własny tytuł i krótki, ironiczny opis publicznego wizerunku. Bez wymyślonych wydarzeń i zarzutów.</p>
+      </article>
+      <article>
+        <h3>Zdjęcia i źródła</h3>
+        <p>Zdjęcia pobrano z publicznych wyników wyszukiwania; każde ma zapisany adres źródłowy i status weryfikacji w <code>data/image_sources.json</code>.</p>
+      </article>
+      <article>
+        <h3>Prawa i korekty</h3>
+        <p>Prawa do zdjęć należą do wydawców. Portal używa ich poglądowo i linkuje źródła. Zgłoszenia korekt lub usunięć przyjmujemy przez zgłoszenie w repozytorium.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">PFF</span>
+      <p><b>POLISH FREAK FIGHT LEGENDS</b><br>Projekt fanowski i rozrywkowy. Nie jest oficjalną stroną żadnej federacji.</p>
+    </div>
+    <div class="footer-links">
+      <a href="data/fighters.json">fighters.json</a>
+      <a href="data/image_sources.json">image_sources.json</a>
+      <a href="data/download_report.json">raport</a>
+      <a href="../index.html">Portfolio</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lightbox-backdrop" data-close></div>
+  <div class="lightbox-panel">
+    <button class="lightbox-close" type="button" data-close aria-label="Zamknij (ESC)">✕</button>
+    <div class="lightbox-media">
+      <button class="lb-nav lb-prev" type="button" data-prev aria-label="Poprzednie zdjęcie">‹</button>
+      <img id="lbImage" alt="" loading="eager">
+      <div class="media-fallback" id="lbFallback" hidden></div>
+      <button class="lb-nav lb-next" type="button" data-next aria-label="Następne zdjęcie">›</button>
+      <div class="lb-counter" id="lbCounter"></div>
+    </div>
+    <div class="lightbox-info">
+      <p class="lb-nick" id="lbNick"></p>
+      <h2 id="lbTitle"></h2>
+      <p class="lb-desc" id="lbDesc"></p>
+      <p class="lb-meta" id="lbMeta"></p>
+      <div class="lb-thumbs" id="lbThumbs" role="tablist" aria-label="Miniatury zdjęć"></div>
+      <p class="lb-source" id="lbSource"></p>
+      <div class="lb-actions">
+        <a class="button button-ghost button-small" id="lbOpen" href="#" target="_blank" rel="noopener">Otwórz źródło</a>
+        <button class="button button-primary button-small" type="button" id="lbNextFighter">Następna postać →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

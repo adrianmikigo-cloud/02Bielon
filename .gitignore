@@ -6,3 +6,5 @@ node_modules/
 tiktok-live-downloader/dist/
 tiktok-live-downloader/release/
 
+# Surowe pliki źródłowe wyszukiwania obrazów (materiał roboczy)
+image-search/

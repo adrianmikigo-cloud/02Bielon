@@ -1,0 +1,2443 @@
+{
+  "generatedAt": "2026-12-03T20:48:50+00:00",
+  "project": "POLISH FREAK FIGHT LEGENDS",
+  "count": 30,
+  "gallerySlots": 5,
+  "disclaimer": "Sceny, opisy i tytuły są materiałem rozrywkowym. Zdjęcia pochodzą z publicznych wyników wyszukiwania i mają charakter poglądowy — prawa autorskie należą do wydawców wskazanych w image_sources.json.",
+  "fighters": [
+    {
+      "id": "najman",
+      "name": "Marcin Najman",
+      "nickname": "Cesarz / El Testosteron",
+      "title": "Cesarz freak fightowej konferencji",
+      "description": "Zanim wybrzmi pierwszy dzwonek, Marcin zdąży ogłosić koniec kariery, powrót i jeszcze jedną walkę. Mikrofon traktuje jak pas mistrzowski, a konferencje prasowe jak własny program telewizyjny. W klatce bywa różnie, ale w show nie ma sobie równych.",
+      "federations": [
+        "FAME MMA",
+        "Clout MMA"
+      ],
+      "popularity": 98,
+      "mainImage": "assets/zawodnicy/najman/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/najman/01_media.jpg",
+          "category": "media",
+          "source": "https://strefamma.pl/marcin-najman/",
+          "sourceName": "strefamma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 575
+        },
+        {
+          "file": "assets/zawodnicy/najman/02_media.jpg",
+          "category": "media",
+          "source": "https://www.meczyki.pl/newsy/sporty-walki/najman-wygral-walke-trzech-freak-fighterow-absurdalny-koniec/275136",
+          "sourceName": "meczyki.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 577
+        },
+        {
+          "file": "assets/zawodnicy/najman/03_portret.jpg",
+          "category": "portret",
+          "source": "https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron",
+          "sourceName": "tapology.com",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 711,
+          "height": 400
+        },
+        {
+          "file": "assets/zawodnicy/najman/04_portret.jpg",
+          "category": "portret",
+          "source": "https://commons.wikimedia.org/wiki/Category:Marcin_Najman",
+          "sourceName": "commons.wikimedia.org",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 768,
+          "height": 916
+        },
+        {
+          "file": "assets/zawodnicy/najman/05_media.jpg",
+          "category": "media",
+          "source": "https://kanalsportowy.pl/freak-fight/marcin-najman-przegral-z-bracmi-neffati/",
+          "sourceName": "kanalsportowy.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 856,
+          "height": 502
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://pl.wikipedia.org/wiki/Marcin_Najman",
+        "https://zawodtyper.pl/kim-jest-marcin-najman/",
+        "https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron"
+      ]
+    },
+    {
+      "id": "ferrari",
+      "name": "Amadeusz Roślik",
+      "nickname": "Ferrari",
+      "title": "Włoski silnik polskiego freak fightu",
+      "description": "Ferrari wjeżdża na konferencję z miną człowieka, który właśnie wygrał wyścig o uwagę. Gestykulacja, złote dodatki i pewność siebie są tu równie ważne jak prawy prosty. Gdy silnik pracuje, klatka zamienia się w teatr jednego aktora.",
+      "federations": [
+        "FAME MMA",
+        "High League"
+      ],
+      "popularity": 92,
+      "mainImage": "assets/zawodnicy/ferrari/01_walka.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/ferrari/01_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/ferrari/02_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/ferrari/03_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/ferrari/04_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/ferrari/05_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA",
+        "https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/"
+      ]
+    },
+    {
+      "id": "don-kasjo",
+      "name": "Kasjusz Życiński",
+      "nickname": "Don Kasjo",
+      "title": "Król medialnego zamieszania",
+      "description": "Don Kasjo nie wchodzi na galę — on ją przejmuje. Stylizacje, okulary i konferencyjne monologi tworzą serial, w którym walka jest tylko jednym z odcinków. Nawet gdy przegrywa, wychodzi z klatki jak współproducent wydarzenia.",
+      "federations": [
+        "FAME MMA",
+        "High League",
+        "Prime Show MMA"
+      ],
+      "popularity": 90,
+      "mainImage": "assets/zawodnicy/don-kasjo/01_portret.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/don-kasjo/01_portret.jpg",
+          "category": "portret",
+          "source": "https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo",
+          "sourceName": "tapology.com",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 600,
+          "height": 400
+        },
+        {
+          "file": "assets/zawodnicy/don-kasjo/02_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sporty-walki/1068667/brutalna-lekcja-pokory-dla-don-kasjo-powracajacy-mistrz-rozbil-influencera",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/don-kasjo/03_portret.jpg",
+          "category": "portret",
+          "source": "https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski",
+          "sourceName": "pl.wikipedia.org",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 250,
+          "height": 250
+        },
+        {
+          "file": "assets/zawodnicy/don-kasjo/04_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/kasjusz-don-kasjo-zycinski",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 782,
+          "height": 440
+        },
+        {
+          "file": "assets/zawodnicy/don-kasjo/05_media.jpg",
+          "category": "media",
+          "source": "https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html",
+          "sourceName": "sport.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 571
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski",
+        "https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo",
+        "https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html"
+      ]
+    },
+    {
+      "id": "denis-zalecki",
+      "name": "Denis Załęcki",
+      "nickname": "Bad Boy",
+      "title": "Bad boy z sąsiedztwa",
+      "description": "Denis to chodzący zapalnik konferencji — wystarczy jedno pytanie, by zrobiło się gorąco. Jego kariera to seria mocnych wejść i jeszcze mocniejszych reakcji. Klatka jest dla niego sceną, na której można wszystko powiedzieć bez mikrofonu.",
+      "federations": [
+        "FAME MMA",
+        "Wotore"
+      ],
+      "popularity": 88,
+      "mainImage": "assets/zawodnicy/denis-zalecki/02_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/denis-zalecki/01_portret.jpg",
+          "category": "portret",
+          "source": "https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki",
+          "sourceName": "tapology.com",
+          "verified": true,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr zbiorowy po walce",
+          "width": 533,
+          "height": 400
+        },
+        {
+          "file": "assets/zawodnicy/denis-zalecki/02_media.jpg",
+          "category": "media",
+          "source": "https://supersport.se.pl/sporty-walki/mma/denis-bad-boy-zalecki-ma-nowego-rywala-na-fame-26-bedzie-wielki-rewanz-ostatnio-byly-kontrowersje-aa-sFmq-hGgf-YZ93.html",
+          "sourceName": "supersport.se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 750
+        },
+        {
+          "file": "assets/zawodnicy/denis-zalecki/03_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 675
+        },
+        {
+          "file": "assets/zawodnicy/denis-zalecki/04_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 675
+        },
+        {
+          "file": "assets/zawodnicy/denis-zalecki/05_media.jpg",
+          "category": "media",
+          "source": "https://www.mmarocks.pl/fame-30/denis-bad-boy-zalecki-bez-zadnych-problemow-wygrywa-z-bartoszem-szachta",
+          "sourceName": "mmarocks.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kolaż dwóch ujęć",
+          "width": 696,
+          "height": 400
+        }
+      ],
+      "distinctImages": 3,
+      "galleryComplete": false,
+      "sources": [
+        "https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki",
+        "https://pl.wikipedia.org/wiki/Fame_MMA"
+      ]
+    },
+    {
+      "id": "linkimaster",
+      "name": "Marta Linkiewicz",
+      "nickname": "Linkimaster",
+      "title": "Królowa freak fightów",
+      "description": "Marta weszła do świata walk z mikrofonem w ręku i szybko pokazała, że nie jest tu tylko ozdobą. Konferencje wygrywa wzrokiem, a walki — konsekwencją. Nawet gdy rywalki zmieniają się jak trendy, ona zostaje w tej samej lidze.",
+      "federations": [
+        "FAME MMA",
+        "Clout MMA"
+      ],
+      "popularity": 87,
+      "mainImage": "assets/zawodnicy/linkimaster/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/linkimaster/01_media.jpg",
+          "category": "media",
+          "source": "https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0",
+          "sourceName": "sport.fakt.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 450
+        },
+        {
+          "file": "assets/zawodnicy/linkimaster/02_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/marta-linkiewicz-wicemistrzynia-polski-wielki-sukces-freak-fighterki/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/linkimaster/03_media.jpg",
+          "category": "media",
+          "source": "https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0",
+          "sourceName": "sport.fakt.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 840,
+          "height": 1492
+        },
+        {
+          "file": "assets/zawodnicy/linkimaster/04_media.jpg",
+          "category": "media",
+          "source": "https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0",
+          "sourceName": "sport.fakt.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 840,
+          "height": 1049
+        },
+        {
+          "file": "assets/zawodnicy/linkimaster/05_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/kategoria/marta-linkiewicz/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kolaż trzech zdjęć",
+          "width": 420,
+          "height": 315
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://zawodtyper.pl/marta-linkiewicz-fame-mma/",
+        "https://mma.pl/kategoria/marta-linkiewicz/"
+      ]
+    },
+    {
+      "id": "popek",
+      "name": "Paweł Mikołajuw",
+      "nickname": "Popek Monster",
+      "title": "Raper, który zamienił scenę na klatkę",
+      "description": "Popek przyniósł do freak fightów ciężar prawdziwego sportu i jeszcze cięższy bas. W KSW i FAME walczył z ludźmi, których nazwiska brzmią jak lista płac. Dziś jest bardziej legendą opowieści niż zawodnikiem, ale legendą głośną.",
+      "federations": [
+        "FAME MMA",
+        "KSW"
+      ],
+      "popularity": 86,
+      "mainImage": "assets/zawodnicy/popek/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/popek/01_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/oficjalnie-popek-w-fame-mma/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/popek/02_portret.jpg",
+          "category": "portret",
+          "source": "https://www.tapology.com/fightcenter/fighters/15411-popek-rak",
+          "sourceName": "tapology.com",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 667,
+          "height": 400
+        },
+        {
+          "file": "assets/zawodnicy/popek/03_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/mma/781345/ksw-45-erko-jun-pogromca-polskich-gwiazd-pawel-popek-mikolajuw-znokautowany",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/popek/04_walka.jpg",
+          "category": "walka",
+          "source": "https://sportowefakty.wp.pl/mma/714154/walka-pawel-popek-monster-mikolajuw-vs-tomasz-strachu-oswiecinski-potwierdzona",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/popek/05_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sporty-walki/1032911/popek-lezal-na-deskach-i-mial-dosc-ostatni-raz-tak-go-zbil-pudzianowski",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://www.tapology.com/fightcenter/fighters/15411-popek-rak",
+        "https://mma.pl/oficjalnie-popek-w-fame-mma/"
+      ]
+    },
+    {
+      "id": "boxdel",
+      "name": "Michał Baron",
+      "nickname": "Boxdel",
+      "title": "Włodarz, który wszedł do klatki",
+      "description": "Boxdel potrafi jednego dnia ogłaszać kartę walk, a następnego samemu w niej stanąć. Jego największy pojedynek toczy się między biznesem a mikrofonem. Kiedy zakłada rękawice, cała federacja udaje, że nie patrzy nerwowo.",
+      "federations": [
+        "FAME MMA"
+      ],
+      "popularity": 85,
+      "mainImage": "assets/zawodnicy/boxdel/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/boxdel/01_media.jpg",
+          "category": "media",
+          "source": "https://plejada.pl/newsy/boxdel-zostal-wyrzucony-z-fame-mma-zabral-glos-w-sprawie-afery-i-pokazal-swiadka/2ph3dhy",
+          "sourceName": "plejada.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 472
+        },
+        {
+          "file": "assets/zawodnicy/boxdel/02_media.jpg",
+          "category": "media",
+          "source": "https://www.sport.pl/inne/7,102005,30264571,boxdel-kontra-wardega-opublikowal-nowe-nagranie-obrzydliwe.html",
+          "sourceName": "sport.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/boxdel/03_media.jpg",
+          "category": "media",
+          "source": "https://plotkopedia.com/en/freak-fight/fame-mma/who-is-michal-boxdel-baron-mma-fame-age-and-private-life/",
+          "sourceName": "plotkopedia.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 507
+        },
+        {
+          "file": "assets/zawodnicy/boxdel/04_media.jpg",
+          "category": "media",
+          "source": "https://www.pudelek.pl/boxdel-oficjalnie-poza-fame-mma-nie-widzimy-mozliwosci-dalszej-wspolpracy-wiadomo-co-z-jego-udzialami-7073119468563392a",
+          "sourceName": "pudelek.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/boxdel/05_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://pl.wikipedia.org/wiki/Fame_MMA",
+        "https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j"
+      ]
+    },
+    {
+      "id": "natan",
+      "name": "Natan Marcoń",
+      "nickname": "Bóg Estetyki",
+      "title": "Bóg estetyki z twarzą do kamery",
+      "description": "Natan podchodzi do walki jak do sesji zdjęciowej z konsekwencjami. Dba o kadr, światło i kąt, a przy okazji potrafi zaskoczyć w klatce. Jeśli istnieje nagroda za najlepiej oprawione wejście, on już ma ją w głowie.",
+      "federations": [
+        "FAME MMA",
+        "Clout MMA"
+      ],
+      "popularity": 84,
+      "mainImage": "assets/zawodnicy/natan/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/natan/01_media.jpg",
+          "category": "media",
+          "source": "https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967",
+          "sourceName": "sport.interia.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/natan/02_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/natan-marcon-widziany-na-lotnisku-w-czechach-nie-zawalczy-na-fame-28-zdjecie/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 420,
+          "height": 315
+        },
+        {
+          "file": "assets/zawodnicy/natan/03_media.jpg",
+          "category": "media",
+          "source": "https://supersport.se.pl/sporty-walki/mma/fame-mma-z-tajemnicza-wiadomoscia-kraken-uwolniony-natan-marcon-stoczy-kolejny-pojedynek-aa-Pw8T-pa5C-QJRb.html",
+          "sourceName": "supersport.se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 750
+        },
+        {
+          "file": "assets/zawodnicy/natan/04_media.jpg",
+          "category": "media",
+          "source": "https://sport.interia.pl/boks/news-polak-zrobil-furore-w-czechach-niebywale-sceny-padly-kontrow,nId,22424653",
+          "sourceName": "sport.interia.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kolaż dwóch ujęć",
+          "width": 900,
+          "height": 655
+        },
+        {
+          "file": "assets/zawodnicy/natan/05_media.jpg",
+          "category": "media",
+          "source": "https://www.meczyki.pl/newsy/sporty-walki/marcon-wraca-do-fame-mma-poznal-rywala/284680",
+          "sourceName": "meczyki.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA",
+        "https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967"
+      ]
+    },
+    {
+      "id": "kubanczyk",
+      "name": "Jakub Flas",
+      "nickname": "Kubańczyk",
+      "title": "Raper z pasem mistrzowskim",
+      "description": "Kubańczyk przyszedł do FAME jako raper, a wyszedł jako mistrz wagi średniej. Jego kariera to dowód, że mikrofon i rękawice mogą pasować do jednej osoby. Konferencje traktuje jak teledysk — z odpowiednim refrenem.",
+      "federations": [
+        "FAME MMA",
+        "High League"
+      ],
+      "popularity": 84,
+      "mainImage": "assets/zawodnicy/kubanczyk/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/kubanczyk/01_media.jpg",
+          "category": "media",
+          "source": "https://zagranie.com/typy/fame-mma-30jakub-kubanczyk-flas-akop-szostak-typykursy-i-zapowiedz-kto-wygra/",
+          "sourceName": "zagranie.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/kubanczyk/02_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/kubanczyk-po-brudnej-walce-pokonal-akopa-szostaka-na-fame-30/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/kubanczyk/03_media.jpg",
+          "category": "media",
+          "source": "https://www.o2.pl/sport/nie-ma-ulgi-dla-gwiazd-kubanczyk-wpadl-w-konflikt-z-prawem-6615955222407712a",
+          "sourceName": "o2.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr zbiorowy z pasem",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/kubanczyk/04_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sportowybar/927535/fame-mma-9-marcin-malczynski-jakub-kubanczyk-flas-deklasacja-w-walce-o-pas",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/kubanczyk/05_media.jpg",
+          "category": "media",
+          "source": "https://sport.interia.pl/boks/news-wojna-na-wyniszczenie-ale-wygral-tylko-jeden-szostak-i-kuban,nId,23188662",
+          "sourceName": "sport.interia.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr zbiorowy",
+          "width": 900,
+          "height": 675
+        }
+      ],
+      "distinctImages": 3,
+      "galleryComplete": false,
+      "sources": [
+        "https://pl.wikipedia.org/wiki/Jakub_Flas",
+        "https://pl.wikipedia.org/wiki/Fame_MMA"
+      ]
+    },
+    {
+      "id": "bonus",
+      "name": "Piotr Witczak",
+      "nickname": "Bonus BGC",
+      "title": "Człowiek, który nie potrzebuje mikrofonu",
+      "description": "Bonus ma głos, który przebija się przez halę bez nagłośnienia. Zaczynał, gdy freak fighty raczkowały, i do dziś opowiada o nich jak weteran. Jego największy wróg to nie rywal, a własny timing.",
+      "federations": [
+        "FAME MMA",
+        "High League",
+        "MMA-VIP"
+      ],
+      "popularity": 83,
+      "mainImage": "assets/zawodnicy/bonus/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/bonus/01_media.jpg",
+          "category": "media",
+          "source": "https://4influ.pl/bonus-bgc-piotr-witczak-kontrowersyjny-zawodnik-freak-fightow-w-fame-mma-high-league-prime-i-clout/",
+          "sourceName": "4influ.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "file": "assets/zawodnicy/bonus/02_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/bonus-bgc-oglosil-swoj-powrot-zwrocil-sie-do-fanow-z-nietypowa-propozycja/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr z drugą osobą",
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/bonus/03_media.jpg",
+          "category": "media",
+          "source": "https://supersport.se.pl/sporty-walki/mma/szok-bonus-bgc-wraca-do-oktagonu-debiut-w-nowej-organizacji-znamy-przeciwnika-aa-XgmV-GJtj-NWrf.html",
+          "sourceName": "supersport.se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 664,
+          "height": 442
+        },
+        {
+          "file": "assets/zawodnicy/bonus/04_media.jpg",
+          "category": "media",
+          "source": "https://silesion.pl/piotr-bonus-bgc-witczak-konczy-kariere-we-freak-fightach/",
+          "sourceName": "silesion.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "grafika z podpisami",
+          "width": 500,
+          "height": 618
+        },
+        {
+          "file": "assets/zawodnicy/bonus/05_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/bonus-bgc",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr z drugą osobą",
+          "width": 782,
+          "height": 440
+        }
+      ],
+      "distinctImages": 2,
+      "galleryComplete": false,
+      "sources": [
+        "https://www.sherdog.com/fighter/Piotr-Witczak-165457",
+        "https://zawodtyper.pl/bonus-bgc-fame-mma/"
+      ]
+    },
+    {
+      "id": "lexy",
+      "name": "Lexy Chaplin",
+      "nickname": "Lexy",
+      "title": "Współwłaścicielka, która woli być w klatce",
+      "description": "Lexy współtworzyła federację, a potem stwierdziła, że jednak lepiej czuje się po stronie rękawic. Jej kariera to podróż przez wszystkie najważniejsze organizacje freak fightowe. W konferencjach łączy uśmiech influencerki z chłodem bizneswoman.",
+      "federations": [
+        "High League",
+        "Clout MMA",
+        "FAME MMA"
+      ],
+      "popularity": 82,
+      "mainImage": "assets/zawodnicy/lexy/02_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/lexy/01_media.jpg",
+          "category": "media",
+          "source": "https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma",
+          "sourceName": "mma.info.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "dwie osoby w kadrze",
+          "width": 640,
+          "height": 426
+        },
+        {
+          "file": "assets/zawodnicy/lexy/02_media.jpg",
+          "category": "media",
+          "source": "https://fansportu.pl/2025/09/06/fame-27-lexy-chaplin-przegrala-z-sheeya-niepokonana-freak-fighterka-kontynuuje-serie-zwyciestw",
+          "sourceName": "fansportu.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/lexy/03_media.jpg",
+          "category": "media",
+          "source": "https://www.plotek.pl/plotek/7,154063,30779653,clout-mma-lexy-chaplin-vs-marta-linkiewicz-ten-pojedynek-widzowie.html",
+          "sourceName": "plotek.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "dwie osoby w kadrze",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/lexy/04_media.jpg",
+          "category": "media",
+          "source": "https://vibez.pl/myimpact/fame-mma-oglosilo-kolejna-walke-poznajcie-rywalke-lexy-7089832479800064a",
+          "sourceName": "vibez.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "dwie osoby w kadrze",
+          "width": 408,
+          "height": 228
+        },
+        {
+          "file": "assets/zawodnicy/lexy/05_media.jpg",
+          "category": "media",
+          "source": "https://www.pudelek.pl/lexy-chaplin-pokazala-zmasakrowana-twarz-po-walce-z-marta-linkiewicz-na-clout-mma-foto-7004438531398368a",
+          "sourceName": "pudelek.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 655,
+          "height": 823
+        }
+      ],
+      "distinctImages": 2,
+      "galleryComplete": false,
+      "sources": [
+        "https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma",
+        "https://zawodtyper.pl/lexy-chaplin-wiek-walka-pochodzenie-instagram/"
+      ]
+    },
+    {
+      "id": "muran",
+      "name": "Jacek Murański",
+      "nickname": "Muran",
+      "title": "Król face-to-face",
+      "description": "Muran potrafi zrobić konferencję z samego stania naprzeciwko rywala. Jego miny mają więcej fanów niż niektóre walki na kartach gal. Kiedyś powiedział, że nie boi się nikogo — i do dziś nikt tego nie podważył publicznie.",
+      "federations": [
+        "FAME MMA",
+        "High League",
+        "Clout MMA"
+      ],
+      "popularity": 81,
+      "mainImage": "assets/zawodnicy/muran/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/muran/01_media.jpg",
+          "category": "media",
+          "source": "https://sport.interia.pl/mma/news-jacek-muranski-zawalczy-na-fame-mma-31-wielki-powrot-po-lata,nId,23472648",
+          "sourceName": "sport.interia.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 507
+        },
+        {
+          "file": "assets/zawodnicy/muran/02_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/esportmania/influencerzy/jacek-muranski-mial-wrocic-do-fame-i-nagle-zwrot-ujawniamy-wiesci/feytjvd",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 472
+        },
+        {
+          "file": "assets/zawodnicy/muran/03_media.jpg",
+          "category": "media",
+          "source": "https://www.o2.pl/sport/jacek-muranski-na-fame-mma-12-pokazal-niesamowita-ambicje-ale-skonczyl-jak-marcin-najman-6707019878230816a",
+          "sourceName": "o2.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/muran/04_konferencja.jpg",
+          "category": "konferencja",
+          "source": "https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kolaż dwóch zdjęć",
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/muran/05_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/ofsajd/muranski-wylecial-z-fame-znamy-powody-glosnego-rozstania/h7j6d6r",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 472
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "polak",
+      "name": "Adrian Polański",
+      "nickname": "Polak",
+      "title": "Człowiek wielkich zapowiedzi",
+      "description": "Adrian mówi krótko, ale każdy jego komunikat brzmi jak odezwa z wiecu. Konferencyjne wymiany zdań wychodzą mu zwykle lepiej niż niektóre rundy. Za granicą jest Polakiem, w Polsce — instytucją konferencyjną.",
+      "federations": [
+        "FAME MMA",
+        "Prime Show MMA"
+      ],
+      "popularity": 80,
+      "mainImage": "assets/zawodnicy/polak/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/polak/01_media.jpg",
+          "category": "media",
+          "source": "https://fighters.pl/artysta/adrian-polanski/188",
+          "sourceName": "fighters.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 862,
+          "height": 862
+        },
+        {
+          "file": "assets/zawodnicy/polak/02_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/adrian-polak-wraca-do-nielegalnego-kopniecia-ferrariego-wciaz-ma-zal-do-fame/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/polak/03_konferencja.jpg",
+          "category": "konferencja",
+          "source": "https://przegladsportowy.onet.pl/ofsajd/fame-mma-ukarala-adriana-polaka-polanskiego-za-pomowienia-na-konferencji/gyt38bw",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 603
+        },
+        {
+          "file": "assets/zawodnicy/polak/04_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sporty-walki/1055074/adrian-polak-ukarany-za-nieodpowiedzialne-zachowanie-przez-federacje-fame-mma",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/polak/05_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/ofsajd/fame-mma-wezwalo-adriana-polaka-polanskiego-do-zaplaty-sporych-pieniedzy/z6qrvq6",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 606
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA",
+        "https://fighters.pl/artysta/adrian-polanski/188"
+      ]
+    },
+    {
+      "id": "lil-masti",
+      "name": "Aniela Bogusz",
+      "nickname": "Lil Masti",
+      "title": "Pierwsza mistrzyni FAME MMA",
+      "description": "Lil Masti zapisała się w historii federacji, zanim ktokolwiek zdążył wymyślić nazwę dla żeńskiej dywizji. W klatce jest szybka, w konferencjach — jeszcze szybsza. Kiedy mówi, że coś jest osobiste, lepiej wierzyć.",
+      "federations": [
+        "FAME MMA"
+      ],
+      "popularity": 79,
+      "mainImage": "assets/zawodnicy/lil-masti/02_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/lil-masti/01_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/ofsajd/fame-mma-15-linkimaster-lil-masti-krolowa-jest-jedna/yb3pvm6",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr zbiorowy w ringu",
+          "width": 900,
+          "height": 472
+        },
+        {
+          "file": "assets/zawodnicy/lil-masti/02_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/lil-masti-wycofuje-pozew-przeciwko-boxdelowi-bogusz-zadowolona-z-postawy-fame-mma/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/lil-masti/03_media.jpg",
+          "category": "media",
+          "source": "https://mmatown.com/fighters/aniela-bogusz-19799",
+          "sourceName": "mmatown.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "file": "assets/zawodnicy/lil-masti/04_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/lil-masti/05_media.jpg",
+          "category": "media",
+          "source": "https://strefamma.pl/lil-masti-pozegnala-sie-z-fame-mma-zawodniczka-wycofala-pozew-niezaleznie-co-moja-przeciwniczka-bedzie-mowila/",
+          "sourceName": "strefamma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 470
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "wiewior",
+      "name": "Maksymilian Wiewiórka",
+      "nickname": "Wiewiór",
+      "title": "Specjalista od wejść z przytupem",
+      "description": "Wiewiór wchodzi do klatki jakby właśnie wygrał turniej — zresztą czasem naprawdę właśnie go wygrał. Skoczny, zaczepny i zawsze gotowy na dodatkową rundę show. Jego energia wystarczyłaby na zasilenie całej areny.",
+      "federations": [
+        "FAME MMA",
+        "Prime Show MMA"
+      ],
+      "popularity": 78,
+      "mainImage": "assets/zawodnicy/wiewior/01_walka.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/wiewior/01_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/wiewior/02_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr zbiorowy po walce",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/wiewior/03_portret.jpg",
+          "category": "portret",
+          "source": "https://famelive.pl/zawodnicy/maksymilian-wiewiorka",
+          "sourceName": "famelive.pl",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 900
+        },
+        {
+          "file": "assets/zawodnicy/wiewior/04_media.jpg",
+          "category": "media",
+          "source": "https://www.mmarocks.pl/fame-20/maksymilian-wiewiorka-wielkim-zwyciezca-osmioosobowego-turnieju-wygrywa-1-500-000-zlotych",
+          "sourceName": "mmarocks.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr zbiorowy",
+          "width": 696,
+          "height": 391
+        },
+        {
+          "file": "assets/zawodnicy/wiewior/05_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        }
+      ],
+      "distinctImages": 3,
+      "galleryComplete": false,
+      "sources": [
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA",
+        "https://famelive.pl/zawodnicy/maksymilian-wiewiorka"
+      ]
+    },
+    {
+      "id": "gimper",
+      "name": "Tomasz Działowy",
+      "nickname": "Gimper",
+      "title": "Profesor od Google i mocnych ciosów",
+      "description": "Gimper przez lata uczył internet, jak szukać informacji, a potem sam sprawdził, jak to jest szukać rywala w klatce. Jego walki są tak samo chaotyczne jak najlepsze odcinki jego kanału. Po gali zawsze ma materiał na kolejny film.",
+      "federations": [
+        "FAME MMA"
+      ],
+      "popularity": 77,
+      "mainImage": "assets/zawodnicy/gimper/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/gimper/01_media.jpg",
+          "category": "media",
+          "source": "https://www.tapology.com/fightcenter/events/88154-fame-mma-14",
+          "sourceName": "tapology.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 124,
+          "height": 124
+        },
+        {
+          "file": "assets/zawodnicy/gimper/02_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sporty-walki/997457/gimper-powiedzial-o-pieniadzach-w-fame-mma-wlasnie-to-go-przekonalo-do-walki",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/gimper/03_media.jpg",
+          "category": "media",
+          "source": "https://www.o2.pl/sport/znamy-kolejne-szczegoly-fame-mma-17-trzy-debiuty-i-wielki-powrot-6850283567704896a",
+          "sourceName": "o2.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 507
+        },
+        {
+          "file": "assets/zawodnicy/gimper/04_media.jpg",
+          "category": "media",
+          "source": "https://supersport.se.pl/sporty-walki/mma/gwiazda-fame-mma-wyladowala-w-szpitalu-gimper-ma-powazne-problemy-ze-zdrowiem-po-walce-aa-psay-3yXt-XVcr.html",
+          "sourceName": "supersport.se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "osoba niepotwierdzona",
+          "width": 664,
+          "height": 442
+        },
+        {
+          "file": "assets/zawodnicy/gimper/05_media.jpg",
+          "category": "media",
+          "source": "https://supersport.se.pl/sporty-walki/mma/szok-co-gimper-zrobil-ze-swoim-cialem-byly-gwiazdor-fame-potwornie-sie-zmienil-aa-FQFg-znVo-1Cwj.html",
+          "sourceName": "supersport.se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "osoba niepotwierdzona",
+          "width": 900,
+          "height": 750
+        }
+      ],
+      "distinctImages": 3,
+      "galleryComplete": false,
+      "sources": [
+        "https://www.tapology.com/fightcenter/events/88154-fame-mma-14",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "magical",
+      "name": "Daniel Zwierzyński",
+      "nickname": "Magical",
+      "title": "Magik konferencyjnych mikrofonów",
+      "description": "Magical zadebiutował w FAME, gdy internetowi twórcy dopiero uczyli się chodzić po klatce. Jego walka z Rafonixem przeszła do historii jako lekcja anatomii i przestroga dla piszczeli. Dziś opowiada o tamtych czasach z miną weterana.",
+      "federations": [
+        "FAME MMA"
+      ],
+      "popularity": 76,
+      "mainImage": "assets/zawodnicy/magical/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/magical/01_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/daniel-magical-wyszedl-z-wiezienia-i-ponownie-zobaczymy-go-na-fame-mma/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 485
+        },
+        {
+          "file": "assets/zawodnicy/magical/02_media.jpg",
+          "category": "media",
+          "source": "https://wykop.pl/link/4590443/daniel-magical-opublikowal-zdjecie-ze-szpitala",
+          "sourceName": "wykop.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 300,
+          "height": 194
+        },
+        {
+          "file": "assets/zawodnicy/magical/03_media.jpg",
+          "category": "media",
+          "source": "https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online",
+          "sourceName": "natemat.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 500,
+          "height": 333
+        },
+        {
+          "file": "assets/zawodnicy/magical/04_media.jpg",
+          "category": "media",
+          "source": "https://natemat.pl/251849,daniel-magical-zlamal-noge-film-z-walki-fame-mma-z-rafonixem",
+          "sourceName": "natemat.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "grafika z zaznaczeniami",
+          "width": 500,
+          "height": 333
+        },
+        {
+          "file": "assets/zawodnicy/magical/05_media.jpg",
+          "category": "media",
+          "source": "https://www.sport.pl/inne/7,102005,24040634,fame-mma-wyniki-gali-i-koszmarna-kontuzja-wideo.html",
+          "sourceName": "sport.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "grafika z zaznaczeniami",
+          "width": 647,
+          "height": 374
+        }
+      ],
+      "distinctImages": 3,
+      "galleryComplete": false,
+      "sources": [
+        "https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "xayoo",
+      "name": "Marcin Majkut",
+      "nickname": "Xayoo",
+      "title": "Kolekcjoner rozgrywek i konferencji",
+      "description": "Xayoo przeniósł do klatki całą energię streama i wszystkie swoje inside-joke. Jego walki są równie nieprzewidywalne jak czat, który je komentuje. Największym rywalem bywa dla niego własny pomysł na wejście.",
+      "federations": [
+        "FAME MMA",
+        "High League",
+        "Prime Show MMA"
+      ],
+      "popularity": 75,
+      "mainImage": "assets/zawodnicy/xayoo/01_walka.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/xayoo/01_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/xayoo/02_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/xayoo/03_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/xayoo/04_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/xayoo/05_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "zusje",
+      "name": "Kamila Smogulecka",
+      "nickname": "Zusje",
+      "title": "Holenderska zagadka z polskim akcentem",
+      "description": "Zusje brzmi jak pseudonim z Amsterdamu, a bije jak zawodniczka z Polski. Jej walki i konferencje mają charakterystyczny, lekko ironiczny ton. Publiczność do dziś nie wie, czy bardziej lubi jej ciosy, czy komentarze.",
+      "federations": [
+        "FAME MMA",
+        "High League",
+        "Prime Show MMA"
+      ],
+      "popularity": 74,
+      "mainImage": "assets/zawodnicy/zusje/01_portret.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/zusje/01_portret.jpg",
+          "category": "portret",
+          "source": "https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje",
+          "sourceName": "tapology.com",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 600,
+          "height": 400
+        },
+        {
+          "file": "assets/zawodnicy/zusje/02_media.jpg",
+          "category": "media",
+          "source": "https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467",
+          "sourceName": "dailystar.co.uk",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/zusje/03_media.jpg",
+          "category": "media",
+          "source": "https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467",
+          "sourceName": "dailystar.co.uk",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 1096
+        },
+        {
+          "file": "assets/zawodnicy/zusje/04_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sportowybar/kamila-smogulecka",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 288,
+          "height": 162
+        },
+        {
+          "file": "assets/zawodnicy/zusje/05_media.jpg",
+          "category": "media",
+          "source": "https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/",
+          "sourceName": "4influ.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 860,
+          "height": 484
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje",
+        "https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/"
+      ]
+    },
+    {
+      "id": "rafonix",
+      "name": "Marcin Krasucki",
+      "nickname": "Rafonix",
+      "title": "Król memów z oktagonu",
+      "description": "Rafonix jest dowodem na to, że jedna runda może wygenerować dziesięć lat memów. W klatce bywał skuteczny, ale w internecie — nieśmiertelny. Na konferencjach zachowuje spokój człowieka, który wie, że i tak zostanie wyśmiany.",
+      "federations": [
+        "FAME MMA",
+        "Prime Show MMA"
+      ],
+      "popularity": 73,
+      "mainImage": "assets/zawodnicy/rafonix/02_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/rafonix/01_media.jpg",
+          "category": "media",
+          "source": "https://www.sport.pl/inne/7,102005,31199965,co-za-koniec-walki-na-prime-mma-9-rafonix-nie-wiedzial-co.html",
+          "sourceName": "sport.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kolaż dwóch zdjęć",
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/rafonix/02_media.jpg",
+          "category": "media",
+          "source": "https://zagranie.com/typy/kaczor-brs-rafonix-typy/",
+          "sourceName": "zagranie.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 675
+        },
+        {
+          "file": "assets/zawodnicy/rafonix/03_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/rafonix/04_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/ofsajd/fame-mma-6-wojciech-gola-marcin-rafonix-krasucki-transmisja-online-stream-ppv/7br1m3b",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 750,
+          "height": 422
+        },
+        {
+          "file": "assets/zawodnicy/rafonix/05_media.jpg",
+          "category": "media",
+          "source": "https://faktykaliskie.info/artykul/55338,pomimo-apelu-wladz-kontrowersyjna-gala-freak-fight-odbedzie-sie-obok-kalisza",
+          "sourceName": "faktykaliskie.info",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 755
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "fagata",
+      "name": "Agata Fąk",
+      "nickname": "Fagata",
+      "title": "Księżniczka ringowego dramatu",
+      "description": "Fagata potrafi zrobić wydarzenie z jednego spojrzenia w kamerę. Jej konferencyjne wymiany zdań mają własną publiczność, a wejścia — własny montaż. W klatce bywa różnie, ale w budowaniu napięcia jest mistrzynią.",
+      "federations": [
+        "High League"
+      ],
+      "popularity": 72,
+      "mainImage": "assets/zawodnicy/fagata/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/fagata/01_media.jpg",
+          "category": "media",
+          "source": "https://supersport.se.pl/sporty-walki/mma/high-league-odpalilo-prawdziwa-bombe-agata-fagata-fak-kolejna-gwiazda-federacji-aa-Uz8N-tvin-1AKt.html",
+          "sourceName": "supersport.se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 664,
+          "height": 442
+        },
+        {
+          "file": "assets/zawodnicy/fagata/02_media.jpg",
+          "category": "media",
+          "source": "https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym",
+          "sourceName": "fightsport.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 795
+        },
+        {
+          "file": "assets/zawodnicy/fagata/03_media.jpg",
+          "category": "media",
+          "source": "https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/",
+          "sourceName": "silesion.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "osoba niepotwierdzona",
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/fagata/04_media.jpg",
+          "category": "media",
+          "source": "https://glamrap.pl/fagata-wraca-do-klatki-na-high-league-5/",
+          "sourceName": "glamrap.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 540
+        },
+        {
+          "file": "assets/zawodnicy/fagata/05_media.jpg",
+          "category": "media",
+          "source": "https://silesion.pl/natalia-natsu-karczmarczyk-vs-agata-fagata-fak-na-high-league-5/",
+          "sourceName": "silesion.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "dwie osoby w kadrze",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "distinctImages": 3,
+      "galleryComplete": false,
+      "sources": [
+        "https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym",
+        "https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/"
+      ]
+    },
+    {
+      "id": "don-diego",
+      "name": "Mateusz Kubiszyn",
+      "nickname": "Don Diego",
+      "title": "Strażak, który w klatce rozpala",
+      "description": "Don Diego na co dzień gasi pożary, a na galach robi wszystko, by było gorąco. GROMDA i FAME nauczyły go, że siła bez planu to tylko hałas. W konferencjach gra spokojnego profesjonalistę, dopóki ktoś nie wspomni o rewanżu.",
+      "federations": [
+        "FAME MMA",
+        "GROMDA",
+        "FEN MMA"
+      ],
+      "popularity": 71,
+      "mainImage": "assets/zawodnicy/don-diego/02_portret.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/don-diego/01_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "dwóch zawodników i sędzia",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/don-diego/02_portret.jpg",
+          "category": "portret",
+          "source": "https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn",
+          "sourceName": "tapology.com",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 530,
+          "height": 400
+        },
+        {
+          "file": "assets/zawodnicy/don-diego/03_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/don-diego/04_media.jpg",
+          "category": "media",
+          "source": "https://supersport.se.pl/sporty-walki/boks/mateusz-kubiszyn-z-mocnym-apelem-ws-powodz-w-polsce-gwiazdor-freak-fightow-i-gromdy-jest-strazakiem-aa-NhSR-Ez3m-2kpo.html",
+          "sourceName": "supersport.se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 750
+        },
+        {
+          "file": "assets/zawodnicy/don-diego/05_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "aroy",
+      "name": "Arkadiusz Tańcula",
+      "nickname": "Aroy",
+      "title": "Aktor, który gra fightera na serio",
+      "description": "Aroy potrafi jednego dnia kręcić serial, a następnego wchodzić do klatki bez dublera. W konferencjach gra rolę człowieka spokojnego, dopóki ktoś nie wspomni o rewanżu. Publiczność czeka na jego kolejne sceny — zarówno w serialu, jak i w oktagonie.",
+      "federations": [
+        "FAME MMA",
+        "Prime Show MMA"
+      ],
+      "popularity": 70,
+      "mainImage": "assets/zawodnicy/aroy/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/aroy/01_media.jpg",
+          "category": "media",
+          "source": "https://www.o2.pl/sport/fame-mma-10-gwiazda-paradokumentow-o-wielu-talentach-kim-jest-arkadiusz-aroy-tancula-6638536459922144a",
+          "sourceName": "o2.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/aroy/02_portret.jpg",
+          "category": "portret",
+          "source": "https://famemma.com/zawodnicy/arkadiusz-tancula/",
+          "sourceName": "famemma.com",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 900
+        },
+        {
+          "file": "assets/zawodnicy/aroy/03_media.jpg",
+          "category": "media",
+          "source": "https://godzinnik.pl/biznes/ludzie-biznesu/arkadiusz-tancula",
+          "sourceName": "godzinnik.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 912
+        },
+        {
+          "file": "assets/zawodnicy/aroy/04_media.jpg",
+          "category": "media",
+          "source": "https://www.se.pl/wiadomosci/po-godzinach/widok-ciala-arkadiusza-tanculi-wywoluje-ciarki-niewiarygodne-co-stalo-sie-z-gwiazdorem-fame-mma-aa-7wv4-UAUE-tA6i.html",
+          "sourceName": "se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 750
+        },
+        {
+          "file": "assets/zawodnicy/aroy/05_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sportowybar/938759/fame-mma-10-arkadiusz-aroy-tancula-mateusz-muranski-zapowiedz-walki-wideo",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://strefamma.pl/arkadiusz-tancula/",
+        "https://famemma.com/zawodnicy/arkadiusz-tancula/"
+      ]
+    },
+    {
+      "id": "mini-majk",
+      "name": "Mateusz Krzyżanowski",
+      "nickname": "Mini Majk",
+      "title": "Mały wielki show",
+      "description": "Mini Majk udowadnia, że rozmiar nie ma znaczenia, gdy ma się odpowiednio dużo odwagi i jeszcze więcej energii. Jego wejścia są krótkie, ale zapadają w pamięć. Publiczność kocha go za to, że nigdy nie udaje kogoś, kim nie jest.",
+      "federations": [
+        "FAME MMA",
+        "High League"
+      ],
+      "popularity": 69,
+      "mainImage": "assets/zawodnicy/mini-majk/01_portret.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/mini-majk/01_portret.jpg",
+          "category": "portret",
+          "source": "https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk",
+          "sourceName": "tapology.com",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 696,
+          "height": 400
+        },
+        {
+          "file": "assets/zawodnicy/mini-majk/02_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/fame-mma-5-wyniki-mini-majk-skradl-serce-fanow-ale-to-lord-kruszwil-wygral-przez-tko/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/mini-majk/03_walka.jpg",
+          "category": "walka",
+          "source": "https://mma.pl/mini-majk-ostro-trenuje-szykuje-sie-nastepna-walka-wideo",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kolaż dwóch selfie",
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/mini-majk/04_media.jpg",
+          "category": "media",
+          "source": "https://www.sport.pl/inne/7,102005,27932699,to-sie-dzieje-mini-majk-znow-wchodzi-do-oktagonu-absolutny.html",
+          "sourceName": "sport.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 599
+        },
+        {
+          "file": "assets/zawodnicy/mini-majk/05_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sportowybar/850806/fame-mma-5-mateusz-mini-majk-krzyzanowski-marek-lord-kruszwil-kruszel-zapowiedz-",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "powtórzenie tego samego ujęcia",
+          "width": 900,
+          "height": 506
+        }
+      ],
+      "distinctImages": 3,
+      "galleryComplete": false,
+      "sources": [
+        "https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "bandura",
+      "name": "Patryk Bandurski",
+      "nickname": "Bandura",
+      "title": "Człowiek z bakiem pomysłów",
+      "description": "Bandura potrafi zrobić wydarzenie z jednego zdania wypowiedzianego w stronę kamery. Po walce z Adamkiem jego nazwisko brzmi poważniej, choć on sam wciąż traktuje to jak dobrą zabawę. W klatce szuka nokautu, w mediach — nagłówka.",
+      "federations": [
+        "FAME MMA"
+      ],
+      "popularity": 68,
+      "mainImage": "assets/zawodnicy/bandura/02_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/bandura/01_media.jpg",
+          "category": "media",
+          "source": "https://supersport.se.pl/sporty-walki/mma/kim-jest-bandura-fame-mma-16-patryk-bandurski-nowa-gwiazda-fame-mma-16-kim-jest-bandura-fame-mma-16-aa-KwwE-gMDW-xukx.html",
+          "sourceName": "supersport.se.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "promo z trzema osobami",
+          "width": 664,
+          "height": 442
+        },
+        {
+          "file": "assets/zawodnicy/bandura/02_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sporty-walki/1021950/fame-mma-odkrywa-nastepna-karte-bedzie-kolejny-debiut-we-freak-fightach",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/bandura/03_media.jpg",
+          "category": "media",
+          "source": "https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 780,
+          "height": 490
+        },
+        {
+          "file": "assets/zawodnicy/bandura/04_media.jpg",
+          "category": "media",
+          "source": "https://sport.interia.pl/boks/news-bandurski-nie-kryl-tego-po-walce-z-adamkiem-taka-sila-legend,nId,7522029",
+          "sourceName": "sport.interia.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/bandura/05_media.jpg",
+          "category": "media",
+          "source": "https://www.sport.pl/patryk-bandura-bandurski",
+          "sourceName": "sport.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kolaż dwóch zdjęć",
+          "width": 370,
+          "height": 208
+        }
+      ],
+      "distinctImages": 3,
+      "galleryComplete": false,
+      "sources": [
+        "https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "wampir",
+      "name": "Michał Pasternak",
+      "nickname": "Wampir",
+      "title": "Nocny marek freak fightów",
+      "description": "Wampir wyspecjalizował się w walkach, które trwają dłużej w komentarzach niż w klatce. Jego pseudonim zobowiązuje do mrocznej miny i odpowiedniej oprawy. Najlepiej czuje się tam, gdzie światło jest przygaszone, a publiczność czujna.",
+      "federations": [
+        "FAME MMA"
+      ],
+      "popularity": 67,
+      "mainImage": "assets/zawodnicy/wampir/02_walka.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/wampir/01_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr zbiorowy w ringu",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/wampir/02_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/wampir/03_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/wampir/04_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/wampir/05_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "tromba",
+      "name": "Mateusz Trąbka",
+      "nickname": "Tromba",
+      "title": "Trąbka, która nie milknie",
+      "description": "Tromba wyszedł z internetu i wszedł do klatki z miną człowieka, który właśnie wygrał los na loterii. Każda jego walka to mieszanka treningu, przypadku i dobrej miny. Kiedy mówi, że jest gotowy, brzmi to jak zapowiedź nowego sezonu.",
+      "federations": [
+        "FAME MMA"
+      ],
+      "popularity": 66,
+      "mainImage": "assets/zawodnicy/tromba/01_media.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/tromba/01_media.jpg",
+          "category": "media",
+          "source": "https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem",
+          "sourceName": "natemat.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 601
+        },
+        {
+          "file": "assets/zawodnicy/tromba/02_media.jpg",
+          "category": "media",
+          "source": "https://przegladsportowy.onet.pl/mma/fame-mma-16-tromba-zdradzil-ile-kosztowaly-treningi-kwota-zwala-z-nog/klfe5h2",
+          "sourceName": "przegladsportowy.onet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 472
+        },
+        {
+          "file": "assets/zawodnicy/tromba/03_media.jpg",
+          "category": "media",
+          "source": "https://sportowefakty.wp.pl/sporty-walki/1000214/niesamowity-pokaz-umiejetnosci-w-walce-wieczoru-fame-mma-14-czlonek-ekipy-friza-",
+          "sourceName": "sportowefakty.wp.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/tromba/04_media.jpg",
+          "category": "media",
+          "source": "https://gazetakrakowska.pl/fame-mma-16-karta-walk-wyniki-ppv-kto-walczy-poznaj-uczestnikow-gali-freak-fight-w-gliwicach-transmisja-stream-online-na-zywo/gh/c2-17015481",
+          "sourceName": "gazetakrakowska.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "dwóch zawodników w kadrze",
+          "width": 852,
+          "height": 486
+        },
+        {
+          "file": "assets/zawodnicy/tromba/05_walka.jpg",
+          "category": "walka",
+          "source": "https://www.tapology.com/fightcenter/bouts/705152-fame-mma-16-marcin-dubiel-vs-mateusz-trabka",
+          "sourceName": "tapology.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 261,
+          "height": 261
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "dawid-zalecki",
+      "name": "Dawid Załęcki",
+      "nickname": "Crazy",
+      "title": "Tata, który przyszedł po swoje",
+      "description": "Dawid dołączył do freak fightów później niż większość rywali i zrobił to z miną człowieka, który nie ma nic do stracenia. Pierwszy nokaut w 28 sekund ustawił całą narrację. Rodzinne porachunki smakują podobno najlepiej na galach.",
+      "federations": [
+        "FAME MMA",
+        "High League",
+        "Clout MMA"
+      ],
+      "popularity": 65,
+      "mainImage": "assets/zawodnicy/dawid-zalecki/01_walka.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/dawid-zalecki/01_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 720
+        },
+        {
+          "file": "assets/zawodnicy/dawid-zalecki/02_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 720
+        },
+        {
+          "file": "assets/zawodnicy/dawid-zalecki/03_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 720
+        },
+        {
+          "file": "assets/zawodnicy/dawid-zalecki/04_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 720
+        },
+        {
+          "file": "assets/zawodnicy/dawid-zalecki/05_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 720
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://zawodtyper.pl/ojciec-denisa-zaleckiego-kim-jest-wiek-walka/",
+        "https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta"
+      ]
+    },
+    {
+      "id": "alanik",
+      "name": "Alan Kwieciński",
+      "nickname": "Alanik",
+      "title": "Serce do walki i mina do zdjęć",
+      "description": "Alanik zaczął od roli w mediach i został jednym z najbardziej rozpoznawalnych uczestników freak fightów. W klatce idzie do przodu, w konferencjach — jeszcze szybciej. Jego pseudonim brzmi jak nazwa zespołu, a walki jak trasa koncertowa.",
+      "federations": [
+        "FAME MMA",
+        "High League",
+        "Prime Show MMA"
+      ],
+      "popularity": 64,
+      "mainImage": "assets/zawodnicy/alanik/01_portret.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/alanik/01_portret.jpg",
+          "category": "portret",
+          "source": "https://famemma.com/zawodnicy/alan-kwiecinski/",
+          "sourceName": "famemma.com",
+          "verified": true,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 900
+        },
+        {
+          "file": "assets/zawodnicy/alanik/02_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 720
+        },
+        {
+          "file": "assets/zawodnicy/alanik/03_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 720
+        },
+        {
+          "file": "assets/zawodnicy/alanik/04_walka.jpg",
+          "category": "walka",
+          "source": "https://mma.pl/efektowna-walka-na-fame-31-alan-kwiecinski-pokonal-wroga/",
+          "sourceName": "mma.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/alanik/05_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": false,
+          "exclusionReason": "kadr zbiorowy na scenie",
+          "width": 900,
+          "height": 720
+        }
+      ],
+      "distinctImages": 4,
+      "galleryComplete": false,
+      "sources": [
+        "https://famemma.com/zawodnicy/alan-kwiecinski/",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    },
+    {
+      "id": "daro-lew",
+      "name": "Dariusz Kaźmierczuk",
+      "nickname": "Daro Lew",
+      "title": "Siła, która przyszła z siłowni",
+      "description": "Daro Lew przeniósł do freak fightów metody z najcięższych siłowni Europy. Jego wejścia mają więcej watów niż niektóre oświetlenie aren. Kiedy podnosi ręce, publiczność nie wie, czy szykuje cios, czy kolejny rekord.",
+      "federations": [
+        "FAME MMA",
+        "Prime Show MMA",
+        "MMA-VIP"
+      ],
+      "popularity": 62,
+      "mainImage": "assets/zawodnicy/daro-lew/01_walka.jpg",
+      "gallery": [
+        {
+          "file": "assets/zawodnicy/daro-lew/01_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/daro-lew/02_media.jpg",
+          "category": "media",
+          "source": "https://o2.pl/sport/daro-lew-nie-poddaje-sie-zaatakowal-burneike-w-sieci-6869674939787904a",
+          "sourceName": "o2.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 506
+        },
+        {
+          "file": "assets/zawodnicy/daro-lew/03_walka.jpg",
+          "category": "walka",
+          "source": "https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/",
+          "sourceName": "famemma.com",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "file": "assets/zawodnicy/daro-lew/04_portret.jpg",
+          "category": "portret",
+          "source": "https://www.ebilet.pl/artysta/dariusz-kazmierczuk",
+          "sourceName": "ebilet.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 552,
+          "height": 552
+        },
+        {
+          "file": "assets/zawodnicy/daro-lew/05_media.jpg",
+          "category": "media",
+          "source": "https://sportowytemat.pl/zawodnik/daro-lew/",
+          "sourceName": "sportowytemat.pl",
+          "verified": false,
+          "duplicate": false,
+          "available": true,
+          "exclusionReason": null,
+          "width": 800,
+          "height": 600
+        }
+      ],
+      "distinctImages": 5,
+      "galleryComplete": true,
+      "sources": [
+        "https://www.ebilet.pl/artysta/dariusz-kazmierczuk",
+        "https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA"
+      ]
+    }
+  ]
+}
