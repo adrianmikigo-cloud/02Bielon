@@ -1,0 +1,95 @@
+{
+  "id": "06_retro_vhs_90s",
+  "title": "BIELON 1998 • VHS",
+  "subtitle": "Klimat kasety VHS z 1998 r., tracking, Boom-Bap & Old School (118 BPM)",
+  "style": "Seria 2 — Retro 90s VHS Fight Tape",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 118.0,
+  "audio_style": "vhs_boombap",
+  "export_file": "exports/06_RETRO_VHS_90S.mp4",
+  "cover_file": "exports/06_RETRO_VHS_90S_cover.jpg",
+  "audio_file": "audio_mixes/06_retro_vhs_90s.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–4.2s",
+      "photo": "BielonIMG/4.jpg",
+      "fx": "Analogowy tracking VHS + data DEC 03 1998 + PLAY >",
+      "text": "TAŚMA ZNALEZIONA NA STRYCHU"
+    },
+    {
+      "time": "4.2–8.6s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Cięcie z szumem taśmy + shake + czerwony baner",
+      "text": "ROK 1998 • KLATKA BEZ ZASAD"
+    },
+    {
+      "time": "8.6–13.0s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Powolny zoom z analogowym RGB bleed",
+      "text": "KLASYK, KTÓRY NIE STARZEJE SIĘ NIGDY"
+    },
+    {
+      "time": "13.0–17.4s",
+      "photo": "BielonIMG/5.jpg",
+      "fx": "Oddalenie na neon w stylu 90s + złoty neon",
+      "text": "STARA SZKOŁA • NOWA ENERGIA"
+    },
+    {
+      "time": "17.4–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Finałowe zwycięstwo + metaliczny 3D + shatter",
+      "text": "LUKAS BIELON • OLD SCHOOL"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.02,
+      "sfx": "glitch-1",
+      "gain": 0.72
+    },
+    {
+      "time_s": 4.2,
+      "sfx": "glitch-2",
+      "gain": 0.85
+    },
+    {
+      "time_s": 4.25,
+      "sfx": "impact-bass-1",
+      "gain": 0.88
+    },
+    {
+      "time_s": 8.6,
+      "sfx": "glitch-3",
+      "gain": 0.82
+    },
+    {
+      "time_s": 13.0,
+      "sfx": "whoosh",
+      "gain": 0.78
+    },
+    {
+      "time_s": 17.4,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    }
+  ]
+}

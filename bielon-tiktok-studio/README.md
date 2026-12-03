@@ -1,44 +1,61 @@
-# BIELON MMA — TikTok Entertainment Studio
+# BIELON MMA — TikTok & Reels Entertainment Studio (15 Montaży 9:16)
 
-Pakiet **5 gotowych montaży pionowych 9:16 (1080 × 1920, 30 fps, H.264 + stereo AAC 48 kHz)** poświęconych Łukaszowi „Lukasowi” Bielonowi, przygotowanych wyłącznie na oryginalnych zdjęciach `multimedia bielon/zdjecia/BielonIMG/1.jpg` – `9.jpg` (bez duplikowania plików źródłowych i bez ingerencji w rysy twarzy ani dodawania fikcyjnych tatuaży).
+Kompletny pakiet **15 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.
 
-## 5 gotowych wersji montażowych (`exports/`)
+Podgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.html`.
 
-| Nr | Plik wideo | Styl | Czas | Tempo | Rozmiar |
+---
+
+## Seria 1 — 5 Klasycznych Montaży MMA/TikTok (01–05)
+
+| # | Plik wideo (`exports/`) | Styl | Czas | BPM | Rozmiar |
 |---|---|---|---|---|---|
-| 01 | `exports/01_BIELON_MMA_TRAILER.mp4` | **MMA Cinematic & Fighter Intro** (trailer PPV, 3D Parallax, płomienie, iskry, HUD) | 26,0 s | 128 BPM | 14,3 MB |
-| 02 | `exports/02_BIELON_MEME_HUMOR.mp4` | **TikTok Meme & Comic Humor** (dymki, strzałki, record scratch, pasek 1000%, POP!/BOOM!/WHAT?!) | 25,0 s | 120 BPM | 9,0 MB |
-| 03 | `exports/03_LUKAS_BIELON_TIKTOK.mp4` | **Glitch & Neon Viral Drift-Phonk** (cyjan/czerwień neon, glitch RGB, NO LIMIT zza postaci, twist) | 24,0 s | 136 BPM | 13,9 MB |
-| 04 | `exports/04_BIELON_SHOW_TV.mp4` | **Bielon Show & Sport News TV** (belki LIVE, karta zawodnika, split-screen VS, pasek newsów) | 26,0 s | 124 BPM | 11,0 MB |
-| 05 | `exports/05_CRAZY_MMA_EDIT.mp4` | **Crazy Zoom & Max VFX Chaos** (hyper-zoom, radial blur, siatka 2×2, 3D parallax, turbo montaż) | 25,0 s | 145 BPM | 14,5 MB |
+| **01** | `01_BIELON_MMA_TRAILER.mp4` | MMA Cinematic Trailer + 3D Parallax | 26.0 s | 128 BPM | 14.3 MB |
+| **02** | `02_BIELON_MEME_HUMOR.mp4` | TikTok Meme Humor + dymki komiksowe | 25.0 s | 120 BPM | 9.0 MB |
+| **03** | `03_LUKAS_BIELON_TIKTOK.mp4` | Viral Neon / Drift Phonk + Glitch | 24.0 s | 136 BPM | 13.9 MB |
+| **04** | `04_BIELON_SHOW_TV.mp4` | Program TV LIVE + Tale-of-the-Tape | 26.0 s | 124 BPM | 11.0 MB |
+| **05** | `05_CRAZY_MMA_EDIT.mp4` | Crazy Hyper-Zoom + 2×2 Grid + Płomienie | 25.0 s | 145 BPM | 14.5 MB |
 
-## Struktura katalogu
+---
 
-```text
-bielon-tiktok-studio/
-├── index.html             # Interaktywny odtwarzacz 9:16 + rozpiska ujęć + pobieranie MP4/MP3/JSON
-├── README.md              # Dokumentacja produkcji
-├── assets/fonts/          # Polskie czcionki display (Anton, Bangers, Barlow Condensed, Montserrat)
-├── projects/              # Pliki projektowe JSON (timelines, BPM, VFX, cue SFX) dla 5 wersji
-├── src/                   # Kod źródłowy silnika VFX, 2.5D parallax, typografii kinetycznej i audio
-│   ├── assets_prep.py     # Upscaling Lanczos + segmentacja GrabCut 2.5D bez kopiowania oryginałów
-│   ├── vfx_engine.py      # 15+ animacji i efektów (parallax, motion blur, glitch, dym, iskry, HUD, światła)
-│   ├── typography.py      # 12 stylów napisów (metaliczny 3D, neon, płomienie, shatter, komiks, belki TV)
-│   ├── audio_engine.py    # Syntezator 5 podkładów muzycznych (48 kHz stereo) + mikser SFX
-│   ├── scenes.py          # Choreografia i rozpiski wszystkich 5 wersji
-│   └── render_all.py      # Renderer MP4 (FFmpeg H.264 High + AAC) i okładek JPG
-├── audio_mixes/           # Zmasterowane ścieżki MP3 dla każdej z 5 wersji
-└── exports/               # Gotowe wideo MP4 (1080×1920) oraz okładki *_cover.jpg
-```
+## Seria 2 — 5 Nowych Stylów (06–10)
 
-## Wykorzystane skille i zasoby projektu
+| # | Plik wideo (`exports/`) | Styl & Kluczowe VFX | Czas | BPM | Rozmiar |
+|---|---|---|---|---|---|
+| **06** | `06_RETRO_VHS_90S.mp4` | **Kaseta VHS 1998**: analogowy tracking, RGB bleed, OSD `PLAY > DEC 03 1998`, Boom-Bap | 22.0 s | 118 BPM | 6.8 MB |
+| **07** | `07_COMIC_BOOK_HERO.mp4` | **Komiks Spider-Verse**: halftone, skośne kadry komiksu, manga speedlines, `BAM! / KAPOW! / K.O.!` | 22.0 s | 132 BPM | 7.2 MB |
+| **08** | `08_GAME_FIGHTER_SELECT.mp4` | **Gra Arcade MMA**: karuzela 5 skinów P1, paski HP, licznik 99 HIT COMBO i `K.O.!! PERFECT VICTORY` | 23.0 s | 140 BPM | 7.5 MB |
+| **09** | `09_CYBERPUNK_HOLOGRAM.mp4` | **Cyberpunk 2099**: laserowy skaner biometryczny, neonowy deszcz Matrix, celownik HUD `9999%` | 22.0 s | 130 BPM | 7.2 MB |
+| **10** | `10_SLOWMO_EPIC_CHAMPION.mp4` | **Luksus 24K Black & Gold**: kinowy slow-mo, złoty bokeh, elegancka oprawa mistrzowska | 23.0 s | 96 BPM | 5.7 MB |
 
-- **`media-use`** (`.agents/skills/media-use/audio/assets/sfx/`) — licencjonowane efekty dźwiękowe Pixabay Content License (`impact-bass-1/2`, `whoosh-cinematic`, `whoosh-short`, `riser`, `glitch-1/2/3`, `pop`, `sparkle`, `error`, `notification`, `chime`, `ping`, `click`).
-- **`choreograph` & `animation-vocabulary`** (`.agents/skills/`) — asymetryczne krzywe przyspieszeń (`ease-out-expo`, `ease-out-back`, sprężyste odbicia, niejednorodny stagger liter i hierarchia ruchu Lead/Support).
-- **Oryginalne zdjęcia** — bezpośredni odczyt `multimedia bielon/zdjecia/BielonIMG/1.jpg`–`9.jpg`.
+---
 
-## Ponowne renderowanie
+## ★ EXTRA — 5 Zupełnie Nowych Formatów Niespodzianek (11–15)
+
+| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |
+|---|---|---|---|---|---|
+| **11** | `11_EXTRA_MAGAZINE_3D_COVER.mp4` | **Żywa Okładka Magazynu 3D (`BIELON MAGAZINE`)** — głowa Łukasza wychodzi **PRZED** wielką winietę 2.5D, kod kreskowy, naklejki i ruchomy błysk okładki | 22.0 s | 122 BPM | 5.6 MB |
+| **12** | `12_EXTRA_TIKTOK_POV_CHAT.mp4` | **Ekran blokady iPhone + Lawina powiadomień POV** — czat o „spokojnym sparingu” przerywa alarm, **ekran pęka i rozbija się** w potężny trap drop! | 23.0 s | 126 BPM | 5.2 MB |
+| **13** | `13_EXTRA_WANTED_BOUNTY.mp4` | **List Gończy `WANTED` (Dziki Zachód / Anime)** — postarzany pergamin, nakręcający się licznik nagrody do **99 999 999 $**, pieczęcie i przebicie w pełny kolor! | 22.0 s | 114 BPM | 4.6 MB |
+| **14** | `14_EXTRA_SPOTIFY_VINYL.mp4` | **Premiera Płyty: Kręcący się Winyl 3D & Spotify Canvas** — obracająca się płyta winylowa, pulsujący na bicie okrągły spektrometr audio i szklany odtwarzacz | 22.0 s | 134 BPM | 2.3 MB |
+| **15** | `15_EXTRA_MULTIVERSE_PORTAL.mp4` | **BIELON-VERSE: Multiwersum Ognistych Portali** — wirujące portale iskier + elektryczne błyskawice otwierające finałową **żywą ścianę 3×3 wszystkich 9 zdjęć Bielona!** | 23.0 s | 142 BPM | 7.5 MB |
+
+---
+
+## Struktura katalogów
+
+- `exports/` — 15 gotowych plików `.mp4` (`1080×1920`, `30fps`, `yuv420p`, `+faststart`) + 15 okładek `*_cover.jpg`
+- `audio_mixes/` — 15 oryginalnych ścieżek stereo `.mp3` (48 kHz) z 15 gatunkami muzycznymi i efektami SFX z licencją Pixabay
+- `projects/` — 15 plików projektowych `.json` z pełną rozpiską ujęć, efektów VFX i napisów
+- `src/` — silnik Python/OpenCV/Pillow/NumPy/SciPy (`assets_prep.py`, `vfx_engine.py`, `vfx_extra.py`, `typography.py`, `audio_engine.py`, `scenes.py`, `scenes_pack2.py`, `render_all.py`)
+- `assets/fonts/` — polskie fonty TTF (`Anton`, `Bangers`, `Barlow Condensed`, `Montserrat`) z pełnymi znakami `ą ć ę ł ń ó ś ź ż`
+
+## Ponowny eksport
 
 ```bash
-.venv/bin/python bielon-tiktok-studio/src/render_all.py
+# Wszystkie 15 montaży:
+.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack all
+
+# Tylko 10 nowych (Seria 2 + 5 EXTRA):
+.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack 2
 ```

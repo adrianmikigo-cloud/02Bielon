@@ -67,7 +67,7 @@ TITLES = {
     "skills/strony-www": "Skill: strony WWW",
     "skills/web-deploy": "Skill: publikacja stron",
     "skills/web-quality": "Skill: jakość stron",
-    "bielon-tiktok-studio": "BIELON MMA — TikTok Studio (5 montaży 9:16)",
+    "bielon-tiktok-studio": "BIELON MMA — TikTok Studio (15 montaży 9:16 + 5 EXTRA)",
     "bielon-tiktok-studio/exports": "Gotowe eksporty MP4 (1080×1920)",
     "bielon-tiktok-studio/projects": "Projekty montażowe JSON",
     "bielon-tiktok-studio/audio_mixes": "Ścieżki dźwiękowe MP3",
@@ -97,10 +97,10 @@ DESCRIPTIONS = {
     "skills/strony-www": "Instrukcje budowy responsywnych stron i portfolio w HTML, CSS i JavaScript.",
     "skills/web-deploy": "Publikacja statycznych stron na GitHub Pages i Vercelu.",
     "skills/web-quality": "Audyt HTML, CSS, JavaScript, dostępności, SEO i responsywności.",
-    "bielon-tiktok-studio": "5 gotowych montaży pionowych 1080×1920 (Trailer, Meme, TikTok Neon, Bielon Show TV, Crazy MMA Edit) na zdjęciach BielonIMG 1–9.",
-    "bielon-tiktok-studio/exports": "Pięć gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
-    "bielon-tiktok-studio/projects": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX.",
-    "bielon-tiktok-studio/audio_mixes": "Zmasterowane ścieżki audio MP3 dla wszystkich 5 wersji montażowych.",
+    "bielon-tiktok-studio": "15 gotowych montaży pionowych 1080×1920 — Seria 1 (01–05), Seria 2 (06–10) oraz 5 niespodzianek EXTRA (11–15): Magazyn 3D, iPhone POV, Wanted 99M$, Winyl 3D i Multiwersum Portali.",
+    "bielon-tiktok-studio/exports": "Piętnaście gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
+    "bielon-tiktok-studio/projects": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 15 montaży.",
+    "bielon-tiktok-studio/audio_mixes": "Zmasterowane ścieżki audio MP3 w 15 unikalnych gatunkach muzycznych.",
     "bielon-tiktok-studio/src": "Modularny silnik animacji 2.5D Parallax, typografii kinetycznej, efektów komiksowych i syntezy audio.",
 }
 

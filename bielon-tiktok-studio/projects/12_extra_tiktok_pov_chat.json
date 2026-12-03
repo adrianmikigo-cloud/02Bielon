@@ -1,0 +1,120 @@
+{
+  "id": "12_extra_tiktok_pov_chat",
+  "title": "EXTRA #2: CZAT POV",
+  "subtitle": "Ekran blokady iPhone + lawina powiadomień → rozbicie szkła i drop! (126 BPM)",
+  "style": "EXTRA #2 — Viral iPhone Lockscreen POV",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 23.0,
+  "bpm": 126.0,
+  "audio_style": "pov_trap",
+  "export_file": "exports/12_EXTRA_TIKTOK_POV_CHAT.mp4",
+  "cover_file": "exports/12_EXTRA_TIKTOK_POV_CHAT_cover.jpg",
+  "audio_file": "audio_mixes/12_extra_tiktok_pov_chat.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–8.5s",
+      "photo": "BielonIMG/5.jpg (tło)",
+      "fx": "Ekran blokady 21:37 + 5 wyskakujących powiadomień → pękające szkło!",
+      "text": "Spokojny sparing? → UWAGA! BIELON ZDJĄŁ KOSZULKĘ!"
+    },
+    {
+      "time": "8.5–11.4s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Rozbicie ekranu w potężny trap drop + shake + płomienie",
+      "text": "TYLKO SPARING?!"
+    },
+    {
+      "time": "11.4–14.3s",
+      "photo": "BielonIMG/4.jpg",
+      "fx": "Iskry i dym na ważeniu + czerwony baner",
+      "text": "NIE MA TAKIEJ OPCJI!"
+    },
+    {
+      "time": "14.3–17.2s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Komiksowe BOOM! + neonowy twist",
+      "text": "PLAN POSZEDŁ W PIACH!"
+    },
+    {
+      "time": "17.2–23.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Konfetti + metaliczny finał",
+      "text": "LUKAS BIELON • POWIADOMIENIE: MISTRZ WRÓCIŁ!"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.4,
+      "sfx": "notification",
+      "gain": 0.95
+    },
+    {
+      "time_s": 2.1,
+      "sfx": "pop",
+      "gain": 0.92
+    },
+    {
+      "time_s": 3.9,
+      "sfx": "notification",
+      "gain": 0.95
+    },
+    {
+      "time_s": 5.6,
+      "sfx": "notification",
+      "gain": 0.95
+    },
+    {
+      "time_s": 7.1,
+      "sfx": "error",
+      "gain": 0.95
+    },
+    {
+      "time_s": 8.15,
+      "sfx": "glitch-1",
+      "gain": 0.85
+    },
+    {
+      "time_s": 8.5,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    },
+    {
+      "time_s": 11.4,
+      "sfx": "whoosh",
+      "gain": 0.85
+    },
+    {
+      "time_s": 14.3,
+      "sfx": "pop",
+      "gain": 0.88
+    },
+    {
+      "time_s": 17.2,
+      "sfx": "impact-bass-2",
+      "gain": 0.96
+    },
+    {
+      "time_s": 17.5,
+      "sfx": "chime",
+      "gain": 0.8
+    }
+  ]
+}

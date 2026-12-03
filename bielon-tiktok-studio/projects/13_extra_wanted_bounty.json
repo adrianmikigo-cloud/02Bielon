@@ -1,0 +1,115 @@
+{
+  "id": "13_extra_wanted_bounty",
+  "title": "EXTRA #3: WANTED $",
+  "subtitle": "List gończy Dziki Zachód / Anime Bounty — licznik do 99 999 999$! (114 BPM)",
+  "style": "EXTRA #3 — Western / Anime Bounty Poster",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 114.0,
+  "audio_style": "western_trap",
+  "export_file": "exports/13_EXTRA_WANTED_BOUNTY.mp4",
+  "cover_file": "exports/13_EXTRA_WANTED_BOUNTY_cover.jpg",
+  "audio_file": "audio_mixes/13_extra_wanted_bounty.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–4.6s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Postarzany pergamin + licznik 100k→1M$ + pieczęć POSZUKIWANY",
+      "text": "ZARZUT #1: ZBYT GROŹNE SPOJRZENIE"
+    },
+    {
+      "time": "4.6–9.2s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Licznik rośnie do 10 000 000$ + czerwona pieczęć GROŹNY!",
+      "text": "ZARZUT #2: KRADZIEŻ CAŁEGO SHOW"
+    },
+    {
+      "time": "9.2–13.8s",
+      "photo": "BielonIMG/7.jpg",
+      "fx": "Licznik do 50 000 000$ + pieczęć LEGEND",
+      "text": "ZARZUT #3: PEWNOŚĆ SIEBIE 1000%"
+    },
+    {
+      "time": "13.8–17.8s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "MAX BOUNTY 99 999 999$ na pergaminie",
+      "text": "ZARZUT #4: BRAK HAMULCÓW W KLATCE!"
+    },
+    {
+      "time": "17.8–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Przebicie z sepii w pełny kolor + iskry i ogień",
+      "text": "NIE DO ZŁAPANIA! • LUKAS BIELON"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "whoosh",
+      "gain": 0.82
+    },
+    {
+      "time_s": 0.45,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 4.6,
+      "sfx": "whoosh-short",
+      "gain": 0.85
+    },
+    {
+      "time_s": 5.05,
+      "sfx": "impact-bass-2",
+      "gain": 0.9
+    },
+    {
+      "time_s": 9.2,
+      "sfx": "whoosh-short",
+      "gain": 0.85
+    },
+    {
+      "time_s": 9.65,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 13.8,
+      "sfx": "whoosh-short",
+      "gain": 0.85
+    },
+    {
+      "time_s": 14.25,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 17.8,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    },
+    {
+      "time_s": 18.0,
+      "sfx": "sparkle",
+      "gain": 0.8
+    }
+  ]
+}

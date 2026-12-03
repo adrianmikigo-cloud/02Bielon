@@ -302,6 +302,196 @@ def build_soundtrack(style: str, duration: float, bpm: float,
                 if s16 == fs and bar % 2 == 0:
                     _add_mono(buf, synth_brass_stab(fch, 0.28), ts, gain=0.38, pan=-0.12 if fs < 8 else 0.12)
 
+    elif style == "vhs_boombap":
+        # 1998 90s dusty Boom-Bap hip-hop groove + subtle vinyl/tape crackle
+        rng = np.random.default_rng(1998)
+        hiss = _bandpass(rng.uniform(-1, 1, n_samples).astype(np.float32), 1200, 6500) * 0.025
+        buf[:, 0] += hiss
+        buf[:, 1] += hiss
+        chords = [[220.0, 261.6, 329.6], [196.0, 246.9, 293.7], [174.6, 220.0, 261.6], [164.8, 196.0, 246.9]]
+        bass = [55.0, 49.0, 43.65, 41.2]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 7, 10):
+                _add_mono(buf, kick, ts, gain=0.80)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.74)
+            if s16 % 2 == 0:
+                _add_mono(buf, hat_c, ts, gain=0.22, pan=-0.18 if s16 % 4 else 0.18)
+            if s16 in (0, 10):
+                _add_mono(buf, synth_808(bass[bar % 4], beat * 1.1, drive=1.9), ts, gain=0.55)
+            if s16 in (0, 6):
+                _add_mono(buf, synth_brass_stab(chords[bar % 4], 0.34), ts, gain=0.34, pan=0.14)
+
+    elif style == "comic_rock":
+        # Energetic 132 BPM Superhero Funk-Rock action riff
+        riff = [(0, 220.0), (3, 261.6), (6, 293.7), (8, 329.6), (11, 293.7), (14, 261.6)]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 6, 8, 14):
+                _add_mono(buf, kick, ts, gain=0.82)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.76)
+            _add_mono(buf, hat_o if s16 == 14 else hat_c, ts, gain=0.24, pan=0.20 if s16 % 2 else -0.20)
+            for rs, rf in riff:
+                if s16 == rs:
+                    shift = 1.122 if bar % 4 == 3 else 1.0
+                    _add_mono(buf, synth_brass_stab([rf * shift, rf * shift * 1.5], 0.20), ts, gain=0.40)
+            if s16 in (0, 8):
+                _add_mono(buf, synth_808(55.0 if bar % 2 == 0 else 65.4, beat * 0.9, drive=2.6), ts, gain=0.54)
+
+    elif style == "arcade_synth":
+        # 140 BPM Mortal Kombat / Tekken Arcade Chiptune Synthwave!
+        arp = [329.6, 392.0, 493.9, 659.2, 493.9, 392.0, 587.3, 493.9]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.82)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.68)
+            if s16 % 2 == 1:
+                _add_mono(buf, hat_c, ts, gain=0.24, pan=0.25 if s16 % 4 == 1 else -0.25)
+            # Crisp arcade square-wave arpeggio
+            f = arp[s16 % len(arp)] * (1.0 if bar % 4 < 2 else (0.89 if bar % 4 == 2 else 1.122))
+            t_n = np.arange(int(sixteenth * 0.85 * SR), dtype=np.float32) / SR
+            sq = np.sign(np.sin(2.0 * np.pi * f * t_n)) * np.exp(-t_n * 18.0) * 0.22
+            _add_mono(buf, sq, ts, gain=0.85, pan=-0.22 if s16 % 2 == 0 else 0.22)
+            if s16 in (0, 6, 10):
+                _add_mono(buf, synth_808(41.2 if bar % 2 == 0 else 49.0, beat * 0.8, drive=3.0), ts, gain=0.55)
+
+    elif style == "cyber_dark":
+        # 130 BPM Cyberpunk 2099 dark mid-tempo bassline + metallic synth pulses
+        bass_seq = [41.2, 41.2, 43.65, 49.0]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 6, 10):
+                _add_mono(buf, kick, ts, gain=0.86)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.72)
+            if s16 % 2 == 0:
+                _add_mono(buf, hat_c, ts, gain=0.20)
+            if s16 in (0, 3, 6, 8, 11, 14):
+                fn = bass_seq[bar % 4] * (2.0 if s16 in (3, 11) else 1.0)
+                _add_mono(buf, synth_808(fn, sixteenth * 1.6, drive=4.2), ts, gain=0.48)
+        for tb in (0.05, 8.0, 16.0):
+            if tb < duration:
+                _add_mono(buf, synth_braaam(41.2, 2.0), tb, gain=0.54)
+
+    elif style == "gold_orchestral":
+        # 96 BPM Luxury Black & Gold Half-time Orchestral Trap
+        chords = [[130.8, 196.0, 261.6, 311.1], [116.5, 174.6, 233.1, 293.7], [103.8, 155.6, 207.7, 261.6], [98.0, 146.8, 196.0, 246.9]]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 10):
+                _add_mono(buf, kick, ts, gain=0.76)
+            if s16 == 8:
+                _add_mono(buf, snare, ts, gain=0.66)
+            if s16 % 2 == 0:
+                _add_mono(buf, hat_c, ts, gain=0.18, pan=0.22 if s16 % 4 else -0.22)
+            if s16 == 0:
+                _add_mono(buf, synth_brass_stab(chords[bar % 4], beat * 2.4), ts, gain=0.45)
+                _add_mono(buf, synth_808(chords[bar % 4][0] * 0.5, beat * 2.8, drive=1.6), ts, gain=0.52)
+
+    elif style == "fashion_house":
+        # 122 BPM Sleek Magazine / Runway House four-on-the-floor groove!
+        chords = [[261.6, 311.1, 392.0, 466.2], [233.1, 293.7, 349.2, 440.0]]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.78)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.60)
+            if s16 in (2, 6, 10, 14):
+                _add_mono(buf, hat_o, ts, gain=0.28, pan=0.15)
+            if s16 in (0, 3, 6, 10, 14):
+                _add_mono(buf, synth_808(65.4 if bar % 2 == 0 else 58.27, sixteenth * 1.4, drive=1.7), ts, gain=0.50)
+            if s16 in (2, 8):
+                _add_mono(buf, synth_brass_stab(chords[bar % 2], 0.22), ts, gain=0.34, pan=-0.18 if s16 == 2 else 0.18)
+
+    elif style == "pov_trap":
+        # Quiet tension during iPhone notifications (0..8.5s) -> MASSIVE TRAP DROP after glass shatter!
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if ts < 8.4:
+                # Minimal suspense heartbeat sub during chat notifications
+                if s16 == 0:
+                    _add_mono(buf, synth_808(49.0, 0.35, drive=1.4), ts, gain=0.36)
+                continue
+            if s16 in (0, 6, 10):
+                _add_mono(buf, kick, ts, gain=0.88)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.78)
+            _add_mono(buf, hat_c, ts, gain=0.24, pan=-0.24 if s16 % 2 else 0.24)
+            if s16 in (0, 10):
+                _add_mono(buf, synth_808(49.0 if bar % 2 == 0 else 43.65, beat * 1.3, drive=3.6), ts, gain=0.66)
+        _add_mono(buf, synth_braaam(49.0, 2.0), 8.5, gain=0.66)
+
+    elif style == "western_trap":
+        # 114 BPM Wild West Bounty Trap (twangy minor western melody + heavy 808!)
+        west_notes = [(0, 293.7), (3, 329.6), (6, 349.2), (8, 440.0), (12, 349.2), (14, 329.6)]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 7, 10):
+                _add_mono(buf, kick, ts, gain=0.82)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.74)
+            if s16 % 2 == 0:
+                _add_mono(buf, hat_c, ts, gain=0.20)
+            if s16 in (0, 10):
+                _add_mono(buf, synth_808(73.4 if bar % 2 == 0 else 58.27, beat * 1.2, drive=2.6), ts, gain=0.58)
+            for ws, wf in west_notes:
+                if s16 == ws:
+                    t_g = np.arange(int(0.28 * SR), dtype=np.float32) / SR
+                    # Twangy plucked western guitar harmonics
+                    tw = (np.sin(2*np.pi*wf*t_g) + 0.5*np.sin(4*np.pi*wf*t_g) + 0.35*np.sin(6*np.pi*wf*t_g)) * np.exp(-t_g * 9.0)
+                    _add_mono(buf, np.tanh(tw * 1.8).astype(np.float32), ts, gain=0.32, pan=0.2)
+
+    elif style == "vinyl_hiphop":
+        # 134 BPM Head-Nodding Deluxe Rap Album Drop Beat!
+        lead = [(0, 523.2), (4, 622.2), (6, 587.3), (10, 466.2), (12, 523.2)]
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 6, 9, 10):
+                _add_mono(buf, kick, ts, gain=0.84)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.76)
+            _add_mono(buf, hat_o if s16 == 14 else hat_c, ts, gain=0.24, pan=0.2 if s16 % 2 else -0.2)
+            if s16 in (0, 10):
+                _add_mono(buf, synth_808(65.4 if bar % 2 == 0 else 58.27, beat * 1.2, drive=3.0), ts, gain=0.62)
+            for ls, lf in lead:
+                if s16 == ls:
+                    _add_mono(buf, synth_cowbell(lf, 0.18), ts, gain=0.34, pan=-0.16)
+
+    elif style == "multiverse_edm":
+        # 142 BPM Epic Multiverse Festival EDM + Arena Crowd + Huge Portal Bass Drops!
+        crowd = synth_arena_crowd(duration, seed=999)
+        _add_stereo(buf, crowd, 0.0, gain=0.14)
+        for step in range(total_steps):
+            ts = step * sixteenth
+            s16, bar = step % 16, step // 16
+            if s16 in (0, 4, 8, 12):
+                _add_mono(buf, kick, ts, gain=0.88)
+            if s16 in (4, 12):
+                _add_mono(buf, snare, ts, gain=0.75)
+            _add_mono(buf, hat_c, ts, gain=0.24, pan=0.28 if s16 % 2 else -0.28)
+            if s16 in (0, 6, 10):
+                fn = [49.0, 55.0, 65.4, 43.65][bar % 4]
+                _add_mono(buf, synth_808(fn, beat * 0.9, glide_to=fn * 1.25 if s16 == 10 else None, drive=3.8), ts, gain=0.64)
+            if s16 in (0, 8):
+                _add_mono(buf, synth_brass_stab([293.7, 349.2, 440.0, 587.3], 0.24), ts, gain=0.34)
+        for td in (0.05, 4.2, 8.4, 12.6, 17.5):
+            if td < duration:
+                _add_mono(buf, synth_braaam(49.0, 1.8), td, gain=0.58)
+
     else:  # "crazy_trap" — 145 BPM Hyper-Trap / Festival MMA Drop!
         crowd = synth_arena_crowd(duration, seed=55)
         _add_stereo(buf, crowd, 0.0, gain=0.14)
