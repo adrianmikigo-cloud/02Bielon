@@ -94,8 +94,22 @@ serdeczny, spokojny i uważny.
 - `06_GOOGLE_FLOW_REFERENCES` — 18 ujęć produkcyjnych.
 - `07_STYLE_GUIDE` — kanon, paleta i plan assetów.
 - `08_PREVIEW` — plansze zbiorcze i przeglądarka projektu.
+- `08_PREVIEW/studio-assets/cutouts` — techniczne cutouty do lokalnego
+  animatyku. Nie są osobnymi pozycjami portfolio ani zamiennikami plików Flow.
+- `studio.html`, `studio-data.js` — interaktywne studio scen i promptów.
 
-## 8. Status produkcji
+## 8. Studio kreatywne i identity lock
+
+Kreator używa kanonicznego modelu i dziewięciu fotografii jako pakietu
+referencyjnego. Zmiana sceny, ruchu, kamery lub ubioru nie może zmieniać
+tożsamości. Lokalny renderer jest animatikiem kompozycyjnym — nie zastępuje
+finalnego renderu AI i nie może tworzyć zastępczej, generycznej postaci.
+
+Każdy prompt zawiera identity lock, opis sceny, sekwencję ruchu, zasady mimiki
+i anatomii, garderobę, kamerę, światło, efekty, czas, format oraz negative prompt.
+Sceny charytatywne są zawsze oznaczane jako fikcyjne.
+
+## 9. Status produkcji
 
 Limit generatora wynosi 10 obrazów AI na turę. Assety są dlatego produkowane
 w partiach. Plik `generation_plan.json` zawiera pełną listę, prompty i statusy.
