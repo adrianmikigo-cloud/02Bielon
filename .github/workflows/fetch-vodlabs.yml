@@ -25,10 +25,11 @@ jobs:
         run: |
           mkdir -p dl
           gh release download v0.0.32 --repo vodlabs-io/recorder \
-            --pattern cli_linux_amd64.tar.gz --pattern checksums.txt --dir dl
+            --pattern cli_linux_amd64.tar.gz --pattern daemon_linux_amd64.tar.gz --pattern checksums.txt --dir dl
           cd dl
-          grep ' cli_linux_amd64.tar.gz$' checksums.txt | sha256sum -c -
+          grep -E ' (cli|daemon)_linux_amd64.tar.gz$' checksums.txt | sha256sum -c -
           tar -tzf cli_linux_amd64.tar.gz | head
+          tar -tzf daemon_linux_amd64.tar.gz | head
       - name: Opublikuj na tymczasowej gałęzi
         env:
           GH_TOKEN: ${{ github.token }}
@@ -36,9 +37,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp dl/cli_linux_amd64.tar.gz /tmp/vodlabs-cli.tar.gz
+          cp dl/daemon_linux_amd64.tar.gz /tmp/vodlabs-daemon.tar.gz
           git checkout --orphan vodlabs-bin
           git rm -rf . >/dev/null 2>&1 || true
           cp /tmp/vodlabs-cli.tar.gz .
-          git add vodlabs-cli.tar.gz
+          cp /tmp/vodlabs-daemon.tar.gz .
+          git add vodlabs-cli.tar.gz vodlabs-daemon.tar.gz
           git commit -m "VodLabs CLI v0.0.32 linux amd64 (tymczasowo)"
           git push --force origin HEAD:vodlabs-bin
