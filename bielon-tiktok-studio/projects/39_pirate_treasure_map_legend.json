@@ -1,0 +1,72 @@
+{
+  "id": "39_pirate_treasure_map_legend",
+  "title": "MEGA #29: MAPA SKARBÓW",
+  "subtitle": "Pergaminowy szlak z różą wiatrów do znaku X: Skarb Mistrza! (122 BPM)",
+  "style": "Seria 7 MEGA — Pirate Treasure Map Reveal",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 122.0,
+  "audio_style": "pirate_epic",
+  "export_file": "exports/39_PIRATE_TREASURE_MAP_LEGEND.mp4",
+  "cover_file": "exports/39_PIRATE_TREASURE_MAP_LEGEND_cover.jpg",
+  "audio_file": "audio_mixes/39_pirate_treasure_map_legend.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–11.4s",
+      "photo": "BielonIMG/2,1",
+      "fx": "Postarzany pergamin z obracającym się kompasem i czerwoną trasą do znaku X",
+      "text": "MAPA SKARBÓW BIELONA • X = SKARB MISTRZA"
+    },
+    {
+      "time": "11.4–22.0s",
+      "photo": "BielonIMG/1,6,2",
+      "fx": "Złota eksplozja skarbu + iskry + finał legendy",
+      "text": "SKARB ODNALEZIONY • ZŁOTA KLATKA"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.5,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.75
+    },
+    {
+      "time_s": 5.8,
+      "sfx": "riser",
+      "gain": 0.82
+    },
+    {
+      "time_s": 11.4,
+      "sfx": "impact-bass-1",
+      "gain": 0.96
+    },
+    {
+      "time_s": 14.4,
+      "sfx": "whoosh-short",
+      "gain": 0.78
+    },
+    {
+      "time_s": 17.4,
+      "sfx": "chime",
+      "gain": 0.88
+    }
+  ]
+}

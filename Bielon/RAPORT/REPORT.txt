@@ -1,0 +1,69 @@
+========================================================================
+RAPORT ANALIZY I POBIERANIA INSTAGRAM — LUKAS BIELON (@lukas.bielon)
+========================================================================
+Data raportu:                  2026-12-03 UTC
+Profil źródłowy:               https://www.instagram.com/lukas.bielon/
+Nazwa profilu:                 Lukasz Bielon (@lukas.bielon) [zweryfikowany]
+Bio profilu:                   Prime MMa 3-1 | Kick: https://www.kick.com/lukas-bielon
+Statystyki profilu:            30,503 obserwujących · 1,003 obserwowanych (~97 postów ogółem)
+Pełna ścieżka katalogu:        /home/user/02Bielon/Bielon
+
+--- PODSUMOWANIE LICZBOWE ---
+Liczba znalezionych publicznie publikacji (bez logowania): 12 (5 zdjęć, 2 karuzele = 6 slajdów, 5 Reels)
+Liczba zapisanych pełnych opisów i metadanych (OPISY/):    12
+Liczba pobranych zdjęć (ZDJECIA/):                         0
+Liczba pobranych filmów (FILMY/):                          0
+Liczba pobranych Reels (REELS/):                           0
+Liczba pobranych karuzel (KARUZELE/):                      0
+Liczba pobranych miniatur (MINIATURY/):                    0
+Liczba pominiętych duplikatów:                             0
+Liczba niedostępnych plików binarnych (foto/wideo):        16 (5 zdjęć + 6 slajdów karuzel + 5 Reels + 5 miniatur)
+
+--- PRZYCZYNY OGRANICZEŃ TECHNICZNYCH (BEZ OMIJANIA ZABEZPIECZEŃ) ---
+1. Ograniczenie sieciowe środowiska uruchomieniowego (sandbox firewall):
+   Bezpośredni ruch wychodzący z powłoki (curl / Python / instaloader / yt-dlp)
+   jest dozwolony wyłącznie do hostów github.com, pypi.org i registry.npmjs.org.
+   Połączenia HTTPS do www.instagram.com oraz CDN mediów (cdninstagram.com / fbcdn.net)
+   są blokowane na poziomie sieci sandboxa (OpenSSL SSL_ERROR_SYSCALL).
+2. Ograniczenia publicznego dostępu Instagrama bez logowania:
+   Narzędzie fetch_page odczytało publiczne metadane profilu i pełne opisy 12 najnowszych/
+   przypiętych publikacji, ale bez oficjalnego zalogowania Instagram nie udostępnia paginacji
+   pozostałych ~85 starszych postów ani bezpośrednich strumieni oryginalnych plików JPG/MP4.
+   Zgodnie z poleceniem nie robiono zrzutów ekranu, nie pobierano obcych miniatur z wyszukiwarki
+   i nie obchodzono zabezpieczeń logowania Instagrama.
+
+--- GOTOWY SKRYPT DO URUCHOMIENIA LOKALNEGO (POZA FIREWALLEM SANDBOXA) ---
+Utworzono gotowy skrypt: /home/user/02Bielon/Bielon/download_bielon_ig.py
+Na własnym komputerze z bezpośrednim dostępem do instagram.com uruchom:
+  pip install instaloader requests
+  python3 Bielon/download_bielon_ig.py
+  (lub z własną oficjalną sesją Instagrama dla starszych postów: --login TWOJ_LOGIN)
+
+--- LINKI DO WSZYSTKICH 12 ZNALEZIONYCH PUBLICZNIE PUBLIKACJI ---
+01. [2026-06-13] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DZienhOs_5m/ | 1,189 polubień · 109 komentarzy
+02. [2025-05-17] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DJxDxkmtw7p/ | 3,537 polubień · 153 komentarze
+03. [2025-10-11] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DPrj6AGjG1W/ | 3,050 polubień · 228 komentarzy
+04. [2026-11-06] ZDJĘCIE | https://www.instagram.com/p/DfZhjCvNVKa/ | 327 polubień · 40 komentarzy
+05. [2026-11-04] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DfUXXxxsTQr/ | 498 polubień · 37 komentarzy
+06. [2026-11-08] KARUZELA (2 slajdy) | https://www.instagram.com/p/DfeWiAWjX_i/ | 319 polubień · 17 komentarzy · 2 slajdy
+07. [2026-11-03] KARUZELA (4 slajdy) | https://www.instagram.com/p/DfSWS8zDTfF/ | 392 polubienia · 22 komentarze · 4 slajdy
+08. [2026-11-27] REEL | https://www.instagram.com/p/DgQT17_sqGx/ | 334 polubienia · 17 komentarzy · 26,030 odtworzeń
+09. [2026-11-07] REEL (współdzielony z @fightsport.pl) | https://www.instagram.com/p/DfcbM3pNXv0/ | 192 polubienia · 15 komentarzy · 38,883 odtworzeń
+10. [2026-11-06] REEL (współdzielony z @primemma.pl) | https://www.instagram.com/p/DfaetbJM7yo/ | 483 polubienia · 58 komentarzy · 269,237 odtworzeń
+11. [2026-11-05] REEL | https://www.instagram.com/p/DfYCaLQNTFB/ | 4,961 polubień · 182 komentarze · 4,250,638 odtworzeń
+12. [2026-10-26] REEL | https://www.instagram.com/p/De9zuaatsi9/ | 730 polubień · 98 komentarzy · 85,082 odtworzeń
+
+--- LISTA MATERIAŁÓW, KTÓRYCH NIE UDAŁO SIĘ POBRAĆ (PLIKI BINARNE) ---
+01. https://www.instagram.com/p/DZienhOs_5m/ -> ZDJECIA/bielon_photo_001_2026-06-13.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+02. https://www.instagram.com/p/DJxDxkmtw7p/ -> ZDJECIA/bielon_photo_002_2025-05-17.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+03. https://www.instagram.com/p/DPrj6AGjG1W/ -> ZDJECIA/bielon_photo_003_2025-10-11.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+04. https://www.instagram.com/p/DfZhjCvNVKa/ -> ZDJECIA/bielon_photo_004_2026-11-06.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+05. https://www.instagram.com/p/DfUXXxxsTQr/ -> ZDJECIA/bielon_photo_005_2026-11-04.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+06. https://www.instagram.com/p/DfeWiAWjX_i/ -> KARUZELE/bielon_carousel_001_01..02_2026-11-08.jpg (2 slajdy) [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+07. https://www.instagram.com/p/DfSWS8zDTfF/ -> KARUZELE/bielon_carousel_002_01..04_2026-11-03.jpg (4 slajdy) [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+08. https://www.instagram.com/p/DgQT17_sqGx/ -> REELS/bielon_reel_001_2026-11-27.mp4 + MINIATURY/bielon_reel_001_2026-11-27_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+09. https://www.instagram.com/p/DfcbM3pNXv0/ -> REELS/bielon_reel_002_2026-11-07.mp4 + MINIATURY/bielon_reel_002_2026-11-07_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+10. https://www.instagram.com/p/DfaetbJM7yo/ -> REELS/bielon_reel_003_2026-11-06.mp4 + MINIATURY/bielon_reel_003_2026-11-06_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+11. https://www.instagram.com/p/DfYCaLQNTFB/ -> REELS/bielon_reel_004_2026-11-05.mp4 + MINIATURY/bielon_reel_004_2026-11-05_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+12. https://www.instagram.com/p/De9zuaatsi9/ -> REELS/bielon_reel_005_2026-10-26.mp4 + MINIATURY/bielon_reel_005_2026-10-26_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]
+13. Pozostałe starsze publikacje profilu @lukas.bielon (ok. 85 postów poza 12 najnowszymi/przypiętymi) [POWÓD: Instagram wymaga oficjalnego zalogowania do paginacji pełnej historii profilu]

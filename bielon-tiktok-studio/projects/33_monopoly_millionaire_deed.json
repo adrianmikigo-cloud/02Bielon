@@ -1,0 +1,88 @@
+{
+  "id": "33_monopoly_millionaire_deed",
+  "title": "MEGA #23: MONOPOLY KLATKI",
+  "subtitle": "Karta Szansy + Dublet 6-6 + Akt Własności całej Areny MMA! (124 BPM)",
+  "style": "Seria 6 MEGA — Monopoly Title Deed & Dice",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 124.0,
+  "audio_style": "monopoly_swing",
+  "export_file": "exports/33_MONOPOLY_MILLIONAIRE_DEED.mp4",
+  "cover_file": "exports/33_MONOPOLY_MILLIONAIRE_DEED_cover.jpg",
+  "audio_file": "audio_mixes/33_monopoly_millionaire_deed.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–5.6s",
+      "photo": "BielonIMG/5.jpg",
+      "fx": "Pomarańczowa Karta Szansy + latające banknoty $1000 + rzut kostką 6-6",
+      "text": "KARTA SZANSY • POBIERZ $1 000 000"
+    },
+    {
+      "time": "5.6–13.0s",
+      "photo": "BielonIMG/2,6",
+      "fx": "Akt Własności: KLATKA BIELONA z tabelą czynszu",
+      "text": "AKT WŁASNOŚCI • MAIN EVENT"
+    },
+    {
+      "time": "13.0–22.0s",
+      "photo": "BielonIMG/5,1,4",
+      "fx": "Złoty finał zwycięstwa + iskry",
+      "text": "CAŁA ARENA MOJA! • $1 000 000"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.4,
+      "sfx": "whoosh-short",
+      "gain": 0.78
+    },
+    {
+      "time_s": 3.2,
+      "sfx": "pop",
+      "gain": 0.85
+    },
+    {
+      "time_s": 3.4,
+      "sfx": "pop",
+      "gain": 0.85
+    },
+    {
+      "time_s": 5.6,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 9.2,
+      "sfx": "whoosh",
+      "gain": 0.75
+    },
+    {
+      "time_s": 13.0,
+      "sfx": "impact-bass-2",
+      "gain": 0.96
+    },
+    {
+      "time_s": 18.2,
+      "sfx": "chime",
+      "gain": 0.85
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "34_space_rocket_launch_nasa",
+  "title": "MEGA #24: RAKIETA NASA",
+  "subtitle": "Odliczanie T-3..2..1 ZAPŁON! → Mach 25 prosto na orbitę! (128 BPM)",
+  "style": "Seria 6 MEGA — NASA Rocket Launch HUD",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 128.0,
+  "audio_style": "space_synthwave",
+  "export_file": "exports/34_SPACE_ROCKET_LAUNCH_NASA.mp4",
+  "cover_file": "exports/34_SPACE_ROCKET_LAUNCH_NASA_cover.jpg",
+  "audio_file": "audio_mixes/34_space_rocket_launch_nasa.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–5.0s",
+      "photo": "BielonIMG/2,1",
+      "fx": "Centrum Lotów APOLLO BIELON-34: odliczanie T-3..2..1 + ogień silników",
+      "text": "T-3… T-2… T-1… ZAPŁON!!"
+    },
+    {
+      "time": "5.0–17.8s",
+      "photo": "BielonIMG/1,4,6,3",
+      "fx": "Lot na wysokość 420 KM z prędkością MACH 25 + gwiazdy",
+      "text": "PRZEKROCZONO MACH 10 • POZA ORBITĄ!"
+    },
+    {
+      "time": "17.8–22.0s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Orbitalny finał z telemetrią NASA",
+      "text": "KOSMICZNY POZIOM • APOLLO BIELON"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.3,
+      "sfx": "riser",
+      "gain": 0.85
+    },
+    {
+      "time_s": 3.7,
+      "sfx": "impact-bass-1",
+      "gain": 0.98
+    },
+    {
+      "time_s": 5.0,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 11.4,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.82
+    },
+    {
+      "time_s": 17.8,
+      "sfx": "sparkle",
+      "gain": 0.85
+    }
+  ]
+}

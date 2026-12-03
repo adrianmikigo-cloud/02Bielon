@@ -1,22 +1,23 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T20:47:24.116809+00:00",
+  "generatedAt": "2026-12-03T20:49:53.064993+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 95,
+    "directories": 103,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
     "mediaSubtitles": 6,
-    "feedItems": 308,
-    "feedImages": 237,
-    "feedVideos": 35,
-    "feedAudio": 30,
+    "feedItems": 338,
+    "feedImages": 247,
+    "feedVideos": 45,
+    "feedAudio": 40,
     "feedSubtitles": 6,
     "skills": 77
   },
   "topLevel": [
     "multimedia bielon",
     "skills",
+    "Bielon",
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
     "FREAK_FIGHT_POLSKA",
@@ -24,6 +25,7 @@ window.PORTFOLIO_DATA = {
   ],
   "websites": [
     "multimedia bielon",
+    "Bielon",
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
     "FREAK_FIGHT_POLSKA"
@@ -1696,6 +1698,176 @@ window.PORTFOLIO_DATA = {
       "position": 98
     },
     {
+      "path": "bielon-tiktok-studio/audio_mixes/31_pokemon_card_holo.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Pokemon card holo",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 99
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/32_apple_faceid_unlock.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Apple faceid unlock",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 100
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/33_monopoly_millionaire_deed.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Monopoly millionaire deed",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 101
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/34_space_rocket_launch_nasa.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Space rocket launch nasa",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 102
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/35_anime_manga_speedlines.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Anime manga speedlines",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 103
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/36_dj_club_vinyl_equalizer.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Dj club vinyl equalizer",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 104
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/37_time_travel_delorean_88mph.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Time travel delorean 88mph",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 105
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/38_cooking_show_chef_menu.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Cooking show chef menu",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 106
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/39_pirate_treasure_map_legend.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Pirate treasure map legend",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 107
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/40_oscar_awards_gala_gold.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Oscar awards gala gold",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 553580,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 108
+    },
+    {
       "path": "bielon-tiktok-studio/exports/01_BIELON_MMA_TRAILER.mp4",
       "root": "bielon-tiktok-studio",
       "collection": "BIELON MMA — TikTok Studio",
@@ -1710,7 +1882,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 99
+      "position": 109
     },
     {
       "path": "bielon-tiktok-studio/exports/01_BIELON_MMA_TRAILER_cover.jpg",
@@ -1727,7 +1899,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 100
+      "position": 110
     },
     {
       "path": "bielon-tiktok-studio/exports/02_BIELON_MEME_HUMOR.mp4",
@@ -1744,7 +1916,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 101
+      "position": 111
     },
     {
       "path": "bielon-tiktok-studio/exports/02_BIELON_MEME_HUMOR_cover.jpg",
@@ -1761,7 +1933,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 102
+      "position": 112
     },
     {
       "path": "bielon-tiktok-studio/exports/03_LUKAS_BIELON_TIKTOK.mp4",
@@ -1778,7 +1950,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 103
+      "position": 113
     },
     {
       "path": "bielon-tiktok-studio/exports/03_LUKAS_BIELON_TIKTOK_cover.jpg",
@@ -1795,7 +1967,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 104
+      "position": 114
     },
     {
       "path": "bielon-tiktok-studio/exports/04_BIELON_SHOW_TV.mp4",
@@ -1812,7 +1984,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 105
+      "position": 115
     },
     {
       "path": "bielon-tiktok-studio/exports/04_BIELON_SHOW_TV_cover.jpg",
@@ -1829,7 +2001,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 106
+      "position": 116
     },
     {
       "path": "bielon-tiktok-studio/exports/05_CRAZY_MMA_EDIT.mp4",
@@ -1846,7 +2018,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 107
+      "position": 117
     },
     {
       "path": "bielon-tiktok-studio/exports/05_CRAZY_MMA_EDIT_cover.jpg",
@@ -1863,7 +2035,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 108
+      "position": 118
     },
     {
       "path": "bielon-tiktok-studio/exports/06_RETRO_VHS_90S.mp4",
@@ -1880,7 +2052,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 109
+      "position": 119
     },
     {
       "path": "bielon-tiktok-studio/exports/06_RETRO_VHS_90S_cover.jpg",
@@ -1897,7 +2069,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 110
+      "position": 120
     },
     {
       "path": "bielon-tiktok-studio/exports/07_COMIC_BOOK_HERO.mp4",
@@ -1914,7 +2086,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 111
+      "position": 121
     },
     {
       "path": "bielon-tiktok-studio/exports/07_COMIC_BOOK_HERO_cover.jpg",
@@ -1931,7 +2103,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 112
+      "position": 122
     },
     {
       "path": "bielon-tiktok-studio/exports/08_GAME_FIGHTER_SELECT.mp4",
@@ -1948,7 +2120,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 113
+      "position": 123
     },
     {
       "path": "bielon-tiktok-studio/exports/08_GAME_FIGHTER_SELECT_cover.jpg",
@@ -1965,7 +2137,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 114
+      "position": 124
     },
     {
       "path": "bielon-tiktok-studio/exports/09_CYBERPUNK_HOLOGRAM.mp4",
@@ -1982,7 +2154,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 115
+      "position": 125
     },
     {
       "path": "bielon-tiktok-studio/exports/09_CYBERPUNK_HOLOGRAM_cover.jpg",
@@ -1999,7 +2171,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 116
+      "position": 126
     },
     {
       "path": "bielon-tiktok-studio/exports/10_SLOWMO_EPIC_CHAMPION.mp4",
@@ -2016,7 +2188,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 117
+      "position": 127
     },
     {
       "path": "bielon-tiktok-studio/exports/10_SLOWMO_EPIC_CHAMPION_cover.jpg",
@@ -2033,7 +2205,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 118
+      "position": 128
     },
     {
       "path": "bielon-tiktok-studio/exports/11_EXTRA_MAGAZINE_3D_COVER.mp4",
@@ -2050,7 +2222,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 119
+      "position": 129
     },
     {
       "path": "bielon-tiktok-studio/exports/11_EXTRA_MAGAZINE_3D_COVER_cover.jpg",
@@ -2067,7 +2239,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 120
+      "position": 130
     },
     {
       "path": "bielon-tiktok-studio/exports/12_EXTRA_TIKTOK_POV_CHAT.mp4",
@@ -2084,7 +2256,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 121
+      "position": 131
     },
     {
       "path": "bielon-tiktok-studio/exports/12_EXTRA_TIKTOK_POV_CHAT_cover.jpg",
@@ -2101,7 +2273,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 122
+      "position": 132
     },
     {
       "path": "bielon-tiktok-studio/exports/13_EXTRA_WANTED_BOUNTY.mp4",
@@ -2118,7 +2290,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 123
+      "position": 133
     },
     {
       "path": "bielon-tiktok-studio/exports/13_EXTRA_WANTED_BOUNTY_cover.jpg",
@@ -2135,7 +2307,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 124
+      "position": 134
     },
     {
       "path": "bielon-tiktok-studio/exports/14_EXTRA_SPOTIFY_VINYL.mp4",
@@ -2152,7 +2324,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 125
+      "position": 135
     },
     {
       "path": "bielon-tiktok-studio/exports/14_EXTRA_SPOTIFY_VINYL_cover.jpg",
@@ -2169,7 +2341,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 126
+      "position": 136
     },
     {
       "path": "bielon-tiktok-studio/exports/15_EXTRA_MULTIVERSE_PORTAL.mp4",
@@ -2186,7 +2358,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 127
+      "position": 137
     },
     {
       "path": "bielon-tiktok-studio/exports/15_EXTRA_MULTIVERSE_PORTAL_cover.jpg",
@@ -2203,7 +2375,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 128
+      "position": 138
     },
     {
       "path": "bielon-tiktok-studio/exports/16_FIFA_ULTIMATE_CARD.mp4",
@@ -2220,7 +2392,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 129
+      "position": 139
     },
     {
       "path": "bielon-tiktok-studio/exports/16_FIFA_ULTIMATE_CARD_cover.jpg",
@@ -2237,7 +2409,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 130
+      "position": 140
     },
     {
       "path": "bielon-tiktok-studio/exports/17_NETFLIX_DOCU_TRAILER.mp4",
@@ -2254,7 +2426,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 131
+      "position": 141
     },
     {
       "path": "bielon-tiktok-studio/exports/17_NETFLIX_DOCU_TRAILER_cover.jpg",
@@ -2271,7 +2443,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 132
+      "position": 142
     },
     {
       "path": "bielon-tiktok-studio/exports/18_CCTV_ARENA_BREACH.mp4",
@@ -2288,7 +2460,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 133
+      "position": 143
     },
     {
       "path": "bielon-tiktok-studio/exports/18_CCTV_ARENA_BREACH_cover.jpg",
@@ -2305,7 +2477,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 134
+      "position": 144
     },
     {
       "path": "bielon-tiktok-studio/exports/19_CASINO_JACKPOT_777.mp4",
@@ -2322,7 +2494,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 135
+      "position": 145
     },
     {
       "path": "bielon-tiktok-studio/exports/19_CASINO_JACKPOT_777_cover.jpg",
@@ -2339,7 +2511,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 136
+      "position": 146
     },
     {
       "path": "bielon-tiktok-studio/exports/20_NEWSPAPER_FRONT_PAGE.mp4",
@@ -2356,7 +2528,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 137
+      "position": 147
     },
     {
       "path": "bielon-tiktok-studio/exports/20_NEWSPAPER_FRONT_PAGE_cover.jpg",
@@ -2373,7 +2545,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 138
+      "position": 148
     },
     {
       "path": "bielon-tiktok-studio/exports/21_TINDER_MATCH_MMA.mp4",
@@ -2390,7 +2562,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 139
+      "position": 149
     },
     {
       "path": "bielon-tiktok-studio/exports/21_TINDER_MATCH_MMA_cover.jpg",
@@ -2407,7 +2579,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 140
+      "position": 150
     },
     {
       "path": "bielon-tiktok-studio/exports/22_WINDOWS_XP_BSOD_CRASH.mp4",
@@ -2424,7 +2596,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 141
+      "position": 151
     },
     {
       "path": "bielon-tiktok-studio/exports/22_WINDOWS_XP_BSOD_CRASH_cover.jpg",
@@ -2441,7 +2613,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 142
+      "position": 152
     },
     {
       "path": "bielon-tiktok-studio/exports/23_PASSPORT_VIP_CONTROL.mp4",
@@ -2458,7 +2630,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 143
+      "position": 153
     },
     {
       "path": "bielon-tiktok-studio/exports/23_PASSPORT_VIP_CONTROL_cover.jpg",
@@ -2475,7 +2647,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 144
+      "position": 154
     },
     {
       "path": "bielon-tiktok-studio/exports/24_GTA_MISSION_PASSED.mp4",
@@ -2492,7 +2664,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 145
+      "position": 155
     },
     {
       "path": "bielon-tiktok-studio/exports/24_GTA_MISSION_PASSED_cover.jpg",
@@ -2509,7 +2681,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 146
+      "position": 156
     },
     {
       "path": "bielon-tiktok-studio/exports/25_POLAROID_PHOTO_DROP.mp4",
@@ -2526,7 +2698,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 147
+      "position": 157
     },
     {
       "path": "bielon-tiktok-studio/exports/25_POLAROID_PHOTO_DROP_cover.jpg",
@@ -2543,7 +2715,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 148
+      "position": 158
     },
     {
       "path": "bielon-tiktok-studio/exports/26_XRAY_THERMAL_PREDATOR.mp4",
@@ -2560,7 +2732,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 149
+      "position": 159
     },
     {
       "path": "bielon-tiktok-studio/exports/26_XRAY_THERMAL_PREDATOR_cover.jpg",
@@ -2577,7 +2749,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 150
+      "position": 160
     },
     {
       "path": "bielon-tiktok-studio/exports/27_TIKTOK_LIVE_GIFTS_STORM.mp4",
@@ -2594,7 +2766,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 151
+      "position": 161
     },
     {
       "path": "bielon-tiktok-studio/exports/27_TIKTOK_LIVE_GIFTS_STORM_cover.jpg",
@@ -2611,7 +2783,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 152
+      "position": 162
     },
     {
       "path": "bielon-tiktok-studio/exports/28_WEATHER_STORM_ALERT.mp4",
@@ -2628,7 +2800,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 153
+      "position": 163
     },
     {
       "path": "bielon-tiktok-studio/exports/28_WEATHER_STORM_ALERT_cover.jpg",
@@ -2645,7 +2817,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 154
+      "position": 164
     },
     {
       "path": "bielon-tiktok-studio/exports/29_MATRIX_CODE_BULLET.mp4",
@@ -2662,7 +2834,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 155
+      "position": 165
     },
     {
       "path": "bielon-tiktok-studio/exports/29_MATRIX_CODE_BULLET_cover.jpg",
@@ -2679,7 +2851,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 156
+      "position": 166
     },
     {
       "path": "bielon-tiktok-studio/exports/30_HALL_OF_FAME_MUSEUM.mp4",
@@ -2696,7 +2868,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 157
+      "position": 167
     },
     {
       "path": "bielon-tiktok-studio/exports/30_HALL_OF_FAME_MUSEUM_cover.jpg",
@@ -2713,7 +2885,347 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 158
+      "position": 168
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/31_POKEMON_CARD_HOLO.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "POKEMON CARD HOLO",
+      "type": "video",
+      "extension": "mp4",
+      "size": 7250115,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 169
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/31_POKEMON_CARD_HOLO_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "POKEMON CARD HOLO cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 249362,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 170
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/32_APPLE_FACEID_UNLOCK.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "APPLE FACEID UNLOCK",
+      "type": "video",
+      "extension": "mp4",
+      "size": 4239646,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 171
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/32_APPLE_FACEID_UNLOCK_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "APPLE FACEID UNLOCK cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 170376,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 172
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/33_MONOPOLY_MILLIONAIRE_DEED.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "MONOPOLY MILLIONAIRE DEED",
+      "type": "video",
+      "extension": "mp4",
+      "size": 4345219,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 173
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/33_MONOPOLY_MILLIONAIRE_DEED_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "MONOPOLY MILLIONAIRE DEED cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 343667,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 174
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/34_SPACE_ROCKET_LAUNCH_NASA.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "SPACE ROCKET LAUNCH NASA",
+      "type": "video",
+      "extension": "mp4",
+      "size": 5956447,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 175
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/34_SPACE_ROCKET_LAUNCH_NASA_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "SPACE ROCKET LAUNCH NASA cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 350185,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 176
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/35_ANIME_MANGA_SPEEDLINES.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "ANIME MANGA SPEEDLINES",
+      "type": "video",
+      "extension": "mp4",
+      "size": 7592056,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 177
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/35_ANIME_MANGA_SPEEDLINES_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "ANIME MANGA SPEEDLINES cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 512305,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 178
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/36_DJ_CLUB_VINYL_EQUALIZER.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "DJ CLUB VINYL EQUALIZER",
+      "type": "video",
+      "extension": "mp4",
+      "size": 7593511,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 179
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/36_DJ_CLUB_VINYL_EQUALIZER_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "DJ CLUB VINYL EQUALIZER cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 380717,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 180
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/37_TIME_TRAVEL_DELOREAN_88MPH.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "TIME TRAVEL DELOREAN 88MPH",
+      "type": "video",
+      "extension": "mp4",
+      "size": 6883569,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 181
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/37_TIME_TRAVEL_DELOREAN_88MPH_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "TIME TRAVEL DELOREAN 88MPH cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 381394,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 182
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/38_COOKING_SHOW_CHEF_MENU.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "COOKING SHOW CHEF MENU",
+      "type": "video",
+      "extension": "mp4",
+      "size": 6262754,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 183
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/38_COOKING_SHOW_CHEF_MENU_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "COOKING SHOW CHEF MENU cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 360175,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 184
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/39_PIRATE_TREASURE_MAP_LEGEND.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "PIRATE TREASURE MAP LEGEND",
+      "type": "video",
+      "extension": "mp4",
+      "size": 4714264,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 185
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/39_PIRATE_TREASURE_MAP_LEGEND_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "PIRATE TREASURE MAP LEGEND cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 268027,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 186
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/40_OSCAR_AWARDS_GALA_GOLD.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "OSCAR AWARDS GALA GOLD",
+      "type": "video",
+      "extension": "mp4",
+      "size": 7075363,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 187
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/40_OSCAR_AWARDS_GALA_GOLD_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "OSCAR AWARDS GALA GOLD cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 250233,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 188
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/01_portret.jpg",
@@ -2730,7 +3242,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 159
+      "position": 189
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/02_walka.jpg",
@@ -2747,7 +3259,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 160
+      "position": 190
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/03_walka.jpg",
@@ -2764,7 +3276,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 161
+      "position": 191
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/04_walka.jpg",
@@ -2781,7 +3293,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 162
+      "position": 192
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/alanik/05_walka.jpg",
@@ -2798,7 +3310,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 163
+      "position": 193
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/01_media.jpg",
@@ -2815,7 +3327,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 164
+      "position": 194
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/02_portret.jpg",
@@ -2832,7 +3344,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 165
+      "position": 195
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/03_media.jpg",
@@ -2849,7 +3361,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 166
+      "position": 196
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/04_media.jpg",
@@ -2866,7 +3378,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 167
+      "position": 197
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/aroy/05_media.jpg",
@@ -2883,7 +3395,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 168
+      "position": 198
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/01_media.jpg",
@@ -2900,7 +3412,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 169
+      "position": 199
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/02_media.jpg",
@@ -2917,7 +3429,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 170
+      "position": 200
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/03_media.jpg",
@@ -2934,7 +3446,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 171
+      "position": 201
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/04_media.jpg",
@@ -2951,7 +3463,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 172
+      "position": 202
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bandura/05_media.jpg",
@@ -2968,7 +3480,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 173
+      "position": 203
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/01_media.jpg",
@@ -2985,7 +3497,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 174
+      "position": 204
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/02_media.jpg",
@@ -3002,7 +3514,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 175
+      "position": 205
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/03_media.jpg",
@@ -3019,7 +3531,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 176
+      "position": 206
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/04_media.jpg",
@@ -3036,7 +3548,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 177
+      "position": 207
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/bonus/05_media.jpg",
@@ -3053,7 +3565,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 178
+      "position": 208
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/01_media.jpg",
@@ -3070,7 +3582,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 179
+      "position": 209
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/02_media.jpg",
@@ -3087,7 +3599,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 180
+      "position": 210
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/03_media.jpg",
@@ -3104,7 +3616,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 181
+      "position": 211
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/04_media.jpg",
@@ -3121,7 +3633,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 182
+      "position": 212
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/boxdel/05_media.jpg",
@@ -3138,7 +3650,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 183
+      "position": 213
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/01_walka.jpg",
@@ -3155,7 +3667,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 184
+      "position": 214
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/02_media.jpg",
@@ -3172,7 +3684,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 185
+      "position": 215
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/03_walka.jpg",
@@ -3189,7 +3701,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 186
+      "position": 216
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/04_portret.jpg",
@@ -3206,7 +3718,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 187
+      "position": 217
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/daro-lew/05_media.jpg",
@@ -3223,7 +3735,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 188
+      "position": 218
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/01_walka.jpg",
@@ -3240,7 +3752,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 189
+      "position": 219
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/02_walka.jpg",
@@ -3257,7 +3769,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 190
+      "position": 220
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/03_walka.jpg",
@@ -3274,7 +3786,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 191
+      "position": 221
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/04_walka.jpg",
@@ -3291,7 +3803,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 192
+      "position": 222
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/dawid-zalecki/05_walka.jpg",
@@ -3308,7 +3820,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 193
+      "position": 223
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/01_portret.jpg",
@@ -3325,7 +3837,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 194
+      "position": 224
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/02_media.jpg",
@@ -3342,7 +3854,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 195
+      "position": 225
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/03_walka.jpg",
@@ -3359,7 +3871,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 196
+      "position": 226
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/04_walka.jpg",
@@ -3376,7 +3888,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 197
+      "position": 227
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/denis-zalecki/05_media.jpg",
@@ -3393,7 +3905,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 198
+      "position": 228
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/01_walka.jpg",
@@ -3410,7 +3922,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 199
+      "position": 229
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/02_portret.jpg",
@@ -3427,7 +3939,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 200
+      "position": 230
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/03_walka.jpg",
@@ -3444,7 +3956,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 201
+      "position": 231
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/04_media.jpg",
@@ -3461,7 +3973,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 202
+      "position": 232
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-diego/05_walka.jpg",
@@ -3478,7 +3990,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 203
+      "position": 233
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/01_portret.jpg",
@@ -3495,7 +4007,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 204
+      "position": 234
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/02_media.jpg",
@@ -3512,7 +4024,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 205
+      "position": 235
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/03_portret.jpg",
@@ -3529,7 +4041,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 206
+      "position": 236
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/04_media.jpg",
@@ -3546,7 +4058,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 207
+      "position": 237
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/don-kasjo/05_media.jpg",
@@ -3563,7 +4075,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 208
+      "position": 238
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/01_media.jpg",
@@ -3580,7 +4092,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 209
+      "position": 239
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/02_media.jpg",
@@ -3597,7 +4109,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 210
+      "position": 240
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/03_media.jpg",
@@ -3614,7 +4126,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 211
+      "position": 241
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/04_media.jpg",
@@ -3631,7 +4143,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 212
+      "position": 242
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/fagata/05_media.jpg",
@@ -3648,7 +4160,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 213
+      "position": 243
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/01_walka.jpg",
@@ -3665,7 +4177,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 214
+      "position": 244
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/02_walka.jpg",
@@ -3682,7 +4194,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 215
+      "position": 245
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/03_walka.jpg",
@@ -3699,7 +4211,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 216
+      "position": 246
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/04_walka.jpg",
@@ -3716,7 +4228,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 217
+      "position": 247
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/ferrari/05_walka.jpg",
@@ -3733,7 +4245,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 218
+      "position": 248
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/01_media.jpg",
@@ -3750,7 +4262,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 219
+      "position": 249
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/02_media.jpg",
@@ -3767,7 +4279,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 220
+      "position": 250
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/03_media.jpg",
@@ -3784,7 +4296,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 221
+      "position": 251
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/04_media.jpg",
@@ -3801,7 +4313,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 222
+      "position": 252
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/gimper/05_media.jpg",
@@ -3818,7 +4330,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 223
+      "position": 253
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/01_media.jpg",
@@ -3835,7 +4347,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 224
+      "position": 254
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/02_media.jpg",
@@ -3852,7 +4364,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 225
+      "position": 255
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/03_media.jpg",
@@ -3869,7 +4381,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 226
+      "position": 256
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/04_media.jpg",
@@ -3886,7 +4398,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 227
+      "position": 257
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/kubanczyk/05_media.jpg",
@@ -3903,7 +4415,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 228
+      "position": 258
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/01_media.jpg",
@@ -3920,7 +4432,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 229
+      "position": 259
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/02_media.jpg",
@@ -3937,7 +4449,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 230
+      "position": 260
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/03_media.jpg",
@@ -3954,7 +4466,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 231
+      "position": 261
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/04_media.jpg",
@@ -3971,7 +4483,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 232
+      "position": 262
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lexy/05_media.jpg",
@@ -3988,7 +4500,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 233
+      "position": 263
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/01_media.jpg",
@@ -4005,7 +4517,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 234
+      "position": 264
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/02_media.jpg",
@@ -4022,7 +4534,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 235
+      "position": 265
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/03_media.jpg",
@@ -4039,7 +4551,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 236
+      "position": 266
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/04_media.jpg",
@@ -4056,7 +4568,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 237
+      "position": 267
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/lil-masti/05_media.jpg",
@@ -4073,7 +4585,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 238
+      "position": 268
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/01_media.jpg",
@@ -4090,7 +4602,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 239
+      "position": 269
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/02_media.jpg",
@@ -4107,7 +4619,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 240
+      "position": 270
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/03_media.jpg",
@@ -4124,7 +4636,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 241
+      "position": 271
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/04_media.jpg",
@@ -4141,7 +4653,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 242
+      "position": 272
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/linkimaster/05_media.jpg",
@@ -4158,7 +4670,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 243
+      "position": 273
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/01_media.jpg",
@@ -4175,7 +4687,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 244
+      "position": 274
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/02_media.jpg",
@@ -4192,7 +4704,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 245
+      "position": 275
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/03_media.jpg",
@@ -4209,7 +4721,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 246
+      "position": 276
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/04_media.jpg",
@@ -4226,7 +4738,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 247
+      "position": 277
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/magical/05_media.jpg",
@@ -4243,7 +4755,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 248
+      "position": 278
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/01_portret.jpg",
@@ -4260,7 +4772,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 249
+      "position": 279
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/02_media.jpg",
@@ -4277,7 +4789,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 250
+      "position": 280
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/03_walka.jpg",
@@ -4294,7 +4806,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 251
+      "position": 281
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/04_media.jpg",
@@ -4311,7 +4823,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 252
+      "position": 282
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/mini-majk/05_media.jpg",
@@ -4328,7 +4840,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 253
+      "position": 283
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/01_media.jpg",
@@ -4345,7 +4857,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 254
+      "position": 284
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/02_media.jpg",
@@ -4362,7 +4874,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 255
+      "position": 285
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/03_media.jpg",
@@ -4379,7 +4891,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 256
+      "position": 286
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/04_konferencja.jpg",
@@ -4396,7 +4908,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 257
+      "position": 287
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/muran/05_media.jpg",
@@ -4413,7 +4925,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 258
+      "position": 288
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/01_media.jpg",
@@ -4430,7 +4942,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 259
+      "position": 289
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/02_media.jpg",
@@ -4447,7 +4959,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 260
+      "position": 290
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/03_portret.jpg",
@@ -4464,7 +4976,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 261
+      "position": 291
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/04_portret.jpg",
@@ -4481,7 +4993,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 262
+      "position": 292
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/najman/05_media.jpg",
@@ -4498,7 +5010,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 263
+      "position": 293
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/01_media.jpg",
@@ -4515,7 +5027,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 264
+      "position": 294
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/02_media.jpg",
@@ -4532,7 +5044,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 265
+      "position": 295
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/03_media.jpg",
@@ -4549,7 +5061,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 266
+      "position": 296
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/04_media.jpg",
@@ -4566,7 +5078,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 267
+      "position": 297
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/natan/05_media.jpg",
@@ -4583,7 +5095,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 268
+      "position": 298
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/01_media.jpg",
@@ -4600,7 +5112,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 269
+      "position": 299
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/02_media.jpg",
@@ -4617,7 +5129,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 270
+      "position": 300
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/03_konferencja.jpg",
@@ -4634,7 +5146,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 271
+      "position": 301
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/04_media.jpg",
@@ -4651,7 +5163,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 272
+      "position": 302
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/polak/05_media.jpg",
@@ -4668,7 +5180,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 273
+      "position": 303
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/01_media.jpg",
@@ -4685,7 +5197,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 274
+      "position": 304
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/02_portret.jpg",
@@ -4702,7 +5214,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 275
+      "position": 305
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/03_media.jpg",
@@ -4719,7 +5231,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 276
+      "position": 306
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/04_walka.jpg",
@@ -4736,7 +5248,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 277
+      "position": 307
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/popek/05_media.jpg",
@@ -4753,7 +5265,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 278
+      "position": 308
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/01_media.jpg",
@@ -4770,7 +5282,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 279
+      "position": 309
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/02_media.jpg",
@@ -4787,7 +5299,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 280
+      "position": 310
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/03_media.jpg",
@@ -4804,7 +5316,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 281
+      "position": 311
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/04_media.jpg",
@@ -4821,7 +5333,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 282
+      "position": 312
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/rafonix/05_media.jpg",
@@ -4838,7 +5350,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 283
+      "position": 313
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/01_media.jpg",
@@ -4855,7 +5367,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 284
+      "position": 314
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/02_media.jpg",
@@ -4872,7 +5384,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 285
+      "position": 315
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/03_media.jpg",
@@ -4889,7 +5401,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 286
+      "position": 316
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/04_media.jpg",
@@ -4906,7 +5418,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 287
+      "position": 317
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/tromba/05_walka.jpg",
@@ -4923,7 +5435,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 288
+      "position": 318
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/01_walka.jpg",
@@ -4940,7 +5452,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 289
+      "position": 319
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/02_walka.jpg",
@@ -4957,7 +5469,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 290
+      "position": 320
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/03_walka.jpg",
@@ -4974,7 +5486,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 291
+      "position": 321
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/04_walka.jpg",
@@ -4991,7 +5503,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 292
+      "position": 322
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wampir/05_walka.jpg",
@@ -5008,7 +5520,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 293
+      "position": 323
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/01_walka.jpg",
@@ -5025,7 +5537,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 294
+      "position": 324
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/02_walka.jpg",
@@ -5042,7 +5554,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 295
+      "position": 325
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/03_portret.jpg",
@@ -5059,7 +5571,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 296
+      "position": 326
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/04_media.jpg",
@@ -5076,7 +5588,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 297
+      "position": 327
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/wiewior/05_walka.jpg",
@@ -5093,7 +5605,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 298
+      "position": 328
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/01_walka.jpg",
@@ -5110,7 +5622,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 299
+      "position": 329
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/02_walka.jpg",
@@ -5127,7 +5639,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 300
+      "position": 330
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/03_walka.jpg",
@@ -5144,7 +5656,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 301
+      "position": 331
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/04_walka.jpg",
@@ -5161,7 +5673,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 302
+      "position": 332
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/xayoo/05_walka.jpg",
@@ -5178,7 +5690,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 303
+      "position": 333
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/01_portret.jpg",
@@ -5195,7 +5707,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 304
+      "position": 334
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/02_media.jpg",
@@ -5212,7 +5724,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 305
+      "position": 335
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/03_media.jpg",
@@ -5229,7 +5741,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 306
+      "position": 336
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/04_media.jpg",
@@ -5246,7 +5758,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 307
+      "position": 337
     },
     {
       "path": "FREAK_FIGHT_POLSKA/assets/zawodnicy/zusje/05_media.jpg",
@@ -5263,7 +5775,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 308
+      "position": 338
     }
   ],
   "directories": [
@@ -5405,10 +5917,45 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 57
     },
     {
+      "path": "Bielon",
+      "name": "Bielon",
+      "title": "Archiwum Instagram — @lukas.bielon",
+      "description": "Archiwum i downloader publicznego profilu Instagram @lukas.bielon — 12 przeanalizowanych publikacji, pełne opisy, raport REPORT.txt oraz gotowy skrypt download_bielon_ig.py.",
+      "kind": "website",
+      "hasIndex": true,
+      "parent": "",
+      "directories": [
+        "Bielon/FILMY",
+        "Bielon/KARUZELE",
+        "Bielon/MINIATURY",
+        "Bielon/OPISY",
+        "Bielon/RAPORT",
+        "Bielon/REELS",
+        "Bielon/ZDJECIA"
+      ],
+      "files": [
+        {
+          "name": "download_bielon_ig.py",
+          "path": "Bielon/download_bielon_ig.py",
+          "extension": "py",
+          "size": 11590
+        },
+        {
+          "name": "index.html",
+          "path": "Bielon/index.html",
+          "extension": "html",
+          "size": 13159
+        }
+      ],
+      "fileCount": 20,
+      "directFileCount": 2,
+      "directoryCount": 7
+    },
+    {
       "path": "bielon-tiktok-studio",
       "name": "bielon-tiktok-studio",
-      "title": "BIELON MMA — TikTok Studio (30 montaży 9:16 + 20 EXTRA)",
-      "description": "30 gotowych montaży pionowych 1080×1920 — 5 serii (w tym 20 niespodzianek EXTRA: Magazyn 3D, iPhone POV, Wanted, Winyl, Multiwersum, Karta 99 OVR, Serial BIELON+, CCTV, Jackpot 777, Gazeta, FightMatch, Blue Screen, Paszport VIP, GTA Misja, Polaroidy, Termowizja, TikTok LIVE, Huragan, Matrix i Muzeum #30).",
+      "title": "BIELON MMA — TikTok Studio (40 montaży 9:16 + 30 EXTRA)",
+      "description": "40 gotowych montaży pionowych 1080×1920 — 7 serii (w tym 30 niespodzianek EXTRA: Magazyn 3D, iPhone POV, Wanted, Winyl, Multiwersum, Karta 99 OVR, Serial BIELON+, CCTV, Jackpot 777, Gazeta, FightMatch, Blue Screen, Paszport VIP, GTA Misja, Polaroidy, Termowizja, TikTok LIVE, Huragan, Matrix, Muzeum #30, Karta Holo EX, Face ID, Monopoly, Rakieta NASA, Manga/Anime, Klub DJ, Wehikuł 88 MPH, Kuchnia Mistrza, Mapa Skarbów i Gala Oscarów #40).",
       "kind": "website",
       "hasIndex": true,
       "parent": "",
@@ -5423,17 +5970,17 @@ window.PORTFOLIO_DATA = {
           "name": "index.html",
           "path": "bielon-tiktok-studio/index.html",
           "extension": "html",
-          "size": 53640
+          "size": 63516
         },
         {
           "name": "README.md",
           "path": "bielon-tiktok-studio/README.md",
           "extension": "md",
-          "size": 8309,
-          "text": "# BIELON MMA — TikTok & Reels Entertainment Studio (30 Montaży 9:16)\n\nKompletny pakiet **30 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.\n\nPodgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.html`.\n\n---\n\n## Seria 1 — 5 Klasycznych Montaży MMA/TikTok (01–05)\n\n| # | Plik wideo (`exports/`) | Styl | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **01** | `01_BIELON_MMA_TRAILER.mp4` | MMA Cinematic Trailer + 3D Parallax | 26.0 s | 128 BPM | 14.3 MB |\n| **02** | `02_BIELON_MEME_HUMOR.mp4` | TikTok Meme Humor + dymki komiksowe | 25.0 s | 120 BPM | 9.0 MB |\n| **03** | `03_LUKAS_BIELON_TIKTOK.mp4` | Viral Neon / Drift Phonk + Glitch | 24.0 s | 136 BPM | 13.9 MB |\n| **04** | `04_BIELON_SHOW_TV.mp4` | Program TV LIVE + Tale-of-the-Tape | 26.0 s | 124 BPM | 11.0 MB |\n| **05** | `05_CRAZY_MMA_EDIT.mp4` | Crazy Hyper-Zoom + 2×2 Grid + Płomienie | 25.0 s | 145 BPM | 14.5 MB |\n\n---\n\n## Seria 2 — 5 Nowych Stylów (06–10)\n\n| # | Plik wideo (`exports/`) | Styl & Kluczowe VFX | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **06** | `06_RETRO_VHS_90S.mp4` | **Kaseta VHS 1998**: analogowy tracking, RGB bleed, OSD `PLAY > DEC 03 1998`, Boom-Bap | 22.0 s | 118 BPM | 6.8 MB |\n| **07** | `07_COMIC_BOOK_HERO.mp4` | **Komiks Spider-Verse**: halftone, skośne kadry komiksu, manga speedlines, `BAM! / KAPOW! / K.O.!` | 22.0 s | 132 BPM | 7.2 MB |\n| **08** | `08_GAME_FIGHTER_SELECT.mp4` | **Gra Arcade MMA**: karuzela 5 skinów P1, paski HP, licznik 99 HIT COMBO i `K.O.!! PERFECT VICTORY` | 23.0 s | 140 BPM | 7.5 MB |\n| **09** | `09_CYBERPUNK_HOLOGRAM.mp4` | **Cyberpunk 2099**: laserowy skaner biometryczny, neonowy deszcz Matrix, celownik HUD `9999%` | 22.0 s | 130 BPM | 7.2 MB |\n| **10** | `10_SLOWMO_EPIC_CHAMPION.mp4` | **Luksus 24K Black & Gold**: kinowy slow-mo, złoty bokeh, elegancka oprawa mistrzowska | 23.0 s | 96 BPM | 5.7 MB |\n\n---\n\n## ★ EXTRA — 5 Zupełnie Nowych Formatów Niespodzianek (11–15)\n\n| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **11** | `11_EXTRA_MAGAZINE_3D_COVER.mp4` | **Żywa Okładka Magazynu 3D (`BIELON MAGAZINE`)** — głowa Łukasza wychodzi **PRZED** wielką winietę 2.5D, kod kreskowy, naklejki i ruchomy błysk okładki | 22.0 s | 122 BPM | 5.6 MB |\n| **12** | `12_EXTRA_TIKTOK_POV_CHAT.mp4` | **Ekran blokady iPhone + Lawina powiadomień POV** — czat o „spokojnym sparingu” przerywa alarm, **ekran pęka i rozbija się** w potężny trap drop! | 23.0 s | 126 BPM | 5.2 MB |\n| **13** | `13_EXTRA_WANTED_BOUNTY.mp4` | **List Gończy `WANTED` (Dziki Zachód / Anime)** — postarzany pergamin, nakręcający się licznik nagrody do **99 999 999 $**, pieczęcie i przebicie w pełny kolor! | 22.0 s | 114 BPM | 4.6 MB |\n| **14** | `14_EXTRA_SPOTIFY_VINYL.mp4` | **Premiera Płyty: Kręcący się Winyl 3D & Spotify Canvas** — obracająca się płyta winylowa, pulsujący na bicie okrągły spektrometr audio i szklany odtwarzacz | 22.0 s | 134 BPM | 2.3 MB |\n| **15** | `15_EXTRA_MULTIVERSE_PORTAL.mp4` | **BIELON-VERSE: Multiwersum Ognistych Portali** — wirujące portale iskier + elektryczne błyskawice otwierające finałową **żywą ścianę 3×3 wszystkich 9 zdjęć Bielona!** | 23.0 s | 142 BPM | 7.5 MB |\n\n---\n\n## 🔥 Seria 3 — NOWE EXTRA #6–10 (16–20)\n\n| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **16** | `16_FIFA_ULTIMATE_CARD.mp4` | **Karta Legendy `99 OVR` (FIFA/UFC Pack Opening)** — pękająca złota paczka Legend Pack → ewolucja kart **Gold 94 → TOTY Diamond 98 → Prime Icon 99 OVR** z flagą Polski i hologramem! | 22.0 s | 128 BPM | 6.6 MB |\n| **17** | `17_NETFLIX_DOCU_TRAILER.mp4` | **Serial Dokumentalny `BIELON+: KRÓL KLATKI`** — autentyczny ekran platformy streamingowej (`99% trafności · 4K`), kliknięcie `▶ Odtwórz zwiastun` i kinowy trailer dokumentalny! | 23.0 s | 112 BPM | 4.9 MB |\n| **18** | `18_CCTV_ARENA_BREACH.mp4` | **Kamery Ochrony Hali (`CAM-01..04`)** — 4-kanałowy podgląd CCTV w noktowizji, alarm ochrony, śledzenie celu w szatni i tunelu, utrata sygnału i pełnokolorowy D&B drop! | 22.0 s | 164 BPM | 5.8 MB |\n| **19** | `19_CASINO_JACKPOT_777.mp4` | **Jednoręki Bandyta `777 BIELON CASINO`** — 3 wirujące bębny automatu Vegas ze zdjęciami Bielona blokujące się na **7-7-7 MEGA JACKPOT!!** z deszczem złotych monet 3D! | 22.0 s | 128 BPM | 7.2 MB |\n| **20** | `20_NEWSPAPER_FRONT_PAGE.mp4` | **Gazeta Dnia „PRZEGLĄD KLATKI”** — wirujące pierwsze strony prasy z sensacyjnymi nagłówkami, z których czarno-białe zdjęcia ożywają w pełny kolor i wyskakują na cały ekran! | 22.0 s | 124 BPM | 7.0 MB |\n\n---\n\n## 🚀 Seria 4 & 5 — NOWA 10-TKA EXTRA #11–20 (21–30)\n\n| # | Plik wideo (`exports/`) | Koncept & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **21** | `21_TINDER_MATCH_MMA.mp4` | **Apka `FIGHTMATCH`** — swipe w lewo na „spokojny wieczór” i „lekki sparing” → niebieski **SUPER LIKE** na Lukasa → **`IT'S A FIGHT!!`** | 22.0 s | 126 BPM | 4.4 MB |\n| **22** | `22_WINDOWS_XP_BSOD_CRASH.mp4` | **Blue Screen Systemu `BIELON.EXE`** — przeciążenie charyzmą → klasyczny **BSOD 0–100%** (`BIELON_TOO_STRONG_ERROR`) → brutalny reboot w trybie bestii! | 22.0 s | 138 BPM | 5.6 MB |\n| **23** | `23_PASSPORT_VIP_CONTROL.mp4` | **Paszport Mistrza VIP** — oficjalny paszport z giloszem, kodem MRZ i przybijanymi pieczęciami celnymi (`MAIN EVENT`, `TRYB BESTII`, `ZATWIERDZONO!`) | 22.0 s | 118 BPM | 2.3 MB |\n| **24** | `24_GTA_MISSION_PASSED.mp4` | **GTA: `MISJA ZALICZONA! +RESPECT`** — malarski filtr plakatu GTA, licznik `$999 999` i 5 złotych gwiazdek poszukiwań! | 22.0 s | 96 BPM | 4.6 MB |\n| **25** | `25_POLAROID_PHOTO_DROP.mp4` | **Spadające Polaroidy 3D** — instant Polaroidy spadają na stół i wywołują się chemicznie z ciemnej kliszy w żywy kolor! | 22.0 s | 108 BPM | 3.2 MB |\n| **26** | `26_XRAY_THERMAL_PREDATOR.mp4` | **Termowizja Predatora (FLIR `999°C`)** — podczerwień FLIR Inferno, skala temperatur i alarm przegrzania czujnika! | 22.0 s | 134 BPM | 7.2 MB |\n| **27** | `27_TIKTOK_LIVE_GIFTS_STORM.mp4` | **Burza Prezentów TikTok LIVE (`99.9K`)** — licznik widzów, czat fanów, latające serduszka i banery `RÓŻA x99`, `ZŁOTY LEW x10`, `KORONA MISTRZA x50`, `GALAKTYKA x999`! | 22.0 s | 132 BPM | 6.8 MB |\n| **28** | `28_WEATHER_STORM_ALERT.mp4` | **Alert Pogodowy RCB: `HURAGAN BIELON`** — studio burzowe z wirującym radarem, deszczem, piorunami i siłą uderzenia `420 KM/H`! | 22.0 s | 140 BPM | 7.2 MB |\n| **29** | `29_MATRIX_CODE_BULLET.mp4` | **Kod Matrixa: `WYBRANIEC`** — zielony deszcz kodu, wybór czerwonej pigułki i fala uderzeniowa rozrywająca kod w żywy kolor! | 22.0 s | 144 BPM | 7.1 MB |\n| **30** | `30_HALL_OF_FAME_MUSEUM.mp4` | **Galeria Sław 3D: `MUZEUM LEGENDY #30`** — luksusowe złote ramy muzealne z reflektorami i mosiężnymi tabliczkami + finał Hall of Fame! | 23.0 s | 92 BPM | 3.0 MB |\n\n---\n\n## Struktura katalogów\n\n- `exports/` — 15 gotowych plików `.mp4` (`1080×1920`, `30fps`, `yuv420p`, `+faststart`) + 15 okładek `*_cover.jpg`\n- `audio_mixes/` — 15 oryginalnych ścieżek stereo `.mp3` (48 kHz) z 15 gatunkami muzycznymi i efektami SFX z licencją Pixabay\n- `projects/` — 15 plików projektowych `.json` z pełną rozpiską ujęć, efektów VFX i napisów\n- `src/` — silnik Python/OpenCV/Pillow/NumPy/SciPy (`assets_prep.py`, `vfx_engine.py`, `vfx_extra.py`, `typography.py`, `audio_engine.py`, `scenes.py`, `scenes_pack2.py`, `render_all.py`)\n- `assets/fonts/` — polskie fonty TTF (`Anton`, `Bangers`, `Barlow Condensed`, `Montserrat`) z pełnymi znakami `ą ć ę ł ń ó ś ź ż`\n\n## Ponowny eksport\n\n```bash\n# Wszystkie 15 montaży:\n.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack all\n\n# Tylko 10 nowych (Seria 2 + 5 EXTRA):\n.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack 2\n```\n"
+          "size": 10543,
+          "text": "# BIELON MMA — TikTok & Reels Entertainment Studio (40 Montaży 9:16)\n\nKompletny pakiet **40 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.\n\nPodgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.html`.\n\n---\n\n## Seria 1 — 5 Klasycznych Montaży MMA/TikTok (01–05)\n\n| # | Plik wideo (`exports/`) | Styl | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **01** | `01_BIELON_MMA_TRAILER.mp4` | MMA Cinematic Trailer + 3D Parallax | 26.0 s | 128 BPM | 14.3 MB |\n| **02** | `02_BIELON_MEME_HUMOR.mp4` | TikTok Meme Humor + dymki komiksowe | 25.0 s | 120 BPM | 9.0 MB |\n| **03** | `03_LUKAS_BIELON_TIKTOK.mp4` | Viral Neon / Drift Phonk + Glitch | 24.0 s | 136 BPM | 13.9 MB |\n| **04** | `04_BIELON_SHOW_TV.mp4` | Program TV LIVE + Tale-of-the-Tape | 26.0 s | 124 BPM | 11.0 MB |\n| **05** | `05_CRAZY_MMA_EDIT.mp4` | Crazy Hyper-Zoom + 2×2 Grid + Płomienie | 25.0 s | 145 BPM | 14.5 MB |\n\n---\n\n## Seria 2 — 5 Nowych Stylów (06–10)\n\n| # | Plik wideo (`exports/`) | Styl & Kluczowe VFX | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **06** | `06_RETRO_VHS_90S.mp4` | **Kaseta VHS 1998**: analogowy tracking, RGB bleed, OSD `PLAY > DEC 03 1998`, Boom-Bap | 22.0 s | 118 BPM | 6.8 MB |\n| **07** | `07_COMIC_BOOK_HERO.mp4` | **Komiks Spider-Verse**: halftone, skośne kadry komiksu, manga speedlines, `BAM! / KAPOW! / K.O.!` | 22.0 s | 132 BPM | 7.2 MB |\n| **08** | `08_GAME_FIGHTER_SELECT.mp4` | **Gra Arcade MMA**: karuzela 5 skinów P1, paski HP, licznik 99 HIT COMBO i `K.O.!! PERFECT VICTORY` | 23.0 s | 140 BPM | 7.5 MB |\n| **09** | `09_CYBERPUNK_HOLOGRAM.mp4` | **Cyberpunk 2099**: laserowy skaner biometryczny, neonowy deszcz Matrix, celownik HUD `9999%` | 22.0 s | 130 BPM | 7.2 MB |\n| **10** | `10_SLOWMO_EPIC_CHAMPION.mp4` | **Luksus 24K Black & Gold**: kinowy slow-mo, złoty bokeh, elegancka oprawa mistrzowska | 23.0 s | 96 BPM | 5.7 MB |\n\n---\n\n## ★ EXTRA — 5 Zupełnie Nowych Formatów Niespodzianek (11–15)\n\n| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **11** | `11_EXTRA_MAGAZINE_3D_COVER.mp4` | **Żywa Okładka Magazynu 3D (`BIELON MAGAZINE`)** — głowa Łukasza wychodzi **PRZED** wielką winietę 2.5D, kod kreskowy, naklejki i ruchomy błysk okładki | 22.0 s | 122 BPM | 5.6 MB |\n| **12** | `12_EXTRA_TIKTOK_POV_CHAT.mp4` | **Ekran blokady iPhone + Lawina powiadomień POV** — czat o „spokojnym sparingu” przerywa alarm, **ekran pęka i rozbija się** w potężny trap drop! | 23.0 s | 126 BPM | 5.2 MB |\n| **13** | `13_EXTRA_WANTED_BOUNTY.mp4` | **List Gończy `WANTED` (Dziki Zachód / Anime)** — postarzany pergamin, nakręcający się licznik nagrody do **99 999 999 $**, pieczęcie i przebicie w pełny kolor! | 22.0 s | 114 BPM | 4.6 MB |\n| **14** | `14_EXTRA_SPOTIFY_VINYL.mp4` | **Premiera Płyty: Kręcący się Winyl 3D & Spotify Canvas** — obracająca się płyta winylowa, pulsujący na bicie okrągły spektrometr audio i szklany odtwarzacz | 22.0 s | 134 BPM | 2.3 MB |\n| **15** | `15_EXTRA_MULTIVERSE_PORTAL.mp4` | **BIELON-VERSE: Multiwersum Ognistych Portali** — wirujące portale iskier + elektryczne błyskawice otwierające finałową **żywą ścianę 3×3 wszystkich 9 zdjęć Bielona!** | 23.0 s | 142 BPM | 7.5 MB |\n\n---\n\n## 🔥 Seria 3 — NOWE EXTRA #6–10 (16–20)\n\n| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **16** | `16_FIFA_ULTIMATE_CARD.mp4` | **Karta Legendy `99 OVR` (FIFA/UFC Pack Opening)** — pękająca złota paczka Legend Pack → ewolucja kart **Gold 94 → TOTY Diamond 98 → Prime Icon 99 OVR** z flagą Polski i hologramem! | 22.0 s | 128 BPM | 6.6 MB |\n| **17** | `17_NETFLIX_DOCU_TRAILER.mp4` | **Serial Dokumentalny `BIELON+: KRÓL KLATKI`** — autentyczny ekran platformy streamingowej (`99% trafności · 4K`), kliknięcie `▶ Odtwórz zwiastun` i kinowy trailer dokumentalny! | 23.0 s | 112 BPM | 4.9 MB |\n| **18** | `18_CCTV_ARENA_BREACH.mp4` | **Kamery Ochrony Hali (`CAM-01..04`)** — 4-kanałowy podgląd CCTV w noktowizji, alarm ochrony, śledzenie celu w szatni i tunelu, utrata sygnału i pełnokolorowy D&B drop! | 22.0 s | 164 BPM | 5.8 MB |\n| **19** | `19_CASINO_JACKPOT_777.mp4` | **Jednoręki Bandyta `777 BIELON CASINO`** — 3 wirujące bębny automatu Vegas ze zdjęciami Bielona blokujące się na **7-7-7 MEGA JACKPOT!!** z deszczem złotych monet 3D! | 22.0 s | 128 BPM | 7.2 MB |\n| **20** | `20_NEWSPAPER_FRONT_PAGE.mp4` | **Gazeta Dnia „PRZEGLĄD KLATKI”** — wirujące pierwsze strony prasy z sensacyjnymi nagłówkami, z których czarno-białe zdjęcia ożywają w pełny kolor i wyskakują na cały ekran! | 22.0 s | 124 BPM | 7.0 MB |\n\n---\n\n## 🚀 Seria 4 & 5 — NOWA 10-TKA EXTRA #11–20 (21–30)\n\n| # | Plik wideo (`exports/`) | Koncept & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **21** | `21_TINDER_MATCH_MMA.mp4` | **Apka `FIGHTMATCH`** — swipe w lewo na „spokojny wieczór” i „lekki sparing” → niebieski **SUPER LIKE** na Lukasa → **`IT'S A FIGHT!!`** | 22.0 s | 126 BPM | 4.4 MB |\n| **22** | `22_WINDOWS_XP_BSOD_CRASH.mp4` | **Blue Screen Systemu `BIELON.EXE`** — przeciążenie charyzmą → klasyczny **BSOD 0–100%** (`BIELON_TOO_STRONG_ERROR`) → brutalny reboot w trybie bestii! | 22.0 s | 138 BPM | 5.6 MB |\n| **23** | `23_PASSPORT_VIP_CONTROL.mp4` | **Paszport Mistrza VIP** — oficjalny paszport z giloszem, kodem MRZ i przybijanymi pieczęciami celnymi (`MAIN EVENT`, `TRYB BESTII`, `ZATWIERDZONO!`) | 22.0 s | 118 BPM | 2.3 MB |\n| **24** | `24_GTA_MISSION_PASSED.mp4` | **GTA: `MISJA ZALICZONA! +RESPECT`** — malarski filtr plakatu GTA, licznik `$999 999` i 5 złotych gwiazdek poszukiwań! | 22.0 s | 96 BPM | 4.6 MB |\n| **25** | `25_POLAROID_PHOTO_DROP.mp4` | **Spadające Polaroidy 3D** — instant Polaroidy spadają na stół i wywołują się chemicznie z ciemnej kliszy w żywy kolor! | 22.0 s | 108 BPM | 3.2 MB |\n| **26** | `26_XRAY_THERMAL_PREDATOR.mp4` | **Termowizja Predatora (FLIR `999°C`)** — podczerwień FLIR Inferno, skala temperatur i alarm przegrzania czujnika! | 22.0 s | 134 BPM | 7.2 MB |\n| **27** | `27_TIKTOK_LIVE_GIFTS_STORM.mp4` | **Burza Prezentów TikTok LIVE (`99.9K`)** — licznik widzów, czat fanów, latające serduszka i banery `RÓŻA x99`, `ZŁOTY LEW x10`, `KORONA MISTRZA x50`, `GALAKTYKA x999`! | 22.0 s | 132 BPM | 6.8 MB |\n| **28** | `28_WEATHER_STORM_ALERT.mp4` | **Alert Pogodowy RCB: `HURAGAN BIELON`** — studio burzowe z wirującym radarem, deszczem, piorunami i siłą uderzenia `420 KM/H`! | 22.0 s | 140 BPM | 7.2 MB |\n| **29** | `29_MATRIX_CODE_BULLET.mp4` | **Kod Matrixa: `WYBRANIEC`** — zielony deszcz kodu, wybór czerwonej pigułki i fala uderzeniowa rozrywająca kod w żywy kolor! | 22.0 s | 144 BPM | 7.1 MB |\n| **30** | `30_HALL_OF_FAME_MUSEUM.mp4` | **Galeria Sław 3D: `MUZEUM LEGENDY #30`** — luksusowe złote ramy muzealne z reflektorami i mosiężnymi tabliczkami + finał Hall of Fame! | 23.0 s | 92 BPM | 3.0 MB |\n\n---\n\n## 🌟 Seria 6 & 7 — MEGA 10-TKA EXTRA #21–30 (31–40)\n\n| # | Plik wideo (`exports/`) | Koncept & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **31** | `31_POKEMON_CARD_HOLO.mp4` | **Karta Holo `BIELON EX` (9999 HP!)** — srebrna paczka rozrywa się na ekranie → tęczowa karta 3D Secret Rare #031! | 22.0 s | 132 BPM | 6.9 MB |\n| **32** | `32_APPLE_FACEID_UNLOCK.mp4` | **iPhone Face ID: `ZBYT DUŻA AURA!`** — ekran blokady iOS z powiadomieniami → błąd czujnika → zielone odblokowanie Trybu Bestii! | 22.0 s | 122 BPM | 4.0 MB |\n| **33** | `33_MONOPOLY_MILLIONAIRE_DEED.mp4` | **MONOPOLY: `AKT WŁASNOŚCI KLATKI`** — pomarańczowa Karta Szansy, latające banknoty `$1000`, dublet `6+6` i Akt Własności Areny! | 22.0 s | 124 BPM | 4.1 MB |\n| **34** | `34_SPACE_ROCKET_LAUNCH_NASA.mp4` | **Start Rakiety NASA: `APOLLO BIELON`** — odliczanie `T-3..2..1 ZAPŁON!!`, ogień silników i lot na `420 KM` z prędkością `MACH 25`! | 22.0 s | 128 BPM | 5.7 MB |\n| **35** | `35_ANIME_MANGA_SPEEDLINES.mp4` | **Manga & Anime: `SHONEN OVERDRIVE!!`** — japońskie czarno-białe kadry Mangi pękają od złotej aury w pełny kolor Anime! | 22.0 s | 148 BPM | 7.2 MB |\n| **36** | `36_DJ_CLUB_VINYL_EQUALIZER.mp4` | **Klub VIP DJ Booth: `BASS DROP 100%`** — konsola DJ z deckami A/B, 24-pasmowy equalizer i lasery klubowe! | 22.0 s | 130 BPM | 7.2 MB |\n| **37** | `37_TIME_TRAVEL_DELOREAN_88MPH.mp4` | **Wehikuł Czasu: `88 MPH — POWRÓT MISTRZA`** — panel LED Time Circuits, licznik `88 MPH`, płonące ślady opon i skok do 2026! | 22.0 s | 126 BPM | 6.6 MB |\n| **38** | `38_COOKING_SHOW_CHEF_MENU.mp4` | **Kuchnia Mistrza: `PRZEPIS NA NOKAUT`** — parodia MasterChef z odhaczaną kartą składników i finałem `5 GWIAZDEK MICHELIN`! | 22.0 s | 116 BPM | 6.0 MB |\n| **39** | `39_PIRATE_TREASURE_MAP_LEGEND.mp4` | **Mapa Skarbów: `LEGENDA ZŁOTEJ KLATKI`** — pergaminowy szlak z różą wiatrów prowadzący do znaku `X` i złotego skarbu! | 22.0 s | 122 BPM | 4.5 MB |\n| **40** | `40_OSCAR_AWARDS_GALA_GOLD.mp4` | **Gala Oscarów #40: `I STATUETKĘ OTRZYMUJE…`** — bordowa kurtyna, złota koperta z pieczęcią `#40` i królewska gala Art-Deco! | 23.0 s | 94 BPM | 6.8 MB |\n\n---\n\n## Struktura katalogów\n\n- `exports/` — 15 gotowych plików `.mp4` (`1080×1920`, `30fps`, `yuv420p`, `+faststart`) + 15 okładek `*_cover.jpg`\n- `audio_mixes/` — 15 oryginalnych ścieżek stereo `.mp3` (48 kHz) z 15 gatunkami muzycznymi i efektami SFX z licencją Pixabay\n- `projects/` — 15 plików projektowych `.json` z pełną rozpiską ujęć, efektów VFX i napisów\n- `src/` — silnik Python/OpenCV/Pillow/NumPy/SciPy (`assets_prep.py`, `vfx_engine.py`, `vfx_extra.py`, `typography.py`, `audio_engine.py`, `scenes.py`, `scenes_pack2.py`, `render_all.py`)\n- `assets/fonts/` — polskie fonty TTF (`Anton`, `Bangers`, `Barlow Condensed`, `Montserrat`) z pełnymi znakami `ą ć ę ł ń ó ś ź ż`\n\n## Ponowny eksport\n\n```bash\n# Wszystkie 15 montaży:\n.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack all\n\n# Tylko 10 nowych (Seria 2 + 5 EXTRA):\n.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack 2\n```\n"
         }
       ],
-      "fileCount": 141,
+      "fileCount": 183,
       "directFileCount": 2,
       "directoryCount": 4
     },
@@ -5515,8 +6062,8 @@ window.PORTFOLIO_DATA = {
           "name": "README.md",
           "path": "FREAK_FIGHT_POLSKA/README.md",
           "extension": "md",
-          "size": 3513,
-          "text": "# POLISH FREAK FIGHT LEGENDS\n\nPortal encyklopedyczno-rozrywkowy poświęcony **30 postaciom polskiego świata freak fightów**:\npseudonimy, autorskie humorystyczne opisy, federacje, wyszukiwarka, filtry, losowanie\nzawodnika i galerie zdjęć z zapisanymi źródłami.\n\nAdres publiczny: <https://adrianmikigo-cloud.github.io/02Bielon/FREAK_FIGHT_POLSKA/>\n\n## Funkcje\n\n- baza dokładnie **30 postaci** z podanej listy,\n- wyszukiwanie po nazwisku, pseudonimie i tytule (bez wrażliwości na polskie znaki),\n- filtr po federacji, sortowanie po popularności, nazwisku i pseudonimie,\n- losowanie zawodnika, licznik wyników, komunikat o braku wyników,\n- karta z głównym zdjęciem, pseudonimem, tytułem, opisem i federacjami,\n- podgląd galerii: duże zdjęcie, miniatury, strzałki, klawiatura, ESC, swipe na telefonie,\n- obsługa brakujących i zduplikowanych zdjęć (czytelny placeholder, bez udawania pliku),\n- lazy loading, responsywna siatka, ciemny motyw z czerwono-pomarańczowymi akcentami.\n\n## Struktura\n\n```\nFREAK_FIGHT_POLSKA/\n├── index.html\n├── README.md\n├── assets/\n│   ├── css/style.css\n│   ├── js/app.js\n│   └── zawodnicy/<id>/01_media.jpg … 05_*.jpg\n├── data/\n│   ├── fighters.json\n│   ├── image_sources.json\n│   └── download_report.json\n└── tools/\n    ├── build_data.py\n    └── quality_check.py\n```\n\nNazwy katalogów odpowiadają identyfikatorom: `najman`, `ferrari`, `don-kasjo`, `boxdel`,\n`polak`, `wiewior`, `natan`, `denis-zalecki`, `dawid-zalecki`, `aroy`, `linkimaster`,\n`fagata`, `lexy`, `zusje`, `lil-masti`, `bonus`, `popek`, `muran`, `magical`, `rafonix`,\n`xayoo`, `bandura`, `tromba`, `gimper`, `mini-majk`, `kubanczyk`, `don-diego`, `wampir`,\n`daro-lew`, `alanik`.\n\n## Zdjęcia — metodologia i ograniczenia\n\nZdjęcia pozyskano z **publicznych wyników wyszukiwania obrazów**. Dla każdej postaci\npobrano pięć plików i zapisano adres strony źródłowej w `data/image_sources.json`.\n\n- `downloaded: true` — plik faktycznie znajduje się w repozytorium,\n- `verified: true` — źródłem jest profil zawodnika (FAME, FameLive, Tapology, Wikipedia/Commons),\n- `verified: false` — materiał poglądowy z artykułu lub galerii gali; tożsamość i prawa\n  wymagają ręcznego potwierdzenia,\n- duplikaty wykrywane są przez SHA-256 oraz perceptual hash (dHash, Hamming ≤ 3),\n- brak weryfikacji nie jest ukrywany — karta i podgląd pokazują odpowiedni status.\n\n**Prawa autorskie:** pliki nie są własnością projektu. Portal używa ich poglądowo i podaje\nlink do źródła. Przed publikacją komercyjną wymagana jest zgoda wydawcy lub zamiana na\nmateriał objęty wolną licencją. Zgłoszenia korekt i usunięć: zgłoszenie (issue) w repozytorium.\n\n## Odtworzenie bazy\n\n```bash\npython3 FREAK_FIGHT_POLSKA/tools/build_data.py     # wymaga Pillow i katalogu image-search/\npython3 FREAK_FIGHT_POLSKA/tools/quality_check.py  # raport i kod wyjścia\n```\n\n`build_data.py` nie pobiera zdjęć z sieci — przetwarza pliki wcześniej zapisane przez\nwyszukiwarkę obrazów i przypisuje im rzeczywiste adresy źródłowe z mapy w skrypcie.\n\n## Zastrzeżenia\n\n- Projekt fanowski, nieoficjalny; nie reprezentuje żadnej federacji ani zawodnika.\n- Opisy są autorską satyrą publicznego wizerunku (konferencje, wejścia, show), bez\n  twierdzeń o zdarzeniach prywatnych i bez niepotwierdzonych zarzutów.\n- Sceny i wydarzenia opisane w tekstach nie dokumentują rzeczywistych osiągnięć.\n"
+          "size": 3795,
+          "text": "# POLISH FREAK FIGHT LEGENDS\n\nPortal encyklopedyczno-rozrywkowy poświęcony **30 postaciom polskiego świata freak fightów**:\npseudonimy, autorskie humorystyczne opisy, federacje, wyszukiwarka, filtry, losowanie\nzawodnika i galerie zdjęć z zapisanymi źródłami.\n\nAdres publiczny: <https://adrianmikigo-cloud.github.io/02Bielon/FREAK_FIGHT_POLSKA/>\n\n## Funkcje\n\n- baza dokładnie **30 postaci** z podanej listy,\n- wyszukiwanie po nazwisku, pseudonimie i tytule (bez wrażliwości na polskie znaki),\n- filtr po federacji, sortowanie po popularności, nazwisku i pseudonimie,\n- losowanie zawodnika, licznik wyników, komunikat o braku wyników,\n- karta z głównym zdjęciem, pseudonimem, tytułem, opisem i federacjami,\n- podgląd galerii: duże zdjęcie, miniatury, strzałki, klawiatura, ESC, swipe na telefonie,\n- obsługa brakujących i zduplikowanych zdjęć (czytelny placeholder, bez udawania pliku),\n- lazy loading, responsywna siatka, ciemny motyw z czerwono-pomarańczowymi akcentami.\n\n## Struktura\n\n```\nFREAK_FIGHT_POLSKA/\n├── index.html\n├── README.md\n├── assets/\n│   ├── css/style.css\n│   ├── js/app.js\n│   └── zawodnicy/<id>/01_media.jpg … 05_*.jpg\n├── data/\n│   ├── fighters.json\n│   ├── image_sources.json\n│   └── download_report.json\n└── tools/\n    ├── build_data.py\n    └── quality_check.py\n```\n\nNazwy katalogów odpowiadają identyfikatorom: `najman`, `ferrari`, `don-kasjo`, `boxdel`,\n`polak`, `wiewior`, `natan`, `denis-zalecki`, `dawid-zalecki`, `aroy`, `linkimaster`,\n`fagata`, `lexy`, `zusje`, `lil-masti`, `bonus`, `popek`, `muran`, `magical`, `rafonix`,\n`xayoo`, `bandura`, `tromba`, `gimper`, `mini-majk`, `kubanczyk`, `don-diego`, `wampir`,\n`daro-lew`, `alanik`.\n\n## Zdjęcia — metodologia i ograniczenia\n\nZdjęcia pozyskano z **publicznych wyników wyszukiwania obrazów**. Dla każdej postaci\npobrano pięć plików i zapisano adres strony źródłowej w `data/image_sources.json`.\n\n- `downloaded: true` — plik faktycznie znajduje się w repozytorium (150),\n- `available: false` — kadr zbiorowy, kolaż, grafika z podpisami lub osoba\n  niepotwierdzona; slot pozostaje **do uzupełnienia** (31 z 150),\n- `verified: true` — źródłem jest profil zawodnika (FAME, FameLive, Tapology, Wikipedia/Commons),\n- `verified: false` — materiał poglądowy z artykułu lub galerii gali; tożsamość i prawa\n  wymagają ręcznego potwierdzenia,\n- duplikaty wykrywane są przez SHA-256 oraz perceptual hash (dHash, Hamming ≤ 3),\n- brak weryfikacji nie jest ukrywany — karta i podgląd pokazują odpowiedni status,\n- 19 postaci ma obecnie mniej niż 5 użytecznych kadrów; pełna lista w\n  `data/download_report.json` (`fightersNeedingImages`).\n\n**Prawa autorskie:** pliki nie są własnością projektu. Portal używa ich poglądowo i podaje\nlink do źródła. Przed publikacją komercyjną wymagana jest zgoda wydawcy lub zamiana na\nmateriał objęty wolną licencją. Zgłoszenia korekt i usunięć: zgłoszenie (issue) w repozytorium.\n\n## Odtworzenie bazy\n\n```bash\npython3 FREAK_FIGHT_POLSKA/tools/build_data.py     # wymaga Pillow i katalogu image-search/\npython3 FREAK_FIGHT_POLSKA/tools/quality_check.py  # raport i kod wyjścia\n```\n\n`build_data.py` nie pobiera zdjęć z sieci — przetwarza pliki wcześniej zapisane przez\nwyszukiwarkę obrazów i przypisuje im rzeczywiste adresy źródłowe z mapy w skrypcie.\n\n## Zastrzeżenia\n\n- Projekt fanowski, nieoficjalny; nie reprezentuje żadnej federacji ani zawodnika.\n- Opisy są autorską satyrą publicznego wizerunku (konferencje, wejścia, show), bez\n  twierdzeń o zdarzeniach prywatnych i bez niepotwierdzonych zarzutów.\n- Sceny i wydarzenia opisane w tekstach nie dokumentują rzeczywistych osiągnięć.\n"
         }
       ],
       "fileCount": 159,
@@ -6442,7 +6989,7 @@ window.PORTFOLIO_DATA = {
       "path": "bielon-tiktok-studio/audio_mixes",
       "name": "audio_mixes",
       "title": "Ścieżki dźwiękowe MP3",
-      "description": "Zmasterowane ścieżki audio MP3 w 30 unikalnych gatunkach muzycznych.",
+      "description": "Zmasterowane ścieżki audio MP3 w 40 unikalnych gatunkach muzycznych.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "bielon-tiktok-studio",
@@ -6627,17 +7174,77 @@ window.PORTFOLIO_DATA = {
           "path": "bielon-tiktok-studio/audio_mixes/30_hall_of_fame_museum.mp3",
           "extension": "mp3",
           "size": 553580
+        },
+        {
+          "name": "31_pokemon_card_holo.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/31_pokemon_card_holo.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "32_apple_faceid_unlock.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/32_apple_faceid_unlock.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "33_monopoly_millionaire_deed.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/33_monopoly_millionaire_deed.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "34_space_rocket_launch_nasa.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/34_space_rocket_launch_nasa.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "35_anime_manga_speedlines.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/35_anime_manga_speedlines.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "36_dj_club_vinyl_equalizer.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/36_dj_club_vinyl_equalizer.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "37_time_travel_delorean_88mph.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/37_time_travel_delorean_88mph.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "38_cooking_show_chef_menu.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/38_cooking_show_chef_menu.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "39_pirate_treasure_map_legend.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/39_pirate_treasure_map_legend.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "40_oscar_awards_gala_gold.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/40_oscar_awards_gala_gold.mp3",
+          "extension": "mp3",
+          "size": 553580
         }
       ],
-      "fileCount": 30,
-      "directFileCount": 30,
+      "fileCount": 40,
+      "directFileCount": 40,
       "directoryCount": 0
     },
     {
       "path": "bielon-tiktok-studio/exports",
       "name": "exports",
       "title": "Gotowe eksporty MP4 (1080×1920)",
-      "description": "Trzydzieści gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
+      "description": "Czterdzieści gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "bielon-tiktok-studio",
@@ -7002,17 +7609,137 @@ window.PORTFOLIO_DATA = {
           "path": "bielon-tiktok-studio/exports/30_HALL_OF_FAME_MUSEUM_cover.jpg",
           "extension": "jpg",
           "size": 248708
+        },
+        {
+          "name": "31_POKEMON_CARD_HOLO.mp4",
+          "path": "bielon-tiktok-studio/exports/31_POKEMON_CARD_HOLO.mp4",
+          "extension": "mp4",
+          "size": 7250115
+        },
+        {
+          "name": "31_POKEMON_CARD_HOLO_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/31_POKEMON_CARD_HOLO_cover.jpg",
+          "extension": "jpg",
+          "size": 249362
+        },
+        {
+          "name": "32_APPLE_FACEID_UNLOCK.mp4",
+          "path": "bielon-tiktok-studio/exports/32_APPLE_FACEID_UNLOCK.mp4",
+          "extension": "mp4",
+          "size": 4239646
+        },
+        {
+          "name": "32_APPLE_FACEID_UNLOCK_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/32_APPLE_FACEID_UNLOCK_cover.jpg",
+          "extension": "jpg",
+          "size": 170376
+        },
+        {
+          "name": "33_MONOPOLY_MILLIONAIRE_DEED.mp4",
+          "path": "bielon-tiktok-studio/exports/33_MONOPOLY_MILLIONAIRE_DEED.mp4",
+          "extension": "mp4",
+          "size": 4345219
+        },
+        {
+          "name": "33_MONOPOLY_MILLIONAIRE_DEED_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/33_MONOPOLY_MILLIONAIRE_DEED_cover.jpg",
+          "extension": "jpg",
+          "size": 343667
+        },
+        {
+          "name": "34_SPACE_ROCKET_LAUNCH_NASA.mp4",
+          "path": "bielon-tiktok-studio/exports/34_SPACE_ROCKET_LAUNCH_NASA.mp4",
+          "extension": "mp4",
+          "size": 5956447
+        },
+        {
+          "name": "34_SPACE_ROCKET_LAUNCH_NASA_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/34_SPACE_ROCKET_LAUNCH_NASA_cover.jpg",
+          "extension": "jpg",
+          "size": 350185
+        },
+        {
+          "name": "35_ANIME_MANGA_SPEEDLINES.mp4",
+          "path": "bielon-tiktok-studio/exports/35_ANIME_MANGA_SPEEDLINES.mp4",
+          "extension": "mp4",
+          "size": 7592056
+        },
+        {
+          "name": "35_ANIME_MANGA_SPEEDLINES_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/35_ANIME_MANGA_SPEEDLINES_cover.jpg",
+          "extension": "jpg",
+          "size": 512305
+        },
+        {
+          "name": "36_DJ_CLUB_VINYL_EQUALIZER.mp4",
+          "path": "bielon-tiktok-studio/exports/36_DJ_CLUB_VINYL_EQUALIZER.mp4",
+          "extension": "mp4",
+          "size": 7593511
+        },
+        {
+          "name": "36_DJ_CLUB_VINYL_EQUALIZER_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/36_DJ_CLUB_VINYL_EQUALIZER_cover.jpg",
+          "extension": "jpg",
+          "size": 380717
+        },
+        {
+          "name": "37_TIME_TRAVEL_DELOREAN_88MPH.mp4",
+          "path": "bielon-tiktok-studio/exports/37_TIME_TRAVEL_DELOREAN_88MPH.mp4",
+          "extension": "mp4",
+          "size": 6883569
+        },
+        {
+          "name": "37_TIME_TRAVEL_DELOREAN_88MPH_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/37_TIME_TRAVEL_DELOREAN_88MPH_cover.jpg",
+          "extension": "jpg",
+          "size": 381394
+        },
+        {
+          "name": "38_COOKING_SHOW_CHEF_MENU.mp4",
+          "path": "bielon-tiktok-studio/exports/38_COOKING_SHOW_CHEF_MENU.mp4",
+          "extension": "mp4",
+          "size": 6262754
+        },
+        {
+          "name": "38_COOKING_SHOW_CHEF_MENU_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/38_COOKING_SHOW_CHEF_MENU_cover.jpg",
+          "extension": "jpg",
+          "size": 360175
+        },
+        {
+          "name": "39_PIRATE_TREASURE_MAP_LEGEND.mp4",
+          "path": "bielon-tiktok-studio/exports/39_PIRATE_TREASURE_MAP_LEGEND.mp4",
+          "extension": "mp4",
+          "size": 4714264
+        },
+        {
+          "name": "39_PIRATE_TREASURE_MAP_LEGEND_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/39_PIRATE_TREASURE_MAP_LEGEND_cover.jpg",
+          "extension": "jpg",
+          "size": 268027
+        },
+        {
+          "name": "40_OSCAR_AWARDS_GALA_GOLD.mp4",
+          "path": "bielon-tiktok-studio/exports/40_OSCAR_AWARDS_GALA_GOLD.mp4",
+          "extension": "mp4",
+          "size": 7075363
+        },
+        {
+          "name": "40_OSCAR_AWARDS_GALA_GOLD_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/40_OSCAR_AWARDS_GALA_GOLD_cover.jpg",
+          "extension": "jpg",
+          "size": 250233
         }
       ],
-      "fileCount": 60,
-      "directFileCount": 60,
+      "fileCount": 80,
+      "directFileCount": 80,
       "directoryCount": 0
     },
     {
       "path": "bielon-tiktok-studio/projects",
       "name": "projects",
       "title": "Projekty montażowe JSON",
-      "description": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 30 montaży.",
+      "description": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 40 montaży.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "bielon-tiktok-studio",
@@ -7227,10 +7954,80 @@ window.PORTFOLIO_DATA = {
           "extension": "json",
           "size": 2606,
           "text": "{\n  \"id\": \"30_hall_of_fame_museum\",\n  \"title\": \"EXTRA #20: MUZEUM #30\",\n  \"subtitle\": \"Finał #30: Luksusowa Galeria Sław ze złotymi ramami i tabliczkami! (92 BPM)\",\n  \"style\": \"Seria 5 EXTRA — Hall of Fame Museum Finale\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 23.0,\n  \"bpm\": 92.0,\n  \"audio_style\": \"museum_symphony\",\n  \"export_file\": \"exports/30_HALL_OF_FAME_MUSEUM.mp4\",\n  \"cover_file\": \"exports/30_HALL_OF_FAME_MUSEUM_cover.jpg\",\n  \"audio_file\": \"audio_mixes/30_hall_of_fame_museum.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.6s\",\n      \"photo\": \"BielonIMG/6.jpg\",\n      \"fx\": \"Złota rzeźbiona rama muzealna + reflektor + mosiężna tabliczka\",\n      \"text\": \"DZIEŁO #1: SPOJRZENIE • KOLEKCJA PRIME\"\n    },\n    {\n      \"time\": \"4.6–9.2s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Obraz #2 w świetle galerii sztuki\",\n      \"text\": \"DZIEŁO #2: TRYB BESTII • OKTAGON 2026\"\n    },\n    {\n      \"time\": \"9.2–13.8s\",\n      \"photo\": \"BielonIMG/3.jpg\",\n      \"fx\": \"Obraz #3 w złotej oprawie\",\n      \"text\": \"DZIEŁO #3: KRÓL SHOW\"\n    },\n    {\n      \"time\": \"13.8–18.2s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Bezcenny eksponat 1 of 1 w złotej ramie\",\n      \"text\": \"DZIEŁO #4: ZWYCIĘZCA • 1 OF 1\"\n    },\n    {\n      \"time\": \"18.2–23.0s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Wejście w obraz + deszcz konfetti + złoty finał #30\",\n      \"text\": \"HALL OF FAME • LUKAS BIELON EDYCJA #30\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.05,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 4.6,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 9.2,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 13.8,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.88\n    },\n    {\n      \"time_s\": 18.2,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.96\n    },\n    {\n      \"time_s\": 18.5,\n      \"sfx\": \"chime\",\n      \"gain\": 0.92\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "31_pokemon_card_holo.json",
+          "path": "bielon-tiktok-studio/projects/31_pokemon_card_holo.json",
+          "extension": "json",
+          "size": 2344,
+          "text": "{\n  \"id\": \"31_pokemon_card_holo\",\n  \"title\": \"MEGA #21: KARTA HOLO EX\",\n  \"subtitle\": \"Booster pack rozrywa się na żywo → Karta BIELON EX (9999 HP!) (132 BPM)\",\n  \"style\": \"Seria 6 MEGA — 3D Rainbow Holo Card\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 132.0,\n  \"audio_style\": \"pokemon_chiptune\",\n  \"export_file\": \"exports/31_POKEMON_CARD_HOLO.mp4\",\n  \"cover_file\": \"exports/31_POKEMON_CARD_HOLO_cover.jpg\",\n  \"audio_file\": \"audio_mixes/31_pokemon_card_holo.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–3.6s\",\n      \"photo\": \"Booster Pack\",\n      \"fx\": \"Srebrna paczka kolekcjonerska rozrywa się błyskiem światła\",\n      \"text\": \"OTWÓRZ PACZKĘ! • BIELON EX\"\n    },\n    {\n      \"time\": \"3.6–12.2s\",\n      \"photo\": \"BielonIMG/1,4,2\",\n      \"fx\": \"Tęczowa karta holograficzna 3D kołysząca się w świetle (HP 9999)\",\n      \"text\": \"KARTA SECRET RARE • BIELON EX #031\"\n    },\n    {\n      \"time\": \"12.2–22.0s\",\n      \"photo\": \"BielonIMG/1,3,6,2\",\n      \"fx\": \"Pełnoekranowy finał z paralaksą 2.5D i złotymi iskrami\",\n      \"text\": \"WYGRYWASZ WALKĘ! • BIELON EX\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 1.5,\n      \"sfx\": \"riser\",\n      \"gain\": 0.75\n    },\n    {\n      \"time_s\": 3.5,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.96\n    },\n    {\n      \"time_s\": 3.6,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 6.4,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 9.3,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 12.2,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 18.5,\n      \"sfx\": \"chime\",\n      \"gain\": 0.85\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "32_apple_faceid_unlock.json",
+          "path": "bielon-tiktok-studio/projects/32_apple_faceid_unlock.json",
+          "extension": "json",
+          "size": 2357,
+          "text": "{\n  \"id\": \"32_apple_faceid_unlock\",\n  \"title\": \"MEGA #22: iPHONE FACE ID\",\n  \"subtitle\": \"Face ID nie wytrzymuje aury → ODBLOKOWANO TRYB BESTII! (122 BPM)\",\n  \"style\": \"Seria 6 MEGA — iOS Lockscreen & Face ID\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 122.0,\n  \"audio_style\": \"apple_tech\",\n  \"export_file\": \"exports/32_APPLE_FACEID_UNLOCK.mp4\",\n  \"cover_file\": \"exports/32_APPLE_FACEID_UNLOCK_cover.jpg\",\n  \"audio_file\": \"audio_mixes/32_apple_faceid_unlock.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.2s\",\n      \"photo\": \"BielonIMG/7.jpg\",\n      \"fx\": \"Ekran blokady iOS z powiadomieniami od Gali MMA i rywala\",\n      \"text\": \"SKANOWANIE FACE ID…\"\n    },\n    {\n      \"time\": \"4.2–7.6s\",\n      \"photo\": \"BielonIMG/3.jpg\",\n      \"fx\": \"Wstrząs błędu czerwonego skanera\",\n      \"text\": \"BŁĄD: ZBYT DUŻA AURA!\"\n    },\n    {\n      \"time\": \"7.6–11.4s\",\n      \"photo\": \"BielonIMG/3.jpg\",\n      \"fx\": \"Zielona weryfikacja i otwarcie kłódki\",\n      \"text\": \"WYKRYTO MISTRZA • ODBLOKOWANO!\"\n    },\n    {\n      \"time\": \"11.4–22.0s\",\n      \"photo\": \"BielonIMG/1,4,6,2\",\n      \"fx\": \"Pełnoekranowy Tryb Bestii 2.5D\",\n      \"text\": \"AURA: 1000% • LUKAS BIELON\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 1.5,\n      \"sfx\": \"notification\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 2.8,\n      \"sfx\": \"notification\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 4.2,\n      \"sfx\": \"error\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 9.6,\n      \"sfx\": \"ping\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 11.4,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 18.6,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.9\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "33_monopoly_millionaire_deed.json",
+          "path": "bielon-tiktok-studio/projects/33_monopoly_millionaire_deed.json",
+          "extension": "json",
+          "size": 2333,
+          "text": "{\n  \"id\": \"33_monopoly_millionaire_deed\",\n  \"title\": \"MEGA #23: MONOPOLY KLATKI\",\n  \"subtitle\": \"Karta Szansy + Dublet 6-6 + Akt Własności całej Areny MMA! (124 BPM)\",\n  \"style\": \"Seria 6 MEGA — Monopoly Title Deed & Dice\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 124.0,\n  \"audio_style\": \"monopoly_swing\",\n  \"export_file\": \"exports/33_MONOPOLY_MILLIONAIRE_DEED.mp4\",\n  \"cover_file\": \"exports/33_MONOPOLY_MILLIONAIRE_DEED_cover.jpg\",\n  \"audio_file\": \"audio_mixes/33_monopoly_millionaire_deed.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–5.6s\",\n      \"photo\": \"BielonIMG/5.jpg\",\n      \"fx\": \"Pomarańczowa Karta Szansy + latające banknoty $1000 + rzut kostką 6-6\",\n      \"text\": \"KARTA SZANSY • POBIERZ $1 000 000\"\n    },\n    {\n      \"time\": \"5.6–13.0s\",\n      \"photo\": \"BielonIMG/2,6\",\n      \"fx\": \"Akt Własności: KLATKA BIELONA z tabelą czynszu\",\n      \"text\": \"AKT WŁASNOŚCI • MAIN EVENT\"\n    },\n    {\n      \"time\": \"13.0–22.0s\",\n      \"photo\": \"BielonIMG/5,1,4\",\n      \"fx\": \"Złoty finał zwycięstwa + iskry\",\n      \"text\": \"CAŁA ARENA MOJA! • $1 000 000\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.4,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.78\n    },\n    {\n      \"time_s\": 3.2,\n      \"sfx\": \"pop\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 3.4,\n      \"sfx\": \"pop\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 5.6,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 9.2,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.75\n    },\n    {\n      \"time_s\": 13.0,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.96\n    },\n    {\n      \"time_s\": 18.2,\n      \"sfx\": \"chime\",\n      \"gain\": 0.85\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "34_space_rocket_launch_nasa.json",
+          "path": "bielon-tiktok-studio/projects/34_space_rocket_launch_nasa.json",
+          "extension": "json",
+          "size": 2199,
+          "text": "{\n  \"id\": \"34_space_rocket_launch_nasa\",\n  \"title\": \"MEGA #24: RAKIETA NASA\",\n  \"subtitle\": \"Odliczanie T-3..2..1 ZAPŁON! → Mach 25 prosto na orbitę! (128 BPM)\",\n  \"style\": \"Seria 6 MEGA — NASA Rocket Launch HUD\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 128.0,\n  \"audio_style\": \"space_synthwave\",\n  \"export_file\": \"exports/34_SPACE_ROCKET_LAUNCH_NASA.mp4\",\n  \"cover_file\": \"exports/34_SPACE_ROCKET_LAUNCH_NASA_cover.jpg\",\n  \"audio_file\": \"audio_mixes/34_space_rocket_launch_nasa.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–5.0s\",\n      \"photo\": \"BielonIMG/2,1\",\n      \"fx\": \"Centrum Lotów APOLLO BIELON-34: odliczanie T-3..2..1 + ogień silników\",\n      \"text\": \"T-3… T-2… T-1… ZAPŁON!!\"\n    },\n    {\n      \"time\": \"5.0–17.8s\",\n      \"photo\": \"BielonIMG/1,4,6,3\",\n      \"fx\": \"Lot na wysokość 420 KM z prędkością MACH 25 + gwiazdy\",\n      \"text\": \"PRZEKROCZONO MACH 10 • POZA ORBITĄ!\"\n    },\n    {\n      \"time\": \"17.8–22.0s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Orbitalny finał z telemetrią NASA\",\n      \"text\": \"KOSMICZNY POZIOM • APOLLO BIELON\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.3,\n      \"sfx\": \"riser\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 3.7,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.98\n    },\n    {\n      \"time_s\": 5.0,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 11.4,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 17.8,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.85\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "35_anime_manga_speedlines.json",
+          "path": "bielon-tiktok-studio/projects/35_anime_manga_speedlines.json",
+          "extension": "json",
+          "size": 2242,
+          "text": "{\n  \"id\": \"35_anime_manga_speedlines\",\n  \"title\": \"MEGA #25: MANGA & ANIME\",\n  \"subtitle\": \"Czarno-biała Manga pęka od aury → SHONEN OVERDRIVE!! (148 BPM)\",\n  \"style\": \"Seria 6 MEGA — B&W Manga to Anime Burst\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 148.0,\n  \"audio_style\": \"anime_rock\",\n  \"export_file\": \"exports/35_ANIME_MANGA_SPEEDLINES.mp4\",\n  \"cover_file\": \"exports/35_ANIME_MANGA_SPEEDLINES_cover.jpg\",\n  \"audio_file\": \"audio_mixes/35_anime_manga_speedlines.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–8.0s\",\n      \"photo\": \"BielonIMG/1,4,2\",\n      \"fx\": \"Japoński tusz, raster halftone i czarno-białe linie prędkości\",\n      \"text\": \"BUM!! • CIOS!! • MOC 9000!!\"\n    },\n    {\n      \"time\": \"8.0–18.4s\",\n      \"photo\": \"BielonIMG/1,6,3,4\",\n      \"fx\": \"Złota aura błyskawic rozrywa stronę w hiper-nasycone Anime!\",\n      \"text\": \"OVERDRIVE!!\"\n    },\n    {\n      \"time\": \"18.4–22.0s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Finał Shonen Legendary z paralaksą 2.5D\",\n      \"text\": \"SHONEN BIELON • POZIOM MOCY ∞\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.2,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 2.7,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 5.3,\n      \"sfx\": \"riser\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 8.0,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.98\n    },\n    {\n      \"time_s\": 13.2,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 18.4,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.88\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "36_dj_club_vinyl_equalizer.json",
+          "path": "bielon-tiktok-studio/projects/36_dj_club_vinyl_equalizer.json",
+          "extension": "json",
+          "size": 2137,
+          "text": "{\n  \"id\": \"36_dj_club_vinyl_equalizer\",\n  \"title\": \"MEGA #26: KLUB VIP DJ\",\n  \"subtitle\": \"Lasery, 24-pasmowy equalizer i twin decki DJ na dropie 130 BPM!\",\n  \"style\": \"Seria 7 MEGA — VIP Club Laser DJ Booth\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 130.0,\n  \"audio_style\": \"club_edm\",\n  \"export_file\": \"exports/36_DJ_CLUB_VINYL_EQUALIZER.mp4\",\n  \"cover_file\": \"exports/36_DJ_CLUB_VINYL_EQUALIZER_cover.jpg\",\n  \"audio_file\": \"audio_mixes/36_dj_club_vinyl_equalizer.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–7.5s\",\n      \"photo\": \"BielonIMG/8,5,7\",\n      \"fx\": \"Rozgrzewka w Klubie VIP + odliczanie dropu na deckach A/B\",\n      \"text\": \"DROP ZA 3… 2… 1…\"\n    },\n    {\n      \"time\": \"7.5–16.5s\",\n      \"photo\": \"BielonIMG/1,3,6\",\n      \"fx\": \"Krzyżujące się lasery neonowe + 24-pasmowy equalizer na bicie\",\n      \"text\": \"BASS DROP 100%!! • LASER SHOW\"\n    },\n    {\n      \"time\": \"16.5–22.0s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Klubowy finał VIP\",\n      \"text\": \"BIELON VIP CLUB • KRÓL NOCY\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 5.5,\n      \"sfx\": \"riser\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 7.5,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.98\n    },\n    {\n      \"time_s\": 10.5,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.78\n    },\n    {\n      \"time_s\": 13.5,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.78\n    },\n    {\n      \"time_s\": 16.5,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.92\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "37_time_travel_delorean_88mph.json",
+          "path": "bielon-tiktok-studio/projects/37_time_travel_delorean_88mph.json",
+          "extension": "json",
+          "size": 2201,
+          "text": "{\n  \"id\": \"37_time_travel_delorean_88mph\",\n  \"title\": \"MEGA #27: WEHIKUŁ 88 MPH\",\n  \"subtitle\": \"Panel LED Time Circuits + 88 MPH + płonące ślady opon do 2026! (126 BPM)\",\n  \"style\": \"Seria 7 MEGA — 88 MPH Time Machine HUD\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 126.0,\n  \"audio_style\": \"retrowave_88\",\n  \"export_file\": \"exports/37_TIME_TRAVEL_DELOREAN_88MPH.mp4\",\n  \"cover_file\": \"exports/37_TIME_TRAVEL_DELOREAN_88MPH_cover.jpg\",\n  \"audio_file\": \"audio_mixes/37_time_travel_delorean_88mph.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–6.8s\",\n      \"photo\": \"BielonIMG/5,8\",\n      \"fx\": \"Licznik LED rozpędza się z 32 do 88 MPH + narastające błyskawice\",\n      \"text\": \"CEL: MAIN EVENT 2026 • 88 MPH!\"\n    },\n    {\n      \"time\": \"6.8–17.0s\",\n      \"photo\": \"BielonIMG/4,3,1\",\n      \"fx\": \"Płonące ślady opon + skok przez epoki 1985 → 2005 → 2026\",\n      \"text\": \"1985 KLASYK → 2005 ULICA → 2026 MAIN EVENT\"\n    },\n    {\n      \"time\": \"17.0–22.0s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Finał przyszłości mistrza\",\n      \"text\": \"POWRÓT MISTRZA • 88 MPH\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 4.8,\n      \"sfx\": \"riser\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 6.8,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.98\n    },\n    {\n      \"time_s\": 10.2,\n      \"sfx\": \"glitch-1\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 13.6,\n      \"sfx\": \"glitch-2\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 17.0,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.94\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "38_cooking_show_chef_menu.json",
+          "path": "bielon-tiktok-studio/projects/38_cooking_show_chef_menu.json",
+          "extension": "json",
+          "size": 2082,
+          "text": "{\n  \"id\": \"38_cooking_show_chef_menu\",\n  \"title\": \"MEGA #28: KUCHNIA MISTRZA\",\n  \"subtitle\": \"Parodia MasterChef: Przepis na Nokaut → 5 Gwiazdek Michelin! (116 BPM)\",\n  \"style\": \"Seria 7 MEGA — MasterChef Recipe Parody\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 116.0,\n  \"audio_style\": \"cooking_funk\",\n  \"export_file\": \"exports/38_COOKING_SHOW_CHEF_MENU.mp4\",\n  \"cover_file\": \"exports/38_COOKING_SHOW_CHEF_MENU_cover.jpg\",\n  \"audio_file\": \"audio_mixes/38_cooking_show_chef_menu.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–11.2s\",\n      \"photo\": \"BielonIMG/7,5,8,1\",\n      \"fx\": \"Karta przepisu odhacza 4 składniki mistrza (charyzma, ciężka ręka, luz, zero litości)\",\n      \"text\": \"KUCHNIA MISTRZA • PRZEPIS NA NOKAUT\"\n    },\n    {\n      \"time\": \"11.2–22.0s\",\n      \"photo\": \"BielonIMG/4,6,2\",\n      \"fx\": \"Ognisty blask patelni + 5 złotych gwiazdek Michelin\",\n      \"text\": \"PODAJEMY NA GORĄCO! • 5 GWIAZDEK\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.4,\n      \"sfx\": \"pop\",\n      \"gain\": 0.78\n    },\n    {\n      \"time_s\": 2.8,\n      \"sfx\": \"pop\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 5.6,\n      \"sfx\": \"pop\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 8.4,\n      \"sfx\": \"ping\",\n      \"gain\": 0.88\n    },\n    {\n      \"time_s\": 11.2,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 17.8,\n      \"sfx\": \"chime\",\n      \"gain\": 0.9\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "39_pirate_treasure_map_legend.json",
+          "path": "bielon-tiktok-studio/projects/39_pirate_treasure_map_legend.json",
+          "extension": "json",
+          "size": 2036,
+          "text": "{\n  \"id\": \"39_pirate_treasure_map_legend\",\n  \"title\": \"MEGA #29: MAPA SKARBÓW\",\n  \"subtitle\": \"Pergaminowy szlak z różą wiatrów do znaku X: Skarb Mistrza! (122 BPM)\",\n  \"style\": \"Seria 7 MEGA — Pirate Treasure Map Reveal\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 122.0,\n  \"audio_style\": \"pirate_epic\",\n  \"export_file\": \"exports/39_PIRATE_TREASURE_MAP_LEGEND.mp4\",\n  \"cover_file\": \"exports/39_PIRATE_TREASURE_MAP_LEGEND_cover.jpg\",\n  \"audio_file\": \"audio_mixes/39_pirate_treasure_map_legend.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–11.4s\",\n      \"photo\": \"BielonIMG/2,1\",\n      \"fx\": \"Postarzany pergamin z obracającym się kompasem i czerwoną trasą do znaku X\",\n      \"text\": \"MAPA SKARBÓW BIELONA • X = SKARB MISTRZA\"\n    },\n    {\n      \"time\": \"11.4–22.0s\",\n      \"photo\": \"BielonIMG/1,6,2\",\n      \"fx\": \"Złota eksplozja skarbu + iskry + finał legendy\",\n      \"text\": \"SKARB ODNALEZIONY • ZŁOTA KLATKA\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.5,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.75\n    },\n    {\n      \"time_s\": 5.8,\n      \"sfx\": \"riser\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 11.4,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.96\n    },\n    {\n      \"time_s\": 14.4,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.78\n    },\n    {\n      \"time_s\": 17.4,\n      \"sfx\": \"chime\",\n      \"gain\": 0.88\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "40_oscar_awards_gala_gold.json",
+          "path": "bielon-tiktok-studio/projects/40_oscar_awards_gala_gold.json",
+          "extension": "json",
+          "size": 2387,
+          "text": "{\n  \"id\": \"40_oscar_awards_gala_gold\",\n  \"title\": \"MEGA #30: GALA OSCARÓW #40\",\n  \"subtitle\": \"Wielki jubileusz #40! Złota koperta: I Statuetkę Otrzymuje… LUKAS BIELON! (94 BPM)\",\n  \"style\": \"Seria 7 MEGA — Oscar Gold Gala #40 Finale\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 23.0,\n  \"bpm\": 94.0,\n  \"audio_style\": \"oscar_orchestra\",\n  \"export_file\": \"exports/40_OSCAR_AWARDS_GALA_GOLD.mp4\",\n  \"cover_file\": \"exports/40_OSCAR_AWARDS_GALA_GOLD_cover.jpg\",\n  \"audio_file\": \"audio_mixes/40_oscar_awards_gala_gold.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–6.4s\",\n      \"photo\": \"Złota Koperta\",\n      \"fx\": \"Rozsuwająca się bordowa kurtyna i otwierana złota koperta z pieczęcią #40\",\n      \"text\": \"I STATUETKĘ OTRZYMUJE… LUKAS BIELON\"\n    },\n    {\n      \"time\": \"6.4–17.8s\",\n      \"photo\": \"BielonIMG/5,3,1\",\n      \"fx\": \"Scena Art-Deco w złotych reflektorach i deszczu konfetti\",\n      \"text\": \"CHARYZMA ROKU • KRÓL SHOW • MAIN EVENT\"\n    },\n    {\n      \"time\": \"17.8–23.0s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Wielki jubileuszowy finał #40\",\n      \"text\": \"ABSOLUTNA LEGENDA • EDYCJA #40\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 1.2,\n      \"sfx\": \"riser\",\n      \"gain\": 0.78\n    },\n    {\n      \"time_s\": 4.6,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 6.4,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 10.2,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.72\n    },\n    {\n      \"time_s\": 14.0,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.72\n    },\n    {\n      \"time_s\": 17.8,\n      \"sfx\": \"chime\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 17.9,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.92\n    }\n  ]\n}\n"
         }
       ],
-      "fileCount": 30,
-      "directFileCount": 30,
+      "fileCount": 40,
+      "directFileCount": 40,
       "directoryCount": 0
     },
     {
@@ -7253,13 +8050,13 @@ window.PORTFOLIO_DATA = {
           "name": "audio_engine.py",
           "path": "bielon-tiktok-studio/src/audio_engine.py",
           "extension": "py",
-          "size": 39045
+          "size": 47703
         },
         {
           "name": "render_all.py",
           "path": "bielon-tiktok-studio/src/render_all.py",
           "extension": "py",
-          "size": 7047
+          "size": 7174
         },
         {
           "name": "scenes.py",
@@ -7284,6 +8081,12 @@ window.PORTFOLIO_DATA = {
           "path": "bielon-tiktok-studio/src/scenes_pack4.py",
           "extension": "py",
           "size": 43087
+        },
+        {
+          "name": "scenes_pack5.py",
+          "path": "bielon-tiktok-studio/src/scenes_pack5.py",
+          "extension": "py",
+          "size": 34751
         },
         {
           "name": "typography.py",
@@ -7314,10 +8117,207 @@ window.PORTFOLIO_DATA = {
           "path": "bielon-tiktok-studio/src/vfx_pack4.py",
           "extension": "py",
           "size": 31023
+        },
+        {
+          "name": "vfx_pack5.py",
+          "path": "bielon-tiktok-studio/src/vfx_pack5.py",
+          "extension": "py",
+          "size": 54920
+        }
+      ],
+      "fileCount": 14,
+      "directFileCount": 14,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/FILMY",
+      "name": "FILMY",
+      "title": "Instagram — Filmy (FILMY)",
+      "description": "Katalog docelowy na pobrane filmy MP4 w oryginalnej jakości.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/KARUZELE",
+      "name": "KARUZELE",
+      "title": "Instagram — Karuzele (KARUZELE)",
+      "description": "Katalog docelowy na wszystkie slajdy z postów typu karuzela.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/MINIATURY",
+      "name": "MINIATURY",
+      "title": "Instagram — Miniatury (MINIATURY)",
+      "description": "Katalog docelowy na miniatury filmów i Reels.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/OPISY",
+      "name": "OPISY",
+      "title": "Instagram — Opisy publikacji (12)",
+      "description": "Dwanaście pełnych opisów, dat i statystyk publicznych postów z profilu @lukas.bielon.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [
+        {
+          "name": "bielon_carousel_001_2026-11-08.txt",
+          "path": "Bielon/OPISY/bielon_carousel_001_2026-11-08.txt",
+          "extension": "txt",
+          "size": 721,
+          "text": "URL: https://www.instagram.com/p/DfeWiAWjX_i/\nDATA_PUBLIKACJI: 2026-11-08\nTYP: KARUZELA (2 slajdy)\nAUTOR: StrazakOsp (@ospstrazak_) + @lukas.bielon, @parterowe_wnetrzehk26\nSTATYSTYKI: 319 polubień · 17 komentarzy · 2 slajdy\nDOCELOWY_PLIK_MEDIA: KARUZELE/bielon_carousel_001_01..02_2026-11-08.jpg (2 slajdy)\n\n--- OPIS ---\nPORUSZYLIŚMY GÓRY I MORZE. POŁĄCZYLIŚMY LUDZI. A DZIŚ MOŻEMY PRZEKAZAĆ NAJPIĘKNIEJSZĄ WIADOMOŚĆ…\n\nSą rzeczy, które wydają się niemożliwe, dopóki nie pokażemy, jak wielką moc ma wspólne działanie. ❤️\n\nZBIÓRKA DLA KAZIKA SROMKA ZOSTAŁA ZAMKNIĘTA! ❤️😭\n\nDZIĘKUJEMY. Z CAŁEGO SERCA. ❤️\n#KazikSromek #Pomagamy #RazemMożemyWięcej #SiłaPomagania #DobroWraca\n"
+        },
+        {
+          "name": "bielon_carousel_002_2026-11-03.txt",
+          "path": "Bielon/OPISY/bielon_carousel_002_2026-11-03.txt",
+          "extension": "txt",
+          "size": 464,
+          "text": "URL: https://www.instagram.com/p/DfSWS8zDTfF/\nDATA_PUBLIKACJI: 2026-11-03\nTYP: KARUZELA (4 slajdy)\nAUTOR: Lukasz Bielon (@lukas.bielon)\nSTATYSTYKI: 392 polubienia · 22 komentarze · 4 slajdy\nDOCELOWY_PLIK_MEDIA: KARUZELE/bielon_carousel_002_01..04_2026-11-03.jpg (4 slajdy)\n\n--- OPIS ---\nDwie konferencje już za nami . Teraz przyszedł czas , aby żarty odłożyć na bok ! W sobotę czeka nas Wojna 🔥🥷 to jest być albo nie być … #teamlukas  #primemma\n"
+        },
+        {
+          "name": "bielon_photo_001_2026-06-13.txt",
+          "path": "Bielon/OPISY/bielon_photo_001_2026-06-13.txt",
+          "extension": "txt",
+          "size": 555,
+          "text": "URL: https://www.instagram.com/p/DZienhOs_5m/\nDATA_PUBLIKACJI: 2026-06-13\nTYP: ZDJĘCIE (Post współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @lukas.bielon\nSTATYSTYKI: 1,189 polubień · 109 komentarzy\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_001_2026-06-13.jpg\n\n--- OPIS ---\nLUKAS WYGRYWA Z PREZESEM! 🔥\nKUP DOSTĘP do GALI ➡️ PRIMEMMA.TV\n\nLUKAS wjechał w tę walkę jak taran i nie dał Prezesowi wejść w rytm pojedynku. Potężna siła ciosu i ogromne skupienie. Wielkie brawa dla Bielona za widowiskowy styl! 💪🏼\n"
+        },
+        {
+          "name": "bielon_photo_002_2025-05-17.txt",
+          "path": "Bielon/OPISY/bielon_photo_002_2025-05-17.txt",
+          "extension": "txt",
+          "size": 678,
+          "text": "URL: https://www.instagram.com/p/DJxDxkmtw7p/\nDATA_PUBLIKACJI: 2025-05-17\nTYP: ZDJĘCIE (Post współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @lukas.bielon\nSTATYSTYKI: 3,537 polubień · 153 komentarze\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_002_2025-05-17.jpg\n\n--- OPIS ---\nLUKAS KOŃCZY WAŻKĘ G21 W KILKADZIESIĄT SEKUND! 🔥\nKUP PPV na PRIMEMMA.TV 📺\n\nTo był błyskawiczny pokaz siły! 🫡 Bielin nie przyszedł do klatki, by się bawić – od pierwszego gongu ruszył z impetem i zakończył sprawę, zanim widzowie zdążyli dobrze usiąść przed ekranami! 🥊\n\nKogo chcielibyście zobaczyć naprzeciwko Łukaszowi następnym razem? 😈\n"
+        },
+        {
+          "name": "bielon_photo_003_2025-10-11.txt",
+          "path": "Bielon/OPISY/bielon_photo_003_2025-10-11.txt",
+          "extension": "txt",
+          "size": 654,
+          "text": "URL: https://www.instagram.com/p/DPrj6AGjG1W/\nDATA_PUBLIKACJI: 2025-10-11\nTYP: ZDJĘCIE (Post współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @lukas.bielon\nSTATYSTYKI: 3,050 polubień · 228 komentarzy\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_003_2025-10-11.jpg\n\n--- OPIS ---\nCO ZA WYSTĘP! LUKAS WYGRYWA PO MOCNYM STARCIU Z HELLBOYEM! 🔥\nKUP DOSTĘP DO GALI ➡️ PRIMEMMA.TV\n\nByły emocje, były wymiany, była prawdziwa walka! Obaj zostawili serce w oktagonie, ale to Bielon okazał się skuteczniejszy i przez duszenie gilotyną wygrywa ten pojedynek! Szacunek dla obu, bo dali show jakiego oczekiwali fani 👏\n\n#primemma\n"
+        },
+        {
+          "name": "bielon_photo_004_2026-11-06.txt",
+          "path": "Bielon/OPISY/bielon_photo_004_2026-11-06.txt",
+          "extension": "txt",
+          "size": 457,
+          "text": "URL: https://www.instagram.com/p/DfZhjCvNVKa/\nDATA_PUBLIKACJI: 2026-11-06\nTYP: ZDJĘCIE\nAUTOR: Lukasz Bielon (@lukas.bielon) | With: @lucifer_barber_shop, @d_93_gorny, @lionbudpool, @ja_ob_30\nSTATYSTYKI: 327 polubień · 40 komentarzy\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_004_2026-11-06.jpg\n\n--- OPIS ---\nDziękuję za mega wsparcie swoim SPONSOROM ! 👌🫶 Brakuje @dental_dialog , ale NIESTETY NIE MOŻNA umieszczać loga lekarzy,stomatologów itd\n"
+        },
+        {
+          "name": "bielon_photo_005_2026-11-04.txt",
+          "path": "Bielon/OPISY/bielon_photo_005_2026-11-04.txt",
+          "extension": "txt",
+          "size": 877,
+          "text": "URL: https://www.instagram.com/p/DfUXXxxsTQr/\nDATA_PUBLIKACJI: 2026-11-04\nTYP: ZDJĘCIE (Post współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @bombascarface2.0, @lukas.bielon\nSTATYSTYKI: 498 polubień · 37 komentarzy\nDOCELOWY_PLIK_MEDIA: ZDJECIA/bielon_photo_005_2026-11-04.jpg\n\n--- OPIS ---\nZOSTAŁY TYLKO 3 DNI DO PRIME 19! 🔥\n\nWielkie odliczanie trwa! Już za 3 dni zawodnicy wejdą do klatki, żeby rozstrzygnąć swoje konflikty, a przed nami wieczór pełen mocnych pojedynków, emocji i niezapomnianych momentów! 👊\n\nNIE MASZ JESZCZE DOSTĘPU DO GALI? 👀 Za jedyne 39,99 ZŁ możesz obejrzeć PRIME 19, a w ramach oferty CANAL+ otrzymujesz również dostęp do pakietu Seriale i Filmy wraz z Events aż na 2 MIESIĄCE! 📺🔥\n\n⚡️ PRIME SHOW MMA 19\n🗓️ 7 listopada, sobota | 20:00\n🏟️ Ostrów Wielkopolski | 3MK Arena Ostrów\n"
+        },
+        {
+          "name": "bielon_reel_001_2026-11-27.txt",
+          "path": "Bielon/OPISY/bielon_reel_001_2026-11-27.txt",
+          "extension": "txt",
+          "size": 322,
+          "text": "URL: https://www.instagram.com/p/DgQT17_sqGx/\nDATA_PUBLIKACJI: 2026-11-27\nTYP: REEL\nAUTOR: Lukasz Bielon (@lukas.bielon)\nSTATYSTYKI: 334 polubienia · 17 komentarzy · 26,030 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_001_2026-11-27.mp4 + MINIATURY/bielon_reel_001_2026-11-27_thumb.jpg\n\n--- OPIS ---\n#dudek56 #life\n"
+        },
+        {
+          "name": "bielon_reel_002_2026-11-07.txt",
+          "path": "Bielon/OPISY/bielon_reel_002_2026-11-07.txt",
+          "extension": "txt",
+          "size": 537,
+          "text": "URL: https://www.instagram.com/p/DfcbM3pNXv0/\nDATA_PUBLIKACJI: 2026-11-07\nTYP: REEL (współdzielony z @fightsport.pl)\nAUTOR: FIGHTSPORT.PL (@fightsport.pl) + @lukas.bielon\nSTATYSTYKI: 192 polubienia · 15 komentarzy · 38,883 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_002_2026-11-07.mp4 + MINIATURY/bielon_reel_002_2026-11-07_thumb.jpg\n\n--- OPIS ---\nNerwowa sytuacja na PRIME 19 przed media treningiem z udzialem kilku uczestników. Na szczęście obyło się bez incydentów @pawel.jozwiak_official @alan.kwiecinski92 #prime19\n"
+        },
+        {
+          "name": "bielon_reel_003_2026-11-06.txt",
+          "path": "Bielon/OPISY/bielon_reel_003_2026-11-06.txt",
+          "extension": "txt",
+          "size": 458,
+          "text": "URL: https://www.instagram.com/p/DfaetbJM7yo/\nDATA_PUBLIKACJI: 2026-11-06\nTYP: REEL (współdzielony z @primemma.pl)\nAUTOR: PRIME SHOW MMA (@primemma.pl) + @lukas.bielon\nSTATYSTYKI: 483 polubienia · 58 komentarzy · 269,237 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_003_2026-11-06.mp4 + MINIATURY/bielon_reel_003_2026-11-06_thumb.jpg\n\n--- OPIS ---\nPRIME 19 – WIDZIMY SIĘ! 🤝\n\nKTO WYJDZIE ZWYCIĘSKO Z TEGO POJEDYNKU?! Bielon czy Scarface? 🦁\n"
+        },
+        {
+          "name": "bielon_reel_004_2026-11-05.txt",
+          "path": "Bielon/OPISY/bielon_reel_004_2026-11-05.txt",
+          "extension": "txt",
+          "size": 347,
+          "text": "URL: https://www.instagram.com/p/DfYCaLQNTFB/\nDATA_PUBLIKACJI: 2026-11-05\nTYP: REEL\nAUTOR: Lukasz Bielon (@lukas.bielon)\nSTATYSTYKI: 4,961 polubień · 182 komentarze · 4,250,638 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_004_2026-11-05.mp4 + MINIATURY/bielon_reel_004_2026-11-05_thumb.jpg\n\n--- OPIS ---\n#bomba #scareface #siano #primemma\n"
+        },
+        {
+          "name": "bielon_reel_005_2026-10-26.txt",
+          "path": "Bielon/OPISY/bielon_reel_005_2026-10-26.txt",
+          "extension": "txt",
+          "size": 327,
+          "text": "URL: https://www.instagram.com/p/De9zuaatsi9/\nDATA_PUBLIKACJI: 2026-10-26\nTYP: REEL\nAUTOR: Lukasz Bielon (@lukas.bielon)\nSTATYSTYKI: 730 polubień · 98 komentarzy · 85,082 odtworzeń\nDOCELOWY_PLIK_MEDIA: REELS/bielon_reel_005_2026-10-26.mp4 + MINIATURY/bielon_reel_005_2026-10-26_thumb.jpg\n\n--- OPIS ---\n#dc #primemma #bomba\n"
         }
       ],
       "fileCount": 12,
       "directFileCount": 12,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/RAPORT",
+      "name": "RAPORT",
+      "title": "Instagram — Raport końcowy (REPORT.txt)",
+      "description": "Raport końcowy REPORT.txt z analizą profilu, linkami i statusem pobierania.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [
+        {
+          "name": "REPORT.txt",
+          "path": "Bielon/RAPORT/REPORT.txt",
+          "extension": "txt",
+          "size": 7419,
+          "text": "========================================================================\nRAPORT ANALIZY I POBIERANIA INSTAGRAM — LUKAS BIELON (@lukas.bielon)\n========================================================================\nData raportu:                  2026-12-03 UTC\nProfil źródłowy:               https://www.instagram.com/lukas.bielon/\nNazwa profilu:                 Lukasz Bielon (@lukas.bielon) [zweryfikowany]\nBio profilu:                   Prime MMa 3-1 | Kick: https://www.kick.com/lukas-bielon\nStatystyki profilu:            30,503 obserwujących · 1,003 obserwowanych (~97 postów ogółem)\nPełna ścieżka katalogu:        /home/user/02Bielon/Bielon\n\n--- PODSUMOWANIE LICZBOWE ---\nLiczba znalezionych publicznie publikacji (bez logowania): 12 (5 zdjęć, 2 karuzele = 6 slajdów, 5 Reels)\nLiczba zapisanych pełnych opisów i metadanych (OPISY/):    12\nLiczba pobranych zdjęć (ZDJECIA/):                         0\nLiczba pobranych filmów (FILMY/):                          0\nLiczba pobranych Reels (REELS/):                           0\nLiczba pobranych karuzel (KARUZELE/):                      0\nLiczba pobranych miniatur (MINIATURY/):                    0\nLiczba pominiętych duplikatów:                             0\nLiczba niedostępnych plików binarnych (foto/wideo):        16 (5 zdjęć + 6 slajdów karuzel + 5 Reels + 5 miniatur)\n\n--- PRZYCZYNY OGRANICZEŃ TECHNICZNYCH (BEZ OMIJANIA ZABEZPIECZEŃ) ---\n1. Ograniczenie sieciowe środowiska uruchomieniowego (sandbox firewall):\n   Bezpośredni ruch wychodzący z powłoki (curl / Python / instaloader / yt-dlp)\n   jest dozwolony wyłącznie do hostów github.com, pypi.org i registry.npmjs.org.\n   Połączenia HTTPS do www.instagram.com oraz CDN mediów (cdninstagram.com / fbcdn.net)\n   są blokowane na poziomie sieci sandboxa (OpenSSL SSL_ERROR_SYSCALL).\n2. Ograniczenia publicznego dostępu Instagrama bez logowania:\n   Narzędzie fetch_page odczytało publiczne metadane profilu i pełne opisy 12 najnowszych/\n   przypiętych publikacji, ale bez oficjalnego zalogowania Instagram nie udostępnia paginacji\n   pozostałych ~85 starszych postów ani bezpośrednich strumieni oryginalnych plików JPG/MP4.\n   Zgodnie z poleceniem nie robiono zrzutów ekranu, nie pobierano obcych miniatur z wyszukiwarki\n   i nie obchodzono zabezpieczeń logowania Instagrama.\n\n--- GOTOWY SKRYPT DO URUCHOMIENIA LOKALNEGO (POZA FIREWALLEM SANDBOXA) ---\nUtworzono gotowy skrypt: /home/user/02Bielon/Bielon/download_bielon_ig.py\nNa własnym komputerze z bezpośrednim dostępem do instagram.com uruchom:\n  pip install instaloader requests\n  python3 Bielon/download_bielon_ig.py\n  (lub z własną oficjalną sesją Instagrama dla starszych postów: --login TWOJ_LOGIN)\n\n--- LINKI DO WSZYSTKICH 12 ZNALEZIONYCH PUBLICZNIE PUBLIKACJI ---\n01. [2026-06-13] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DZienhOs_5m/ | 1,189 polubień · 109 komentarzy\n02. [2025-05-17] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DJxDxkmtw7p/ | 3,537 polubień · 153 komentarze\n03. [2025-10-11] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DPrj6AGjG1W/ | 3,050 polubień · 228 komentarzy\n04. [2026-11-06] ZDJĘCIE | https://www.instagram.com/p/DfZhjCvNVKa/ | 327 polubień · 40 komentarzy\n05. [2026-11-04] ZDJĘCIE (Post współdzielony z @primemma.pl) | https://www.instagram.com/p/DfUXXxxsTQr/ | 498 polubień · 37 komentarzy\n06. [2026-11-08] KARUZELA (2 slajdy) | https://www.instagram.com/p/DfeWiAWjX_i/ | 319 polubień · 17 komentarzy · 2 slajdy\n07. [2026-11-03] KARUZELA (4 slajdy) | https://www.instagram.com/p/DfSWS8zDTfF/ | 392 polubienia · 22 komentarze · 4 slajdy\n08. [2026-11-27] REEL | https://www.instagram.com/p/DgQT17_sqGx/ | 334 polubienia · 17 komentarzy · 26,030 odtworzeń\n09. [2026-11-07] REEL (współdzielony z @fightsport.pl) | https://www.instagram.com/p/DfcbM3pNXv0/ | 192 polubienia · 15 komentarzy · 38,883 odtworzeń\n10. [2026-11-06] REEL (współdzielony z @primemma.pl) | https://www.instagram.com/p/DfaetbJM7yo/ | 483 polubienia · 58 komentarzy · 269,237 odtworzeń\n11. [2026-11-05] REEL | https://www.instagram.com/p/DfYCaLQNTFB/ | 4,961 polubień · 182 komentarze · 4,250,638 odtworzeń\n12. [2026-10-26] REEL | https://www.instagram.com/p/De9zuaatsi9/ | 730 polubień · 98 komentarzy · 85,082 odtworzeń\n\n--- LISTA MATERIAŁÓW, KTÓRYCH NIE UDAŁO SIĘ POBRAĆ (PLIKI BINARNE) ---\n01. https://www.instagram.com/p/DZienhOs_5m/ -> ZDJECIA/bielon_photo_001_2026-06-13.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n02. https://www.instagram.com/p/DJxDxkmtw7p/ -> ZDJECIA/bielon_photo_002_2025-05-17.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n03. https://www.instagram.com/p/DPrj6AGjG1W/ -> ZDJECIA/bielon_photo_003_2025-10-11.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n04. https://www.instagram.com/p/DfZhjCvNVKa/ -> ZDJECIA/bielon_photo_004_2026-11-06.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n05. https://www.instagram.com/p/DfUXXxxsTQr/ -> ZDJECIA/bielon_photo_005_2026-11-04.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n06. https://www.instagram.com/p/DfeWiAWjX_i/ -> KARUZELE/bielon_carousel_001_01..02_2026-11-08.jpg (2 slajdy) [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n07. https://www.instagram.com/p/DfSWS8zDTfF/ -> KARUZELE/bielon_carousel_002_01..04_2026-11-03.jpg (4 slajdy) [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n08. https://www.instagram.com/p/DgQT17_sqGx/ -> REELS/bielon_reel_001_2026-11-27.mp4 + MINIATURY/bielon_reel_001_2026-11-27_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n09. https://www.instagram.com/p/DfcbM3pNXv0/ -> REELS/bielon_reel_002_2026-11-07.mp4 + MINIATURY/bielon_reel_002_2026-11-07_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n10. https://www.instagram.com/p/DfaetbJM7yo/ -> REELS/bielon_reel_003_2026-11-06.mp4 + MINIATURY/bielon_reel_003_2026-11-06_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n11. https://www.instagram.com/p/DfYCaLQNTFB/ -> REELS/bielon_reel_004_2026-11-05.mp4 + MINIATURY/bielon_reel_004_2026-11-05_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n12. https://www.instagram.com/p/De9zuaatsi9/ -> REELS/bielon_reel_005_2026-10-26.mp4 + MINIATURY/bielon_reel_005_2026-10-26_thumb.jpg [POWÓD: brak bezpośredniego dostępu sieciowego sandboxa do CDN Instagrama / brak publicznych URL plików binarnych]\n13. Pozostałe starsze publikacje profilu @lukas.bielon (ok. 85 postów poza 12 najnowszymi/przypiętymi) [POWÓD: Instagram wymaga oficjalnego zalogowania do paginacji pełnej historii profilu]\n"
+        }
+      ],
+      "fileCount": 1,
+      "directFileCount": 1,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/REELS",
+      "name": "REELS",
+      "title": "Instagram — Reels (REELS)",
+      "description": "Katalog docelowy na pobrane Instagram Reels MP4.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
+      "directoryCount": 0
+    },
+    {
+      "path": "Bielon/ZDJECIA",
+      "name": "ZDJECIA",
+      "title": "Instagram — Zdjęcia (ZDJECIA)",
+      "description": "Katalog docelowy na pobrane zdjęcia pojedyncze w oryginalnej rozdzielczości.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "Bielon",
+      "directories": [],
+      "files": [],
+      "fileCount": 1,
+      "directFileCount": 0,
       "directoryCount": 0
     },
     {
@@ -7600,21 +8600,21 @@ window.PORTFOLIO_DATA = {
           "name": "download_report.json",
           "path": "FREAK_FIGHT_POLSKA/data/download_report.json",
           "extension": "json",
-          "size": 735,
-          "text": "{\n  \"generatedAt\": \"2026-12-03T20:46:59+00:00\",\n  \"status\": \"ok\",\n  \"fighters\": 30,\n  \"descriptions\": 30,\n  \"gallerySlots\": 150,\n  \"downloaded\": 150,\n  \"verified\": 12,\n  \"unverified\": 138,\n  \"linkOnly\": 0,\n  \"duplicates\": 0,\n  \"missingFiles\": 0,\n  \"fightersNeedingImages\": [],\n  \"categories\": {\n    \"media\": 98,\n    \"portret\": 13,\n    \"walka\": 37,\n    \"konferencja\": 2\n  },\n  \"errors\": [],\n  \"notes\": [\n    \"Wszystkie galerie mają po 5 slotów; slot może wskazywać duplikat oznaczony jako duplikat.\",\n    \"Status verified=true dotyczy wyłącznie źródeł profilowych (FAME, FameLive, Tapology, Wikipedia/Commons).\",\n    \"Pozostałe zdjęcia wymagają ręcznej weryfikacji tożsamości i praw przed publikacją komercyjną.\"\n  ]\n}\n"
+          "size": 1229,
+          "text": "{\n  \"generatedAt\": \"2026-12-03T20:48:59+00:00\",\n  \"status\": \"ok\",\n  \"fighters\": 30,\n  \"descriptions\": 30,\n  \"gallerySlots\": 150,\n  \"downloaded\": 150,\n  \"verified\": 12,\n  \"unverified\": 138,\n  \"linkOnly\": 0,\n  \"duplicates\": 0,\n  \"unusableSlots\": 31,\n  \"missingFiles\": 0,\n  \"fightersNeedingImages\": [\n    \"denis-zalecki\",\n    \"linkimaster\",\n    \"natan\",\n    \"kubanczyk\",\n    \"bonus\",\n    \"lexy\",\n    \"muran\",\n    \"lil-masti\",\n    \"wiewior\",\n    \"gimper\",\n    \"magical\",\n    \"rafonix\",\n    \"fagata\",\n    \"don-diego\",\n    \"mini-majk\",\n    \"bandura\",\n    \"wampir\",\n    \"tromba\",\n    \"alanik\"\n  ],\n  \"categories\": {\n    \"media\": 98,\n    \"portret\": 13,\n    \"walka\": 37,\n    \"do uzupełnienia\": 31,\n    \"konferencja\": 2\n  },\n  \"errors\": [],\n  \"notes\": [\n    \"Wszystkie galerie mają po 5 slotów; slot bez dostępnego zdjęcia jest oznaczony jako do uzupełnienia.\",\n    \"Sloty available=false to kadry zbiorowe, kolaże i osoby niepotwierdzone — celowo nie zostały zastąpione przypadkowym zdjęciem.\",\n    \"Status verified=true dotyczy wyłącznie źródeł profilowych (FAME, FameLive, Tapology, Wikipedia/Commons).\",\n    \"Pozostałe zdjęcia wymagają ręcznej weryfikacji tożsamości i praw przed publikacją komercyjną.\"\n  ]\n}\n"
         },
         {
           "name": "fighters.json",
           "path": "FREAK_FIGHT_POLSKA/data/fighters.json",
           "extension": "json",
-          "size": 81133,
-          "text": "{\n  \"generatedAt\": \"2026-12-03T20:46:59+00:00\",\n  \"project\": \"POLISH FREAK FIGHT LEGENDS\",\n  \"count\": 30,\n  \"gallerySlots\": 5,\n  \"disclaimer\": \"Sceny, opisy i tytuły są materiałem rozrywkowym. Zdjęcia pochodzą z publicznych wyników wyszukiwania i mają charakter poglądowy — prawa autorskie należą do wydawców wskazanych w image_sources.json.\",\n  \"fighters\": [\n    {\n      \"id\": \"najman\",\n      \"name\": \"Marcin Najman\",\n      \"nickname\": \"Cesarz / El Testosteron\",\n      \"title\": \"Cesarz freak fightowej konferencji\",\n      \"description\": \"Zanim wybrzmi pierwszy dzwonek, Marcin zdąży ogłosić koniec kariery, powrót i jeszcze jedną walkę. Mikrofon traktuje jak pas mistrzowski, a konferencje prasowe jak własny program telewizyjny. W klatce bywa różnie, ale w show nie ma sobie równych.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 98,\n      \"mainImage\": \"assets/zawodnicy/najman/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/najman/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://strefamma.pl/marcin-najman/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 575\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.meczyki.pl/newsy/sporty-walki/najman-wygral-walke-trzech-freak-fighterow-absurdalny-koniec/275136\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 577\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 711,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/04_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://commons.wikimedia.org/wiki/Category:Marcin_Najman\",\n          \"sourceName\": \"commons.wikimedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 768,\n          \"height\": 916\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://kanalsportowy.pl/freak-fight/marcin-najman-przegral-z-bracmi-neffati/\",\n          \"sourceName\": \"kanalsportowy.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 856,\n          \"height\": 502\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Marcin_Najman\",\n        \"https://zawodtyper.pl/kim-jest-marcin-najman/\",\n        \"https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron\"\n      ]\n    },\n    {\n      \"id\": \"ferrari\",\n      \"name\": \"Amadeusz Roślik\",\n      \"nickname\": \"Ferrari\",\n      \"title\": \"Włoski silnik polskiego freak fightu\",\n      \"description\": \"Ferrari wjeżdża na konferencję z miną człowieka, który właśnie wygrał wyścig o uwagę. Gestykulacja, złote dodatki i pewność siebie są tu równie ważne jak prawy prosty. Gdy silnik pracuje, klatka zamienia się w teatr jednego aktora.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 92,\n      \"mainImage\": \"assets/zawodnicy/ferrari/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/ferrari/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\"\n      ]\n    },\n    {\n      \"id\": \"don-kasjo\",\n      \"name\": \"Kasjusz Życiński\",\n      \"nickname\": \"Don Kasjo\",\n      \"title\": \"Król medialnego zamieszania\",\n      \"description\": \"Don Kasjo nie wchodzi na galę — on ją przejmuje. Stylizacje, okulary i konferencyjne monologi tworzą serial, w którym walka jest tylko jednym z odcinków. Nawet gdy przegrywa, wychodzi z klatki jak współproducent wydarzenia.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 90,\n      \"mainImage\": \"assets/zawodnicy/don-kasjo/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 600,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1068667/brutalna-lekcja-pokory-dla-don-kasjo-powracajacy-mistrz-rozbil-influencera\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n          \"sourceName\": \"pl.wikipedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 250,\n          \"height\": 250\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/kasjusz-don-kasjo-zycinski\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 782,\n          \"height\": 440\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 571\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n        \"https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo\",\n        \"https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html\"\n      ]\n    },\n    {\n      \"id\": \"denis-zalecki\",\n      \"name\": \"Denis Załęcki\",\n      \"nickname\": \"Bad Boy\",\n      \"title\": \"Bad boy z sąsiedztwa\",\n      \"description\": \"Denis to chodzący zapalnik konferencji — wystarczy jedno pytanie, by zrobiło się gorąco. Jego kariera to seria mocnych wejść i jeszcze mocniejszych reakcji. Klatka jest dla niego sceną, na której można wszystko powiedzieć bez mikrofonu.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Wotore\"\n      ],\n      \"popularity\": 88,\n      \"mainImage\": \"assets/zawodnicy/denis-zalecki/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 533,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/denis-bad-boy-zalecki-ma-nowego-rywala-na-fame-26-bedzie-wielki-rewanz-ostatnio-byly-kontrowersje-aa-sFmq-hGgf-YZ93.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.mmarocks.pl/fame-30/denis-bad-boy-zalecki-bez-zadnych-problemow-wygrywa-z-bartoszem-szachta\",\n          \"sourceName\": \"mmarocks.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 696,\n          \"height\": 400\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki\",\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"linkimaster\",\n      \"name\": \"Marta Linkiewicz\",\n      \"nickname\": \"Linkimaster\",\n      \"title\": \"Królowa freak fightów\",\n      \"description\": \"Marta weszła do świata walk z mikrofonem w ręku i szybko pokazała, że nie jest tu tylko ozdobą. Konferencje wygrywa wzrokiem, a walki — konsekwencją. Nawet gdy rywalki zmieniają się jak trendy, ona zostaje w tej samej lidze.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 87,\n      \"mainImage\": \"assets/zawodnicy/linkimaster/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 450\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/marta-linkiewicz-wicemistrzynia-polski-wielki-sukces-freak-fighterki/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 840,\n          \"height\": 1492\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 840,\n          \"height\": 1049\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/kategoria/marta-linkiewicz/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 420,\n          \"height\": 315\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://zawodtyper.pl/marta-linkiewicz-fame-mma/\",\n        \"https://mma.pl/kategoria/marta-linkiewicz/\"\n      ]\n    },\n    {\n      \"id\": \"popek\",\n      \"name\": \"Paweł Mikołajuw\",\n      \"nickname\": \"Popek Monster\",\n      \"title\": \"Raper, który zamienił scenę na klatkę\",\n      \"description\": \"Popek przyniósł do freak fightów ciężar prawdziwego sportu i jeszcze cięższy bas. W KSW i FAME walczył z ludźmi, których nazwiska brzmią jak lista płac. Dziś jest bardziej legendą opowieści niż zawodnikiem, ale legendą głośną.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"KSW\"\n      ],\n      \"popularity\": 86,\n      \"mainImage\": \"assets/zawodnicy/popek/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/popek/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/oficjalnie-popek-w-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/15411-popek-rak\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 667,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/mma/781345/ksw-45-erko-jun-pogromca-polskich-gwiazd-pawel-popek-mikolajuw-znokautowany\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://sportowefakty.wp.pl/mma/714154/walka-pawel-popek-monster-mikolajuw-vs-tomasz-strachu-oswiecinski-potwierdzona\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1032911/popek-lezal-na-deskach-i-mial-dosc-ostatni-raz-tak-go-zbil-pudzianowski\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/15411-popek-rak\",\n        \"https://mma.pl/oficjalnie-popek-w-fame-mma/\"\n      ]\n    },\n    {\n      \"id\": \"boxdel\",\n      \"name\": \"Michał Baron\",\n      \"nickname\": \"Boxdel\",\n      \"title\": \"Włodarz, który wszedł do klatki\",\n      \"description\": \"Boxdel potrafi jednego dnia ogłaszać kartę walk, a następnego samemu w niej stanąć. Jego największy pojedynek toczy się między biznesem a mikrofonem. Kiedy zakłada rękawice, cała federacja udaje, że nie patrzy nerwowo.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 85,\n      \"mainImage\": \"assets/zawodnicy/boxdel/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/boxdel/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://plejada.pl/newsy/boxdel-zostal-wyrzucony-z-fame-mma-zabral-glos-w-sprawie-afery-i-pokazal-swiadka/2ph3dhy\",\n          \"sourceName\": \"plejada.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,30264571,boxdel-kontra-wardega-opublikowal-nowe-nagranie-obrzydliwe.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://plotkopedia.com/en/freak-fight/fame-mma/who-is-michal-boxdel-baron-mma-fame-age-and-private-life/\",\n          \"sourceName\": \"plotkopedia.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.pudelek.pl/boxdel-oficjalnie-poza-fame-mma-nie-widzimy-mozliwosci-dalszej-wspolpracy-wiadomo-co-z-jego-udzialami-7073119468563392a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\",\n        \"https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j\"\n      ]\n    },\n    {\n      \"id\": \"natan\",\n      \"name\": \"Natan Marcoń\",\n      \"nickname\": \"Bóg Estetyki\",\n      \"title\": \"Bóg estetyki z twarzą do kamery\",\n      \"description\": \"Natan podchodzi do walki jak do sesji zdjęciowej z konsekwencjami. Dba o kadr, światło i kąt, a przy okazji potrafi zaskoczyć w klatce. Jeśli istnieje nagroda za najlepiej oprawione wejście, on już ma ją w głowie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 84,\n      \"mainImage\": \"assets/zawodnicy/natan/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/natan/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/natan-marcon-widziany-na-lotnisku-w-czechach-nie-zawalczy-na-fame-28-zdjecie/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 420,\n          \"height\": 315\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/fame-mma-z-tajemnicza-wiadomoscia-kraken-uwolniony-natan-marcon-stoczy-kolejny-pojedynek-aa-Pw8T-pa5C-QJRb.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-polak-zrobil-furore-w-czechach-niebywale-sceny-padly-kontrow,nId,22424653\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 655\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.meczyki.pl/newsy/sporty-walki/marcon-wraca-do-fame-mma-poznal-rywala/284680\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967\"\n      ]\n    },\n    {\n      \"id\": \"kubanczyk\",\n      \"name\": \"Jakub Flas\",\n      \"nickname\": \"Kubańczyk\",\n      \"title\": \"Raper z pasem mistrzowskim\",\n      \"description\": \"Kubańczyk przyszedł do FAME jako raper, a wyszedł jako mistrz wagi średniej. Jego kariera to dowód, że mikrofon i rękawice mogą pasować do jednej osoby. Konferencje traktuje jak teledysk — z odpowiednim refrenem.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 84,\n      \"mainImage\": \"assets/zawodnicy/kubanczyk/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://zagranie.com/typy/fame-mma-30jakub-kubanczyk-flas-akop-szostak-typykursy-i-zapowiedz-kto-wygra/\",\n          \"sourceName\": \"zagranie.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/kubanczyk-po-brudnej-walce-pokonal-akopa-szostaka-na-fame-30/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/nie-ma-ulgi-dla-gwiazd-kubanczyk-wpadl-w-konflikt-z-prawem-6615955222407712a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/927535/fame-mma-9-marcin-malczynski-jakub-kubanczyk-flas-deklasacja-w-walce-o-pas\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-wojna-na-wyniszczenie-ale-wygral-tylko-jeden-szostak-i-kuban,nId,23188662\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 675\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Jakub_Flas\",\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"bonus\",\n      \"name\": \"Piotr Witczak\",\n      \"nickname\": \"Bonus BGC\",\n      \"title\": \"Człowiek, który nie potrzebuje mikrofonu\",\n      \"description\": \"Bonus ma głos, który przebija się przez halę bez nagłośnienia. Zaczynał, gdy freak fighty raczkowały, i do dziś opowiada o nich jak weteran. Jego największy wróg to nie rywal, a własny timing.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"MMA-VIP\"\n      ],\n      \"popularity\": 83,\n      \"mainImage\": \"assets/zawodnicy/bonus/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/bonus/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://4influ.pl/bonus-bgc-piotr-witczak-kontrowersyjny-zawodnik-freak-fightow-w-fame-mma-high-league-prime-i-clout/\",\n          \"sourceName\": \"4influ.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 640,\n          \"height\": 480\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/bonus-bgc-oglosil-swoj-powrot-zwrocil-sie-do-fanow-z-nietypowa-propozycja/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-bonus-bgc-wraca-do-oktagonu-debiut-w-nowej-organizacji-znamy-przeciwnika-aa-XgmV-GJtj-NWrf.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/piotr-bonus-bgc-witczak-konczy-kariere-we-freak-fightach/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 500,\n          \"height\": 618\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/bonus-bgc\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 782,\n          \"height\": 440\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://www.sherdog.com/fighter/Piotr-Witczak-165457\",\n        \"https://zawodtyper.pl/bonus-bgc-fame-mma/\"\n      ]\n    },\n    {\n      \"id\": \"lexy\",\n      \"name\": \"Lexy Chaplin\",\n      \"nickname\": \"Lexy\",\n      \"title\": \"Współwłaścicielka, która woli być w klatce\",\n      \"description\": \"Lexy współtworzyła federację, a potem stwierdziła, że jednak lepiej czuje się po stronie rękawic. Jej kariera to podróż przez wszystkie najważniejsze organizacje freak fightowe. W konferencjach łączy uśmiech influencerki z chłodem bizneswoman.\",\n      \"federations\": [\n        \"High League\",\n        \"Clout MMA\",\n        \"FAME MMA\"\n      ],\n      \"popularity\": 82,\n      \"mainImage\": \"assets/zawodnicy/lexy/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/lexy/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma\",\n          \"sourceName\": \"mma.info.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 640,\n          \"height\": 426\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fansportu.pl/2025/09/06/fame-27-lexy-chaplin-przegrala-z-sheeya-niepokonana-freak-fighterka-kontynuuje-serie-zwyciestw\",\n          \"sourceName\": \"fansportu.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.plotek.pl/plotek/7,154063,30779653,clout-mma-lexy-chaplin-vs-marta-linkiewicz-ten-pojedynek-widzowie.html\",\n          \"sourceName\": \"plotek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://vibez.pl/myimpact/fame-mma-oglosilo-kolejna-walke-poznajcie-rywalke-lexy-7089832479800064a\",\n          \"sourceName\": \"vibez.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 408,\n          \"height\": 228\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.pudelek.pl/lexy-chaplin-pokazala-zmasakrowana-twarz-po-walce-z-marta-linkiewicz-na-clout-mma-foto-7004438531398368a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 655,\n          \"height\": 823\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma\",\n        \"https://zawodtyper.pl/lexy-chaplin-wiek-walka-pochodzenie-instagram/\"\n      ]\n    },\n    {\n      \"id\": \"muran\",\n      \"name\": \"Jacek Murański\",\n      \"nickname\": \"Muran\",\n      \"title\": \"Król face-to-face\",\n      \"description\": \"Muran potrafi zrobić konferencję z samego stania naprzeciwko rywala. Jego miny mają więcej fanów niż niektóre walki na kartach gal. Kiedyś powiedział, że nie boi się nikogo — i do dziś nikt tego nie podważył publicznie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 81,\n      \"mainImage\": \"assets/zawodnicy/muran/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/muran/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/mma/news-jacek-muranski-zawalczy-na-fame-mma-31-wielki-powrot-po-lata,nId,23472648\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/esportmania/influencerzy/jacek-muranski-mial-wrocic-do-fame-i-nagle-zwrot-ujawniamy-wiesci/feytjvd\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/jacek-muranski-na-fame-mma-12-pokazal-niesamowita-ambicje-ale-skonczyl-jak-marcin-najman-6707019878230816a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/04_konferencja.jpg\",\n          \"category\": \"konferencja\",\n          \"source\": \"https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/muranski-wylecial-z-fame-znamy-powody-glosnego-rozstania/h7j6d6r\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 472\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"polak\",\n      \"name\": \"Adrian Polański\",\n      \"nickname\": \"Polak\",\n      \"title\": \"Człowiek wielkich zapowiedzi\",\n      \"description\": \"Adrian mówi krótko, ale każdy jego komunikat brzmi jak odezwa z wiecu. Konferencyjne wymiany zdań wychodzą mu zwykle lepiej niż niektóre rundy. Za granicą jest Polakiem, w Polsce — instytucją konferencyjną.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 80,\n      \"mainImage\": \"assets/zawodnicy/polak/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/polak/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fighters.pl/artysta/adrian-polanski/188\",\n          \"sourceName\": \"fighters.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 862,\n          \"height\": 862\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/adrian-polak-wraca-do-nielegalnego-kopniecia-ferrariego-wciaz-ma-zal-do-fame/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/03_konferencja.jpg\",\n          \"category\": \"konferencja\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-ukarala-adriana-polaka-polanskiego-za-pomowienia-na-konferencji/gyt38bw\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 603\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1055074/adrian-polak-ukarany-za-nieodpowiedzialne-zachowanie-przez-federacje-fame-mma\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-wezwalo-adriana-polaka-polanskiego-do-zaplaty-sporych-pieniedzy/z6qrvq6\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 606\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://fighters.pl/artysta/adrian-polanski/188\"\n      ]\n    },\n    {\n      \"id\": \"lil-masti\",\n      \"name\": \"Aniela Bogusz\",\n      \"nickname\": \"Lil Masti\",\n      \"title\": \"Pierwsza mistrzyni FAME MMA\",\n      \"description\": \"Lil Masti zapisała się w historii federacji, zanim ktokolwiek zdążył wymyślić nazwę dla żeńskiej dywizji. W klatce jest szybka, w konferencjach — jeszcze szybsza. Kiedy mówi, że coś jest osobiste, lepiej wierzyć.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 79,\n      \"mainImage\": \"assets/zawodnicy/lil-masti/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-15-linkimaster-lil-masti-krolowa-jest-jedna/yb3pvm6\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/lil-masti-wycofuje-pozew-przeciwko-boxdelowi-bogusz-zadowolona-z-postawy-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mmatown.com/fighters/aniela-bogusz-19799\",\n          \"sourceName\": \"mmatown.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 256,\n          \"height\": 256\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://strefamma.pl/lil-masti-pozegnala-sie-z-fame-mma-zawodniczka-wycofala-pozew-niezaleznie-co-moja-przeciwniczka-bedzie-mowila/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 470\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"wiewior\",\n      \"name\": \"Maksymilian Wiewiórka\",\n      \"nickname\": \"Wiewiór\",\n      \"title\": \"Specjalista od wejść z przytupem\",\n      \"description\": \"Wiewiór wchodzi do klatki jakby właśnie wygrał turniej — zresztą czasem naprawdę właśnie go wygrał. Skoczny, zaczepny i zawsze gotowy na dodatkową rundę show. Jego energia wystarczyłaby na zasilenie całej areny.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 78,\n      \"mainImage\": \"assets/zawodnicy/wiewior/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/wiewior/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famelive.pl/zawodnicy/maksymilian-wiewiorka\",\n          \"sourceName\": \"famelive.pl\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.mmarocks.pl/fame-20/maksymilian-wiewiorka-wielkim-zwyciezca-osmioosobowego-turnieju-wygrywa-1-500-000-zlotych\",\n          \"sourceName\": \"mmarocks.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 696,\n          \"height\": 391\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://famelive.pl/zawodnicy/maksymilian-wiewiorka\"\n      ]\n    },\n    {\n      \"id\": \"gimper\",\n      \"name\": \"Tomasz Działowy\",\n      \"nickname\": \"Gimper\",\n      \"title\": \"Profesor od Google i mocnych ciosów\",\n      \"description\": \"Gimper przez lata uczył internet, jak szukać informacji, a potem sam sprawdził, jak to jest szukać rywala w klatce. Jego walki są tak samo chaotyczne jak najlepsze odcinki jego kanału. Po gali zawsze ma materiał na kolejny film.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 77,\n      \"mainImage\": \"assets/zawodnicy/gimper/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/gimper/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.tapology.com/fightcenter/events/88154-fame-mma-14\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 124,\n          \"height\": 124\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/997457/gimper-powiedzial-o-pieniadzach-w-fame-mma-wlasnie-to-go-przekonalo-do-walki\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/znamy-kolejne-szczegoly-fame-mma-17-trzy-debiuty-i-wielki-powrot-6850283567704896a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/gwiazda-fame-mma-wyladowala-w-szpitalu-gimper-ma-powazne-problemy-ze-zdrowiem-po-walce-aa-psay-3yXt-XVcr.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-co-gimper-zrobil-ze-swoim-cialem-byly-gwiazdor-fame-potwornie-sie-zmienil-aa-FQFg-znVo-1Cwj.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 750\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/events/88154-fame-mma-14\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"magical\",\n      \"name\": \"Daniel Zwierzyński\",\n      \"nickname\": \"Magical\",\n      \"title\": \"Magik konferencyjnych mikrofonów\",\n      \"description\": \"Magical zadebiutował w FAME, gdy internetowi twórcy dopiero uczyli się chodzić po klatce. Jego walka z Rafonixem przeszła do historii jako lekcja anatomii i przestroga dla piszczeli. Dziś opowiada o tamtych czasach z miną weterana.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 76,\n      \"mainImage\": \"assets/zawodnicy/magical/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/magical/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/daniel-magical-wyszedl-z-wiezienia-i-ponownie-zobaczymy-go-na-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 485\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://wykop.pl/link/4590443/daniel-magical-opublikowal-zdjecie-ze-szpitala\",\n          \"sourceName\": \"wykop.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 300,\n          \"height\": 194\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 500,\n          \"height\": 333\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/251849,daniel-magical-zlamal-noge-film-z-walki-fame-mma-z-rafonixem\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 500,\n          \"height\": 333\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,24040634,fame-mma-wyniki-gali-i-koszmarna-kontuzja-wideo.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 647,\n          \"height\": 374\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"xayoo\",\n      \"name\": \"Marcin Majkut\",\n      \"nickname\": \"Xayoo\",\n      \"title\": \"Kolekcjoner rozgrywek i konferencji\",\n      \"description\": \"Xayoo przeniósł do klatki całą energię streama i wszystkie swoje inside-joke. Jego walki są równie nieprzewidywalne jak czat, który je komentuje. Największym rywalem bywa dla niego własny pomysł na wejście.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 75,\n      \"mainImage\": \"assets/zawodnicy/xayoo/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/xayoo/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"zusje\",\n      \"name\": \"Kamila Smogulecka\",\n      \"nickname\": \"Zusje\",\n      \"title\": \"Holenderska zagadka z polskim akcentem\",\n      \"description\": \"Zusje brzmi jak pseudonim z Amsterdamu, a bije jak zawodniczka z Polski. Jej walki i konferencje mają charakterystyczny, lekko ironiczny ton. Publiczność do dziś nie wie, czy bardziej lubi jej ciosy, czy komentarze.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 74,\n      \"mainImage\": \"assets/zawodnicy/zusje/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/zusje/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 600,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 1096\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/kamila-smogulecka\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 288,\n          \"height\": 162\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/\",\n          \"sourceName\": \"4influ.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 860,\n          \"height\": 484\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n        \"https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/\"\n      ]\n    },\n    {\n      \"id\": \"rafonix\",\n      \"name\": \"Marcin Krasucki\",\n      \"nickname\": \"Rafonix\",\n      \"title\": \"Król memów z oktagonu\",\n      \"description\": \"Rafonix jest dowodem na to, że jedna runda może wygenerować dziesięć lat memów. W klatce bywał skuteczny, ale w internecie — nieśmiertelny. Na konferencjach zachowuje spokój człowieka, który wie, że i tak zostanie wyśmiany.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 73,\n      \"mainImage\": \"assets/zawodnicy/rafonix/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/rafonix/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,31199965,co-za-koniec-walki-na-prime-mma-9-rafonix-nie-wiedzial-co.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://zagranie.com/typy/kaczor-brs-rafonix-typy/\",\n          \"sourceName\": \"zagranie.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-6-wojciech-gola-marcin-rafonix-krasucki-transmisja-online-stream-ppv/7br1m3b\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 750,\n          \"height\": 422\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://faktykaliskie.info/artykul/55338,pomimo-apelu-wladz-kontrowersyjna-gala-freak-fight-odbedzie-sie-obok-kalisza\",\n          \"sourceName\": \"faktykaliskie.info\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 755\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"fagata\",\n      \"name\": \"Agata Fąk\",\n      \"nickname\": \"Fagata\",\n      \"title\": \"Księżniczka ringowego dramatu\",\n      \"description\": \"Fagata potrafi zrobić wydarzenie z jednego spojrzenia w kamerę. Jej konferencyjne wymiany zdań mają własną publiczność, a wejścia — własny montaż. W klatce bywa różnie, ale w budowaniu napięcia jest mistrzynią.\",\n      \"federations\": [\n        \"High League\"\n      ],\n      \"popularity\": 72,\n      \"mainImage\": \"assets/zawodnicy/fagata/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/fagata/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/high-league-odpalilo-prawdziwa-bombe-agata-fagata-fak-kolejna-gwiazda-federacji-aa-Uz8N-tvin-1AKt.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym\",\n          \"sourceName\": \"fightsport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 795\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://glamrap.pl/fagata-wraca-do-klatki-na-high-league-5/\",\n          \"sourceName\": \"glamrap.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 540\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/natalia-natsu-karczmarczyk-vs-agata-fagata-fak-na-high-league-5/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 750,\n          \"height\": 750\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym\",\n        \"https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/\"\n      ]\n    },\n    {\n      \"id\": \"don-diego\",\n      \"name\": \"Mateusz Kubiszyn\",\n      \"nickname\": \"Don Diego\",\n      \"title\": \"Strażak, który w klatce rozpala\",\n      \"description\": \"Don Diego na co dzień gasi pożary, a na galach robi wszystko, by było gorąco. GROMDA i FAME nauczyły go, że siła bez planu to tylko hałas. W konferencjach gra spokojnego profesjonalistę, dopóki ktoś nie wspomni o rewanżu.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"GROMDA\",\n        \"FEN MMA\"\n      ],\n      \"popularity\": 71,\n      \"mainImage\": \"assets/zawodnicy/don-diego/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/don-diego/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 530,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/boks/mateusz-kubiszyn-z-mocnym-apelem-ws-powodz-w-polsce-gwiazdor-freak-fightow-i-gromdy-jest-strazakiem-aa-NhSR-Ez3m-2kpo.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"aroy\",\n      \"name\": \"Arkadiusz Tańcula\",\n      \"nickname\": \"Aroy\",\n      \"title\": \"Aktor, który gra fightera na serio\",\n      \"description\": \"Aroy potrafi jednego dnia kręcić serial, a następnego wchodzić do klatki bez dublera. W konferencjach gra rolę człowieka spokojnego, dopóki ktoś nie wspomni o rewanżu. Publiczność czeka na jego kolejne sceny — zarówno w serialu, jak i w oktagonie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 70,\n      \"mainImage\": \"assets/zawodnicy/aroy/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/aroy/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/fame-mma-10-gwiazda-paradokumentow-o-wielu-talentach-kim-jest-arkadiusz-aroy-tancula-6638536459922144a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famemma.com/zawodnicy/arkadiusz-tancula/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://godzinnik.pl/biznes/ludzie-biznesu/arkadiusz-tancula\",\n          \"sourceName\": \"godzinnik.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 912\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.se.pl/wiadomosci/po-godzinach/widok-ciala-arkadiusza-tanculi-wywoluje-ciarki-niewiarygodne-co-stalo-sie-z-gwiazdorem-fame-mma-aa-7wv4-UAUE-tA6i.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/938759/fame-mma-10-arkadiusz-aroy-tancula-mateusz-muranski-zapowiedz-walki-wideo\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://strefamma.pl/arkadiusz-tancula/\",\n        \"https://famemma.com/zawodnicy/arkadiusz-tancula/\"\n      ]\n    },\n    {\n      \"id\": \"mini-majk\",\n      \"name\": \"Mateusz Krzyżanowski\",\n      \"nickname\": \"Mini Majk\",\n      \"title\": \"Mały wielki show\",\n      \"description\": \"Mini Majk udowadnia, że rozmiar nie ma znaczenia, gdy ma się odpowiednio dużo odwagi i jeszcze więcej energii. Jego wejścia są krótkie, ale zapadają w pamięć. Publiczność kocha go za to, że nigdy nie udaje kogoś, kim nie jest.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 69,\n      \"mainImage\": \"assets/zawodnicy/mini-majk/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 696,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-mma-5-wyniki-mini-majk-skradl-serce-fanow-ale-to-lord-kruszwil-wygral-przez-tko/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://mma.pl/mini-majk-ostro-trenuje-szykuje-sie-nastepna-walka-wideo\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,27932699,to-sie-dzieje-mini-majk-znow-wchodzi-do-oktagonu-absolutny.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 599\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/850806/fame-mma-5-mateusz-mini-majk-krzyzanowski-marek-lord-kruszwil-kruszel-zapowiedz-\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"bandura\",\n      \"name\": \"Patryk Bandurski\",\n      \"nickname\": \"Bandura\",\n      \"title\": \"Człowiek z bakiem pomysłów\",\n      \"description\": \"Bandura potrafi zrobić wydarzenie z jednego zdania wypowiedzianego w stronę kamery. Po walce z Adamkiem jego nazwisko brzmi poważniej, choć on sam wciąż traktuje to jak dobrą zabawę. W klatce szuka nokautu, w mediach — nagłówka.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 68,\n      \"mainImage\": \"assets/zawodnicy/bandura/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/bandura/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/kim-jest-bandura-fame-mma-16-patryk-bandurski-nowa-gwiazda-fame-mma-16-kim-jest-bandura-fame-mma-16-aa-KwwE-gMDW-xukx.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1021950/fame-mma-odkrywa-nastepna-karte-bedzie-kolejny-debiut-we-freak-fightach\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-bandurski-nie-kryl-tego-po-walce-z-adamkiem-taka-sila-legend,nId,7522029\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/patryk-bandura-bandurski\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 370,\n          \"height\": 208\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"wampir\",\n      \"name\": \"Michał Pasternak\",\n      \"nickname\": \"Wampir\",\n      \"title\": \"Nocny marek freak fightów\",\n      \"description\": \"Wampir wyspecjalizował się w walkach, które trwają dłużej w komentarzach niż w klatce. Jego pseudonim zobowiązuje do mrocznej miny i odpowiedniej oprawy. Najlepiej czuje się tam, gdzie światło jest przygaszone, a publiczność czujna.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 67,\n      \"mainImage\": \"assets/zawodnicy/wampir/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/wampir/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"tromba\",\n      \"name\": \"Mateusz Trąbka\",\n      \"nickname\": \"Tromba\",\n      \"title\": \"Trąbka, która nie milknie\",\n      \"description\": \"Tromba wyszedł z internetu i wszedł do klatki z miną człowieka, który właśnie wygrał los na loterii. Każda jego walka to mieszanka treningu, przypadku i dobrej miny. Kiedy mówi, że jest gotowy, brzmi to jak zapowiedź nowego sezonu.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 66,\n      \"mainImage\": \"assets/zawodnicy/tromba/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/tromba/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 601\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/mma/fame-mma-16-tromba-zdradzil-ile-kosztowaly-treningi-kwota-zwala-z-nog/klfe5h2\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1000214/niesamowity-pokaz-umiejetnosci-w-walce-wieczoru-fame-mma-14-czlonek-ekipy-friza-\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://gazetakrakowska.pl/fame-mma-16-karta-walk-wyniki-ppv-kto-walczy-poznaj-uczestnikow-gali-freak-fight-w-gliwicach-transmisja-stream-online-na-zywo/gh/c2-17015481\",\n          \"sourceName\": \"gazetakrakowska.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 852,\n          \"height\": 486\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://www.tapology.com/fightcenter/bouts/705152-fame-mma-16-marcin-dubiel-vs-mateusz-trabka\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 261,\n          \"height\": 261\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"dawid-zalecki\",\n      \"name\": \"Dawid Załęcki\",\n      \"nickname\": \"Crazy\",\n      \"title\": \"Tata, który przyszedł po swoje\",\n      \"description\": \"Dawid dołączył do freak fightów później niż większość rywali i zrobił to z miną człowieka, który nie ma nic do stracenia. Pierwszy nokaut w 28 sekund ustawił całą narrację. Rodzinne porachunki smakują podobno najlepiej na galach.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 65,\n      \"mainImage\": \"assets/zawodnicy/dawid-zalecki/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 720\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://zawodtyper.pl/ojciec-denisa-zaleckiego-kim-jest-wiek-walka/\",\n        \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\"\n      ]\n    },\n    {\n      \"id\": \"alanik\",\n      \"name\": \"Alan Kwieciński\",\n      \"nickname\": \"Alanik\",\n      \"title\": \"Serce do walki i mina do zdjęć\",\n      \"description\": \"Alanik zaczął od roli w mediach i został jednym z najbardziej rozpoznawalnych uczestników freak fightów. W klatce idzie do przodu, w konferencjach — jeszcze szybciej. Jego pseudonim brzmi jak nazwa zespołu, a walki jak trasa koncertowa.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 64,\n      \"mainImage\": \"assets/zawodnicy/alanik/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/alanik/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famemma.com/zawodnicy/alan-kwiecinski/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://mma.pl/efektowna-walka-na-fame-31-alan-kwiecinski-pokonal-wroga/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 720\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://famemma.com/zawodnicy/alan-kwiecinski/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"daro-lew\",\n      \"name\": \"Dariusz Kaźmierczuk\",\n      \"nickname\": \"Daro Lew\",\n      \"title\": \"Siła, która przyszła z siłowni\",\n      \"description\": \"Daro Lew przeniósł do freak fightów metody z najcięższych siłowni Europy. Jego wejścia mają więcej watów niż niektóre oświetlenie aren. Kiedy podnosi ręce, publiczność nie wie, czy szykuje cios, czy kolejny rekord.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\",\n        \"MMA-VIP\"\n      ],\n      \"popularity\": 62,\n      \"mainImage\": \"assets/zawodnicy/daro-lew/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://o2.pl/sport/daro-lew-nie-poddaje-sie-zaatakowal-burneike-w-sieci-6869674939787904a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/04_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n          \"sourceName\": \"ebilet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 552,\n          \"height\": 552\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowytemat.pl/zawodnik/daro-lew/\",\n          \"sourceName\": \"sportowytemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"width\": 800,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"sources\": [\n        \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    }\n  ]\n}\n"
+          "size": 92304,
+          "text": "{\n  \"generatedAt\": \"2026-12-03T20:48:50+00:00\",\n  \"project\": \"POLISH FREAK FIGHT LEGENDS\",\n  \"count\": 30,\n  \"gallerySlots\": 5,\n  \"disclaimer\": \"Sceny, opisy i tytuły są materiałem rozrywkowym. Zdjęcia pochodzą z publicznych wyników wyszukiwania i mają charakter poglądowy — prawa autorskie należą do wydawców wskazanych w image_sources.json.\",\n  \"fighters\": [\n    {\n      \"id\": \"najman\",\n      \"name\": \"Marcin Najman\",\n      \"nickname\": \"Cesarz / El Testosteron\",\n      \"title\": \"Cesarz freak fightowej konferencji\",\n      \"description\": \"Zanim wybrzmi pierwszy dzwonek, Marcin zdąży ogłosić koniec kariery, powrót i jeszcze jedną walkę. Mikrofon traktuje jak pas mistrzowski, a konferencje prasowe jak własny program telewizyjny. W klatce bywa różnie, ale w show nie ma sobie równych.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 98,\n      \"mainImage\": \"assets/zawodnicy/najman/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/najman/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://strefamma.pl/marcin-najman/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 575\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.meczyki.pl/newsy/sporty-walki/najman-wygral-walke-trzech-freak-fighterow-absurdalny-koniec/275136\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 577\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 711,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/04_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://commons.wikimedia.org/wiki/Category:Marcin_Najman\",\n          \"sourceName\": \"commons.wikimedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 768,\n          \"height\": 916\n        },\n        {\n          \"file\": \"assets/zawodnicy/najman/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://kanalsportowy.pl/freak-fight/marcin-najman-przegral-z-bracmi-neffati/\",\n          \"sourceName\": \"kanalsportowy.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 856,\n          \"height\": 502\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Marcin_Najman\",\n        \"https://zawodtyper.pl/kim-jest-marcin-najman/\",\n        \"https://www.tapology.com/fightcenter/fighters/7636-marcin-najman-el-testosteron\"\n      ]\n    },\n    {\n      \"id\": \"ferrari\",\n      \"name\": \"Amadeusz Roślik\",\n      \"nickname\": \"Ferrari\",\n      \"title\": \"Włoski silnik polskiego freak fightu\",\n      \"description\": \"Ferrari wjeżdża na konferencję z miną człowieka, który właśnie wygrał wyścig o uwagę. Gestykulacja, złote dodatki i pewność siebie są tu równie ważne jak prawy prosty. Gdy silnik pracuje, klatka zamienia się w teatr jednego aktora.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 92,\n      \"mainImage\": \"assets/zawodnicy/ferrari/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/ferrari/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/ferrari/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://famemma.com/walka/amadeusz-roslik-ferrari-vs-kamil-laszczyk-szczurek-2/\"\n      ]\n    },\n    {\n      \"id\": \"don-kasjo\",\n      \"name\": \"Kasjusz Życiński\",\n      \"nickname\": \"Don Kasjo\",\n      \"title\": \"Król medialnego zamieszania\",\n      \"description\": \"Don Kasjo nie wchodzi na galę — on ją przejmuje. Stylizacje, okulary i konferencyjne monologi tworzą serial, w którym walka jest tylko jednym z odcinków. Nawet gdy przegrywa, wychodzi z klatki jak współproducent wydarzenia.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 90,\n      \"mainImage\": \"assets/zawodnicy/don-kasjo/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 600,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1068667/brutalna-lekcja-pokory-dla-don-kasjo-powracajacy-mistrz-rozbil-influencera\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n          \"sourceName\": \"pl.wikipedia.org\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 250,\n          \"height\": 250\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/kasjusz-don-kasjo-zycinski\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 782,\n          \"height\": 440\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-kasjo/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 571\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Kasjusz_%C5%BByci%C5%84ski\",\n        \"https://www.tapology.com/fightcenter/fighters/217701-kasjusz-zycinski-don-kasjo\",\n        \"https://www.sport.pl/inne/7,102005,27954360,don-kasjo-rusza-z-nowa-federacja-hitowe-freak-fighty-na-pierwszej.html\"\n      ]\n    },\n    {\n      \"id\": \"denis-zalecki\",\n      \"name\": \"Denis Załęcki\",\n      \"nickname\": \"Bad Boy\",\n      \"title\": \"Bad boy z sąsiedztwa\",\n      \"description\": \"Denis to chodzący zapalnik konferencji — wystarczy jedno pytanie, by zrobiło się gorąco. Jego kariera to seria mocnych wejść i jeszcze mocniejszych reakcji. Klatka jest dla niego sceną, na której można wszystko powiedzieć bez mikrofonu.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Wotore\"\n      ],\n      \"popularity\": 88,\n      \"mainImage\": \"assets/zawodnicy/denis-zalecki/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy po walce\",\n          \"width\": 533,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/denis-bad-boy-zalecki-ma-nowego-rywala-na-fame-26-bedzie-wielki-rewanz-ostatnio-byly-kontrowersje-aa-sFmq-hGgf-YZ93.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/denis-zalecki-bad-boy-vs-bartosz-szachta-szachta/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/denis-zalecki/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.mmarocks.pl/fame-30/denis-bad-boy-zalecki-bez-zadnych-problemow-wygrywa-z-bartoszem-szachta\",\n          \"sourceName\": \"mmarocks.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch ujęć\",\n          \"width\": 696,\n          \"height\": 400\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/261983-denis-zalecki\",\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"linkimaster\",\n      \"name\": \"Marta Linkiewicz\",\n      \"nickname\": \"Linkimaster\",\n      \"title\": \"Królowa freak fightów\",\n      \"description\": \"Marta weszła do świata walk z mikrofonem w ręku i szybko pokazała, że nie jest tu tylko ozdobą. Konferencje wygrywa wzrokiem, a walki — konsekwencją. Nawet gdy rywalki zmieniają się jak trendy, ona zostaje w tej samej lidze.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 87,\n      \"mainImage\": \"assets/zawodnicy/linkimaster/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 450\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/marta-linkiewicz-wicemistrzynia-polski-wielki-sukces-freak-fighterki/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 840,\n          \"height\": 1492\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.fakt.pl/sporty-walki/linkimaster-freak-fighty-wyrwaly-ja-z-patologii-nie-ma-juz-wody-koksu/5hy0kc0\",\n          \"sourceName\": \"sport.fakt.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 840,\n          \"height\": 1049\n        },\n        {\n          \"file\": \"assets/zawodnicy/linkimaster/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/kategoria/marta-linkiewicz/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż trzech zdjęć\",\n          \"width\": 420,\n          \"height\": 315\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://zawodtyper.pl/marta-linkiewicz-fame-mma/\",\n        \"https://mma.pl/kategoria/marta-linkiewicz/\"\n      ]\n    },\n    {\n      \"id\": \"popek\",\n      \"name\": \"Paweł Mikołajuw\",\n      \"nickname\": \"Popek Monster\",\n      \"title\": \"Raper, który zamienił scenę na klatkę\",\n      \"description\": \"Popek przyniósł do freak fightów ciężar prawdziwego sportu i jeszcze cięższy bas. W KSW i FAME walczył z ludźmi, których nazwiska brzmią jak lista płac. Dziś jest bardziej legendą opowieści niż zawodnikiem, ale legendą głośną.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"KSW\"\n      ],\n      \"popularity\": 86,\n      \"mainImage\": \"assets/zawodnicy/popek/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/popek/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/oficjalnie-popek-w-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/15411-popek-rak\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 667,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/mma/781345/ksw-45-erko-jun-pogromca-polskich-gwiazd-pawel-popek-mikolajuw-znokautowany\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://sportowefakty.wp.pl/mma/714154/walka-pawel-popek-monster-mikolajuw-vs-tomasz-strachu-oswiecinski-potwierdzona\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/popek/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1032911/popek-lezal-na-deskach-i-mial-dosc-ostatni-raz-tak-go-zbil-pudzianowski\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/15411-popek-rak\",\n        \"https://mma.pl/oficjalnie-popek-w-fame-mma/\"\n      ]\n    },\n    {\n      \"id\": \"boxdel\",\n      \"name\": \"Michał Baron\",\n      \"nickname\": \"Boxdel\",\n      \"title\": \"Włodarz, który wszedł do klatki\",\n      \"description\": \"Boxdel potrafi jednego dnia ogłaszać kartę walk, a następnego samemu w niej stanąć. Jego największy pojedynek toczy się między biznesem a mikrofonem. Kiedy zakłada rękawice, cała federacja udaje, że nie patrzy nerwowo.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 85,\n      \"mainImage\": \"assets/zawodnicy/boxdel/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/boxdel/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://plejada.pl/newsy/boxdel-zostal-wyrzucony-z-fame-mma-zabral-glos-w-sprawie-afery-i-pokazal-swiadka/2ph3dhy\",\n          \"sourceName\": \"plejada.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,30264571,boxdel-kontra-wardega-opublikowal-nowe-nagranie-obrzydliwe.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://plotkopedia.com/en/freak-fight/fame-mma/who-is-michal-boxdel-baron-mma-fame-age-and-private-life/\",\n          \"sourceName\": \"plotkopedia.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.pudelek.pl/boxdel-oficjalnie-poza-fame-mma-nie-widzimy-mozliwosci-dalszej-wspolpracy-wiadomo-co-z-jego-udzialami-7073119468563392a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/boxdel/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\",\n        \"https://przegladsportowy.onet.pl/ofsajd/boxdel-wraca-do-fame-mma-nie-ma-mowy-o-sprzedazy-udzialow/xl3yj2j\"\n      ]\n    },\n    {\n      \"id\": \"natan\",\n      \"name\": \"Natan Marcoń\",\n      \"nickname\": \"Bóg Estetyki\",\n      \"title\": \"Bóg estetyki z twarzą do kamery\",\n      \"description\": \"Natan podchodzi do walki jak do sesji zdjęciowej z konsekwencjami. Dba o kadr, światło i kąt, a przy okazji potrafi zaskoczyć w klatce. Jeśli istnieje nagroda za najlepiej oprawione wejście, on już ma ją w głowie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 84,\n      \"mainImage\": \"assets/zawodnicy/natan/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/natan/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/natan-marcon-widziany-na-lotnisku-w-czechach-nie-zawalczy-na-fame-28-zdjecie/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 420,\n          \"height\": 315\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/fame-mma-z-tajemnicza-wiadomoscia-kraken-uwolniony-natan-marcon-stoczy-kolejny-pojedynek-aa-Pw8T-pa5C-QJRb.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-polak-zrobil-furore-w-czechach-niebywale-sceny-padly-kontrow,nId,22424653\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch ujęć\",\n          \"width\": 900,\n          \"height\": 655\n        },\n        {\n          \"file\": \"assets/zawodnicy/natan/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.meczyki.pl/newsy/sporty-walki/marcon-wraca-do-fame-mma-poznal-rywala/284680\",\n          \"sourceName\": \"meczyki.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://sport.interia.pl/mma/news-zamieszanie-wokol-fame-mma-30-prezydent-miasta-nie-chce-tego,nId,22601967\"\n      ]\n    },\n    {\n      \"id\": \"kubanczyk\",\n      \"name\": \"Jakub Flas\",\n      \"nickname\": \"Kubańczyk\",\n      \"title\": \"Raper z pasem mistrzowskim\",\n      \"description\": \"Kubańczyk przyszedł do FAME jako raper, a wyszedł jako mistrz wagi średniej. Jego kariera to dowód, że mikrofon i rękawice mogą pasować do jednej osoby. Konferencje traktuje jak teledysk — z odpowiednim refrenem.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 84,\n      \"mainImage\": \"assets/zawodnicy/kubanczyk/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://zagranie.com/typy/fame-mma-30jakub-kubanczyk-flas-akop-szostak-typykursy-i-zapowiedz-kto-wygra/\",\n          \"sourceName\": \"zagranie.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/kubanczyk-po-brudnej-walce-pokonal-akopa-szostaka-na-fame-30/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/nie-ma-ulgi-dla-gwiazd-kubanczyk-wpadl-w-konflikt-z-prawem-6615955222407712a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy z pasem\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/927535/fame-mma-9-marcin-malczynski-jakub-kubanczyk-flas-deklasacja-w-walce-o-pas\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/kubanczyk/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-wojna-na-wyniszczenie-ale-wygral-tylko-jeden-szostak-i-kuban,nId,23188662\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy\",\n          \"width\": 900,\n          \"height\": 675\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Jakub_Flas\",\n        \"https://pl.wikipedia.org/wiki/Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"bonus\",\n      \"name\": \"Piotr Witczak\",\n      \"nickname\": \"Bonus BGC\",\n      \"title\": \"Człowiek, który nie potrzebuje mikrofonu\",\n      \"description\": \"Bonus ma głos, który przebija się przez halę bez nagłośnienia. Zaczynał, gdy freak fighty raczkowały, i do dziś opowiada o nich jak weteran. Jego największy wróg to nie rywal, a własny timing.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"MMA-VIP\"\n      ],\n      \"popularity\": 83,\n      \"mainImage\": \"assets/zawodnicy/bonus/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/bonus/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://4influ.pl/bonus-bgc-piotr-witczak-kontrowersyjny-zawodnik-freak-fightow-w-fame-mma-high-league-prime-i-clout/\",\n          \"sourceName\": \"4influ.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 640,\n          \"height\": 480\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/bonus-bgc-oglosil-swoj-powrot-zwrocil-sie-do-fanow-z-nietypowa-propozycja/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr z drugą osobą\",\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-bonus-bgc-wraca-do-oktagonu-debiut-w-nowej-organizacji-znamy-przeciwnika-aa-XgmV-GJtj-NWrf.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/piotr-bonus-bgc-witczak-konczy-kariere-we-freak-fightach/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"grafika z podpisami\",\n          \"width\": 500,\n          \"height\": 618\n        },\n        {\n          \"file\": \"assets/zawodnicy/bonus/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/bonus-bgc\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr z drugą osobą\",\n          \"width\": 782,\n          \"height\": 440\n        }\n      ],\n      \"distinctImages\": 2,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.sherdog.com/fighter/Piotr-Witczak-165457\",\n        \"https://zawodtyper.pl/bonus-bgc-fame-mma/\"\n      ]\n    },\n    {\n      \"id\": \"lexy\",\n      \"name\": \"Lexy Chaplin\",\n      \"nickname\": \"Lexy\",\n      \"title\": \"Współwłaścicielka, która woli być w klatce\",\n      \"description\": \"Lexy współtworzyła federację, a potem stwierdziła, że jednak lepiej czuje się po stronie rękawic. Jej kariera to podróż przez wszystkie najważniejsze organizacje freak fightowe. W konferencjach łączy uśmiech influencerki z chłodem bizneswoman.\",\n      \"federations\": [\n        \"High League\",\n        \"Clout MMA\",\n        \"FAME MMA\"\n      ],\n      \"popularity\": 82,\n      \"mainImage\": \"assets/zawodnicy/lexy/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/lexy/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma\",\n          \"sourceName\": \"mma.info.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwie osoby w kadrze\",\n          \"width\": 640,\n          \"height\": 426\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fansportu.pl/2025/09/06/fame-27-lexy-chaplin-przegrala-z-sheeya-niepokonana-freak-fighterka-kontynuuje-serie-zwyciestw\",\n          \"sourceName\": \"fansportu.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.plotek.pl/plotek/7,154063,30779653,clout-mma-lexy-chaplin-vs-marta-linkiewicz-ten-pojedynek-widzowie.html\",\n          \"sourceName\": \"plotek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwie osoby w kadrze\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://vibez.pl/myimpact/fame-mma-oglosilo-kolejna-walke-poznajcie-rywalke-lexy-7089832479800064a\",\n          \"sourceName\": \"vibez.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwie osoby w kadrze\",\n          \"width\": 408,\n          \"height\": 228\n        },\n        {\n          \"file\": \"assets/zawodnicy/lexy/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.pudelek.pl/lexy-chaplin-pokazala-zmasakrowana-twarz-po-walce-z-marta-linkiewicz-na-clout-mma-foto-7004438531398368a\",\n          \"sourceName\": \"pudelek.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 655,\n          \"height\": 823\n        }\n      ],\n      \"distinctImages\": 2,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.info.pl/lexy-chaplin-wiek-wzrost-waga-kim-jest-fame-mma\",\n        \"https://zawodtyper.pl/lexy-chaplin-wiek-walka-pochodzenie-instagram/\"\n      ]\n    },\n    {\n      \"id\": \"muran\",\n      \"name\": \"Jacek Murański\",\n      \"nickname\": \"Muran\",\n      \"title\": \"Król face-to-face\",\n      \"description\": \"Muran potrafi zrobić konferencję z samego stania naprzeciwko rywala. Jego miny mają więcej fanów niż niektóre walki na kartach gal. Kiedyś powiedział, że nie boi się nikogo — i do dziś nikt tego nie podważył publicznie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 81,\n      \"mainImage\": \"assets/zawodnicy/muran/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/muran/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/mma/news-jacek-muranski-zawalczy-na-fame-mma-31-wielki-powrot-po-lata,nId,23472648\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/esportmania/influencerzy/jacek-muranski-mial-wrocic-do-fame-i-nagle-zwrot-ujawniamy-wiesci/feytjvd\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/jacek-muranski-na-fame-mma-12-pokazal-niesamowita-ambicje-ale-skonczyl-jak-marcin-najman-6707019878230816a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/04_konferencja.jpg\",\n          \"category\": \"konferencja\",\n          \"source\": \"https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch zdjęć\",\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/muran/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/muranski-wylecial-z-fame-znamy-powody-glosnego-rozstania/h7j6d6r\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/pierwsze-takie-face-to-face-na-konferencji-fame-jacek-muranski-chcial-poddymic/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"polak\",\n      \"name\": \"Adrian Polański\",\n      \"nickname\": \"Polak\",\n      \"title\": \"Człowiek wielkich zapowiedzi\",\n      \"description\": \"Adrian mówi krótko, ale każdy jego komunikat brzmi jak odezwa z wiecu. Konferencyjne wymiany zdań wychodzą mu zwykle lepiej niż niektóre rundy. Za granicą jest Polakiem, w Polsce — instytucją konferencyjną.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 80,\n      \"mainImage\": \"assets/zawodnicy/polak/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/polak/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fighters.pl/artysta/adrian-polanski/188\",\n          \"sourceName\": \"fighters.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 862,\n          \"height\": 862\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/adrian-polak-wraca-do-nielegalnego-kopniecia-ferrariego-wciaz-ma-zal-do-fame/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/03_konferencja.jpg\",\n          \"category\": \"konferencja\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-ukarala-adriana-polaka-polanskiego-za-pomowienia-na-konferencji/gyt38bw\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 603\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1055074/adrian-polak-ukarany-za-nieodpowiedzialne-zachowanie-przez-federacje-fame-mma\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/polak/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-wezwalo-adriana-polaka-polanskiego-do-zaplaty-sporych-pieniedzy/z6qrvq6\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 606\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://fighters.pl/artysta/adrian-polanski/188\"\n      ]\n    },\n    {\n      \"id\": \"lil-masti\",\n      \"name\": \"Aniela Bogusz\",\n      \"nickname\": \"Lil Masti\",\n      \"title\": \"Pierwsza mistrzyni FAME MMA\",\n      \"description\": \"Lil Masti zapisała się w historii federacji, zanim ktokolwiek zdążył wymyślić nazwę dla żeńskiej dywizji. W klatce jest szybka, w konferencjach — jeszcze szybsza. Kiedy mówi, że coś jest osobiste, lepiej wierzyć.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 79,\n      \"mainImage\": \"assets/zawodnicy/lil-masti/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-15-linkimaster-lil-masti-krolowa-jest-jedna/yb3pvm6\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy w ringu\",\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/lil-masti-wycofuje-pozew-przeciwko-boxdelowi-bogusz-zadowolona-z-postawy-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mmatown.com/fighters/aniela-bogusz-19799\",\n          \"sourceName\": \"mmatown.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 256,\n          \"height\": 256\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/lil-masti/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://strefamma.pl/lil-masti-pozegnala-sie-z-fame-mma-zawodniczka-wycofala-pozew-niezaleznie-co-moja-przeciwniczka-bedzie-mowila/\",\n          \"sourceName\": \"strefamma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 470\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/fame-mma-4-aniela-lil-masti-bogusz-szybko-pokonuje-marte-linkiewicz-i-zdobywa-msitrzowski-pas/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"wiewior\",\n      \"name\": \"Maksymilian Wiewiórka\",\n      \"nickname\": \"Wiewiór\",\n      \"title\": \"Specjalista od wejść z przytupem\",\n      \"description\": \"Wiewiór wchodzi do klatki jakby właśnie wygrał turniej — zresztą czasem naprawdę właśnie go wygrał. Skoczny, zaczepny i zawsze gotowy na dodatkową rundę show. Jego energia wystarczyłaby na zasilenie całej areny.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 78,\n      \"mainImage\": \"assets/zawodnicy/wiewior/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/wiewior/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy po walce\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/03_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famelive.pl/zawodnicy/maksymilian-wiewiorka\",\n          \"sourceName\": \"famelive.pl\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.mmarocks.pl/fame-20/maksymilian-wiewiorka-wielkim-zwyciezca-osmioosobowego-turnieju-wygrywa-1-500-000-zlotych\",\n          \"sourceName\": \"mmarocks.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy\",\n          \"width\": 696,\n          \"height\": 391\n        },\n        {\n          \"file\": \"assets/zawodnicy/wiewior/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/maksymilian-wiewiorka-wiewior-vs-amadeusz-roslik-ferrari-2\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\",\n        \"https://famelive.pl/zawodnicy/maksymilian-wiewiorka\"\n      ]\n    },\n    {\n      \"id\": \"gimper\",\n      \"name\": \"Tomasz Działowy\",\n      \"nickname\": \"Gimper\",\n      \"title\": \"Profesor od Google i mocnych ciosów\",\n      \"description\": \"Gimper przez lata uczył internet, jak szukać informacji, a potem sam sprawdził, jak to jest szukać rywala w klatce. Jego walki są tak samo chaotyczne jak najlepsze odcinki jego kanału. Po gali zawsze ma materiał na kolejny film.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 77,\n      \"mainImage\": \"assets/zawodnicy/gimper/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/gimper/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.tapology.com/fightcenter/events/88154-fame-mma-14\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 124,\n          \"height\": 124\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/997457/gimper-powiedzial-o-pieniadzach-w-fame-mma-wlasnie-to-go-przekonalo-do-walki\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/znamy-kolejne-szczegoly-fame-mma-17-trzy-debiuty-i-wielki-powrot-6850283567704896a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 507\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/gwiazda-fame-mma-wyladowala-w-szpitalu-gimper-ma-powazne-problemy-ze-zdrowiem-po-walce-aa-psay-3yXt-XVcr.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"osoba niepotwierdzona\",\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/gimper/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/szok-co-gimper-zrobil-ze-swoim-cialem-byly-gwiazdor-fame-potwornie-sie-zmienil-aa-FQFg-znVo-1Cwj.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"osoba niepotwierdzona\",\n          \"width\": 900,\n          \"height\": 750\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/events/88154-fame-mma-14\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"magical\",\n      \"name\": \"Daniel Zwierzyński\",\n      \"nickname\": \"Magical\",\n      \"title\": \"Magik konferencyjnych mikrofonów\",\n      \"description\": \"Magical zadebiutował w FAME, gdy internetowi twórcy dopiero uczyli się chodzić po klatce. Jego walka z Rafonixem przeszła do historii jako lekcja anatomii i przestroga dla piszczeli. Dziś opowiada o tamtych czasach z miną weterana.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 76,\n      \"mainImage\": \"assets/zawodnicy/magical/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/magical/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/daniel-magical-wyszedl-z-wiezienia-i-ponownie-zobaczymy-go-na-fame-mma/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 485\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://wykop.pl/link/4590443/daniel-magical-opublikowal-zdjecie-ze-szpitala\",\n          \"sourceName\": \"wykop.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 300,\n          \"height\": 194\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 500,\n          \"height\": 333\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/251849,daniel-magical-zlamal-noge-film-z-walki-fame-mma-z-rafonixem\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"grafika z zaznaczeniami\",\n          \"width\": 500,\n          \"height\": 333\n        },\n        {\n          \"file\": \"assets/zawodnicy/magical/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,24040634,fame-mma-wyniki-gali-i-koszmarna-kontuzja-wideo.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"grafika z zaznaczeniami\",\n          \"width\": 647,\n          \"height\": 374\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://natemat.pl/251905,fame-mma-daniel-magical-i-inni-w-klatce-a-wszystko-online\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"xayoo\",\n      \"name\": \"Marcin Majkut\",\n      \"nickname\": \"Xayoo\",\n      \"title\": \"Kolekcjoner rozgrywek i konferencji\",\n      \"description\": \"Xayoo przeniósł do klatki całą energię streama i wszystkie swoje inside-joke. Jego walki są równie nieprzewidywalne jak czat, który je komentuje. Największym rywalem bywa dla niego własny pomysł na wejście.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 75,\n      \"mainImage\": \"assets/zawodnicy/xayoo/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/xayoo/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/xayoo/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://famemma.com/walka/marcin-majkut-xayoo-vs-franciszek-rusiecki-franio/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"zusje\",\n      \"name\": \"Kamila Smogulecka\",\n      \"nickname\": \"Zusje\",\n      \"title\": \"Holenderska zagadka z polskim akcentem\",\n      \"description\": \"Zusje brzmi jak pseudonim z Amsterdamu, a bije jak zawodniczka z Polski. Jej walki i konferencje mają charakterystyczny, lekko ironiczny ton. Publiczność do dziś nie wie, czy bardziej lubi jej ciosy, czy komentarze.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 74,\n      \"mainImage\": \"assets/zawodnicy/zusje/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/zusje/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 600,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.dailystar.co.uk/sport/other-sports/mma-freakshow-fighter-zusje-exclusive-30976467\",\n          \"sourceName\": \"dailystar.co.uk\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 1096\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/kamila-smogulecka\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 288,\n          \"height\": 162\n        },\n        {\n          \"file\": \"assets/zawodnicy/zusje/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/\",\n          \"sourceName\": \"4influ.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 860,\n          \"height\": 484\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/258664-kamila-smogulecka-zusje\",\n        \"https://4influ.pl/kim-jest-zusje-kamila-smogulecka-kontrowersyjna-influencerka-i-zawodniczka-mma-w-fame-mma-high-league-i-prime-show-mma/\"\n      ]\n    },\n    {\n      \"id\": \"rafonix\",\n      \"name\": \"Marcin Krasucki\",\n      \"nickname\": \"Rafonix\",\n      \"title\": \"Król memów z oktagonu\",\n      \"description\": \"Rafonix jest dowodem na to, że jedna runda może wygenerować dziesięć lat memów. W klatce bywał skuteczny, ale w internecie — nieśmiertelny. Na konferencjach zachowuje spokój człowieka, który wie, że i tak zostanie wyśmiany.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 73,\n      \"mainImage\": \"assets/zawodnicy/rafonix/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/rafonix/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,31199965,co-za-koniec-walki-na-prime-mma-9-rafonix-nie-wiedzial-co.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch zdjęć\",\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://zagranie.com/typy/kaczor-brs-rafonix-typy/\",\n          \"sourceName\": \"zagranie.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 675\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/ofsajd/fame-mma-6-wojciech-gola-marcin-rafonix-krasucki-transmisja-online-stream-ppv/7br1m3b\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 750,\n          \"height\": 422\n        },\n        {\n          \"file\": \"assets/zawodnicy/rafonix/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://faktykaliskie.info/artykul/55338,pomimo-apelu-wladz-kontrowersyjna-gala-freak-fight-odbedzie-sie-obok-kalisza\",\n          \"sourceName\": \"faktykaliskie.info\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 755\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/fame-17-pan-rafonix-marcin-krasucki-zdominowal-i-udusil-mixera/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"fagata\",\n      \"name\": \"Agata Fąk\",\n      \"nickname\": \"Fagata\",\n      \"title\": \"Księżniczka ringowego dramatu\",\n      \"description\": \"Fagata potrafi zrobić wydarzenie z jednego spojrzenia w kamerę. Jej konferencyjne wymiany zdań mają własną publiczność, a wejścia — własny montaż. W klatce bywa różnie, ale w budowaniu napięcia jest mistrzynią.\",\n      \"federations\": [\n        \"High League\"\n      ],\n      \"popularity\": 72,\n      \"mainImage\": \"assets/zawodnicy/fagata/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/fagata/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/high-league-odpalilo-prawdziwa-bombe-agata-fagata-fak-kolejna-gwiazda-federacji-aa-Uz8N-tvin-1AKt.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym\",\n          \"sourceName\": \"fightsport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 795\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"osoba niepotwierdzona\",\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://glamrap.pl/fagata-wraca-do-klatki-na-high-league-5/\",\n          \"sourceName\": \"glamrap.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 540\n        },\n        {\n          \"file\": \"assets/zawodnicy/fagata/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://silesion.pl/natalia-natsu-karczmarczyk-vs-agata-fagata-fak-na-high-league-5/\",\n          \"sourceName\": \"silesion.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwie osoby w kadrze\",\n          \"width\": 750,\n          \"height\": 750\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://fightsport.pl/newsy/agata-fagata-fak-kolejna-gwiazda-high-league-debiut-juz-w-lutym\",\n        \"https://silesion.pl/agata-fagata-fak-zawalczy-na-high-league-5-bilety-w-sprzedazy/\"\n      ]\n    },\n    {\n      \"id\": \"don-diego\",\n      \"name\": \"Mateusz Kubiszyn\",\n      \"nickname\": \"Don Diego\",\n      \"title\": \"Strażak, który w klatce rozpala\",\n      \"description\": \"Don Diego na co dzień gasi pożary, a na galach robi wszystko, by było gorąco. GROMDA i FAME nauczyły go, że siła bez planu to tylko hałas. W konferencjach gra spokojnego profesjonalistę, dopóki ktoś nie wspomni o rewanżu.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"GROMDA\",\n        \"FEN MMA\"\n      ],\n      \"popularity\": 71,\n      \"mainImage\": \"assets/zawodnicy/don-diego/02_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/don-diego/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwóch zawodników i sędzia\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 530,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/boks/mateusz-kubiszyn-z-mocnym-apelem-ws-powodz-w-polsce-gwiazdor-freak-fightow-i-gromdy-jest-strazakiem-aa-NhSR-Ez3m-2kpo.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/don-diego/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/199222-mateusz-kubiszyn\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"aroy\",\n      \"name\": \"Arkadiusz Tańcula\",\n      \"nickname\": \"Aroy\",\n      \"title\": \"Aktor, który gra fightera na serio\",\n      \"description\": \"Aroy potrafi jednego dnia kręcić serial, a następnego wchodzić do klatki bez dublera. W konferencjach gra rolę człowieka spokojnego, dopóki ktoś nie wspomni o rewanżu. Publiczność czeka na jego kolejne sceny — zarówno w serialu, jak i w oktagonie.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 70,\n      \"mainImage\": \"assets/zawodnicy/aroy/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/aroy/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.o2.pl/sport/fame-mma-10-gwiazda-paradokumentow-o-wielu-talentach-kim-jest-arkadiusz-aroy-tancula-6638536459922144a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/02_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famemma.com/zawodnicy/arkadiusz-tancula/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://godzinnik.pl/biznes/ludzie-biznesu/arkadiusz-tancula\",\n          \"sourceName\": \"godzinnik.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 912\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.se.pl/wiadomosci/po-godzinach/widok-ciala-arkadiusza-tanculi-wywoluje-ciarki-niewiarygodne-co-stalo-sie-z-gwiazdorem-fame-mma-aa-7wv4-UAUE-tA6i.html\",\n          \"sourceName\": \"se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 750\n        },\n        {\n          \"file\": \"assets/zawodnicy/aroy/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/938759/fame-mma-10-arkadiusz-aroy-tancula-mateusz-muranski-zapowiedz-walki-wideo\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://strefamma.pl/arkadiusz-tancula/\",\n        \"https://famemma.com/zawodnicy/arkadiusz-tancula/\"\n      ]\n    },\n    {\n      \"id\": \"mini-majk\",\n      \"name\": \"Mateusz Krzyżanowski\",\n      \"nickname\": \"Mini Majk\",\n      \"title\": \"Mały wielki show\",\n      \"description\": \"Mini Majk udowadnia, że rozmiar nie ma znaczenia, gdy ma się odpowiednio dużo odwagi i jeszcze więcej energii. Jego wejścia są krótkie, ale zapadają w pamięć. Publiczność kocha go za to, że nigdy nie udaje kogoś, kim nie jest.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\"\n      ],\n      \"popularity\": 69,\n      \"mainImage\": \"assets/zawodnicy/mini-majk/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 696,\n          \"height\": 400\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/fame-mma-5-wyniki-mini-majk-skradl-serce-fanow-ale-to-lord-kruszwil-wygral-przez-tko/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://mma.pl/mini-majk-ostro-trenuje-szykuje-sie-nastepna-walka-wideo\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch selfie\",\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/inne/7,102005,27932699,to-sie-dzieje-mini-majk-znow-wchodzi-do-oktagonu-absolutny.html\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 599\n        },\n        {\n          \"file\": \"assets/zawodnicy/mini-majk/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sportowybar/850806/fame-mma-5-mateusz-mini-majk-krzyzanowski-marek-lord-kruszwil-kruszel-zapowiedz-\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"powtórzenie tego samego ujęcia\",\n          \"width\": 900,\n          \"height\": 506\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://www.tapology.com/fightcenter/fighters/240477-mateusz-krzyzanowski-mini-majk\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"bandura\",\n      \"name\": \"Patryk Bandurski\",\n      \"nickname\": \"Bandura\",\n      \"title\": \"Człowiek z bakiem pomysłów\",\n      \"description\": \"Bandura potrafi zrobić wydarzenie z jednego zdania wypowiedzianego w stronę kamery. Po walce z Adamkiem jego nazwisko brzmi poważniej, choć on sam wciąż traktuje to jak dobrą zabawę. W klatce szuka nokautu, w mediach — nagłówka.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 68,\n      \"mainImage\": \"assets/zawodnicy/bandura/02_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/bandura/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://supersport.se.pl/sporty-walki/mma/kim-jest-bandura-fame-mma-16-patryk-bandurski-nowa-gwiazda-fame-mma-16-kim-jest-bandura-fame-mma-16-aa-KwwE-gMDW-xukx.html\",\n          \"sourceName\": \"supersport.se.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"promo z trzema osobami\",\n          \"width\": 664,\n          \"height\": 442\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1021950/fame-mma-odkrywa-nastepna-karte-bedzie-kolejny-debiut-we-freak-fightach\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 780,\n          \"height\": 490\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sport.interia.pl/boks/news-bandurski-nie-kryl-tego-po-walce-z-adamkiem-taka-sila-legend,nId,7522029\",\n          \"sourceName\": \"sport.interia.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/bandura/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://www.sport.pl/patryk-bandura-bandurski\",\n          \"sourceName\": \"sport.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kolaż dwóch zdjęć\",\n          \"width\": 370,\n          \"height\": 208\n        }\n      ],\n      \"distinctImages\": 3,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://mma.pl/bandura-zabiera-glos-po-ogloszeniu-walki-z-adamkiem-i-zapowiada-idziemy-po-kolejne-zwyciestwo/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"wampir\",\n      \"name\": \"Michał Pasternak\",\n      \"nickname\": \"Wampir\",\n      \"title\": \"Nocny marek freak fightów\",\n      \"description\": \"Wampir wyspecjalizował się w walkach, które trwają dłużej w komentarzach niż w klatce. Jego pseudonim zobowiązuje do mrocznej miny i odpowiedniej oprawy. Najlepiej czuje się tam, gdzie światło jest przygaszone, a publiczność czujna.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 67,\n      \"mainImage\": \"assets/zawodnicy/wampir/02_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/wampir/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy w ringu\",\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/wampir/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://famemma.com/walka/mateusz-kubiszyn-don-diego-vs-michal-pasternak-wampir\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"tromba\",\n      \"name\": \"Mateusz Trąbka\",\n      \"nickname\": \"Tromba\",\n      \"title\": \"Trąbka, która nie milknie\",\n      \"description\": \"Tromba wyszedł z internetu i wszedł do klatki z miną człowieka, który właśnie wygrał los na loterii. Każda jego walka to mieszanka treningu, przypadku i dobrej miny. Kiedy mówi, że jest gotowy, brzmi to jak zapowiedź nowego sezonu.\",\n      \"federations\": [\n        \"FAME MMA\"\n      ],\n      \"popularity\": 66,\n      \"mainImage\": \"assets/zawodnicy/tromba/01_media.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/tromba/01_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem\",\n          \"sourceName\": \"natemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 601\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://przegladsportowy.onet.pl/mma/fame-mma-16-tromba-zdradzil-ile-kosztowaly-treningi-kwota-zwala-z-nog/klfe5h2\",\n          \"sourceName\": \"przegladsportowy.onet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 472\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/03_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowefakty.wp.pl/sporty-walki/1000214/niesamowity-pokaz-umiejetnosci-w-walce-wieczoru-fame-mma-14-czlonek-ekipy-friza-\",\n          \"sourceName\": \"sportowefakty.wp.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/04_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://gazetakrakowska.pl/fame-mma-16-karta-walk-wyniki-ppv-kto-walczy-poznaj-uczestnikow-gali-freak-fight-w-gliwicach-transmisja-stream-online-na-zywo/gh/c2-17015481\",\n          \"sourceName\": \"gazetakrakowska.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"dwóch zawodników w kadrze\",\n          \"width\": 852,\n          \"height\": 486\n        },\n        {\n          \"file\": \"assets/zawodnicy/tromba/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://www.tapology.com/fightcenter/bouts/705152-fame-mma-16-marcin-dubiel-vs-mateusz-trabka\",\n          \"sourceName\": \"tapology.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 261,\n          \"height\": 261\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://natemat.pl/413056,fame-mma-14-wyniki-wszystkich-walk-tromba-wygral-z-gimperem\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"dawid-zalecki\",\n      \"name\": \"Dawid Załęcki\",\n      \"nickname\": \"Crazy\",\n      \"title\": \"Tata, który przyszedł po swoje\",\n      \"description\": \"Dawid dołączył do freak fightów później niż większość rywali i zrobił to z miną człowieka, który nie ma nic do stracenia. Pierwszy nokaut w 28 sekund ustawił całą narrację. Rodzinne porachunki smakują podobno najlepiej na galach.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Clout MMA\"\n      ],\n      \"popularity\": 65,\n      \"mainImage\": \"assets/zawodnicy/dawid-zalecki/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/dawid-zalecki/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://zawodtyper.pl/ojciec-denisa-zaleckiego-kim-jest-wiek-walka/\",\n        \"https://famemma.com/walka/dawid-zalecki-crazy-vs-bartosz-szachta-szachta\"\n      ]\n    },\n    {\n      \"id\": \"alanik\",\n      \"name\": \"Alan Kwieciński\",\n      \"nickname\": \"Alanik\",\n      \"title\": \"Serce do walki i mina do zdjęć\",\n      \"description\": \"Alanik zaczął od roli w mediach i został jednym z najbardziej rozpoznawalnych uczestników freak fightów. W klatce idzie do przodu, w konferencjach — jeszcze szybciej. Jego pseudonim brzmi jak nazwa zespołu, a walki jak trasa koncertowa.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"High League\",\n        \"Prime Show MMA\"\n      ],\n      \"popularity\": 64,\n      \"mainImage\": \"assets/zawodnicy/alanik/01_portret.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/alanik/01_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://famemma.com/zawodnicy/alan-kwiecinski/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": true,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 900\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/02_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 720\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/04_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://mma.pl/efektowna-walka-na-fame-31-alan-kwiecinski-pokonal-wroga/\",\n          \"sourceName\": \"mma.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/alanik/05_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/amadeusz-roslik-dariusz-roslik-vs-alan-kwiecinski-alanik/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": false,\n          \"exclusionReason\": \"kadr zbiorowy na scenie\",\n          \"width\": 900,\n          \"height\": 720\n        }\n      ],\n      \"distinctImages\": 4,\n      \"galleryComplete\": false,\n      \"sources\": [\n        \"https://famemma.com/zawodnicy/alan-kwiecinski/\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    },\n    {\n      \"id\": \"daro-lew\",\n      \"name\": \"Dariusz Kaźmierczuk\",\n      \"nickname\": \"Daro Lew\",\n      \"title\": \"Siła, która przyszła z siłowni\",\n      \"description\": \"Daro Lew przeniósł do freak fightów metody z najcięższych siłowni Europy. Jego wejścia mają więcej watów niż niektóre oświetlenie aren. Kiedy podnosi ręce, publiczność nie wie, czy szykuje cios, czy kolejny rekord.\",\n      \"federations\": [\n        \"FAME MMA\",\n        \"Prime Show MMA\",\n        \"MMA-VIP\"\n      ],\n      \"popularity\": 62,\n      \"mainImage\": \"assets/zawodnicy/daro-lew/01_walka.jpg\",\n      \"gallery\": [\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/01_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/02_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://o2.pl/sport/daro-lew-nie-poddaje-sie-zaatakowal-burneike-w-sieci-6869674939787904a\",\n          \"sourceName\": \"o2.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 506\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/03_walka.jpg\",\n          \"category\": \"walka\",\n          \"source\": \"https://famemma.com/walka/jakub-szymanski-guzik-vs-dariusz-kazmierczuk-daro-lew/\",\n          \"sourceName\": \"famemma.com\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 900,\n          \"height\": 600\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/04_portret.jpg\",\n          \"category\": \"portret\",\n          \"source\": \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n          \"sourceName\": \"ebilet.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 552,\n          \"height\": 552\n        },\n        {\n          \"file\": \"assets/zawodnicy/daro-lew/05_media.jpg\",\n          \"category\": \"media\",\n          \"source\": \"https://sportowytemat.pl/zawodnik/daro-lew/\",\n          \"sourceName\": \"sportowytemat.pl\",\n          \"verified\": false,\n          \"duplicate\": false,\n          \"available\": true,\n          \"exclusionReason\": null,\n          \"width\": 800,\n          \"height\": 600\n        }\n      ],\n      \"distinctImages\": 5,\n      \"galleryComplete\": true,\n      \"sources\": [\n        \"https://www.ebilet.pl/artysta/dariusz-kazmierczuk\",\n        \"https://pl.wikipedia.org/wiki/Lista_i_wyniki_gal_Fame_MMA\"\n      ]\n    }\n  ]\n}\n"
         },
         {
           "name": "image_sources.json",
           "path": "FREAK_FIGHT_POLSKA/data/image_sources.json",
           "extension": "json",
-          "size": 125454
+          "size": 134476
         }
       ],
       "fileCount": 3,
@@ -7635,13 +8635,13 @@ window.PORTFOLIO_DATA = {
           "name": "build_data.py",
           "path": "FREAK_FIGHT_POLSKA/tools/build_data.py",
           "extension": "py",
-          "size": 45282
+          "size": 47355
         },
         {
           "name": "quality_check.py",
           "path": "FREAK_FIGHT_POLSKA/tools/quality_check.py",
           "extension": "py",
-          "size": 4684
+          "size": 5276
         }
       ],
       "fileCount": 2,
