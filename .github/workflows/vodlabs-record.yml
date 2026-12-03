@@ -31,7 +31,8 @@ on:
         type: string
 
 permissions:
-  contents: write
+  contents: read
+  issues: write
 
 concurrency:
   group: vodlabs-record
@@ -99,20 +100,14 @@ jobs:
           } > report.txt
           cat report.txt
 
-      - name: Opublikuj raport na gałęzi (diagnostyka)
+      - name: Opublikuj raport w zgłoszeniu (diagnostyka)
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -uo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan vodlabs-last-run
-          git rm -rf . >/dev/null 2>&1 || true
-          cp report.txt recording-result.json recording-error.txt report-doctor.txt . 2>/dev/null || true
-          git add report.txt recording-result.json recording-error.txt report-doctor.txt 2>/dev/null || true
-          git commit -m "VodLabs: raport ostatniego nagrania" || true
-          git push --force origin HEAD:vodlabs-last-run
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "VodLabs — raport nagrania (${{ github.run_id }})" \
+            --body-file report.txt || echo "nie udało się utworzyć zgłoszenia"
 
       - name: Opublikuj nagranie jako artefakt
         if: always()
