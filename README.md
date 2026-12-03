@@ -1,1 +1,59 @@
-# 02Bielon
+# Portfolio Bielon — 02Bielon
+
+Proste, statyczne portfolio multimediów i katalogów Łukasza „Lukasa” Bielona.
+Bez frameworka i bez kroku budowania po stronie przeglądarki.
+
+## Najważniejsze strony
+
+| Strona | Adres lokalny | Zawartość |
+|---|---|---|
+| Portfolio | `index.html` | Kolekcje, lista wszystkich katalogów i wykryte strony WWW |
+| Multimedia | `multimedia bielon/index.html` | Galeria 26 obrazów, 5 filmów i 6 plików napisów z filtrami oraz lightboxem |
+| Podgląd katalogu | `portfolio/katalog.html?sciezka=…` | Podkatalogi, pliki, podgląd zdjęć/wideo i plików tekstowych |
+
+Katalog z własnym `index.html` jest traktowany jako **strona internetowa** i otwiera się
+bezpośrednio. Katalogi multimediów otwierają galerię z odpowiednim filtrem, a pozostałe
+foldery mają własny podgląd w `portfolio/katalog.html`.
+
+## Uruchomienie
+
+```bash
+python3 -m http.server 8080 --bind 0.0.0.0
+```
+
+Następnie otwórz:
+
+- <http://localhost:8080/> — portfolio,
+- <http://localhost:8080/multimedia%20bielon/> — galeria multimediów,
+- <http://localhost:8080/portfolio/katalog.html?sciezka=skills> — przykład podglądu katalogu.
+
+## Aktualizacja katalogu portfolio
+
+Po dodaniu, usunięciu lub zmianie nazwy katalogów uruchom:
+
+```bash
+python3 portfolio/build.py
+```
+
+Generator korzysta wyłącznie ze standardowej biblioteki Pythona i aktualizuje:
+
+- `portfolio/data.js` — indeks katalogów i plików,
+- `multimedia bielon/media-data.js` — dane galerii na podstawie `manifest.json`.
+
+Z indeksu portfolio wyłączone są katalogi techniczne `.git`, `.agents`, `.claude`,
+`assets`, `portfolio` oraz `node_modules`. Ukryte pliki i katalogi również są pomijane.
+
+## Struktura
+
+```text
+.
+├── index.html                  # strona główna portfolio
+├── assets/                     # wspólne CSS i JavaScript
+├── multimedia bielon/          # multimedia + samodzielna galeria
+├── portfolio/
+│   ├── build.py                # generator indeksu
+│   ├── data.js                 # wygenerowane dane katalogów
+│   └── katalog.html            # uniwersalny podgląd katalogu
+├── skills/                     # skille i dodatki
+└── skills-lock.json
+```

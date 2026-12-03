@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multimedia Bielon — zdjęcia, filmy i rolki</title>
+  <meta name="description" content="Galeria multimediów Łukasza „Lukasa” Bielona: 26 zdjęć i grafik, 5 filmów oraz napisy SRT i ASS.">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Multimedia Bielon — galeria">
+  <meta property="og:description" content="Zdjęcia, filmy, gotowe rolki i napisy w jednym prostym portfolio.">
+  <meta property="og:image" content="podglad-zdjec.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e5322d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' font-family='Arial' font-weight='700' fill='white'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="media-data.js"></script>
+  <script defer src="../assets/media.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#galeria">Przejdź do galerii multimediów</a>
+
+  <header class="site-header">
+    <div class="shell site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Portfolio Bielon — strona główna">
+        <span class="brand__mark" aria-hidden="true">B</span>
+        <span class="brand__text">PORTFOLIO <b>BIELON</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Otwórz menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Nawigacja główna">
+        <a href="../index.html">Portfolio</a>
+        <a href="#galeria">Galeria</a>
+        <a href="../portfolio/katalog.html?sciezka=multimedia%20bielon">Katalog plików</a>
+        <a class="site-nav__cta" href="../index.html#katalog">Wszystkie katalogi <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="media-hero" aria-labelledby="media-title">
+      <div class="shell">
+        <nav class="breadcrumbs" aria-label="Okruszki">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Multimedia Bielon</span>
+        </nav>
+        <p class="eyebrow"><span></span> KOLEKCJA GŁÓWNA</p>
+        <h1 id="media-title">Multimedia <em>Bielon</em></h1>
+        <p class="media-hero__lead">Zdjęcia, grafiki, materiały wideo, gotowe rolki i napisy. Filtruj według rodzaju albo przeglądaj każdy katalog po kolei.</p>
+        <div class="media-hero__meta" aria-label="Zawartość kolekcji">
+          <span class="meta-pill">26 obrazów</span>
+          <span class="meta-pill">5 wideo</span>
+          <span class="meta-pill">6 plików napisów</span>
+          <span class="meta-pill">61,18 MiB</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="media-toolbar" aria-label="Filtry galerii">
+      <div class="shell media-toolbar__inner">
+        <div class="filter-tabs" role="tablist" aria-label="Rodzaj multimediów">
+          <button class="filter-tab" type="button" role="tab" data-filter="all" aria-selected="true">Wszystko <span>37</span></button>
+          <button class="filter-tab" type="button" role="tab" data-filter="obraz" aria-selected="false">Zdjęcia <span>26</span></button>
+          <button class="filter-tab" type="button" role="tab" data-filter="wideo" aria-selected="false">Wideo <span>5</span></button>
+          <button class="filter-tab" type="button" role="tab" data-filter="napisy" aria-selected="false">Napisy <span>6</span></button>
+        </div>
+        <label>
+          <span class="skip-link">Filtruj według katalogu</span>
+          <select class="folder-filter" id="folderFilter" aria-label="Filtruj według katalogu">
+            <option value="all">Wszystkie katalogi</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <section class="shell media-content" id="galeria" aria-label="Galeria multimediów">
+      <div class="media-status" aria-live="polite">
+        <span id="mediaStatus"><strong>37</strong> pozycji</span>
+        <span>Kliknij zdjęcie, aby je powiększyć · filmy odtwarzaj na stronie</span>
+      </div>
+      <div class="media-grid" id="mediaGrid"></div>
+      <noscript><p class="notice">Włącz JavaScript, aby wyświetlić galerię. Pliki pozostają dostępne w katalogu <code>multimedia bielon</code>.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__inner">
+      <a class="brand brand--footer" href="../index.html">
+        <span class="brand__mark" aria-hidden="true">B</span>
+        <span class="brand__text">PORTFOLIO <b>BIELON</b></span>
+      </a>
+      <p>Źródła i sumy kontrolne plików: <a href="manifest.json">manifest.json</a>.</p>
+      <p><a href="../index.html">← Wróć do portfolio</a></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Podgląd zdjęcia">
+    <div class="lightbox__inner">
+      <button class="lightbox__close" type="button" aria-label="Zamknij podgląd">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Poprzednie zdjęcie">←</button>
+      <div class="lightbox__stage"><img id="lightboxImage" src="" alt=""></div>
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Następne zdjęcie">→</button>
+      <div class="lightbox__caption">
+        <div>
+          <h2 id="lightboxTitle"></h2>
+          <p id="lightboxMeta"></p>
+        </div>
+        <a class="lightbox__source" id="lightboxSource" href="#" target="_blank" rel="noopener noreferrer" hidden>Źródło ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="text-dialog" id="subtitleDialog" aria-labelledby="subtitleTitle">
+    <div class="text-dialog__header">
+      <h2 id="subtitleTitle">Podgląd napisów</h2>
+      <button class="text-dialog__close" type="button" aria-label="Zamknij podgląd">×</button>
+    </div>
+    <div class="text-dialog__content"><pre id="subtitleContent"></pre></div>
+  </dialog>
+</body>
+</html>

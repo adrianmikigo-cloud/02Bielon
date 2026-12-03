@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog — Portfolio Bielon</title>
+  <meta name="description" content="Podgląd katalogu, jego podkatalogów i plików w portfolio Bielon.">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e5322d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' font-family='Arial' font-weight='700' fill='white'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="data.js"></script>
+  <script defer src="../assets/catalog.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogContent">Przejdź do zawartości katalogu</a>
+
+  <header class="site-header">
+    <div class="shell site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Portfolio Bielon — strona główna">
+        <span class="brand__mark" aria-hidden="true">B</span>
+        <span class="brand__text">PORTFOLIO <b>BIELON</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Otwórz menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Nawigacja główna">
+        <a href="../index.html">Portfolio</a>
+        <a href="../index.html#katalog">Katalogi</a>
+        <a href="../multimedia%20bielon/index.html">Multimedia</a>
+        <a class="site-nav__cta" href="../index.html#strony">Strony WWW <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalog-hero" aria-labelledby="catalogTitle">
+      <div class="shell">
+        <nav class="breadcrumbs" id="breadcrumbs" aria-label="Okruszki">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Katalog</span>
+        </nav>
+        <p class="eyebrow"><span></span> PODGLĄD KATALOGU</p>
+        <h1 id="catalogTitle">Katalog</h1>
+        <p class="catalog-hero__lead" id="catalogDescription"></p>
+        <div class="catalog-hero__stats" id="catalogStats"></div>
+        <div class="catalog-hero__actions" id="catalogActions"></div>
+      </div>
+    </section>
+
+    <div class="shell catalog-layout">
+      <aside class="catalog-sidebar" aria-label="Nawigacja katalogu">
+        <div class="catalog-sidebar__inner">
+          <h2>W tym katalogu</h2>
+          <nav id="catalogSidebar"></nav>
+        </div>
+      </aside>
+      <div class="catalog-main" id="catalogContent">
+        <section class="catalog-section" id="childrenSection" aria-labelledby="childrenTitle" hidden>
+          <h2 id="childrenTitle">Podkatalogi</h2>
+          <div class="catalog-children" id="catalogChildren"></div>
+        </section>
+        <section class="catalog-section" id="filesSection" aria-labelledby="filesTitle" hidden>
+          <h2 id="filesTitle">Pliki</h2>
+          <div class="file-list" id="catalogFiles"></div>
+        </section>
+        <p class="notice" id="emptyCatalog" hidden>Ten katalog nie zawiera plików ani podkatalogów.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__inner">
+      <a class="brand brand--footer" href="../index.html">
+        <span class="brand__mark" aria-hidden="true">B</span>
+        <span class="brand__text">PORTFOLIO <b>BIELON</b></span>
+      </a>
+      <p>Podgląd wygenerowany z aktualnej struktury repozytorium.</p>
+      <p><a href="../index.html">← Wróć do portfolio</a></p>
+    </div>
+  </footer>
+
+  <dialog class="text-dialog" id="textDialog" aria-labelledby="textDialogTitle">
+    <div class="text-dialog__header">
+      <h2 id="textDialogTitle">Podgląd pliku</h2>
+      <button class="text-dialog__close" type="button" aria-label="Zamknij podgląd">×</button>
+    </div>
+    <div class="text-dialog__content"><pre id="textDialogContent"></pre></div>
+  </dialog>
+</body>
+</html>
