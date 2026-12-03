@@ -85,7 +85,13 @@ TITLES = {
     "Bielon/OPISY": "Instagram — Opisy publikacji (12)",
     "Bielon/RAPORT": "Instagram — Raport końcowy (REPORT.txt)",
     "tiktok-live-downloader": "TikTok LIVE Video Downloader (Windows 10/11 EXE)",
+    "tiktok-live-downloader/build": "Ikony aplikacji Windows (.ico / .png)",
+    "tiktok-live-downloader/resources": "Zasoby binarne (yt-dlp.exe)",
+    "tiktok-live-downloader/scripts": "Skrypty budowania aplikacji",
     "tiktok-live-downloader/src": "Kod źródłowy Electron + TypeScript + FFmpeg",
+    "tiktok-live-downloader/src/main": "Proces główny Electron & silnik FFmpeg/yt-dlp",
+    "tiktok-live-downloader/src/preload": "Bezpieczny most IPC (contextBridge)",
+    "tiktok-live-downloader/src/renderer": "Interfejs użytkownika Chromium (Dark UI)",
     "tiktok-live-downloader/tests": "Testy automatyczne E2E (MP4, HLS, FFmpeg)",
 }
 
@@ -334,7 +340,7 @@ def main() -> None:
             if child.is_file() and not child.name.startswith(".")
         ]
         recursive_files = [p for p in path.rglob("*") if p.is_file()]
-        has_index = (path / "index.html").is_file()
+        has_index = (path / "index.html").is_file() and rel != "tiktok-live-downloader/src/renderer"
         is_media = rel == MEDIA_DIR_NAME or rel.startswith(MEDIA_DIR_NAME + "/")
         kind = "media" if is_media else "website" if has_index else "directory"
         title = TITLES.get(rel) or path.name

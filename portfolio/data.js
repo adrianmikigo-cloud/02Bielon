@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T21:10:13.729735+00:00",
+  "generatedAt": "2026-12-03T21:18:16.428597+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
     "directories": 107,
@@ -29,8 +29,7 @@ window.PORTFOLIO_DATA = {
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
     "FREAK_FIGHT_POLSKA",
-    "tiktok-live-downloader",
-    "tiktok-live-downloader/src/renderer"
+    "tiktok-live-downloader"
   ],
   "mediaFeed": [
     {
@@ -8644,8 +8643,8 @@ window.PORTFOLIO_DATA = {
           "name": "package.json",
           "path": "tiktok-live-downloader/package.json",
           "extension": "json",
-          "size": 2492,
-          "text": "{\n  \"name\": \"tiktok-live-video-downloader\",\n  \"productName\": \"TikTok LIVE Video Downloader\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Aplikacja Windows 10/11 (Electron + TypeScript + FFmpeg) do pobierania i zapisywania publicznych nagrań i transmisji TikTok LIVE w formacie MP4.\",\n  \"author\": \"Bielon Studio\",\n  \"license\": \"MIT\",\n  \"main\": \"dist/main/main.js\",\n  \"scripts\": {\n    \"build:ts\": \"tsc -p tsconfig.json && tsc -p tsconfig.renderer.json && node scripts/copy-assets.mjs\",\n    \"start\": \"npm run build:ts && electron .\",\n    \"test\": \"npm run build:ts && node --test tests/e2e.test.mjs\",\n    \"dist:win\": \"npm run build:ts && electron-builder --win nsis portable --x64\",\n    \"dist:win:nsis\": \"npm run build:ts && electron-builder --win nsis --x64\"\n  },\n  \"dependencies\": {\n    \"ffmpeg-static\": \"^5.2.0\"\n  },\n  \"devDependencies\": {\n    \"@types/node\": \"^22.10.0\",\n    \"electron\": \"^33.2.1\",\n    \"electron-builder\": \"^25.1.8\",\n    \"typescript\": \"^5.7.2\"\n  },\n  \"build\": {\n    \"appId\": \"pl.bielon.tiktoklivedownloader\",\n    \"productName\": \"TikTok LIVE Video Downloader\",\n    \"copyright\": \"Copyright © 2026 Bielon Studio\",\n    \"directories\": {\n      \"buildResources\": \"build\",\n      \"output\": \"release\"\n    },\n    \"files\": [\n      \"dist/**/*\",\n      \"build/icon.png\",\n      \"build/icon.ico\",\n      \"package.json\"\n    ],\n    \"asarUnpack\": [\n      \"**/node_modules/ffmpeg-static/**/*\"\n    ],\n    \"extraResources\": [\n      {\n        \"from\": \"resources/\",\n        \"to\": \"bin\",\n        \"filter\": [\n          \"yt-dlp.exe\",\n          \"yt-dlp\",\n          \"README.txt\"\n        ]\n      }\n    ],\n    \"win\": {\n      \"target\": [\n        {\n          \"target\": \"nsis\",\n          \"arch\": [\n            \"x64\"\n          ]\n        },\n        {\n          \"target\": \"portable\",\n          \"arch\": [\n            \"x64\"\n          ]\n        }\n      ],\n      \"icon\": \"build/icon.ico\",\n      \"artifactName\": \"TikTok-LIVE-Downloader-${target}-${version}-win-x64.${ext}\"\n    },\n    \"nsis\": {\n      \"oneClick\": false,\n      \"perMachine\": false,\n      \"allowToChangeInstallationDirectory\": true,\n      \"createDesktopShortcut\": true,\n      \"createStartMenuShortcut\": true,\n      \"shortcutName\": \"TikTok LIVE Video Downloader\",\n      \"installerIcon\": \"build/icon.ico\",\n      \"uninstallerIcon\": \"build/icon.ico\",\n      \"installerLanguages\": [\n        \"pl_PL\",\n        \"en_US\"\n      ],\n      \"language\": \"1045\"\n    },\n    \"portable\": {\n      \"artifactName\": \"TikTok-LIVE-Downloader-Portable-${version}-win-x64.exe\"\n    }\n  }\n}\n"
+          "size": 2456,
+          "text": "{\n  \"name\": \"tiktok-live-video-downloader\",\n  \"productName\": \"TikTok LIVE Video Downloader\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Aplikacja Windows 10/11 (Electron + TypeScript + FFmpeg) do pobierania i zapisywania publicznych nagrań i transmisji TikTok LIVE w formacie MP4.\",\n  \"author\": \"Bielon Studio\",\n  \"license\": \"MIT\",\n  \"main\": \"dist/main/main.js\",\n  \"scripts\": {\n    \"build:ts\": \"tsc -p tsconfig.json && tsc -p tsconfig.renderer.json && node scripts/copy-assets.mjs\",\n    \"start\": \"npm run build:ts && electron .\",\n    \"test\": \"npm run build:ts && node --test tests/e2e.test.mjs\",\n    \"dist:win\": \"npm run build:ts && electron-builder --win nsis portable --x64\",\n    \"dist:win:nsis\": \"npm run build:ts && electron-builder --win nsis --x64\"\n  },\n  \"dependencies\": {\n    \"ffmpeg-static\": \"^5.2.0\"\n  },\n  \"devDependencies\": {\n    \"@types/node\": \"^22.10.0\",\n    \"electron\": \"^33.2.1\",\n    \"electron-builder\": \"^25.1.8\",\n    \"typescript\": \"^5.7.2\"\n  },\n  \"build\": {\n    \"appId\": \"pl.bielon.tiktoklivedownloader\",\n    \"productName\": \"TikTok LIVE Video Downloader\",\n    \"copyright\": \"Copyright © 2026 Bielon Studio\",\n    \"directories\": {\n      \"buildResources\": \"build\",\n      \"output\": \"release\"\n    },\n    \"files\": [\n      \"dist/**/*\",\n      \"build/icon.png\",\n      \"build/icon.ico\",\n      \"package.json\"\n    ],\n    \"asarUnpack\": [\n      \"**/node_modules/ffmpeg-static/**/*\"\n    ],\n    \"extraResources\": [\n      {\n        \"from\": \"resources/\",\n        \"to\": \"bin\",\n        \"filter\": [\n          \"yt-dlp.exe\",\n          \"yt-dlp\",\n          \"README.txt\"\n        ]\n      }\n    ],\n    \"win\": {\n      \"target\": [\n        {\n          \"target\": \"nsis\",\n          \"arch\": [\n            \"x64\"\n          ]\n        },\n        {\n          \"target\": \"portable\",\n          \"arch\": [\n            \"x64\"\n          ]\n        }\n      ],\n      \"icon\": \"build/icon.ico\",\n      \"signAndEditExecutable\": false\n    },\n    \"nsis\": {\n      \"oneClick\": false,\n      \"perMachine\": false,\n      \"allowToChangeInstallationDirectory\": true,\n      \"createDesktopShortcut\": true,\n      \"createStartMenuShortcut\": true,\n      \"shortcutName\": \"TikTok LIVE Video Downloader\",\n      \"installerIcon\": \"build/icon.ico\",\n      \"uninstallerIcon\": \"build/icon.ico\",\n      \"language\": \"1045\",\n      \"artifactName\": \"TikTok-LIVE-Downloader-nsis-${version}-win-x64.${ext}\"\n    },\n    \"portable\": {\n      \"artifactName\": \"TikTok-LIVE-Downloader-Portable-${version}-win-x64.${ext}\"\n    }\n  }\n}\n"
         },
         {
           "name": "README.md",
@@ -12081,7 +12080,7 @@ window.PORTFOLIO_DATA = {
     {
       "path": "tiktok-live-downloader/build",
       "name": "build",
-      "title": "build",
+      "title": "Ikony aplikacji Windows (.ico / .png)",
       "description": "Katalog build: 2 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
@@ -12108,7 +12107,7 @@ window.PORTFOLIO_DATA = {
     {
       "path": "tiktok-live-downloader/resources",
       "name": "resources",
-      "title": "resources",
+      "title": "Zasoby binarne (yt-dlp.exe)",
       "description": "Katalog resources: 1 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
@@ -12130,7 +12129,7 @@ window.PORTFOLIO_DATA = {
     {
       "path": "tiktok-live-downloader/scripts",
       "name": "scripts",
-      "title": "scripts",
+      "title": "Skrypty budowania aplikacji",
       "description": "Katalog scripts: 1 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
@@ -12550,7 +12549,7 @@ window.PORTFOLIO_DATA = {
     {
       "path": "tiktok-live-downloader/src/main",
       "name": "main",
-      "title": "main",
+      "title": "Proces główny Electron & silnik FFmpeg/yt-dlp",
       "description": "Katalog main: 6 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
@@ -12601,7 +12600,7 @@ window.PORTFOLIO_DATA = {
     {
       "path": "tiktok-live-downloader/src/preload",
       "name": "preload",
-      "title": "preload",
+      "title": "Bezpieczny most IPC (contextBridge)",
       "description": "Katalog preload: 1 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
@@ -12622,10 +12621,10 @@ window.PORTFOLIO_DATA = {
     {
       "path": "tiktok-live-downloader/src/renderer",
       "name": "renderer",
-      "title": "renderer",
+      "title": "Interfejs użytkownika Chromium (Dark UI)",
       "description": "Katalog renderer: 3 plików i 0 podkatalogów.",
-      "kind": "website",
-      "hasIndex": true,
+      "kind": "directory",
+      "hasIndex": false,
       "parent": "tiktok-live-downloader/src",
       "directories": [],
       "files": [
