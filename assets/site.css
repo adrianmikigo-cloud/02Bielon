@@ -485,3 +485,18 @@ button { color: inherit; }
 @media (max-width: 560px) {
   .file-preview { margin-left: 0; }
 }
+
+/* Promo materials — Character Studio landing */
+.promo-section { padding: 8px 0 46px; }
+.promo-section__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
+.promo-section__head h2 { margin: 6px 0 8px; font-size: clamp(24px, 3vw, 38px); }
+.promo-section__head p:not(.eyebrow) { max-width: 62ch; margin: 0; color: var(--muted, #9a9893); font-size: 13px; line-height: 1.65; }
+.promo-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.promo-tile { position: relative; display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #101116; text-decoration: none; color: inherit; }
+.promo-tile img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; transition: transform .4s ease; }
+.promo-tile:hover img, .promo-tile:focus-visible img { transform: scale(1.04); }
+.promo-tile__label { position: absolute; inset: auto 0 0; display: flex; flex-direction: column; gap: 2px; padding: 28px 12px 11px; background: linear-gradient(transparent, #0a0b0fe6 62%); color: #b9b7b2; font-size: 9px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.promo-tile__label strong { color: #f5f0e8; font-size: 12px; font-weight: 600; letter-spacing: .01em; text-transform: none; }
+.promo-note { margin: 16px 0 0; color: #77757f; font-size: 11px; }
+@media (max-width: 1000px) { .promo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .promo-section__head { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 620px) { .promo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

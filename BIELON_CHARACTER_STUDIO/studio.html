@@ -48,7 +48,8 @@
         <button type="button" data-view="outfits" aria-pressed="false"><span>05</span>Ubrania i dodatki</button>
         <button type="button" data-view="concepts" aria-pressed="false"><span>06</span>Biblioteka koncepcji</button>
         <button type="button" data-view="promos" aria-pressed="false"><span>07</span>Intro i promo</button>
-        <button type="button" data-view="projects" aria-pressed="false"><span>08</span>Projekty i eksport</button>
+        <button type="button" data-view="artworks" aria-pressed="false"><span>08</span>Plakaty i tapety</button>
+        <button type="button" data-view="projects" aria-pressed="false"><span>09</span>Projekty i eksport</button>
       </nav>
       <button class="reference-card" id="openReferences" type="button">
         <img src="08_PREVIEW/studio-assets/cutouts/01_front_full_body_everyday.png" alt="" width="70" height="120">
@@ -159,11 +160,15 @@
       <section class="studio-view" data-view-panel="outfits" aria-label="Ubrania i dodatki" hidden>
         <div class="identity-notice"><strong>Identity lock aktywny</strong><span>Strój zmienia wyłącznie warstwę garderoby. Twarz, zarost, proporcje, tatuaże i znaki szczególne pozostają z referencji.</span></div>
         <div class="library-grid library-grid--outfits" id="outfitGrid"></div>
+        <div class="section-block">
+          <div class="section-block__heading"><div><p class="studio-kicker">PRZYKŁADOWE DANE</p><h2>Gotowe stylizacje</h2></div><span>12 looków · jednym kliknięciem</span></div>
+          <div class="library-grid library-grid--looks" id="lookGrid"></div>
+        </div>
       </section>
 
       <section class="studio-view" data-view-panel="concepts" aria-label="Biblioteka gotowych koncepcji" hidden>
         <div class="library-toolbar">
-          <label class="search-field"><span class="sr-only">Szukaj koncepcji</span><input id="conceptSearch" type="search" placeholder="Szukaj wśród 58 koncepcji…"></label>
+          <label class="search-field"><span class="sr-only">Szukaj koncepcji</span><input id="conceptSearch" type="search" placeholder="Szukaj wśród 80 koncepcji…"></label>
           <button class="studio-button" id="favoritesOnly" type="button" aria-pressed="false">★ Ulubione</button>
           <div class="filter-chips" id="conceptFilters"></div>
         </div>
@@ -174,6 +179,15 @@
       <section class="studio-view" data-view-panel="promos" aria-label="Animowane intro i sceny promocyjne" hidden>
         <div class="identity-notice"><strong>Szablony są edytowalne</strong><span>Każdy format ustawia scenę, sekwencję, kamerę, czas i proporcje. Możesz odtworzyć animatic, wyeksportować WebM albo wygenerować prompt AI.</span></div>
         <div class="library-grid library-grid--promos" id="promoGrid"></div>
+      </section>
+
+      <section class="studio-view" data-view-panel="artworks" aria-label="Plakaty, tapety i lookbook" hidden>
+        <div class="identity-notice"><strong>Gotowe materiały promocyjne</strong><span>Osobne pliki high-res z referencyjną postacią. Tapety, plakaty i lookbook możesz pobrać, otworzyć albo wczytać jako konfigurację kreatora.</span></div>
+        <div class="library-toolbar">
+          <div class="filter-chips" id="artworkFilters"></div>
+          <span class="library-status" id="artworkStatus"></span>
+        </div>
+        <div class="library-grid library-grid--artworks" id="artworkGrid"></div>
       </section>
 
       <section class="studio-view" data-view-panel="projects" aria-label="Projekty, historia i eksport" hidden>
@@ -197,7 +211,7 @@
       <label class="field"><span>Model docelowy</span><select id="modelSelect"></select></label>
       <p class="field-note" id="modelNote"></p>
       <div class="field-row">
-        <label class="field"><span>Format</span><select id="ratioSelect"><option>16:9</option><option>9:16</option><option>1:1</option><option>4:5</option></select></label>
+        <label class="field"><span>Format</span><select id="ratioSelect"><option>16:9</option><option>9:16</option><option>1:1</option><option>4:5</option><option>2:3</option></select></label>
         <label class="field"><span>Czas (s)</span><input id="durationInput" type="number" min="2" max="20" step="1" value="6"></label>
       </div>
       <div class="inspector-selection" id="inspectorSelection"></div>
