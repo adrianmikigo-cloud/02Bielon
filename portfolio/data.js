@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T11:32:05.071798+00:00",
+  "generatedAt": "2026-12-03T14:52:28.429547+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
     "directories": 67,
@@ -13,7 +13,9 @@ window.PORTFOLIO_DATA = {
     "multimedia bielon",
     "skills"
   ],
-  "websites": [],
+  "websites": [
+    "multimedia bielon"
+  ],
   "directories": [
     {
       "path": "multimedia bielon",
