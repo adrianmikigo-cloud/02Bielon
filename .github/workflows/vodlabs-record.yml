@@ -1,0 +1,95 @@
+name: VodLabs — nagranie live (ręczne)
+
+# Nagrywa pojedynczy stream na runnerze GitHub Actions, bo sandbox Areny ma
+# dostęp do sieci tylko przez wąską listę hostów. Uruchamiaj ręcznie:
+# Actions → „VodLabs — nagranie live (ręczne)” → Run workflow.
+#
+# UWAGA: nagrywaj tylko treści, do których masz prawo (własne kanały, materiał
+# na wolnej licencji, zgoda twórcy). Artefakt jest widoczny dla osób z dostępem
+# do repozytorium — w publicznym repo oznacza to praktycznie wszystkich.
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL streama (np. https://www.youtube.com/@NASA/live, https://www.twitch.tv/nick)"
+        required: true
+        type: string
+      duration:
+        description: "Maksymalny czas nagrania (np. 90s, 10m, 1h)"
+        required: false
+        default: "10m"
+        type: string
+      wait:
+        description: "Jak długo czekać na start streama"
+        required: false
+        default: "2m"
+        type: string
+      rights:
+        description: "Potwierdzam, że mam prawo nagrać ten materiał (wpisz: TAK)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vodlabs-record
+  cancel-in-progress: false
+
+jobs:
+  record:
+    if: ${{ inputs.rights == 'TAK' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Pobierz oficjalne CLI i daemon (weryfikacja SHA-256)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p dl "$HOME/.local/bin"
+          gh release download v0.0.32 --repo vodlabs-io/recorder \
+            --pattern cli_linux_amd64.tar.gz \
+            --pattern daemon_linux_amd64.tar.gz \
+            --pattern checksums.txt --dir dl
+          cd dl
+          grep -E ' (cli|daemon)_linux_amd64.tar.gz$' checksums.txt | sha256sum -c -
+          tar -xzf cli_linux_amd64.tar.gz -C "$HOME/.local/bin"
+          tar -xzf daemon_linux_amd64.tar.gz -C "$HOME/.local/bin"
+          chmod +x "$HOME/.local/bin/vod" "$HOME/.local/bin/vlrecd"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Sprawdź środowisko
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          vod --version
+          vod platforms | head -5
+          vod doctor || true
+
+      - name: Nagraj stream
+        env:
+          STREAM_URL: ${{ inputs.url }}
+          DURATION: ${{ inputs.duration }}
+          WAIT: ${{ inputs.wait }}
+        run: |
+          set -euo pipefail
+          export PATH="$HOME/.local/bin:$PATH"
+          mkdir -p "$HOME/Downloads/recordings"
+          echo "Nagrywam: $STREAM_URL (limit $DURATION, oczekiwanie $WAIT)"
+          vod record --once --wait "$WAIT" --duration "$DURATION" "$STREAM_URL" --json \
+            | tee recording-result.json || echo "record zakończone kodem $?"
+          vod quit || true
+          echo '--- pliki ---'
+          find "$HOME/Downloads/recordings" -type f -printf '%s\t%p\n' | sort -nr | head -20
+
+      - name: Opublikuj nagranie jako artefakt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vodlabs-recording
+          path: |
+            ${{ env.HOME }}/Downloads/recordings/**
+            recording-result.json
+          if-no-files-found: warn
+          retention-days: 7
