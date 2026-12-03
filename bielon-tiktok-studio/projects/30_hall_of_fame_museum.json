@@ -1,0 +1,95 @@
+{
+  "id": "30_hall_of_fame_museum",
+  "title": "EXTRA #20: MUZEUM #30",
+  "subtitle": "Finał #30: Luksusowa Galeria Sław ze złotymi ramami i tabliczkami! (92 BPM)",
+  "style": "Seria 5 EXTRA — Hall of Fame Museum Finale",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 23.0,
+  "bpm": 92.0,
+  "audio_style": "museum_symphony",
+  "export_file": "exports/30_HALL_OF_FAME_MUSEUM.mp4",
+  "cover_file": "exports/30_HALL_OF_FAME_MUSEUM_cover.jpg",
+  "audio_file": "audio_mixes/30_hall_of_fame_museum.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–4.6s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Złota rzeźbiona rama muzealna + reflektor + mosiężna tabliczka",
+      "text": "DZIEŁO #1: SPOJRZENIE • KOLEKCJA PRIME"
+    },
+    {
+      "time": "4.6–9.2s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Obraz #2 w świetle galerii sztuki",
+      "text": "DZIEŁO #2: TRYB BESTII • OKTAGON 2026"
+    },
+    {
+      "time": "9.2–13.8s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Obraz #3 w złotej oprawie",
+      "text": "DZIEŁO #3: KRÓL SHOW"
+    },
+    {
+      "time": "13.8–18.2s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Bezcenny eksponat 1 of 1 w złotej ramie",
+      "text": "DZIEŁO #4: ZWYCIĘZCA • 1 OF 1"
+    },
+    {
+      "time": "18.2–23.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Wejście w obraz + deszcz konfetti + złoty finał #30",
+      "text": "HALL OF FAME • LUKAS BIELON EDYCJA #30"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.82
+    },
+    {
+      "time_s": 4.6,
+      "sfx": "whoosh",
+      "gain": 0.8
+    },
+    {
+      "time_s": 9.2,
+      "sfx": "whoosh",
+      "gain": 0.8
+    },
+    {
+      "time_s": 13.8,
+      "sfx": "sparkle",
+      "gain": 0.88
+    },
+    {
+      "time_s": 18.2,
+      "sfx": "impact-bass-1",
+      "gain": 0.96
+    },
+    {
+      "time_s": 18.5,
+      "sfx": "chime",
+      "gain": 0.92
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "23_passport_vip_control",
+  "title": "EXTRA #13: PASZPORT VIP",
+  "subtitle": "Paszport Mistrza z giloszem + przybijane pieczęcie celne VIP! (118 BPM)",
+  "style": "Seria 4 EXTRA — VIP Champion Passport",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 118.0,
+  "audio_style": "vip_lounge",
+  "export_file": "exports/23_PASSPORT_VIP_CONTROL.mp4",
+  "cover_file": "exports/23_PASSPORT_VIP_CONTROL_cover.jpg",
+  "audio_file": "audio_mixes/23_passport_vip_control.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–4.5s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Strona paszportu z kodem MRZ + czerwona pieczęć MAIN EVENT",
+      "text": "PASZPORT MISTRZA • STREFA: OKTAGON VIP"
+    },
+    {
+      "time": "4.5–9.0s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Granatowa pieczęć TRYB BESTII wbita w wizę",
+      "text": "STREFA WALKI • TRYB BESTII"
+    },
+    {
+      "time": "9.0–13.5s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Zielona pieczęć KRÓL SHOW",
+      "text": "CAŁA HALA VIP • KRÓL SHOW"
+    },
+    {
+      "time": "13.5–17.8s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Pieczęć ZATWIERDZONO! na wizie Hall of Fame",
+      "text": "HALL OF FAME • ZATWIERDZONO!"
+    },
+    {
+      "time": "17.8–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Pełnoekranowa celebracja + konfetti",
+      "text": "WIZA DO ZWYCIĘSTWA • LUKAS BIELON"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.35,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 4.5,
+      "sfx": "whoosh",
+      "gain": 0.8
+    },
+    {
+      "time_s": 4.85,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 9.0,
+      "sfx": "whoosh",
+      "gain": 0.8
+    },
+    {
+      "time_s": 9.35,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 13.5,
+      "sfx": "whoosh",
+      "gain": 0.8
+    },
+    {
+      "time_s": 13.85,
+      "sfx": "impact-bass-2",
+      "gain": 0.98
+    },
+    {
+      "time_s": 17.8,
+      "sfx": "chime",
+      "gain": 0.9
+    }
+  ]
+}

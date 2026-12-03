@@ -1,5 +1,5 @@
 window.BIELON_CHARACTER_MEDIA = {
-  "generatedAt": "2026-12-03T18:59:04.735939+00:00",
+  "generatedAt": "2026-12-03T19:10:25.908039+00:00",
   "items": [
     {
       "path": "BIELON_CHARACTER_STUDIO/01_CHARACTER_SHEET/01_front_full_body_everyday.png",

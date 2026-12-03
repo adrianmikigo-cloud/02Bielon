@@ -1,6 +1,6 @@
-# BIELON MMA — TikTok & Reels Entertainment Studio (20 Montaży 9:16)
+# BIELON MMA — TikTok & Reels Entertainment Studio (30 Montaży 9:16)
 
-Kompletny pakiet **20 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.
+Kompletny pakiet **30 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.
 
 Podgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.html`.
 
@@ -51,6 +51,23 @@ Podgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.
 | **18** | `18_CCTV_ARENA_BREACH.mp4` | **Kamery Ochrony Hali (`CAM-01..04`)** — 4-kanałowy podgląd CCTV w noktowizji, alarm ochrony, śledzenie celu w szatni i tunelu, utrata sygnału i pełnokolorowy D&B drop! | 22.0 s | 164 BPM | 5.8 MB |
 | **19** | `19_CASINO_JACKPOT_777.mp4` | **Jednoręki Bandyta `777 BIELON CASINO`** — 3 wirujące bębny automatu Vegas ze zdjęciami Bielona blokujące się na **7-7-7 MEGA JACKPOT!!** z deszczem złotych monet 3D! | 22.0 s | 128 BPM | 7.2 MB |
 | **20** | `20_NEWSPAPER_FRONT_PAGE.mp4` | **Gazeta Dnia „PRZEGLĄD KLATKI”** — wirujące pierwsze strony prasy z sensacyjnymi nagłówkami, z których czarno-białe zdjęcia ożywają w pełny kolor i wyskakują na cały ekran! | 22.0 s | 124 BPM | 7.0 MB |
+
+---
+
+## 🚀 Seria 4 & 5 — NOWA 10-TKA EXTRA #11–20 (21–30)
+
+| # | Plik wideo (`exports/`) | Koncept & Efekt „WOW” | Czas | BPM | Rozmiar |
+|---|---|---|---|---|---|
+| **21** | `21_TINDER_MATCH_MMA.mp4` | **Apka `FIGHTMATCH`** — swipe w lewo na „spokojny wieczór” i „lekki sparing” → niebieski **SUPER LIKE** na Lukasa → **`IT'S A FIGHT!!`** | 22.0 s | 126 BPM | 4.4 MB |
+| **22** | `22_WINDOWS_XP_BSOD_CRASH.mp4` | **Blue Screen Systemu `BIELON.EXE`** — przeciążenie charyzmą → klasyczny **BSOD 0–100%** (`BIELON_TOO_STRONG_ERROR`) → brutalny reboot w trybie bestii! | 22.0 s | 138 BPM | 5.6 MB |
+| **23** | `23_PASSPORT_VIP_CONTROL.mp4` | **Paszport Mistrza VIP** — oficjalny paszport z giloszem, kodem MRZ i przybijanymi pieczęciami celnymi (`MAIN EVENT`, `TRYB BESTII`, `ZATWIERDZONO!`) | 22.0 s | 118 BPM | 2.3 MB |
+| **24** | `24_GTA_MISSION_PASSED.mp4` | **GTA: `MISJA ZALICZONA! +RESPECT`** — malarski filtr plakatu GTA, licznik `$999 999` i 5 złotych gwiazdek poszukiwań! | 22.0 s | 96 BPM | 4.6 MB |
+| **25** | `25_POLAROID_PHOTO_DROP.mp4` | **Spadające Polaroidy 3D** — instant Polaroidy spadają na stół i wywołują się chemicznie z ciemnej kliszy w żywy kolor! | 22.0 s | 108 BPM | 3.2 MB |
+| **26** | `26_XRAY_THERMAL_PREDATOR.mp4` | **Termowizja Predatora (FLIR `999°C`)** — podczerwień FLIR Inferno, skala temperatur i alarm przegrzania czujnika! | 22.0 s | 134 BPM | 7.2 MB |
+| **27** | `27_TIKTOK_LIVE_GIFTS_STORM.mp4` | **Burza Prezentów TikTok LIVE (`99.9K`)** — licznik widzów, czat fanów, latające serduszka i banery `RÓŻA x99`, `ZŁOTY LEW x10`, `KORONA MISTRZA x50`, `GALAKTYKA x999`! | 22.0 s | 132 BPM | 6.8 MB |
+| **28** | `28_WEATHER_STORM_ALERT.mp4` | **Alert Pogodowy RCB: `HURAGAN BIELON`** — studio burzowe z wirującym radarem, deszczem, piorunami i siłą uderzenia `420 KM/H`! | 22.0 s | 140 BPM | 7.2 MB |
+| **29** | `29_MATRIX_CODE_BULLET.mp4` | **Kod Matrixa: `WYBRANIEC`** — zielony deszcz kodu, wybór czerwonej pigułki i fala uderzeniowa rozrywająca kod w żywy kolor! | 22.0 s | 144 BPM | 7.1 MB |
+| **30** | `30_HALL_OF_FAME_MUSEUM.mp4` | **Galeria Sław 3D: `MUZEUM LEGENDY #30`** — luksusowe złote ramy muzealne z reflektorami i mosiężnymi tabliczkami + finał Hall of Fame! | 23.0 s | 92 BPM | 3.0 MB |
 
 ---
 

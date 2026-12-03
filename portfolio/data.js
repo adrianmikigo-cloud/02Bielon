@@ -1,16 +1,16 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T18:59:04.735939+00:00",
+  "generatedAt": "2026-12-03T19:10:25.908039+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 83,
+    "directories": 79,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
     "mediaSubtitles": 6,
-    "feedItems": 118,
-    "feedImages": 67,
-    "feedVideos": 25,
-    "feedAudio": 20,
+    "feedItems": 148,
+    "feedImages": 77,
+    "feedVideos": 35,
+    "feedAudio": 30,
     "feedSubtitles": 6,
     "skills": 77
   },
@@ -1353,6 +1353,176 @@ window.PORTFOLIO_DATA = {
       "position": 78
     },
     {
+      "path": "bielon-tiktok-studio/audio_mixes/21_tinder_match_mma.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Tinder match mma",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 79
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/22_windows_xp_bsod_crash.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Windows xp bsod crash",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 80
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/23_passport_vip_control.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Passport vip control",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 81
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/24_gta_mission_passed.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Gta mission passed",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 82
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/25_polaroid_photo_drop.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Polaroid photo drop",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 83
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/26_xray_thermal_predator.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Xray thermal predator",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 84
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/27_tiktok_live_gifts_storm.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Tiktok live gifts storm",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 85
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/28_weather_storm_alert.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Weather storm alert",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 86
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/29_matrix_code_bullet.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Matrix code bullet",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 529388,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 87
+    },
+    {
+      "path": "bielon-tiktok-studio/audio_mixes/30_hall_of_fame_museum.mp3",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "audio_mixes",
+      "category": "audio_mixes",
+      "categoryLabel": "",
+      "title": "Hall of fame museum",
+      "type": "audio",
+      "extension": "mp3",
+      "size": 553580,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 88
+    },
+    {
       "path": "bielon-tiktok-studio/exports/01_BIELON_MMA_TRAILER.mp4",
       "root": "bielon-tiktok-studio",
       "collection": "BIELON MMA — TikTok Studio",
@@ -1367,7 +1537,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 79
+      "position": 89
     },
     {
       "path": "bielon-tiktok-studio/exports/01_BIELON_MMA_TRAILER_cover.jpg",
@@ -1384,7 +1554,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 80
+      "position": 90
     },
     {
       "path": "bielon-tiktok-studio/exports/02_BIELON_MEME_HUMOR.mp4",
@@ -1401,7 +1571,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 81
+      "position": 91
     },
     {
       "path": "bielon-tiktok-studio/exports/02_BIELON_MEME_HUMOR_cover.jpg",
@@ -1418,7 +1588,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 82
+      "position": 92
     },
     {
       "path": "bielon-tiktok-studio/exports/03_LUKAS_BIELON_TIKTOK.mp4",
@@ -1435,7 +1605,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 83
+      "position": 93
     },
     {
       "path": "bielon-tiktok-studio/exports/03_LUKAS_BIELON_TIKTOK_cover.jpg",
@@ -1452,7 +1622,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 84
+      "position": 94
     },
     {
       "path": "bielon-tiktok-studio/exports/04_BIELON_SHOW_TV.mp4",
@@ -1469,7 +1639,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 85
+      "position": 95
     },
     {
       "path": "bielon-tiktok-studio/exports/04_BIELON_SHOW_TV_cover.jpg",
@@ -1486,7 +1656,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 86
+      "position": 96
     },
     {
       "path": "bielon-tiktok-studio/exports/05_CRAZY_MMA_EDIT.mp4",
@@ -1503,7 +1673,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 87
+      "position": 97
     },
     {
       "path": "bielon-tiktok-studio/exports/05_CRAZY_MMA_EDIT_cover.jpg",
@@ -1520,7 +1690,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 88
+      "position": 98
     },
     {
       "path": "bielon-tiktok-studio/exports/06_RETRO_VHS_90S.mp4",
@@ -1537,7 +1707,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 89
+      "position": 99
     },
     {
       "path": "bielon-tiktok-studio/exports/06_RETRO_VHS_90S_cover.jpg",
@@ -1554,7 +1724,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 90
+      "position": 100
     },
     {
       "path": "bielon-tiktok-studio/exports/07_COMIC_BOOK_HERO.mp4",
@@ -1571,7 +1741,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 91
+      "position": 101
     },
     {
       "path": "bielon-tiktok-studio/exports/07_COMIC_BOOK_HERO_cover.jpg",
@@ -1588,7 +1758,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 92
+      "position": 102
     },
     {
       "path": "bielon-tiktok-studio/exports/08_GAME_FIGHTER_SELECT.mp4",
@@ -1605,7 +1775,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 93
+      "position": 103
     },
     {
       "path": "bielon-tiktok-studio/exports/08_GAME_FIGHTER_SELECT_cover.jpg",
@@ -1622,7 +1792,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 94
+      "position": 104
     },
     {
       "path": "bielon-tiktok-studio/exports/09_CYBERPUNK_HOLOGRAM.mp4",
@@ -1639,7 +1809,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 95
+      "position": 105
     },
     {
       "path": "bielon-tiktok-studio/exports/09_CYBERPUNK_HOLOGRAM_cover.jpg",
@@ -1656,7 +1826,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 96
+      "position": 106
     },
     {
       "path": "bielon-tiktok-studio/exports/10_SLOWMO_EPIC_CHAMPION.mp4",
@@ -1673,7 +1843,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 97
+      "position": 107
     },
     {
       "path": "bielon-tiktok-studio/exports/10_SLOWMO_EPIC_CHAMPION_cover.jpg",
@@ -1690,7 +1860,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 98
+      "position": 108
     },
     {
       "path": "bielon-tiktok-studio/exports/11_EXTRA_MAGAZINE_3D_COVER.mp4",
@@ -1707,7 +1877,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 99
+      "position": 109
     },
     {
       "path": "bielon-tiktok-studio/exports/11_EXTRA_MAGAZINE_3D_COVER_cover.jpg",
@@ -1724,7 +1894,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 100
+      "position": 110
     },
     {
       "path": "bielon-tiktok-studio/exports/12_EXTRA_TIKTOK_POV_CHAT.mp4",
@@ -1741,7 +1911,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 101
+      "position": 111
     },
     {
       "path": "bielon-tiktok-studio/exports/12_EXTRA_TIKTOK_POV_CHAT_cover.jpg",
@@ -1758,7 +1928,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 102
+      "position": 112
     },
     {
       "path": "bielon-tiktok-studio/exports/13_EXTRA_WANTED_BOUNTY.mp4",
@@ -1775,7 +1945,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 103
+      "position": 113
     },
     {
       "path": "bielon-tiktok-studio/exports/13_EXTRA_WANTED_BOUNTY_cover.jpg",
@@ -1792,7 +1962,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 104
+      "position": 114
     },
     {
       "path": "bielon-tiktok-studio/exports/14_EXTRA_SPOTIFY_VINYL.mp4",
@@ -1809,7 +1979,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 105
+      "position": 115
     },
     {
       "path": "bielon-tiktok-studio/exports/14_EXTRA_SPOTIFY_VINYL_cover.jpg",
@@ -1826,7 +1996,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 106
+      "position": 116
     },
     {
       "path": "bielon-tiktok-studio/exports/15_EXTRA_MULTIVERSE_PORTAL.mp4",
@@ -1843,7 +2013,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 107
+      "position": 117
     },
     {
       "path": "bielon-tiktok-studio/exports/15_EXTRA_MULTIVERSE_PORTAL_cover.jpg",
@@ -1860,7 +2030,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 108
+      "position": 118
     },
     {
       "path": "bielon-tiktok-studio/exports/16_FIFA_ULTIMATE_CARD.mp4",
@@ -1877,7 +2047,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 109
+      "position": 119
     },
     {
       "path": "bielon-tiktok-studio/exports/16_FIFA_ULTIMATE_CARD_cover.jpg",
@@ -1894,7 +2064,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 110
+      "position": 120
     },
     {
       "path": "bielon-tiktok-studio/exports/17_NETFLIX_DOCU_TRAILER.mp4",
@@ -1911,7 +2081,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 111
+      "position": 121
     },
     {
       "path": "bielon-tiktok-studio/exports/17_NETFLIX_DOCU_TRAILER_cover.jpg",
@@ -1928,7 +2098,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 112
+      "position": 122
     },
     {
       "path": "bielon-tiktok-studio/exports/18_CCTV_ARENA_BREACH.mp4",
@@ -1945,7 +2115,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 113
+      "position": 123
     },
     {
       "path": "bielon-tiktok-studio/exports/18_CCTV_ARENA_BREACH_cover.jpg",
@@ -1962,7 +2132,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 114
+      "position": 124
     },
     {
       "path": "bielon-tiktok-studio/exports/19_CASINO_JACKPOT_777.mp4",
@@ -1979,7 +2149,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 115
+      "position": 125
     },
     {
       "path": "bielon-tiktok-studio/exports/19_CASINO_JACKPOT_777_cover.jpg",
@@ -1996,7 +2166,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 116
+      "position": 126
     },
     {
       "path": "bielon-tiktok-studio/exports/20_NEWSPAPER_FRONT_PAGE.mp4",
@@ -2013,7 +2183,7 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 117
+      "position": 127
     },
     {
       "path": "bielon-tiktok-studio/exports/20_NEWSPAPER_FRONT_PAGE_cover.jpg",
@@ -2030,7 +2200,347 @@ window.PORTFOLIO_DATA = {
       "height": null,
       "duration": null,
       "source": "",
-      "position": 118
+      "position": 128
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/21_TINDER_MATCH_MMA.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "TINDER MATCH MMA",
+      "type": "video",
+      "extension": "mp4",
+      "size": 4575990,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 129
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/21_TINDER_MATCH_MMA_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "TINDER MATCH MMA cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 250338,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 130
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/22_WINDOWS_XP_BSOD_CRASH.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "WINDOWS XP BSOD CRASH",
+      "type": "video",
+      "extension": "mp4",
+      "size": 5855486,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 131
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/22_WINDOWS_XP_BSOD_CRASH_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "WINDOWS XP BSOD CRASH cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 184992,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 132
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/23_PASSPORT_VIP_CONTROL.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "PASSPORT VIP CONTROL",
+      "type": "video",
+      "extension": "mp4",
+      "size": 2311395,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 133
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/23_PASSPORT_VIP_CONTROL_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "PASSPORT VIP CONTROL cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 288974,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 134
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/24_GTA_MISSION_PASSED.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "GTA MISSION PASSED",
+      "type": "video",
+      "extension": "mp4",
+      "size": 4771915,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 135
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/24_GTA_MISSION_PASSED_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "GTA MISSION PASSED cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 278537,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 136
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/25_POLAROID_PHOTO_DROP.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "POLAROID PHOTO DROP",
+      "type": "video",
+      "extension": "mp4",
+      "size": 3269591,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 137
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/25_POLAROID_PHOTO_DROP_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "POLAROID PHOTO DROP cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 213614,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 138
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/26_XRAY_THERMAL_PREDATOR.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "XRAY THERMAL PREDATOR",
+      "type": "video",
+      "extension": "mp4",
+      "size": 7539305,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 139
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/26_XRAY_THERMAL_PREDATOR_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "XRAY THERMAL PREDATOR cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 619114,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 140
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/27_TIKTOK_LIVE_GIFTS_STORM.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "TIKTOK LIVE GIFTS STORM",
+      "type": "video",
+      "extension": "mp4",
+      "size": 7053279,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 141
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/27_TIKTOK_LIVE_GIFTS_STORM_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "TIKTOK LIVE GIFTS STORM cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 315849,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 142
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/28_WEATHER_STORM_ALERT.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "WEATHER STORM ALERT",
+      "type": "video",
+      "extension": "mp4",
+      "size": 7497431,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 143
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/28_WEATHER_STORM_ALERT_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "WEATHER STORM ALERT cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 369011,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 144
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/29_MATRIX_CODE_BULLET.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "MATRIX CODE BULLET",
+      "type": "video",
+      "extension": "mp4",
+      "size": 7341557,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 145
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/29_MATRIX_CODE_BULLET_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "MATRIX CODE BULLET cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 340606,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 146
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/30_HALL_OF_FAME_MUSEUM.mp4",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "HALL OF FAME MUSEUM",
+      "type": "video",
+      "extension": "mp4",
+      "size": 3120301,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 147
+    },
+    {
+      "path": "bielon-tiktok-studio/exports/30_HALL_OF_FAME_MUSEUM_cover.jpg",
+      "root": "bielon-tiktok-studio",
+      "collection": "BIELON MMA — TikTok Studio",
+      "folder": "exports",
+      "category": "exports",
+      "categoryLabel": "",
+      "title": "HALL OF FAME MUSEUM cover",
+      "type": "image",
+      "extension": "jpg",
+      "size": 248708,
+      "width": null,
+      "height": null,
+      "duration": null,
+      "source": "",
+      "position": 148
     }
   ],
   "directories": [
@@ -2174,8 +2684,8 @@ window.PORTFOLIO_DATA = {
     {
       "path": "bielon-tiktok-studio",
       "name": "bielon-tiktok-studio",
-      "title": "BIELON MMA — TikTok Studio (20 montaży 9:16 + 10 EXTRA)",
-      "description": "20 gotowych montaży pionowych 1080×1920 — Seria 1 (01–05), Seria 2 (06–10) oraz 10 niespodzianek EXTRA (11–20): Magazyn 3D, iPhone POV, Wanted, Winyl, Multiwersum, Karta 99 OVR, Serial BIELON+, Kamery CCTV, Jackpot 777 i Gazeta Dnia.",
+      "title": "BIELON MMA — TikTok Studio (30 montaży 9:16 + 20 EXTRA)",
+      "description": "30 gotowych montaży pionowych 1080×1920 — 5 serii (w tym 20 niespodzianek EXTRA: Magazyn 3D, iPhone POV, Wanted, Winyl, Multiwersum, Karta 99 OVR, Serial BIELON+, CCTV, Jackpot 777, Gazeta, FightMatch, Blue Screen, Paszport VIP, GTA Misja, Polaroidy, Termowizja, TikTok LIVE, Huragan, Matrix i Muzeum #30).",
       "kind": "website",
       "hasIndex": true,
       "parent": "",
@@ -2190,17 +2700,17 @@ window.PORTFOLIO_DATA = {
           "name": "index.html",
           "path": "bielon-tiktok-studio/index.html",
           "extension": "html",
-          "size": 41878
+          "size": 53640
         },
         {
           "name": "README.md",
           "path": "bielon-tiktok-studio/README.md",
           "extension": "md",
-          "size": 5985,
-          "text": "# BIELON MMA — TikTok & Reels Entertainment Studio (20 Montaży 9:16)\n\nKompletny pakiet **20 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.\n\nPodgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.html`.\n\n---\n\n## Seria 1 — 5 Klasycznych Montaży MMA/TikTok (01–05)\n\n| # | Plik wideo (`exports/`) | Styl | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **01** | `01_BIELON_MMA_TRAILER.mp4` | MMA Cinematic Trailer + 3D Parallax | 26.0 s | 128 BPM | 14.3 MB |\n| **02** | `02_BIELON_MEME_HUMOR.mp4` | TikTok Meme Humor + dymki komiksowe | 25.0 s | 120 BPM | 9.0 MB |\n| **03** | `03_LUKAS_BIELON_TIKTOK.mp4` | Viral Neon / Drift Phonk + Glitch | 24.0 s | 136 BPM | 13.9 MB |\n| **04** | `04_BIELON_SHOW_TV.mp4` | Program TV LIVE + Tale-of-the-Tape | 26.0 s | 124 BPM | 11.0 MB |\n| **05** | `05_CRAZY_MMA_EDIT.mp4` | Crazy Hyper-Zoom + 2×2 Grid + Płomienie | 25.0 s | 145 BPM | 14.5 MB |\n\n---\n\n## Seria 2 — 5 Nowych Stylów (06–10)\n\n| # | Plik wideo (`exports/`) | Styl & Kluczowe VFX | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **06** | `06_RETRO_VHS_90S.mp4` | **Kaseta VHS 1998**: analogowy tracking, RGB bleed, OSD `PLAY > DEC 03 1998`, Boom-Bap | 22.0 s | 118 BPM | 6.8 MB |\n| **07** | `07_COMIC_BOOK_HERO.mp4` | **Komiks Spider-Verse**: halftone, skośne kadry komiksu, manga speedlines, `BAM! / KAPOW! / K.O.!` | 22.0 s | 132 BPM | 7.2 MB |\n| **08** | `08_GAME_FIGHTER_SELECT.mp4` | **Gra Arcade MMA**: karuzela 5 skinów P1, paski HP, licznik 99 HIT COMBO i `K.O.!! PERFECT VICTORY` | 23.0 s | 140 BPM | 7.5 MB |\n| **09** | `09_CYBERPUNK_HOLOGRAM.mp4` | **Cyberpunk 2099**: laserowy skaner biometryczny, neonowy deszcz Matrix, celownik HUD `9999%` | 22.0 s | 130 BPM | 7.2 MB |\n| **10** | `10_SLOWMO_EPIC_CHAMPION.mp4` | **Luksus 24K Black & Gold**: kinowy slow-mo, złoty bokeh, elegancka oprawa mistrzowska | 23.0 s | 96 BPM | 5.7 MB |\n\n---\n\n## ★ EXTRA — 5 Zupełnie Nowych Formatów Niespodzianek (11–15)\n\n| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **11** | `11_EXTRA_MAGAZINE_3D_COVER.mp4` | **Żywa Okładka Magazynu 3D (`BIELON MAGAZINE`)** — głowa Łukasza wychodzi **PRZED** wielką winietę 2.5D, kod kreskowy, naklejki i ruchomy błysk okładki | 22.0 s | 122 BPM | 5.6 MB |\n| **12** | `12_EXTRA_TIKTOK_POV_CHAT.mp4` | **Ekran blokady iPhone + Lawina powiadomień POV** — czat o „spokojnym sparingu” przerywa alarm, **ekran pęka i rozbija się** w potężny trap drop! | 23.0 s | 126 BPM | 5.2 MB |\n| **13** | `13_EXTRA_WANTED_BOUNTY.mp4` | **List Gończy `WANTED` (Dziki Zachód / Anime)** — postarzany pergamin, nakręcający się licznik nagrody do **99 999 999 $**, pieczęcie i przebicie w pełny kolor! | 22.0 s | 114 BPM | 4.6 MB |\n| **14** | `14_EXTRA_SPOTIFY_VINYL.mp4` | **Premiera Płyty: Kręcący się Winyl 3D & Spotify Canvas** — obracająca się płyta winylowa, pulsujący na bicie okrągły spektrometr audio i szklany odtwarzacz | 22.0 s | 134 BPM | 2.3 MB |\n| **15** | `15_EXTRA_MULTIVERSE_PORTAL.mp4` | **BIELON-VERSE: Multiwersum Ognistych Portali** — wirujące portale iskier + elektryczne błyskawice otwierające finałową **żywą ścianę 3×3 wszystkich 9 zdjęć Bielona!** | 23.0 s | 142 BPM | 7.5 MB |\n\n---\n\n## 🔥 Seria 3 — NOWE EXTRA #6–10 (16–20)\n\n| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **16** | `16_FIFA_ULTIMATE_CARD.mp4` | **Karta Legendy `99 OVR` (FIFA/UFC Pack Opening)** — pękająca złota paczka Legend Pack → ewolucja kart **Gold 94 → TOTY Diamond 98 → Prime Icon 99 OVR** z flagą Polski i hologramem! | 22.0 s | 128 BPM | 6.6 MB |\n| **17** | `17_NETFLIX_DOCU_TRAILER.mp4` | **Serial Dokumentalny `BIELON+: KRÓL KLATKI`** — autentyczny ekran platformy streamingowej (`99% trafności · 4K`), kliknięcie `▶ Odtwórz zwiastun` i kinowy trailer dokumentalny! | 23.0 s | 112 BPM | 4.9 MB |\n| **18** | `18_CCTV_ARENA_BREACH.mp4` | **Kamery Ochrony Hali (`CAM-01..04`)** — 4-kanałowy podgląd CCTV w noktowizji, alarm ochrony, śledzenie celu w szatni i tunelu, utrata sygnału i pełnokolorowy D&B drop! | 22.0 s | 164 BPM | 5.8 MB |\n| **19** | `19_CASINO_JACKPOT_777.mp4` | **Jednoręki Bandyta `777 BIELON CASINO`** — 3 wirujące bębny automatu Vegas ze zdjęciami Bielona blokujące się na **7-7-7 MEGA JACKPOT!!** z deszczem złotych monet 3D! | 22.0 s | 128 BPM | 7.2 MB |\n| **20** | `20_NEWSPAPER_FRONT_PAGE.mp4` | **Gazeta Dnia „PRZEGLĄD KLATKI”** — wirujące pierwsze strony prasy z sensacyjnymi nagłówkami, z których czarno-białe zdjęcia ożywają w pełny kolor i wyskakują na cały ekran! | 22.0 s | 124 BPM | 7.0 MB |\n\n---\n\n## Struktura katalogów\n\n- `exports/` — 15 gotowych plików `.mp4` (`1080×1920`, `30fps`, `yuv420p`, `+faststart`) + 15 okładek `*_cover.jpg`\n- `audio_mixes/` — 15 oryginalnych ścieżek stereo `.mp3` (48 kHz) z 15 gatunkami muzycznymi i efektami SFX z licencją Pixabay\n- `projects/` — 15 plików projektowych `.json` z pełną rozpiską ujęć, efektów VFX i napisów\n- `src/` — silnik Python/OpenCV/Pillow/NumPy/SciPy (`assets_prep.py`, `vfx_engine.py`, `vfx_extra.py`, `typography.py`, `audio_engine.py`, `scenes.py`, `scenes_pack2.py`, `render_all.py`)\n- `assets/fonts/` — polskie fonty TTF (`Anton`, `Bangers`, `Barlow Condensed`, `Montserrat`) z pełnymi znakami `ą ć ę ł ń ó ś ź ż`\n\n## Ponowny eksport\n\n```bash\n# Wszystkie 15 montaży:\n.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack all\n\n# Tylko 10 nowych (Seria 2 + 5 EXTRA):\n.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack 2\n```\n"
+          "size": 8309,
+          "text": "# BIELON MMA — TikTok & Reels Entertainment Studio (30 Montaży 9:16)\n\nKompletny pakiet **30 gotowych filmów pionowych 9:16 (1080×1920, 30 fps, H.264/AAC)** stworzonych wyłącznie z oryginalnych zdjęć Łukasza „Lukasa” Bielona z folderu `multimedia bielon/zdjecia/BielonIMG/` (`1.jpg`–`9.jpg`) — bez kopiowania oryginałów, bez zmiany twarzy, z zachowaniem naturalnych tatuaży i wizerunku zawodnika.\n\nPodgląd interaktywny z filtrowaniem serii: otwórz `bielon-tiktok-studio/index.html`.\n\n---\n\n## Seria 1 — 5 Klasycznych Montaży MMA/TikTok (01–05)\n\n| # | Plik wideo (`exports/`) | Styl | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **01** | `01_BIELON_MMA_TRAILER.mp4` | MMA Cinematic Trailer + 3D Parallax | 26.0 s | 128 BPM | 14.3 MB |\n| **02** | `02_BIELON_MEME_HUMOR.mp4` | TikTok Meme Humor + dymki komiksowe | 25.0 s | 120 BPM | 9.0 MB |\n| **03** | `03_LUKAS_BIELON_TIKTOK.mp4` | Viral Neon / Drift Phonk + Glitch | 24.0 s | 136 BPM | 13.9 MB |\n| **04** | `04_BIELON_SHOW_TV.mp4` | Program TV LIVE + Tale-of-the-Tape | 26.0 s | 124 BPM | 11.0 MB |\n| **05** | `05_CRAZY_MMA_EDIT.mp4` | Crazy Hyper-Zoom + 2×2 Grid + Płomienie | 25.0 s | 145 BPM | 14.5 MB |\n\n---\n\n## Seria 2 — 5 Nowych Stylów (06–10)\n\n| # | Plik wideo (`exports/`) | Styl & Kluczowe VFX | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **06** | `06_RETRO_VHS_90S.mp4` | **Kaseta VHS 1998**: analogowy tracking, RGB bleed, OSD `PLAY > DEC 03 1998`, Boom-Bap | 22.0 s | 118 BPM | 6.8 MB |\n| **07** | `07_COMIC_BOOK_HERO.mp4` | **Komiks Spider-Verse**: halftone, skośne kadry komiksu, manga speedlines, `BAM! / KAPOW! / K.O.!` | 22.0 s | 132 BPM | 7.2 MB |\n| **08** | `08_GAME_FIGHTER_SELECT.mp4` | **Gra Arcade MMA**: karuzela 5 skinów P1, paski HP, licznik 99 HIT COMBO i `K.O.!! PERFECT VICTORY` | 23.0 s | 140 BPM | 7.5 MB |\n| **09** | `09_CYBERPUNK_HOLOGRAM.mp4` | **Cyberpunk 2099**: laserowy skaner biometryczny, neonowy deszcz Matrix, celownik HUD `9999%` | 22.0 s | 130 BPM | 7.2 MB |\n| **10** | `10_SLOWMO_EPIC_CHAMPION.mp4` | **Luksus 24K Black & Gold**: kinowy slow-mo, złoty bokeh, elegancka oprawa mistrzowska | 23.0 s | 96 BPM | 5.7 MB |\n\n---\n\n## ★ EXTRA — 5 Zupełnie Nowych Formatów Niespodzianek (11–15)\n\n| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **11** | `11_EXTRA_MAGAZINE_3D_COVER.mp4` | **Żywa Okładka Magazynu 3D (`BIELON MAGAZINE`)** — głowa Łukasza wychodzi **PRZED** wielką winietę 2.5D, kod kreskowy, naklejki i ruchomy błysk okładki | 22.0 s | 122 BPM | 5.6 MB |\n| **12** | `12_EXTRA_TIKTOK_POV_CHAT.mp4` | **Ekran blokady iPhone + Lawina powiadomień POV** — czat o „spokojnym sparingu” przerywa alarm, **ekran pęka i rozbija się** w potężny trap drop! | 23.0 s | 126 BPM | 5.2 MB |\n| **13** | `13_EXTRA_WANTED_BOUNTY.mp4` | **List Gończy `WANTED` (Dziki Zachód / Anime)** — postarzany pergamin, nakręcający się licznik nagrody do **99 999 999 $**, pieczęcie i przebicie w pełny kolor! | 22.0 s | 114 BPM | 4.6 MB |\n| **14** | `14_EXTRA_SPOTIFY_VINYL.mp4` | **Premiera Płyty: Kręcący się Winyl 3D & Spotify Canvas** — obracająca się płyta winylowa, pulsujący na bicie okrągły spektrometr audio i szklany odtwarzacz | 22.0 s | 134 BPM | 2.3 MB |\n| **15** | `15_EXTRA_MULTIVERSE_PORTAL.mp4` | **BIELON-VERSE: Multiwersum Ognistych Portali** — wirujące portale iskier + elektryczne błyskawice otwierające finałową **żywą ścianę 3×3 wszystkich 9 zdjęć Bielona!** | 23.0 s | 142 BPM | 7.5 MB |\n\n---\n\n## 🔥 Seria 3 — NOWE EXTRA #6–10 (16–20)\n\n| # | Plik wideo (`exports/`) | Koncept Niespodzianka & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **16** | `16_FIFA_ULTIMATE_CARD.mp4` | **Karta Legendy `99 OVR` (FIFA/UFC Pack Opening)** — pękająca złota paczka Legend Pack → ewolucja kart **Gold 94 → TOTY Diamond 98 → Prime Icon 99 OVR** z flagą Polski i hologramem! | 22.0 s | 128 BPM | 6.6 MB |\n| **17** | `17_NETFLIX_DOCU_TRAILER.mp4` | **Serial Dokumentalny `BIELON+: KRÓL KLATKI`** — autentyczny ekran platformy streamingowej (`99% trafności · 4K`), kliknięcie `▶ Odtwórz zwiastun` i kinowy trailer dokumentalny! | 23.0 s | 112 BPM | 4.9 MB |\n| **18** | `18_CCTV_ARENA_BREACH.mp4` | **Kamery Ochrony Hali (`CAM-01..04`)** — 4-kanałowy podgląd CCTV w noktowizji, alarm ochrony, śledzenie celu w szatni i tunelu, utrata sygnału i pełnokolorowy D&B drop! | 22.0 s | 164 BPM | 5.8 MB |\n| **19** | `19_CASINO_JACKPOT_777.mp4` | **Jednoręki Bandyta `777 BIELON CASINO`** — 3 wirujące bębny automatu Vegas ze zdjęciami Bielona blokujące się na **7-7-7 MEGA JACKPOT!!** z deszczem złotych monet 3D! | 22.0 s | 128 BPM | 7.2 MB |\n| **20** | `20_NEWSPAPER_FRONT_PAGE.mp4` | **Gazeta Dnia „PRZEGLĄD KLATKI”** — wirujące pierwsze strony prasy z sensacyjnymi nagłówkami, z których czarno-białe zdjęcia ożywają w pełny kolor i wyskakują na cały ekran! | 22.0 s | 124 BPM | 7.0 MB |\n\n---\n\n## 🚀 Seria 4 & 5 — NOWA 10-TKA EXTRA #11–20 (21–30)\n\n| # | Plik wideo (`exports/`) | Koncept & Efekt „WOW” | Czas | BPM | Rozmiar |\n|---|---|---|---|---|---|\n| **21** | `21_TINDER_MATCH_MMA.mp4` | **Apka `FIGHTMATCH`** — swipe w lewo na „spokojny wieczór” i „lekki sparing” → niebieski **SUPER LIKE** na Lukasa → **`IT'S A FIGHT!!`** | 22.0 s | 126 BPM | 4.4 MB |\n| **22** | `22_WINDOWS_XP_BSOD_CRASH.mp4` | **Blue Screen Systemu `BIELON.EXE`** — przeciążenie charyzmą → klasyczny **BSOD 0–100%** (`BIELON_TOO_STRONG_ERROR`) → brutalny reboot w trybie bestii! | 22.0 s | 138 BPM | 5.6 MB |\n| **23** | `23_PASSPORT_VIP_CONTROL.mp4` | **Paszport Mistrza VIP** — oficjalny paszport z giloszem, kodem MRZ i przybijanymi pieczęciami celnymi (`MAIN EVENT`, `TRYB BESTII`, `ZATWIERDZONO!`) | 22.0 s | 118 BPM | 2.3 MB |\n| **24** | `24_GTA_MISSION_PASSED.mp4` | **GTA: `MISJA ZALICZONA! +RESPECT`** — malarski filtr plakatu GTA, licznik `$999 999` i 5 złotych gwiazdek poszukiwań! | 22.0 s | 96 BPM | 4.6 MB |\n| **25** | `25_POLAROID_PHOTO_DROP.mp4` | **Spadające Polaroidy 3D** — instant Polaroidy spadają na stół i wywołują się chemicznie z ciemnej kliszy w żywy kolor! | 22.0 s | 108 BPM | 3.2 MB |\n| **26** | `26_XRAY_THERMAL_PREDATOR.mp4` | **Termowizja Predatora (FLIR `999°C`)** — podczerwień FLIR Inferno, skala temperatur i alarm przegrzania czujnika! | 22.0 s | 134 BPM | 7.2 MB |\n| **27** | `27_TIKTOK_LIVE_GIFTS_STORM.mp4` | **Burza Prezentów TikTok LIVE (`99.9K`)** — licznik widzów, czat fanów, latające serduszka i banery `RÓŻA x99`, `ZŁOTY LEW x10`, `KORONA MISTRZA x50`, `GALAKTYKA x999`! | 22.0 s | 132 BPM | 6.8 MB |\n| **28** | `28_WEATHER_STORM_ALERT.mp4` | **Alert Pogodowy RCB: `HURAGAN BIELON`** — studio burzowe z wirującym radarem, deszczem, piorunami i siłą uderzenia `420 KM/H`! | 22.0 s | 140 BPM | 7.2 MB |\n| **29** | `29_MATRIX_CODE_BULLET.mp4` | **Kod Matrixa: `WYBRANIEC`** — zielony deszcz kodu, wybór czerwonej pigułki i fala uderzeniowa rozrywająca kod w żywy kolor! | 22.0 s | 144 BPM | 7.1 MB |\n| **30** | `30_HALL_OF_FAME_MUSEUM.mp4` | **Galeria Sław 3D: `MUZEUM LEGENDY #30`** — luksusowe złote ramy muzealne z reflektorami i mosiężnymi tabliczkami + finał Hall of Fame! | 23.0 s | 92 BPM | 3.0 MB |\n\n---\n\n## Struktura katalogów\n\n- `exports/` — 15 gotowych plików `.mp4` (`1080×1920`, `30fps`, `yuv420p`, `+faststart`) + 15 okładek `*_cover.jpg`\n- `audio_mixes/` — 15 oryginalnych ścieżek stereo `.mp3` (48 kHz) z 15 gatunkami muzycznymi i efektami SFX z licencją Pixabay\n- `projects/` — 15 plików projektowych `.json` z pełną rozpiską ujęć, efektów VFX i napisów\n- `src/` — silnik Python/OpenCV/Pillow/NumPy/SciPy (`assets_prep.py`, `vfx_engine.py`, `vfx_extra.py`, `typography.py`, `audio_engine.py`, `scenes.py`, `scenes_pack2.py`, `render_all.py`)\n- `assets/fonts/` — polskie fonty TTF (`Anton`, `Bangers`, `Barlow Condensed`, `Montserrat`) z pełnymi znakami `ą ć ę ł ń ó ś ź ż`\n\n## Ponowny eksport\n\n```bash\n# Wszystkie 15 montaży:\n.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack all\n\n# Tylko 10 nowych (Seria 2 + 5 EXTRA):\n.venv/bin/python bielon-tiktok-studio/src/render_all.py --pack 2\n```\n"
         }
       ],
-      "fileCount": 99,
+      "fileCount": 141,
       "directFileCount": 2,
       "directoryCount": 4
     },
@@ -2215,10 +2725,6 @@ window.PORTFOLIO_DATA = {
       "directories": [
         "BIELON_CHARACTER_STUDIO/01_CHARACTER_SHEET",
         "BIELON_CHARACTER_STUDIO/02_FACE_EXPRESSIONS",
-        "BIELON_CHARACTER_STUDIO/03_BODY_POSES",
-        "BIELON_CHARACTER_STUDIO/04_ACTION_SEQUENCES",
-        "BIELON_CHARACTER_STUDIO/05_ENVIRONMENTS",
-        "BIELON_CHARACTER_STUDIO/06_GOOGLE_FLOW_REFERENCES",
         "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE",
         "BIELON_CHARACTER_STUDIO/08_PREVIEW"
       ],
@@ -2257,13 +2763,13 @@ window.PORTFOLIO_DATA = {
       ],
       "fileCount": 37,
       "directFileCount": 5,
-      "directoryCount": 8
+      "directoryCount": 4
     },
     {
       "path": "bielon-tiktok-studio/audio_mixes",
       "name": "audio_mixes",
       "title": "Ścieżki dźwiękowe MP3",
-      "description": "Zmasterowane ścieżki audio MP3 w 20 unikalnych gatunkach muzycznych.",
+      "description": "Zmasterowane ścieżki audio MP3 w 30 unikalnych gatunkach muzycznych.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "bielon-tiktok-studio",
@@ -2388,17 +2894,77 @@ window.PORTFOLIO_DATA = {
           "path": "bielon-tiktok-studio/audio_mixes/20_newspaper_front_page.mp3",
           "extension": "mp3",
           "size": 529388
+        },
+        {
+          "name": "21_tinder_match_mma.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/21_tinder_match_mma.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "22_windows_xp_bsod_crash.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/22_windows_xp_bsod_crash.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "23_passport_vip_control.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/23_passport_vip_control.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "24_gta_mission_passed.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/24_gta_mission_passed.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "25_polaroid_photo_drop.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/25_polaroid_photo_drop.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "26_xray_thermal_predator.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/26_xray_thermal_predator.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "27_tiktok_live_gifts_storm.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/27_tiktok_live_gifts_storm.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "28_weather_storm_alert.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/28_weather_storm_alert.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "29_matrix_code_bullet.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/29_matrix_code_bullet.mp3",
+          "extension": "mp3",
+          "size": 529388
+        },
+        {
+          "name": "30_hall_of_fame_museum.mp3",
+          "path": "bielon-tiktok-studio/audio_mixes/30_hall_of_fame_museum.mp3",
+          "extension": "mp3",
+          "size": 553580
         }
       ],
-      "fileCount": 20,
-      "directFileCount": 20,
+      "fileCount": 30,
+      "directFileCount": 30,
       "directoryCount": 0
     },
     {
       "path": "bielon-tiktok-studio/exports",
       "name": "exports",
       "title": "Gotowe eksporty MP4 (1080×1920)",
-      "description": "Dwadzieścia gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
+      "description": "Trzydzieści gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "bielon-tiktok-studio",
@@ -2643,17 +3209,137 @@ window.PORTFOLIO_DATA = {
           "path": "bielon-tiktok-studio/exports/20_NEWSPAPER_FRONT_PAGE_cover.jpg",
           "extension": "jpg",
           "size": 680726
+        },
+        {
+          "name": "21_TINDER_MATCH_MMA.mp4",
+          "path": "bielon-tiktok-studio/exports/21_TINDER_MATCH_MMA.mp4",
+          "extension": "mp4",
+          "size": 4575990
+        },
+        {
+          "name": "21_TINDER_MATCH_MMA_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/21_TINDER_MATCH_MMA_cover.jpg",
+          "extension": "jpg",
+          "size": 250338
+        },
+        {
+          "name": "22_WINDOWS_XP_BSOD_CRASH.mp4",
+          "path": "bielon-tiktok-studio/exports/22_WINDOWS_XP_BSOD_CRASH.mp4",
+          "extension": "mp4",
+          "size": 5855486
+        },
+        {
+          "name": "22_WINDOWS_XP_BSOD_CRASH_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/22_WINDOWS_XP_BSOD_CRASH_cover.jpg",
+          "extension": "jpg",
+          "size": 184992
+        },
+        {
+          "name": "23_PASSPORT_VIP_CONTROL.mp4",
+          "path": "bielon-tiktok-studio/exports/23_PASSPORT_VIP_CONTROL.mp4",
+          "extension": "mp4",
+          "size": 2311395
+        },
+        {
+          "name": "23_PASSPORT_VIP_CONTROL_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/23_PASSPORT_VIP_CONTROL_cover.jpg",
+          "extension": "jpg",
+          "size": 288974
+        },
+        {
+          "name": "24_GTA_MISSION_PASSED.mp4",
+          "path": "bielon-tiktok-studio/exports/24_GTA_MISSION_PASSED.mp4",
+          "extension": "mp4",
+          "size": 4771915
+        },
+        {
+          "name": "24_GTA_MISSION_PASSED_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/24_GTA_MISSION_PASSED_cover.jpg",
+          "extension": "jpg",
+          "size": 278537
+        },
+        {
+          "name": "25_POLAROID_PHOTO_DROP.mp4",
+          "path": "bielon-tiktok-studio/exports/25_POLAROID_PHOTO_DROP.mp4",
+          "extension": "mp4",
+          "size": 3269591
+        },
+        {
+          "name": "25_POLAROID_PHOTO_DROP_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/25_POLAROID_PHOTO_DROP_cover.jpg",
+          "extension": "jpg",
+          "size": 213614
+        },
+        {
+          "name": "26_XRAY_THERMAL_PREDATOR.mp4",
+          "path": "bielon-tiktok-studio/exports/26_XRAY_THERMAL_PREDATOR.mp4",
+          "extension": "mp4",
+          "size": 7539305
+        },
+        {
+          "name": "26_XRAY_THERMAL_PREDATOR_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/26_XRAY_THERMAL_PREDATOR_cover.jpg",
+          "extension": "jpg",
+          "size": 619114
+        },
+        {
+          "name": "27_TIKTOK_LIVE_GIFTS_STORM.mp4",
+          "path": "bielon-tiktok-studio/exports/27_TIKTOK_LIVE_GIFTS_STORM.mp4",
+          "extension": "mp4",
+          "size": 7053279
+        },
+        {
+          "name": "27_TIKTOK_LIVE_GIFTS_STORM_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/27_TIKTOK_LIVE_GIFTS_STORM_cover.jpg",
+          "extension": "jpg",
+          "size": 315849
+        },
+        {
+          "name": "28_WEATHER_STORM_ALERT.mp4",
+          "path": "bielon-tiktok-studio/exports/28_WEATHER_STORM_ALERT.mp4",
+          "extension": "mp4",
+          "size": 7497431
+        },
+        {
+          "name": "28_WEATHER_STORM_ALERT_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/28_WEATHER_STORM_ALERT_cover.jpg",
+          "extension": "jpg",
+          "size": 369011
+        },
+        {
+          "name": "29_MATRIX_CODE_BULLET.mp4",
+          "path": "bielon-tiktok-studio/exports/29_MATRIX_CODE_BULLET.mp4",
+          "extension": "mp4",
+          "size": 7341557
+        },
+        {
+          "name": "29_MATRIX_CODE_BULLET_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/29_MATRIX_CODE_BULLET_cover.jpg",
+          "extension": "jpg",
+          "size": 340606
+        },
+        {
+          "name": "30_HALL_OF_FAME_MUSEUM.mp4",
+          "path": "bielon-tiktok-studio/exports/30_HALL_OF_FAME_MUSEUM.mp4",
+          "extension": "mp4",
+          "size": 3120301
+        },
+        {
+          "name": "30_HALL_OF_FAME_MUSEUM_cover.jpg",
+          "path": "bielon-tiktok-studio/exports/30_HALL_OF_FAME_MUSEUM_cover.jpg",
+          "extension": "jpg",
+          "size": 248708
         }
       ],
-      "fileCount": 40,
-      "directFileCount": 40,
+      "fileCount": 60,
+      "directFileCount": 60,
       "directoryCount": 0
     },
     {
       "path": "bielon-tiktok-studio/projects",
       "name": "projects",
       "title": "Projekty montażowe JSON",
-      "description": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 20 montaży.",
+      "description": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 30 montaży.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "bielon-tiktok-studio",
@@ -2798,10 +3484,80 @@ window.PORTFOLIO_DATA = {
           "extension": "json",
           "size": 2820,
           "text": "{\n  \"id\": \"20_newspaper_front_page\",\n  \"title\": \"EXTRA #10: GAZETA DNIA\",\n  \"subtitle\": \"Wirujące pierwsze strony „PRZEGLĄDU KLATKI” ożywające w pełny kolor! (124 BPM)\",\n  \"style\": \"Seria 3 EXTRA — Spinning Breaking-News Newspaper\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 124.0,\n  \"audio_style\": \"brass_funk\",\n  \"export_file\": \"exports/20_NEWSPAPER_FRONT_PAGE.mp4\",\n  \"cover_file\": \"exports/20_NEWSPAPER_FRONT_PAGE_cover.jpg\",\n  \"audio_file\": \"audio_mixes/20_newspaper_front_page.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–5.5s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Wirujący wlot pierwszej strony gazety → zdjęcie ożywa z czerni-bieli w kolor i wyskakuje!\",\n      \"text\": \"PRZEGLĄD KLATKI: SZOK NA GALI! BIELON ROZBIŁ BANK!\"\n    },\n    {\n      \"time\": \"5.5–11.0s\",\n      \"photo\": \"BielonIMG/3.jpg\",\n      \"fx\": \"Wydanie wieczorne z ożywającą fotografią show na gali\",\n      \"text\": \"CAŁA HALA NA NOGACH!\"\n    },\n    {\n      \"time\": \"11.0–16.5s\",\n      \"photo\": \"BielonIMG/6.jpg\",\n      \"fx\": \"Sensacja dnia + płynny zoom ze szpalty w pełnoekranowy kadr\",\n      \"text\": \"RYWAL PROSIŁ O SPARING… BŁĄD!\"\n    },\n    {\n      \"time\": \"16.5–22.0s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Edycja złota + finałowe wyskoczenie mistrza z pierwszej strony\",\n      \"text\": \"NOWY KRÓL KLATKI I TIKTOKA!\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.05,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 0.62,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 5.55,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 6.12,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 11.05,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 11.62,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 16.55,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 17.12,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.98\n    },\n    {\n      \"time_s\": 17.4,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.82\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "21_tinder_match_mma.json",
+          "path": "bielon-tiktok-studio/projects/21_tinder_match_mma.json",
+          "extension": "json",
+          "size": 2651,
+          "text": "{\n  \"id\": \"21_tinder_match_mma\",\n  \"title\": \"EXTRA #11: FIGHTMATCH\",\n  \"subtitle\": \"Apka swipe: odrzucenie chillu → SUPER LIKE → IT'S A FIGHT!! (126 BPM)\",\n  \"style\": \"Seria 4 EXTRA — Swipe App Match UI\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 126.0,\n  \"audio_style\": \"match_pop\",\n  \"export_file\": \"exports/21_TINDER_MATCH_MMA.mp4\",\n  \"cover_file\": \"exports/21_TINDER_MATCH_MMA_cover.jpg\",\n  \"audio_file\": \"audio_mixes/21_tinder_match_mma.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–3.6s\",\n      \"photo\": \"BielonIMG/8.jpg\",\n      \"fx\": \"Przesunięcie w lewo (NIE DZIŚ!) na spokojnym wieczorze\",\n      \"text\": \"FIGHTMATCH: SPOKOJNY WIECZÓR → NIE DZIŚ!\"\n    },\n    {\n      \"time\": \"3.6–7.2s\",\n      \"photo\": \"BielonIMG/9.jpg\",\n      \"fx\": \"Przesunięcie w lewo na lekkim sparingu\",\n      \"text\": \"LEKKI SPARING → NIE DZIŚ!\"\n    },\n    {\n      \"time\": \"7.2–10.6s\",\n      \"photo\": \"BielonIMG/6.jpg\",\n      \"fx\": \"Niebieski SUPER LIKE! na karcie Lukas Bielon\",\n      \"text\": \"LUKAS BIELON, 99 → SUPER LIKE!\"\n    },\n    {\n      \"time\": \"10.6–18.2s\",\n      \"photo\": \"BielonIMG/2 → 3\",\n      \"fx\": \"Fala uderzeniowa + 100% dopasowania do klatki\",\n      \"text\": \"IT'S A FIGHT!! • 100% DOPASOWANIA\"\n    },\n    {\n      \"time\": \"18.2–22.0s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Konfetti + finał Main Event\",\n      \"text\": \"LUKAS BIELON • SUPER LIKE MAIN EVENT\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 2.1,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 5.7,\n      \"sfx\": \"whoosh-short\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 9.3,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 10.6,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 1.0\n    },\n    {\n      \"time_s\": 14.5,\n      \"sfx\": \"pop\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 18.2,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 18.4,\n      \"sfx\": \"chime\",\n      \"gain\": 0.85\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "22_windows_xp_bsod_crash.json",
+          "path": "bielon-tiktok-studio/projects/22_windows_xp_bsod_crash.json",
+          "extension": "json",
+          "size": 2609,
+          "text": "{\n  \"id\": \"22_windows_xp_bsod_crash\",\n  \"title\": \"EXTRA #12: BLUE SCREEN\",\n  \"subtitle\": \"Przeciążenie BIELON.EXE → Blue Screen 0–100% → Restart Trybu Bestii! (138 BPM)\",\n  \"style\": \"Seria 4 EXTRA — BSOD Crash & Beast Reboot\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 138.0,\n  \"audio_style\": \"glitch_reboot\",\n  \"export_file\": \"exports/22_WINDOWS_XP_BSOD_CRASH.mp4\",\n  \"cover_file\": \"exports/22_WINDOWS_XP_BSOD_CRASH_cover.jpg\",\n  \"audio_file\": \"audio_mixes/22_windows_xp_bsod_crash.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–2.6s\",\n      \"photo\": \"BielonIMG/5.jpg\",\n      \"fx\": \"Narastający glitch pod neonem → awaria systemu!\",\n      \"text\": \"PRZECIĄŻENIE SYSTEMU…\"\n    },\n    {\n      \"time\": \"2.6–8.8s\",\n      \"photo\": \"Blue Screen :( UI\",\n      \"fx\": \"Klasyczny Blue Screen z kodem QR i paskiem restartu 0–100%\",\n      \"text\": \"BIELON_TOO_STRONG_ERROR • RYWAL_NOT_FOUND_404\"\n    },\n    {\n      \"time\": \"8.8–13.0s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Brutalny hard-trap reboot drop + RGB split + płomienie\",\n      \"text\": \"TRYB BESTII ZAŁADOWANY!\"\n    },\n    {\n      \"time\": \"13.0–17.4s\",\n      \"photo\": \"BielonIMG/4.jpg\",\n      \"fx\": \"Dym i iskry + cyber neon\",\n      \"text\": \"BŁĄD 404: RYWAL NIE ZNALEZIONY\"\n    },\n    {\n      \"time\": \"17.4–22.0s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Konfetti + metaliczny finał\",\n      \"text\": \"BIELON.EXE • SYSTEM PRZEJĘTY W 100%\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 1.4,\n      \"sfx\": \"glitch-1\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 2.6,\n      \"sfx\": \"error\",\n      \"gain\": 1.0\n    },\n    {\n      \"time_s\": 8.4,\n      \"sfx\": \"glitch-2\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 8.8,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 1.0\n    },\n    {\n      \"time_s\": 13.0,\n      \"sfx\": \"glitch-3\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 17.4,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.96\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "23_passport_vip_control.json",
+          "path": "bielon-tiktok-studio/projects/23_passport_vip_control.json",
+          "extension": "json",
+          "size": 2741,
+          "text": "{\n  \"id\": \"23_passport_vip_control\",\n  \"title\": \"EXTRA #13: PASZPORT VIP\",\n  \"subtitle\": \"Paszport Mistrza z giloszem + przybijane pieczęcie celne VIP! (118 BPM)\",\n  \"style\": \"Seria 4 EXTRA — VIP Champion Passport\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 118.0,\n  \"audio_style\": \"vip_lounge\",\n  \"export_file\": \"exports/23_PASSPORT_VIP_CONTROL.mp4\",\n  \"cover_file\": \"exports/23_PASSPORT_VIP_CONTROL_cover.jpg\",\n  \"audio_file\": \"audio_mixes/23_passport_vip_control.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.5s\",\n      \"photo\": \"BielonIMG/6.jpg\",\n      \"fx\": \"Strona paszportu z kodem MRZ + czerwona pieczęć MAIN EVENT\",\n      \"text\": \"PASZPORT MISTRZA • STREFA: OKTAGON VIP\"\n    },\n    {\n      \"time\": \"4.5–9.0s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Granatowa pieczęć TRYB BESTII wbita w wizę\",\n      \"text\": \"STREFA WALKI • TRYB BESTII\"\n    },\n    {\n      \"time\": \"9.0–13.5s\",\n      \"photo\": \"BielonIMG/3.jpg\",\n      \"fx\": \"Zielona pieczęć KRÓL SHOW\",\n      \"text\": \"CAŁA HALA VIP • KRÓL SHOW\"\n    },\n    {\n      \"time\": \"13.5–17.8s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Pieczęć ZATWIERDZONO! na wizie Hall of Fame\",\n      \"text\": \"HALL OF FAME • ZATWIERDZONO!\"\n    },\n    {\n      \"time\": \"17.8–22.0s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Pełnoekranowa celebracja + konfetti\",\n      \"text\": \"WIZA DO ZWYCIĘSTWA • LUKAS BIELON\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.35,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 4.5,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 4.85,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 9.0,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 9.35,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 13.5,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 13.85,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.98\n    },\n    {\n      \"time_s\": 17.8,\n      \"sfx\": \"chime\",\n      \"gain\": 0.9\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "24_gta_mission_passed.json",
+          "path": "bielon-tiktok-studio/projects/24_gta_mission_passed.json",
+          "extension": "json",
+          "size": 2500,
+          "text": "{\n  \"id\": \"24_gta_mission_passed\",\n  \"title\": \"EXTRA #14: GTA MISJA\",\n  \"subtitle\": \"Styl plakatu GTA: 5 gwiazdek, licznik $999 999 & MISJA ZALICZONA! (96 BPM)\",\n  \"style\": \"Seria 4 EXTRA — GTA 5-Star Respect Edit\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 96.0,\n  \"audio_style\": \"gta_westcoast\",\n  \"export_file\": \"exports/24_GTA_MISSION_PASSED.mp4\",\n  \"cover_file\": \"exports/24_GTA_MISSION_PASSED_cover.jpg\",\n  \"audio_file\": \"audio_mixes/24_gta_mission_passed.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.2s\",\n      \"photo\": \"BielonIMG/9.jpg\",\n      \"fx\": \"Malarski filtr GTA + 1 gwiazdka + licznik gotówki\",\n      \"text\": \"MISJA: PRZEJĄĆ GALĘ\"\n    },\n    {\n      \"time\": \"4.2–8.4s\",\n      \"photo\": \"BielonIMG/4.jpg\",\n      \"fx\": \"3 gwiazdki poszukiwań + $450 000\",\n      \"text\": \"POZIOM POSZUKIWAŃ: 3 GWIAZDKI\"\n    },\n    {\n      \"time\": \"8.4–12.6s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Pełne 5 ZŁOTYCH GWIAZDEK + $999 999\",\n      \"text\": \"5 GWIAZDEK • MAX HYPE!\"\n    },\n    {\n      \"time\": \"12.6–16.8s\",\n      \"photo\": \"BielonIMG/3.jpg\",\n      \"fx\": \"Kadr plakatu GTA na gali\",\n      \"text\": \"CAŁE MIASTO PATRZY!\"\n    },\n    {\n      \"time\": \"16.8–22.0s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Kultowe złote zakończenie misji!\",\n      \"text\": \"MISJA ZALICZONA! • SZACUNEK +9999\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.05,\n      \"sfx\": \"ping\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 4.2,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 8.4,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 12.6,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 16.8,\n      \"sfx\": \"chime\",\n      \"gain\": 0.98\n    },\n    {\n      \"time_s\": 16.9,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.9\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "25_polaroid_photo_drop.json",
+          "path": "bielon-tiktok-studio/projects/25_polaroid_photo_drop.json",
+          "extension": "json",
+          "size": 2496,
+          "text": "{\n  \"id\": \"25_polaroid_photo_drop\",\n  \"title\": \"EXTRA #15: POLAROIDY 3D\",\n  \"subtitle\": \"Spadające na stół Polaroidy wywołujące się z czerni w żywy kolor! (108 BPM)\",\n  \"style\": \"Seria 4 EXTRA — 3D Developing Polaroids\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 108.0,\n  \"audio_style\": \"polaroid_lofi\",\n  \"export_file\": \"exports/25_POLAROID_PHOTO_DROP.mp4\",\n  \"cover_file\": \"exports/25_POLAROID_PHOTO_DROP_cover.jpg\",\n  \"audio_file\": \"audio_mixes/25_polaroid_photo_drop.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.2–7.0s\",\n      \"photo\": \"BielonIMG/8 → 5\",\n      \"fx\": \"Pierwsze 2 Polaroidy spadają z cieniem i wywołują się chemicznie\",\n      \"text\": \"Cisza przed burzą • Król neonów\"\n    },\n    {\n      \"time\": \"7.0–13.8s\",\n      \"photo\": \"BielonIMG/2 → 3\",\n      \"fx\": \"Kolejne odbitki lądują na stosie pod kątem\",\n      \"text\": \"Tryb Bestii ON • Cała hala w górę!\"\n    },\n    {\n      \"time\": \"13.8–17.6s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Złoty Polaroid finałowy ląduje na szczycie stosu\",\n      \"text\": \"KRÓL KLATKI!\"\n    },\n    {\n      \"time\": \"17.6–22.0s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Wyskoczenie zdjęcia w pełen ekran + konfetti\",\n      \"text\": \"KAŻDY KADR TO HISTORIA\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.2,\n      \"sfx\": \"click\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 3.6,\n      \"sfx\": \"click\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 7.0,\n      \"sfx\": \"click\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 10.4,\n      \"sfx\": \"click\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 13.8,\n      \"sfx\": \"click\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 17.6,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 17.7,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.85\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "26_xray_thermal_predator.json",
+          "path": "bielon-tiktok-studio/projects/26_xray_thermal_predator.json",
+          "extension": "json",
+          "size": 2349,
+          "text": "{\n  \"id\": \"26_xray_thermal_predator\",\n  \"title\": \"EXTRA #16: TERMOWIZJA\",\n  \"subtitle\": \"Kamera termowizyjna FLIR Predatora: temperatura rośnie do 999°C! (134 BPM)\",\n  \"style\": \"Seria 5 EXTRA — FLIR Thermal Predator Cam\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 134.0,\n  \"audio_style\": \"predator_bass\",\n  \"export_file\": \"exports/26_XRAY_THERMAL_PREDATOR.mp4\",\n  \"cover_file\": \"exports/26_XRAY_THERMAL_PREDATOR_cover.jpg\",\n  \"audio_file\": \"audio_mixes/26_xray_thermal_predator.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.4s\",\n      \"photo\": \"BielonIMG/6.jpg\",\n      \"fx\": \"Paleta termiczna FLIR Inferno + celownik + skala temperatur\",\n      \"text\": \"SKAN TERMOWIZYJNY • 36.6→185°C\"\n    },\n    {\n      \"time\": \"4.4–8.8s\",\n      \"photo\": \"BielonIMG/4.jpg\",\n      \"fx\": \"Skok temperatury do 520°C na ważeniu\",\n      \"text\": \"OGIEŃ W ŻYŁACH!\"\n    },\n    {\n      \"time\": \"8.8–13.2s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Przegrzanie czujnika 999.9°C w trybie Predatora\",\n      \"text\": \"TRYB PREDATORA • ALARM 999°C!\"\n    },\n    {\n      \"time\": \"13.2–22.0s\",\n      \"photo\": \"BielonIMG/3 → 1\",\n      \"fx\": \"Czujnik spalony → pełnokolorowe iskry i płomienie\",\n      \"text\": \"CZUJNIK SPALONY!! • 999°C BIELON\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.05,\n      \"sfx\": \"ping\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 4.4,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 8.8,\n      \"sfx\": \"error\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 13.2,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 1.0\n    },\n    {\n      \"time_s\": 17.4,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.98\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "27_tiktok_live_gifts_storm.json",
+          "path": "bielon-tiktok-studio/projects/27_tiktok_live_gifts_storm.json",
+          "extension": "json",
+          "size": 2320,
+          "text": "{\n  \"id\": \"27_tiktok_live_gifts_storm\",\n  \"title\": \"EXTRA #17: TIKTOK LIVE\",\n  \"subtitle\": \"99.9K widzów na LIVE, czat fanów, latające serduszka & Złote Lwy! (132 BPM)\",\n  \"style\": \"Seria 5 EXTRA — TikTok LIVE Gifts Storm\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 132.0,\n  \"audio_style\": \"live_hype\",\n  \"export_file\": \"exports/27_TIKTOK_LIVE_GIFTS_STORM.mp4\",\n  \"cover_file\": \"exports/27_TIKTOK_LIVE_GIFTS_STORM_cover.jpg\",\n  \"audio_file\": \"audio_mixes/27_tiktok_live_gifts_storm.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.5s\",\n      \"photo\": \"BielonIMG/5.jpg\",\n      \"fx\": \"Ekran LIVE lukas.bielon + baner prezentu RÓŻA x99 + serduszka\",\n      \"text\": \"LIVE 12K→35K • OGIEŃ NA CZACIE!\"\n    },\n    {\n      \"time\": \"4.5–9.0s\",\n      \"photo\": \"BielonIMG/7.jpg\",\n      \"fx\": \"Wpada ZŁOTY LEW x10 + szybki czat fanów\",\n      \"text\": \"CO ZA PREZENT!! BIELON KRÓL LIVE!\"\n    },\n    {\n      \"time\": \"9.0–13.5s\",\n      \"photo\": \"BielonIMG/3.jpg\",\n      \"fx\": \"KORONA MISTRZA x50 + licznik dobija do 99.9K\",\n      \"text\": \"99 TYSIĘCY WIDZÓW!!\"\n    },\n    {\n      \"time\": \"13.5–22.0s\",\n      \"photo\": \"BielonIMG/2 → 1\",\n      \"fx\": \"GALAKTYKA x999 + eksplozja konfetti\",\n      \"text\": \"KRÓL TIKTOK LIVE!\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.1,\n      \"sfx\": \"notification\",\n      \"gain\": 0.85\n    },\n    {\n      \"time_s\": 4.5,\n      \"sfx\": \"pop\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 9.0,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 13.5,\n      \"sfx\": \"chime\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 17.6,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.96\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "28_weather_storm_alert.json",
+          "path": "bielon-tiktok-studio/projects/28_weather_storm_alert.json",
+          "extension": "json",
+          "size": 2335,
+          "text": "{\n  \"id\": \"28_weather_storm_alert\",\n  \"title\": \"EXTRA #18: HURAGAN\",\n  \"subtitle\": \"Alert pogodowy RCB z radarem burzowym: HURAGAN BIELON 420 KM/H! (140 BPM)\",\n  \"style\": \"Seria 5 EXTRA — TV Storm Radar Alert\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 140.0,\n  \"audio_style\": \"storm_dubstep\",\n  \"export_file\": \"exports/28_WEATHER_STORM_ALERT.mp4\",\n  \"cover_file\": \"exports/28_WEATHER_STORM_ALERT_cover.jpg\",\n  \"audio_file\": \"audio_mixes/28_weather_storm_alert.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.4s\",\n      \"photo\": \"BielonIMG/6.jpg\",\n      \"fx\": \"Studio alertu pogodowego + wirujący radar + deszcz\",\n      \"text\": \"ALERT RCB: NADCIĄGA HURAGAN BIELON!\"\n    },\n    {\n      \"time\": \"4.4–8.8s\",\n      \"photo\": \"BielonIMG/4.jpg\",\n      \"fx\": \"Wiatr 310 KM/H + elektryczne błyskawice\",\n      \"text\": \"SIŁA UDERZENIA: KATEGORIA 5!\"\n    },\n    {\n      \"time\": \"8.8–13.2s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"395 KM/H + złote pioruny w oktagonie\",\n      \"text\": \"OKO CYKLONU: OKTAGON PRIME MMA!\"\n    },\n    {\n      \"time\": \"13.2–22.0s\",\n      \"photo\": \"BielonIMG/3 → 1\",\n      \"fx\": \"420 KM/H → neonowe błyskawice finałowe\",\n      \"text\": \"HURAGAN BIELON • ŻYWIOŁ NIE DO ZATRZYMANIA\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.05,\n      \"sfx\": \"error\",\n      \"gain\": 0.88\n    },\n    {\n      \"time_s\": 4.4,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.95\n    },\n    {\n      \"time_s\": 8.8,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.98\n    },\n    {\n      \"time_s\": 13.2,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 17.4,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 1.0\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "29_matrix_code_bullet.json",
+          "path": "bielon-tiktok-studio/projects/29_matrix_code_bullet.json",
+          "extension": "json",
+          "size": 2328,
+          "text": "{\n  \"id\": \"29_matrix_code_bullet\",\n  \"title\": \"EXTRA #19: MATRIX\",\n  \"subtitle\": \"Zielony deszcz kodu Matrixa → Czerwona Pigułka → Złamanie Kodu! (144 BPM)\",\n  \"style\": \"Seria 5 EXTRA — Matrix Digital Code Rain\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 22.0,\n  \"bpm\": 144.0,\n  \"audio_style\": \"matrix_psytrance\",\n  \"export_file\": \"exports/29_MATRIX_CODE_BULLET.mp4\",\n  \"cover_file\": \"exports/29_MATRIX_CODE_BULLET_cover.jpg\",\n  \"audio_file\": \"audio_mixes/29_matrix_code_bullet.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.5s\",\n      \"photo\": \"BielonIMG/6.jpg\",\n      \"fx\": \"Zielony deszcz kodu Matrixa tworzący sylwetkę Bielona\",\n      \"text\": \"OBUDŹ SIĘ… TO JEST MATRIX.\"\n    },\n    {\n      \"time\": \"4.5–9.0s\",\n      \"photo\": \"BielonIMG/7.jpg\",\n      \"fx\": \"Czerwony baner wyboru pigułki w świecie kodu\",\n      \"text\": \"WYBIERZ CZERWONĄ PIGUŁKĘ: KLATKA\"\n    },\n    {\n      \"time\": \"9.0–13.5s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Zielona fala uderzeniowa rozrywa kod w żywy pełny kolor!\",\n      \"text\": \"ZŁAMAŁ KOD!\"\n    },\n    {\n      \"time\": \"13.5–22.0s\",\n      \"photo\": \"BielonIMG/4 → 1\",\n      \"fx\": \"RGB split + iskry + metaliczny tytuł WYBRANIEC\",\n      \"text\": \"POZA SYSTEMEM • WYBRANIEC\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.05,\n      \"sfx\": \"riser\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 4.5,\n      \"sfx\": \"glitch-1\",\n      \"gain\": 0.9\n    },\n    {\n      \"time_s\": 9.0,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 1.0\n    },\n    {\n      \"time_s\": 13.5,\n      \"sfx\": \"glitch-2\",\n      \"gain\": 0.92\n    },\n    {\n      \"time_s\": 17.6,\n      \"sfx\": \"impact-bass-2\",\n      \"gain\": 0.98\n    }\n  ]\n}\n"
+        },
+        {
+          "name": "30_hall_of_fame_museum.json",
+          "path": "bielon-tiktok-studio/projects/30_hall_of_fame_museum.json",
+          "extension": "json",
+          "size": 2606,
+          "text": "{\n  \"id\": \"30_hall_of_fame_museum\",\n  \"title\": \"EXTRA #20: MUZEUM #30\",\n  \"subtitle\": \"Finał #30: Luksusowa Galeria Sław ze złotymi ramami i tabliczkami! (92 BPM)\",\n  \"style\": \"Seria 5 EXTRA — Hall of Fame Museum Finale\",\n  \"format\": {\n    \"width\": 1080,\n    \"height\": 1920,\n    \"fps\": 30,\n    \"aspect\": \"9:16\",\n    \"codec\": \"H.264 / AAC\"\n  },\n  \"duration_s\": 23.0,\n  \"bpm\": 92.0,\n  \"audio_style\": \"museum_symphony\",\n  \"export_file\": \"exports/30_HALL_OF_FAME_MUSEUM.mp4\",\n  \"cover_file\": \"exports/30_HALL_OF_FAME_MUSEUM_cover.jpg\",\n  \"audio_file\": \"audio_mixes/30_hall_of_fame_museum.mp3\",\n  \"source_photos\": [\n    \"multimedia bielon/zdjecia/BielonIMG/1.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/2.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/3.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/4.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/5.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/6.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/7.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/8.jpg\",\n    \"multimedia bielon/zdjecia/BielonIMG/9.jpg\"\n  ],\n  \"sfx_credits\": \"Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)\",\n  \"shots\": [\n    {\n      \"time\": \"0.0–4.6s\",\n      \"photo\": \"BielonIMG/6.jpg\",\n      \"fx\": \"Złota rzeźbiona rama muzealna + reflektor + mosiężna tabliczka\",\n      \"text\": \"DZIEŁO #1: SPOJRZENIE • KOLEKCJA PRIME\"\n    },\n    {\n      \"time\": \"4.6–9.2s\",\n      \"photo\": \"BielonIMG/2.jpg\",\n      \"fx\": \"Obraz #2 w świetle galerii sztuki\",\n      \"text\": \"DZIEŁO #2: TRYB BESTII • OKTAGON 2026\"\n    },\n    {\n      \"time\": \"9.2–13.8s\",\n      \"photo\": \"BielonIMG/3.jpg\",\n      \"fx\": \"Obraz #3 w złotej oprawie\",\n      \"text\": \"DZIEŁO #3: KRÓL SHOW\"\n    },\n    {\n      \"time\": \"13.8–18.2s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Bezcenny eksponat 1 of 1 w złotej ramie\",\n      \"text\": \"DZIEŁO #4: ZWYCIĘZCA • 1 OF 1\"\n    },\n    {\n      \"time\": \"18.2–23.0s\",\n      \"photo\": \"BielonIMG/1.jpg\",\n      \"fx\": \"Wejście w obraz + deszcz konfetti + złoty finał #30\",\n      \"text\": \"HALL OF FAME • LUKAS BIELON EDYCJA #30\"\n    }\n  ],\n  \"sfx_events\": [\n    {\n      \"time_s\": 0.05,\n      \"sfx\": \"whoosh-cinematic\",\n      \"gain\": 0.82\n    },\n    {\n      \"time_s\": 4.6,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 9.2,\n      \"sfx\": \"whoosh\",\n      \"gain\": 0.8\n    },\n    {\n      \"time_s\": 13.8,\n      \"sfx\": \"sparkle\",\n      \"gain\": 0.88\n    },\n    {\n      \"time_s\": 18.2,\n      \"sfx\": \"impact-bass-1\",\n      \"gain\": 0.96\n    },\n    {\n      \"time_s\": 18.5,\n      \"sfx\": \"chime\",\n      \"gain\": 0.92\n    }\n  ]\n}\n"
         }
       ],
-      "fileCount": 20,
-      "directFileCount": 20,
+      "fileCount": 30,
+      "directFileCount": 30,
       "directoryCount": 0
     },
     {
@@ -2824,13 +3580,13 @@ window.PORTFOLIO_DATA = {
           "name": "audio_engine.py",
           "path": "bielon-tiktok-studio/src/audio_engine.py",
           "extension": "py",
-          "size": 30686
+          "size": 39045
         },
         {
           "name": "render_all.py",
           "path": "bielon-tiktok-studio/src/render_all.py",
           "extension": "py",
-          "size": 6920
+          "size": 7047
         },
         {
           "name": "scenes.py",
@@ -2849,6 +3605,12 @@ window.PORTFOLIO_DATA = {
           "path": "bielon-tiktok-studio/src/scenes_pack3.py",
           "extension": "py",
           "size": 23643
+        },
+        {
+          "name": "scenes_pack4.py",
+          "path": "bielon-tiktok-studio/src/scenes_pack4.py",
+          "extension": "py",
+          "size": 43087
         },
         {
           "name": "typography.py",
@@ -2873,10 +3635,16 @@ window.PORTFOLIO_DATA = {
           "path": "bielon-tiktok-studio/src/vfx_pack3.py",
           "extension": "py",
           "size": 30123
+        },
+        {
+          "name": "vfx_pack4.py",
+          "path": "bielon-tiktok-studio/src/vfx_pack4.py",
+          "extension": "py",
+          "size": 31023
         }
       ],
-      "fileCount": 10,
-      "directFileCount": 10,
+      "fileCount": 12,
+      "directFileCount": 12,
       "directoryCount": 0
     },
     {
@@ -3027,62 +3795,6 @@ window.PORTFOLIO_DATA = {
       ],
       "fileCount": 11,
       "directFileCount": 11,
-      "directoryCount": 0
-    },
-    {
-      "path": "BIELON_CHARACTER_STUDIO/03_BODY_POSES",
-      "name": "03_BODY_POSES",
-      "title": "03_BODY_POSES",
-      "description": "Pozy, gesty i ruch pełnej sylwetki.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
-      "files": [],
-      "fileCount": 0,
-      "directFileCount": 0,
-      "directoryCount": 0
-    },
-    {
-      "path": "BIELON_CHARACTER_STUDIO/04_ACTION_SEQUENCES",
-      "name": "04_ACTION_SEQUENCES",
-      "title": "04_ACTION_SEQUENCES",
-      "description": "Kluczowe fazy ruchu: start, środek i zakończenie.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
-      "files": [],
-      "fileCount": 0,
-      "directFileCount": 0,
-      "directoryCount": 0
-    },
-    {
-      "path": "BIELON_CHARACTER_STUDIO/05_ENVIRONMENTS",
-      "name": "05_ENVIRONMENTS",
-      "title": "05_ENVIRONMENTS",
-      "description": "Fikcyjne środowiska MMA, TikTok Live, przygody i akcje charytatywne.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
-      "files": [],
-      "fileCount": 0,
-      "directFileCount": 0,
-      "directoryCount": 0
-    },
-    {
-      "path": "BIELON_CHARACTER_STUDIO/06_GOOGLE_FLOW_REFERENCES",
-      "name": "06_GOOGLE_FLOW_REFERENCES",
-      "title": "06_GOOGLE_FLOW_REFERENCES",
-      "description": "Osobne ujęcia referencyjne przygotowane dla Google Flow.",
-      "kind": "directory",
-      "hasIndex": false,
-      "parent": "BIELON_CHARACTER_STUDIO",
-      "directories": [],
-      "files": [],
-      "fileCount": 0,
-      "directFileCount": 0,
       "directoryCount": 0
     },
     {

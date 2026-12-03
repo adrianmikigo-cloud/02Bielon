@@ -1,0 +1,94 @@
+{
+  "id": "25_polaroid_photo_drop",
+  "title": "EXTRA #15: POLAROIDY 3D",
+  "subtitle": "Spadające na stół Polaroidy wywołujące się z czerni w żywy kolor! (108 BPM)",
+  "style": "Seria 4 EXTRA — 3D Developing Polaroids",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 108.0,
+  "audio_style": "polaroid_lofi",
+  "export_file": "exports/25_POLAROID_PHOTO_DROP.mp4",
+  "cover_file": "exports/25_POLAROID_PHOTO_DROP_cover.jpg",
+  "audio_file": "audio_mixes/25_polaroid_photo_drop.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.2–7.0s",
+      "photo": "BielonIMG/8 → 5",
+      "fx": "Pierwsze 2 Polaroidy spadają z cieniem i wywołują się chemicznie",
+      "text": "Cisza przed burzą • Król neonów"
+    },
+    {
+      "time": "7.0–13.8s",
+      "photo": "BielonIMG/2 → 3",
+      "fx": "Kolejne odbitki lądują na stosie pod kątem",
+      "text": "Tryb Bestii ON • Cała hala w górę!"
+    },
+    {
+      "time": "13.8–17.6s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Złoty Polaroid finałowy ląduje na szczycie stosu",
+      "text": "KRÓL KLATKI!"
+    },
+    {
+      "time": "17.6–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Wyskoczenie zdjęcia w pełen ekran + konfetti",
+      "text": "KAŻDY KADR TO HISTORIA"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.2,
+      "sfx": "click",
+      "gain": 0.92
+    },
+    {
+      "time_s": 3.6,
+      "sfx": "click",
+      "gain": 0.92
+    },
+    {
+      "time_s": 7.0,
+      "sfx": "click",
+      "gain": 0.92
+    },
+    {
+      "time_s": 10.4,
+      "sfx": "click",
+      "gain": 0.92
+    },
+    {
+      "time_s": 13.8,
+      "sfx": "click",
+      "gain": 0.95
+    },
+    {
+      "time_s": 17.6,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.92
+    },
+    {
+      "time_s": 17.7,
+      "sfx": "sparkle",
+      "gain": 0.85
+    }
+  ]
+}
