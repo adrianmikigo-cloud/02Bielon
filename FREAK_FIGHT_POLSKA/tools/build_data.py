@@ -22,6 +22,8 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]          # FREAK_FIGHT_POLSKA/
 REPO = ROOT.parent
 STAGING = REPO / "image-search"
+FACES = STAGING / "faces"
+FACES_SOURCES = json.loads((ROOT / "data" / "faces_sources.json").read_text()) if (ROOT / "data" / "faces_sources.json").exists() else {}
 OUT_IMG = ROOT / "assets" / "zawodnicy"
 DATA = ROOT / "data"
 
@@ -586,6 +588,38 @@ EXCLUDED: dict[str, dict[int, str]] = {
 }
 
 
+# Kolejna korekta: dodatkowe kadry "mimika" (sloty 6-10) po przeglądzie arkuszy.
+EXCLUDED_EXTRA: dict[str, dict[int, str]] = {
+    "alanik": {7: "trening z drugą osobą"},
+    "bandura": {7: "promo z kilkoma twarzami", 8: "kolaż dwóch ujęć", 9: "promo z kilkoma twarzami", 10: "kolaż dwóch ujęć"},
+    "bonus": {8: "osoba niepotwierdzona", 9: "kadr z drugą osobą"},
+    "boxdel": {10: "kadr z drugą osobą"},
+    "daro-lew": {6: "grafika z napisem", 8: "grafika z napisem", 9: "dwie osoby na scenie"},
+    "denis-zalecki": {6: "kadr zbiorowy", 7: "kadr z trenerem", 9: "kadr zbiorowy", 10: "kadr z drugą osobą"},
+    "don-diego": {6: "kolaż dwóch ujęć", 7: "kadr z drugą osobą", 9: "kolaż dwóch ujęć"},
+    "don-kasjo": {7: "kadr z drugą osobą", 8: "powtórzenie ujęcia", 9: "kadr z drugą osobą", 10: "powtórzenie ujęcia"},
+    "fagata": {7: "osoba niepotwierdzona", 8: "osoba niepotwierdzona", 10: "osoba niepotwierdzona"},
+    "ferrari": {10: "grafika promocyjna z napisami"},
+    "kubanczyk": {6: "kadr zbiorowy", 7: "kadr z drugą osobą", 8: "kolaż dwóch zdjęć", 10: "kadr walki z drugim zawodnikiem"},
+    "lexy": {6: "dwie osoby w kadrze", 7: "kadr walki z rywalką", 9: "kadr z drugą osobą", 10: "kadr walki z rywalką"},
+    "lil-masti": {6: "kadr zbiorowy", 8: "kadr walki z rywalką"},
+    "linkimaster": {7: "kadr z drugą osobą", 8: "kadr walki", 9: "screenshot z relacji", 10: "kolaż zdjęć"},
+    "magical": {6: "grafika z zakładami", 7: "kadr zbiorowy", 8: "grafika z zaznaczeniem", 10: "kadr walki z rywalem"},
+    "mini-majk": {8: "kadr zbiorowy po walce"},
+    "muran": {10: "kadr z drugą osobą"},
+    "najman": {7: "powtórzenie ujęcia", 8: "kolaż z grafiką", 9: "kadr z drugą osobą", 10: "kadr zbiorowy"},
+    "natan": {6: "kolaż dwóch ujęć", 7: "kadr z drugą osobą", 9: "kolaż dwóch ujęć", 10: "grafika z napisem"},
+    "polak": {6: "kadr zbiorowy", 10: "powtórzenie ujęcia"},
+    "popek": {8: "kolaż zbliżeń twarzy"},
+    "rafonix": {6: "kolaż dwóch ujęć", 9: "grafika z napisem", 10: "kadr z drugą osobą"},
+    "tromba": {7: "kadr z drugą osobą", 9: "kolaż zbliżeń twarzy"},
+    "wampir": {6: "kolaż ujęć", 7: "kolaż ujęć", 8: "kolaż ujęć", 10: "kadr z drugą osobą"},
+    "wiewior": {7: "kolaż dwóch ujęć"},
+    "xayoo": {7: "kadr walki z rywalem", 8: "kadr walki z rywalem", 9: "kadr walki z rywalami"},
+    "zusje": {8: "kadr walki z rywalką"},
+}
+
+
 def verified_for(url: str) -> bool:
     domain = url.split("/")[2].lower()
     if domain not in VERIFIED_DOMAINS:
@@ -612,11 +646,19 @@ def main() -> None:
         if len(matches) != 5:
             raise SystemExit(f"{fighter['id']}: oczekiwano 5 plików, jest {len(matches)}")
 
+        sources_plan = [
+            (path, IMAGE_SOURCES[fighter["id"]][i - 1], category_for(IMAGE_SOURCES[fighter["id"]][i - 1]), EXCLUDED.get(fighter["id"], {}).get(i))
+            for i, path in enumerate(matches, start=1)
+        ]
+        face_files = sorted(FACES.glob(f"{fighter['id']}-*")) if FACES.exists() else []
+        face_urls = FACES_SOURCES.get(fighter["id"], [])
+        for offset, face_path in enumerate(face_files):
+            slot = 6 + offset
+            url = face_urls[offset] if offset < len(face_urls) else ""
+            sources_plan.append((face_path, url, "mimika", EXCLUDED.get(fighter["id"], {}).get(slot) or EXCLUDED_EXTRA.get(fighter["id"], {}).get(slot)))
+
         gallery = []
-        for index, src_path in enumerate(matches, start=1):
-            url = IMAGE_SOURCES[fighter["id"]][index - 1]
-            category = category_for(url)
-            exclusion = EXCLUDED.get(fighter["id"], {}).get(index)
+        for index, (src_path, url, category, exclusion) in enumerate(sources_plan, start=1):
             image = Image.open(src_path)
             image.load()
             width, height = image.size
@@ -643,7 +685,7 @@ def main() -> None:
                 "fighterId": fighter["id"],
                 "filename": f"assets/zawodnicy/{fighter['id']}/{target.name}",
                 "originalUrl": url,
-                "sourceName": url.split("/")[2].replace("www.", ""),
+                "sourceName": url.split("/")[2].replace("www.", "") if url else "brak adresu",
                 "sourceType": "profil zawodnika" if category == "portret" else "materiał prasowy",
                 "category": category,
                 "downloaded": True,
@@ -658,7 +700,7 @@ def main() -> None:
                 "dhash": f"{phash:016x}",
                 "usageNotes": (
                     "Materiał poglądowy z publicznego wyszukiwania obrazów. Prawa należą do "
-                    f"wydawcy {url.split('/')[2]}. Wymagana zgoda na ponowne użycie; portal "
+                    f"wydawcy {(url.split('/')[2] if url else 'nieznany')}. Wymagana zgoda na ponowne użycie; portal "
                     "podaje link do źródła i nie twierdzi, że zdjęcie jest własnością projektu."
                 ),
             }
@@ -690,7 +732,9 @@ def main() -> None:
             "federations": fighter["federations"],
             "popularity": fighter["popularity"],
             "mainImage": main_image,
-            "gallery": gallery,
+            "gallery": distinct,
+            "galleryTotal": len(gallery),
+            "omittedSlots": len(gallery) - len(distinct),
             "distinctImages": len(distinct),
             "galleryComplete": len(distinct) == 5,
             "sources": fighter["sources"],
@@ -702,6 +746,7 @@ def main() -> None:
         "project": "POLISH FREAK FIGHT LEGENDS",
         "count": len(fighters_out),
         "gallerySlots": 5,
+        "maxGallerySlots": max(len(f["gallery"]) for f in fighters_out),
         "disclaimer": (
             "Sceny, opisy i tytuły są materiałem rozrywkowym. Zdjęcia pochodzą z publicznych "
             "wyników wyszukiwania i mają charakter poglądowy — prawa autorskie należą do "
@@ -735,7 +780,8 @@ def main() -> None:
         "linkOnly": 0,
         "duplicates": duplicates,
         "unusableSlots": unavailable,
-        "missingDistinctSlots": len(fighters_out) * 5 - sum(f["distinctImages"] for f in fighters_out),
+        "totalSlots": sum(len(f["gallery"]) for f in fighters_out),
+        "missingDistinctSlots": sum(len(f["gallery"]) for f in fighters_out) - sum(f["distinctImages"] for f in fighters_out),
         "fightersNeedingImages": missing,
         "notes": [
             "Zdjęcia pobrano jako podglądy z publicznych wyników wyszukiwania (maks. ok. 500 px).",

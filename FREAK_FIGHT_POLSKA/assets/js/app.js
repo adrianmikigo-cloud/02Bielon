@@ -108,7 +108,7 @@
   }
 
   function initStats() {
-    const photos = state.fighters.reduce((sum, f) => sum + f.gallery.length, 0);
+    const photos = state.fighters.reduce((sum, f) => sum + f.gallery.filter((g) => g.available !== false).length, 0);
     const feds = new Set(state.fighters.flatMap((f) => f.federations));
     el.stats.fighters.textContent = String(state.fighters.length);
     el.stats.photos.textContent = String(photos);
@@ -179,7 +179,7 @@
       </div>
       <div class="card__footer">
         <span class="card__pop"><span class="pop-bar"><i style="width:${fighter.popularity}%"></i></span><b>${fighter.popularity}</b>/100</span>
-        <span class="card__go">Galeria ${fighter.distinctImages}/5 zdjęć →</span>
+        <span class="card__go">Galeria ${fighter.distinctImages} zdjęć →</span>
       </div>
     </article>`;
   }
@@ -213,6 +213,10 @@
     if (!fighter) return;
     state.current = fighter;
     state.index = Math.min(index, fighter.gallery.length - 1);
+    if (!fighter.gallery[state.index] || fighter.gallery[state.index].available === false) {
+      const first = fighter.gallery.findIndex((g) => g.available !== false);
+      state.index = first === -1 ? state.index : first;
+    }
     renderLightbox();
     if (el.lightbox.hidden) {
       el.lightbox.hidden = false;
@@ -247,7 +251,8 @@
     el.lbTitle.textContent = fighter.name;
     $('#lbTitle').setAttribute('aria-label', `${fighter.name}, ${fighter.nickname}`);
     el.lbDesc.textContent = `„${fighter.title}” — ${fighter.description}`;
-    el.lbMeta.textContent = `${fighter.federations.join(' · ')} · popularność ${fighter.popularity}/100 · zdjęcie ${state.index + 1} z ${fighter.gallery.length}`;
+    const omitted = fighter.omittedSlots ? ` · ${fighter.omittedSlots} kadrów do uzupełnienia` : '';
+    el.lbMeta.textContent = `${fighter.federations.join(' · ')} · popularność ${fighter.popularity}/100 · zdjęcie ${state.index + 1} z ${fighter.gallery.length}${omitted}`;
     el.lbCounter.textContent = `${state.index + 1} / ${fighter.gallery.length}`;
     el.lbSource.textContent = usable
       ? `Źródło: ${image.sourceName} · ${image.verified ? 'tożsamość potwierdzona na profilu źródłowym' : 'materiał poglądowy, wymaga ręcznej weryfikacji'}`
