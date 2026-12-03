@@ -1,0 +1,157 @@
+{
+  "id": "02_bielon_meme_humor",
+  "title": "BIELON MEME",
+  "subtitle": "Humor TikTok MMA, dymki komiksowe & zwroty akcji (120 BPM)",
+  "style": "B — TikTok Meme & Comic Humor",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 25.0,
+  "bpm": 120.0,
+  "audio_style": "meme_hiphop",
+  "export_file": "exports/02_BIELON_MEME_HUMOR.mp4",
+  "cover_file": "exports/02_BIELON_MEME_HUMOR_cover.jpg",
+  "audio_file": "audio_mixes/02_bielon_meme_humor.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–3.2s",
+      "photo": "BielonIMG/8.jpg",
+      "fx": "Zoom na chill pod palmami + animowana strzałka",
+      "text": "Kiedy mówisz, że idziesz tylko popatrzeć…"
+    },
+    {
+      "time": "3.2–6.8s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Record scratch + Freeze Frame + BOOM! + shake",
+      "text": "…5 SEKUND PÓŹNIEJ / TRYB BESTII AKTYWOWANY"
+    },
+    {
+      "time": "6.8–10.5s",
+      "photo": "BielonIMG/9.jpg",
+      "fx": "Dramatyczne zbliżenie na oczy + dymek komiksowy",
+      "text": "Kiedy przeciwnik mówi: spokojnie, to tylko sparing"
+    },
+    {
+      "time": "10.5–14.5s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "WHAT?! starburst + bouncing arrow na brawa",
+      "text": "Plan był prosty… do pierwszego gongu!"
+    },
+    {
+      "time": "14.5–18.5s",
+      "photo": "BielonIMG/7.jpg",
+      "fx": "Przeładowany pasek mocy 1000% + naklejka WOW!",
+      "text": "Poziom pewności siebie: 1000%"
+    },
+    {
+      "time": "18.5–21.8s",
+      "photo": "BielonIMG/5.jpg",
+      "fx": "Bounce zoom + dymek komiksowy pod neonem",
+      "text": "Mama mówiła, żeby nie zaczynać. / SORRY MAMO!"
+    },
+    {
+      "time": "21.8–25.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Konfetti + komiksowe POP! + finałowy zoom",
+      "text": "Ja po jednym treningu MMA / BIELON UNLOCKED!"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "pop",
+      "gain": 0.8
+    },
+    {
+      "time_s": 0.85,
+      "sfx": "ping",
+      "gain": 0.65
+    },
+    {
+      "time_s": 3.2,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 3.3,
+      "sfx": "error",
+      "gain": 0.65
+    },
+    {
+      "time_s": 6.8,
+      "sfx": "whoosh-short",
+      "gain": 0.8
+    },
+    {
+      "time_s": 7.35,
+      "sfx": "pop",
+      "gain": 0.85
+    },
+    {
+      "time_s": 8.4,
+      "sfx": "ping",
+      "gain": 0.72
+    },
+    {
+      "time_s": 10.5,
+      "sfx": "impact-bass-2",
+      "gain": 0.88
+    },
+    {
+      "time_s": 10.65,
+      "sfx": "pop",
+      "gain": 0.85
+    },
+    {
+      "time_s": 14.5,
+      "sfx": "whoosh-short",
+      "gain": 0.8
+    },
+    {
+      "time_s": 16.1,
+      "sfx": "sparkle",
+      "gain": 0.85
+    },
+    {
+      "time_s": 18.5,
+      "sfx": "whoosh",
+      "gain": 0.78
+    },
+    {
+      "time_s": 18.95,
+      "sfx": "pop",
+      "gain": 0.85
+    },
+    {
+      "time_s": 21.8,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 21.95,
+      "sfx": "chime",
+      "gain": 0.78
+    },
+    {
+      "time_s": 22.1,
+      "sfx": "sparkle",
+      "gain": 0.75
+    }
+  ]
+}

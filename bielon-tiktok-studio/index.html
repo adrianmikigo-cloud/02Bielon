@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIELON MMA — TikTok Entertainment Studio (5 Montaży 9:16)</title>
+  <style>
+    :root {
+      --bg: #08090e;
+      --surface: #11131d;
+      --surface-2: #181b28;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f3f5fa;
+      --muted: #98a2b8;
+      --crimson: #e51d36;
+      --gold: #ffc72c;
+      --cyan: #22d3ee;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 18% 0%, rgba(229, 29, 54, 0.16), transparent 44%),
+                  radial-gradient(circle at 86% 10%, rgba(34, 211, 238, 0.12), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 28px 20px 72px; }
+
+    /* Top Navigation */
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 14px;
+      padding-bottom: 24px; margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand-badge {
+      background: linear-gradient(135deg, var(--crimson), #990f22);
+      color: #fff; font-weight: 900; letter-spacing: 0.08em;
+      padding: 8px 14px; border-radius: 10px; font-size: 0.85rem;
+      box-shadow: 0 6px 24px rgba(229, 29, 54, 0.35);
+    }
+    .brand h1 { font-size: clamp(1.35rem, 2.5vw, 1.9rem); font-weight: 900; letter-spacing: -0.02em; }
+    .brand p { color: var(--muted); font-size: 0.9rem; }
+    .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 16px; border-radius: 11px; font-weight: 700; font-size: 0.88rem;
+      border: 1px solid var(--border); background: var(--surface);
+      color: var(--text); cursor: pointer; transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: rgba(255,255,255,0.28); background: var(--surface-2); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--crimson), #b81128);
+      border-color: transparent; color: #fff;
+    }
+    .btn-primary:hover { background: linear-gradient(135deg, #f32741, #c6152d); }
+
+    /* Hero Stats */
+    .stats-bar {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px; margin-bottom: 30px;
+    }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 18px;
+    }
+    .stat-label { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); }
+    .stat-value { font-size: 1.25rem; font-weight: 900; margin-top: 2px; }
+
+    /* Studio Stage: Phone Player + Inspector */
+    .studio-grid {
+      display: grid; grid-template-columns: 370px 1fr; gap: 28px;
+      align-items: start; margin-bottom: 48px;
+    }
+    @media (max-width: 960px) { .studio-grid { grid-template-columns: 1fr; } }
+
+    .phone-wrap {
+      display: flex; flex-direction: column; align-items: center;
+    }
+    .phone-frame {
+      width: 100%; max-width: 356px; aspect-ratio: 9 / 16;
+      background: #000; border-radius: 34px; padding: 10px;
+      border: 2px solid rgba(255,255,255,0.16);
+      box-shadow: 0 28px 75px rgba(0, 0, 0, 0.75), 0 0 42px rgba(229, 29, 54, 0.22);
+      position: relative;
+    }
+    .phone-frame video {
+      width: 100%; height: 100%; object-fit: cover; border-radius: 25px;
+      background: #05060a; display: block;
+    }
+    .phone-actions {
+      display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;
+      margin-top: 16px; width: 100%; max-width: 356px;
+    }
+    .phone-actions .btn { flex: 1; justify-content: center; }
+
+    /* Right Panel: Version Selector + Timeline */
+    .inspector {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 24px;
+    }
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px;
+    }
+    .tab {
+      padding: 10px 14px; border-radius: 11px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--muted); font-weight: 800;
+      font-size: 0.84rem; cursor: pointer; transition: all 0.16s ease;
+    }
+    .tab:hover { color: var(--text); border-color: rgba(255,255,255,0.28); }
+    .tab.active {
+      background: linear-gradient(135deg, var(--crimson), #a91026);
+      color: #fff; border-color: transparent;
+      box-shadow: 0 6px 20px rgba(229, 29, 54, 0.35);
+    }
+
+    .edit-header {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      flex-wrap: wrap; gap: 12px; margin-bottom: 18px;
+      padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .edit-header h2 { font-size: 1.65rem; font-weight: 900; letter-spacing: -0.02em; }
+    .edit-header .sub { color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
+    .pill-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    .pill {
+      font-size: 0.76rem; font-weight: 800; padding: 5px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--text);
+    }
+    .pill.gold { border-color: rgba(255,199,44,0.4); color: var(--gold); }
+    .pill.cyan { border-color: rgba(34,211,238,0.4); color: var(--cyan); }
+
+    .section-title {
+      font-size: 0.82rem; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.1em; color: var(--muted); margin: 18px 0 12px;
+    }
+    .shot-list { display: flex; flex-direction: column; gap: 10px; }
+    .shot-row {
+      display: grid; grid-template-columns: 92px 136px 1fr; gap: 12px;
+      align-items: start; padding: 12px 14px; border-radius: 12px;
+      background: var(--surface-2); border: 1px solid rgba(255,255,255,0.06);
+      font-size: 0.88rem;
+    }
+    @media (max-width: 640px) { .shot-row { grid-template-columns: 1fr; gap: 4px; } }
+    .shot-time { font-family: ui-monospace, monospace; font-weight: 800; color: var(--gold); }
+    .shot-photo { font-family: ui-monospace, monospace; font-size: 0.8rem; color: var(--cyan); }
+    .shot-fx { color: var(--text); font-weight: 600; }
+    .shot-text { color: var(--muted); font-size: 0.82rem; margin-top: 2px; }
+
+    /* Gallery of All 5 Edits */
+    .gallery-head {
+      display: flex; justify-content: space-between; align-items: baseline;
+      flex-wrap: wrap; gap: 10px; margin-bottom: 18px;
+    }
+    .gallery-head h2 { font-size: 1.45rem; font-weight: 900; }
+    .gallery-head span { color: var(--muted); font-size: 0.9rem; }
+    .reels-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 18px;
+    }
+    .reel-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; overflow: hidden; cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .reel-card:hover {
+      transform: translateY(-4px); border-color: var(--crimson);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+    }
+    .reel-card.active { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(255,199,44,0.35); }
+    .reel-poster {
+      position: relative; aspect-ratio: 9 / 16; background: #000; overflow: hidden;
+    }
+    .reel-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .play-badge {
+      position: absolute; bottom: 12px; right: 12px;
+      background: rgba(8, 9, 14, 0.82); backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 0.76rem;
+    }
+    .reel-meta { padding: 14px; }
+    .reel-meta h3 { font-size: 1.02rem; font-weight: 900; }
+    .reel-meta p { color: var(--muted); font-size: 0.82rem; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge">9:16 STUDIO</span>
+        <div>
+          <h1>BIELON MMA — TikTok &amp; Reels Studio</h1>
+          <p>5 gotowych montaży pionowych 1080×1920 @ 30fps na oryginalnych zdjęciach BielonIMG 1–9</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a class="btn" href="../index.html">← Portfolio</a>
+        <a class="btn" href="../multimedia%20bielon/index.html">Galeria zdjęć</a>
+        <a class="btn" href="README.md">Dokumentacja</a>
+      </nav>
+    </header>
+
+    <section class="stats-bar">
+      <div class="stat-card"><div class="stat-label">Gotowe wersje</div><div class="stat-value">5 × MP4 (9:16)</div></div>
+      <div class="stat-card"><div class="stat-label">Rozdzielczość</div><div class="stat-value">1080 × 1920 • 30 fps</div></div>
+      <div class="stat-card"><div class="stat-label">Zdjęcia źródłowe</div><div class="stat-value">BielonIMG 1–9 (oryginały)</div></div>
+      <div class="stat-card"><div class="stat-label">Audio &amp; SFX</div><div class="stat-value">5 bitów + Pixabay SFX</div></div>
+      <div class="stat-card"><div class="stat-label">Efekty VFX</div><div class="stat-value">3D Parallax • Glitch • Płomienie • Komiks</div></div>
+    </section>
+
+    <section class="studio-grid">
+      <div class="phone-wrap">
+        <div class="phone-frame">
+          <video id="mainPlayer" controls playsinline preload="metadata" poster="exports/01_BIELON_MMA_TRAILER_cover.jpg">
+            <source id="mainSource" src="exports/01_BIELON_MMA_TRAILER.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone-actions">
+          <a id="downloadMp4" class="btn btn-primary" href="exports/01_BIELON_MMA_TRAILER.mp4" download>⬇ Pobierz MP4</a>
+          <a id="downloadAudio" class="btn" href="audio_mixes/01_bielon_mma_trailer.mp3" download>🎵 Audio MP3</a>
+          <a id="downloadJson" class="btn" href="projects/01_bielon_mma_trailer.json" target="_blank">📄 Projekt JSON</a>
+        </div>
+      </div>
+
+      <div class="inspector">
+        <div class="tabs" id="tabs"></div>
+        <div class="edit-header">
+          <div>
+            <h2 id="editTitle">BIELON MMA</h2>
+            <p class="sub" id="editSubtitle"></p>
+            <div class="pill-row" id="editPills"></div>
+          </div>
+        </div>
+        <div class="section-title">Rozpiska montażowa (Shot-by-Shot Timeline)</div>
+        <div class="shot-list" id="shotList"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="gallery-head">
+        <h2>Wszystkie 5 wersji montażowych</h2>
+        <span>Kliknij kartę, aby odtworzyć w podglądzie 9:16 z dźwiękiem</span>
+      </div>
+      <div class="reels-grid" id="reelsGrid"></div>
+    </section>
+  </div>
+
+  <script>
+    const EDITS = [
+      {
+        id: "01_bielon_mma_trailer",
+        num: "01",
+        title: "BIELON MMA",
+        subtitle: "Profesjonalny trailer kinowy & Fighter Intro (128 BPM)",
+        style: "A + D — MMA Cinematic & Fighter Intro",
+        duration: "26.0 s",
+        bpm: "128 BPM",
+        size: "14.3 MB",
+        mp4: "exports/01_BIELON_MMA_TRAILER.mp4",
+        cover: "exports/01_BIELON_MMA_TRAILER_cover.jpg",
+        audio: "audio_mixes/01_bielon_mma_trailer.mp3",
+        json: "projects/01_bielon_mma_trailer.json",
+        shots: [
+          ["0.0–2.0s", "BielonIMG/6.jpg", "Punch zoom na oczy + letterbox slam + shockwave", "SPOKOJNIE… TO DOPIERO POCZĄTEK (litera po literze)"],
+          ["2.0–5.5s", "BielonIMG/6.jpg", "3D Parallax + napis zza postaci + dym i iskry", "LUKAS BIELON (zza postaci) + MAIN EVENT"],
+          ["5.5–9.0s", "BielonIMG/2.jpg", "Powolny cinematic zoom + sportowy HUD celownik", "NIE MA MIĘKKIEJ GRY (metaliczny 3D z połyskiem)"],
+          ["9.0–12.5s", "BielonIMG/4.jpg", "Ruch kamery od dołu do góry + płomienie i iskry", "KING OF THE CAGE (efekt płomieni + rozpad)"],
+          ["12.5–16.0s", "BielonIMG/3.jpg", "Whip-pan lewo→prawo (motion blur) + Freeze Frame", "KTO GO ZATRZYMA? (baner sportowy z lewej)"],
+          ["16.0–20.5s", "BielonIMG/1–6", "Szybkie cięcia na bicie 128 BPM + błyski + RGB", "BIELON / MODE: / ON / NO LIMIT"],
+          ["20.5–26.0s", "BielonIMG/1.jpg", "Dynamiczne oddalenie sylwetki + światła areny", "BIELON MMA + LEGEND MODE (shatter exit)"]
+        ]
+      },
+      {
+        id: "02_bielon_meme_humor",
+        num: "02",
+        title: "BIELON MEME",
+        subtitle: "Humor TikTok MMA, dymki komiksowe & zwroty akcji (120 BPM)",
+        style: "B — TikTok Meme & Comic Humor",
+        duration: "25.0 s",
+        bpm: "120 BPM",
+        size: "9.0 MB",
+        mp4: "exports/02_BIELON_MEME_HUMOR.mp4",
+        cover: "exports/02_BIELON_MEME_HUMOR_cover.jpg",
+        audio: "audio_mixes/02_bielon_meme_humor.mp3",
+        json: "projects/02_bielon_meme_humor.json",
+        shots: [
+          ["0.0–3.2s", "BielonIMG/8.jpg", "Zoom na chill pod palmami + animowana strzałka", "Kiedy mówisz, że idziesz tylko popatrzeć…"],
+          ["3.2–6.8s", "BielonIMG/2.jpg", "Record scratch + Freeze Frame + BOOM! + shake", "…5 SEKUND PÓŹNIEJ / TRYB BESTII AKTYWOWANY"],
+          ["6.8–10.5s", "BielonIMG/9.jpg", "Dramatyczne zbliżenie na oczy + dymek komiksowy", "Kiedy przeciwnik mówi: spokojnie, to tylko sparing"],
+          ["10.5–14.5s", "BielonIMG/3.jpg", "WHAT?! starburst + bouncing arrow na brawa", "Plan był prosty… do pierwszego gongu!"],
+          ["14.5–18.5s", "BielonIMG/7.jpg", "Przeładowany pasek mocy 1000% + naklejka WOW!", "Poziom pewności siebie: 1000%"],
+          ["18.5–21.8s", "BielonIMG/5.jpg", "Bounce zoom + dymek komiksowy pod neonem", "Mama mówiła, żeby nie zaczynać. / SORRY MAMO!"],
+          ["21.8–25.0s", "BielonIMG/1.jpg", "Konfetti + komiksowe POP! + finałowy zoom", "Ja po jednym treningu MMA / BIELON UNLOCKED!"]
+        ]
+      },
+      {
+        id: "03_lukas_bielon_tiktok",
+        num: "03",
+        title: "LUKAS BIELON",
+        subtitle: "Dynamiczny Viral TikTok — Drift Phonk, Glitch & Neon (136 BPM)",
+        style: "E + F — Glitch & Neon + Viral Edit",
+        duration: "24.0 s",
+        bpm: "136 BPM",
+        size: "13.9 MB",
+        mp4: "exports/03_LUKAS_BIELON_TIKTOK.mp4",
+        cover: "exports/03_LUKAS_BIELON_TIKTOK_cover.jpg",
+        audio: "audio_mixes/03_lukas_bielon_tiktok.mp3",
+        json: "projects/03_lukas_bielon_tiktok.json",
+        shots: [
+          ["0.0–2.4s", "BielonIMG/5.jpg", "Whip-tilt z prawdziwego neonu Lukas Bielon na twarz", "BIELON MODE: ON (czerwony neon)"],
+          ["2.4–5.6s", "BielonIMG/7.jpg", "Glitch RGB + scanline HUD + zoom szyja→oczy", "MAIN CHARACTER (cyjanowy neon)"],
+          ["5.6–9.2s", "BielonIMG/6.jpg", "2.5D Parallax + neon NO LIMIT zza postaci", "NO LIMIT (zza postaci) + LUKAS BIELON"],
+          ["9.2–12.8s", "BielonIMG/3.jpg", "Glitch freeze + iskry + rozpad napisu", "CO TU SIĘ DZIEJE?! (złoty neon + shatter)"],
+          ["12.8–16.8s", "BielonIMG/2,4,1,6", "Szybkie cięcia 136 BPM z motion blur i RGB split", "LEVEL HARD / ZERO HAMULCÓW / BIELON ENERGY"],
+          ["16.8–20.4s", "BielonIMG/8 → 1", "Viralowy twist: chill fakeout → potężny bass-drop", "CHWILA CHILLU… → ZA CHWILĘ BĘDZIE GRUBO!"],
+          ["20.4–24.0s", "BielonIMG/5.jpg", "Oddalenie na pełny kadr z neonem + glitch sting", "LUKAS BIELON / BIELON MMA • TIKTOK"]
+        ]
+      },
+      {
+        id: "04_bielon_show_tv",
+        num: "04",
+        title: "BIELON SHOW",
+        subtitle: "Rozrywkowy program TV & Transmisja Sportowa LIVE (124 BPM)",
+        style: "C + H — Bielon Show & Sport News Broadcast",
+        duration: "26.0 s",
+        bpm: "124 BPM",
+        size: "11.0 MB",
+        mp4: "exports/04_BIELON_SHOW_TV.mp4",
+        cover: "exports/04_BIELON_SHOW_TV_cover.jpg",
+        audio: "audio_mixes/04_bielon_show_tv.mp3",
+        json: "projects/04_bielon_show_tv.json",
+        shots: [
+          ["0.0–3.0s", "BielonIMG/5.jpg", "Studio LIVE HUD + belka informacyjna + pasek newsów", "THE BIELON SHOW / LUKAS BIELON PRZEJMUJE ANTENĘ"],
+          ["3.0–7.0s", "BielonIMG/6.jpg", "Karta zawodnika Tale-of-the-Tape + animowane paski statystyk", "CHARYZMA 99 / ENERGIA 100 / PEWNOŚĆ SIEBIE 1000%"],
+          ["7.0–11.2s", "BielonIMG/8 + 2", "Dynamiczny split-screen z dwóch stron z podziałem VS", "POZA KLATKĄ vs W KLATCE"],
+          ["11.2–15.5s", "BielonIMG/9.jpg", "Pilny wywiad TV + belka lower-third + dymek", "NIE PYTAJ O PLAN. PLAN JEST W GŁOWIE."],
+          ["15.5–19.8s", "BielonIMG/3 → 4", "INSTANT REPLAY HUD + zbliżenia na ręce i tatuaże", "KIEDY WCHODZISZ NA GALĘ JAK MISTRZ ŚWIATA"],
+          ["19.8–26.0s", "BielonIMG/1.jpg", "Błyski fleszy + konfetti + stały pasek TV na dole", "THE BIELON SHOW • LEGEND MODE"]
+        ]
+      },
+      {
+        id: "05_crazy_mma_edit",
+        num: "05",
+        title: "CRAZY MMA EDIT",
+        subtitle: "Maksymalne szaleństwo: Hyper-Zoom, 2×2 Grid, Glitch & Płomienie (145 BPM)",
+        style: "G + Max VFX — Crazy Zoom & Adrenaline Chaos",
+        duration: "25.0 s",
+        bpm: "145 BPM",
+        size: "14.5 MB",
+        mp4: "exports/05_CRAZY_MMA_EDIT.mp4",
+        cover: "exports/05_CRAZY_MMA_EDIT_cover.jpg",
+        audio: "audio_mixes/05_crazy_mma_edit.mp3",
+        json: "projects/05_crazy_mma_edit.json",
+        shots: [
+          ["0.0–2.2s", "BielonIMG/2.jpg", "HYPER-ZOOM w oczy + radial zoom blur + shockwave + BOOM!", "ZA CHWILĘ BĘDZIE GRUBO! (płomienie)"],
+          ["2.2–5.2s", "BielonIMG/1.jpg", "Ekstremalne oddalenie + Dutch-angle + shake", "CO TU SIĘ DZIEJE?! (litera po literze + rozpad)"],
+          ["5.2–8.5s", "BielonIMG/4,7,6,5", "4× mikro-zoom na tatuaże, szyję, oczy i dłoń + whip blur", "TATUAŻE / CHARAKTER / SPOJRZENIE / LEVEL HARD"],
+          ["8.5–12.0s", "BielonIMG/8 → 3", "0.85s fakeout relaksu → potężny GLITCH smash + strobo", "ŻARTOWAŁEM!! / BIELON UNLOCKED"],
+          ["12.0–16.5s", "BielonIMG/1–6", "Pulsująca siatka 2×2 na werblu → eksplozja 3D Parallax", "GOTOWY?! → KING OF THE CAGE (płomienie zza postaci)"],
+          ["16.5–20.8s", "BielonIMG/9 → 7", "Elastyczny bounce-zoom twarzy + naklejki WHAT?! / 1000%", "KIEDY SŁYSZYSZ: OSTATNIA RUNDA!"],
+          ["20.8–25.0s", "BielonIMG/3,6,2,5→1", "Turbo montaż 0.4s + konfetti + shockwave + shatter", "BIELON MMA • LEGEND MODE • NO LIMIT"]
+        ]
+      }
+    ];
+
+    const player = document.getElementById("mainPlayer");
+    const source = document.getElementById("mainSource");
+    const tabsEl = document.getElementById("tabs");
+    const gridEl = document.getElementById("reelsGrid");
+    let activeIdx = 0;
+
+    function selectEdit(idx, autoplay = false) {
+      activeIdx = idx;
+      const e = EDITS[idx];
+      document.getElementById("editTitle").textContent = `${e.num}. ${e.title}`;
+      document.getElementById("editSubtitle").textContent = e.subtitle;
+      document.getElementById("editPills").innerHTML = `
+        <span class="pill gold">${e.style}</span>
+        <span class="pill cyan">${e.bpm}</span>
+        <span class="pill">${e.duration}</span>
+        <span class="pill">1080×1920 • ${e.size}</span>
+      `;
+      document.getElementById("shotList").innerHTML = e.shots.map(s => `
+        <div class="shot-row">
+          <div class="shot-time">${s[0]}</div>
+          <div class="shot-photo">${s[1]}</div>
+          <div>
+            <div class="shot-fx">${s[2]}</div>
+            <div class="shot-text">Napisy: ${s[3]}</div>
+          </div>
+        </div>
+      `).join("");
+
+      player.pause();
+      player.poster = e.cover;
+      source.src = e.mp4;
+      player.load();
+      if (autoplay) {
+        player.play().catch(() => {});
+      }
+
+      document.getElementById("downloadMp4").href = e.mp4;
+      document.getElementById("downloadAudio").href = e.audio;
+      document.getElementById("downloadJson").href = e.json;
+
+      [...tabsEl.children].forEach((el, i) => el.classList.toggle("active", i === idx));
+      [...gridEl.children].forEach((el, i) => el.classList.toggle("active", i === idx));
+    }
+
+    EDITS.forEach((e, i) => {
+      const btn = document.createElement("button");
+      btn.className = "tab";
+      btn.textContent = `${e.num}. ${e.title}`;
+      btn.addEventListener("click", () => selectEdit(i, true));
+      tabsEl.appendChild(btn);
+
+      const card = document.createElement("article");
+      card.className = "reel-card";
+      card.innerHTML = `
+        <div class="reel-poster">
+          <img src="${e.cover}" alt="${e.title}" loading="lazy">
+          <span class="play-badge">▶ ${e.duration} • ${e.bpm}</span>
+        </div>
+        <div class="reel-meta">
+          <h3>${e.num}. ${e.title}</h3>
+          <p>${e.subtitle}</p>
+        </div>
+      `;
+      card.addEventListener("click", () => {
+        selectEdit(i, true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      gridEl.appendChild(card);
+    });
+
+    selectEdit(0, false);
+  </script>
+</body>
+</html>
