@@ -1,0 +1,110 @@
+{
+  "id": "19_casino_jackpot_777",
+  "title": "EXTRA #9: JACKPOT 777",
+  "subtitle": "Jednoręki bandyta Vegas: 3 wirujące bębny ze zdjęciami → deszcz monet! (128 BPM)",
+  "style": "Seria 3 EXTRA — Vegas 3-Reel Casino Slot Machine",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 128.0,
+  "audio_style": "vegas_electro",
+  "export_file": "exports/19_CASINO_JACKPOT_777.mp4",
+  "cover_file": "exports/19_CASINO_JACKPOT_777_cover.jpg",
+  "audio_file": "audio_mixes/19_casino_jackpot_777.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–5.2s",
+      "photo": "BielonIMG/1–9 (bębny)",
+      "fx": "3 bębny automatu Vegas wirują z rozmyciem ruchu + lampki kasyna",
+      "text": "777 BIELON CASINO • LOSUJEMY MISTRZA GALI…"
+    },
+    {
+      "time": "5.2–9.2s",
+      "photo": "BielonIMG/2 (Bęben 1)",
+      "fx": "Zablokowanie 1. bębna ze złotą ramką",
+      "text": "7 — TRYB BESTII WYLOSOWANY!"
+    },
+    {
+      "time": "9.2–13.8s",
+      "photo": "BielonIMG/6 (Bęben 2)",
+      "fx": "Zablokowanie 2. bębna — rośnie napięcie!",
+      "text": "77 — JESZCZE JEDEN BĘBEN!!"
+    },
+    {
+      "time": "13.8–17.8s",
+      "photo": "BielonIMG/2 + 6 + 1",
+      "fx": "TRZY SIÓDEMKI! Eksplozja deszczu złotych monet 3D!",
+      "text": "777 MEGA JACKPOT!!"
+    },
+    {
+      "time": "17.8–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Zwycięzca w deszczu złotych monet Vegas",
+      "text": "BIELON ZAWSZE WYGRYWA! • 777 JACKPOT"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.1,
+      "sfx": "whoosh",
+      "gain": 0.82
+    },
+    {
+      "time_s": 5.2,
+      "sfx": "click",
+      "gain": 0.98
+    },
+    {
+      "time_s": 5.22,
+      "sfx": "ping",
+      "gain": 0.9
+    },
+    {
+      "time_s": 9.2,
+      "sfx": "click",
+      "gain": 0.98
+    },
+    {
+      "time_s": 9.22,
+      "sfx": "ping",
+      "gain": 0.92
+    },
+    {
+      "time_s": 13.8,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    },
+    {
+      "time_s": 13.85,
+      "sfx": "chime",
+      "gain": 0.98
+    },
+    {
+      "time_s": 14.2,
+      "sfx": "sparkle",
+      "gain": 0.95
+    },
+    {
+      "time_s": 17.8,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "20_newspaper_front_page",
+  "title": "EXTRA #10: GAZETA DNIA",
+  "subtitle": "Wirujące pierwsze strony „PRZEGLĄDU KLATKI” ożywające w pełny kolor! (124 BPM)",
+  "style": "Seria 3 EXTRA — Spinning Breaking-News Newspaper",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 124.0,
+  "audio_style": "brass_funk",
+  "export_file": "exports/20_NEWSPAPER_FRONT_PAGE.mp4",
+  "cover_file": "exports/20_NEWSPAPER_FRONT_PAGE_cover.jpg",
+  "audio_file": "audio_mixes/20_newspaper_front_page.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–5.5s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Wirujący wlot pierwszej strony gazety → zdjęcie ożywa z czerni-bieli w kolor i wyskakuje!",
+      "text": "PRZEGLĄD KLATKI: SZOK NA GALI! BIELON ROZBIŁ BANK!"
+    },
+    {
+      "time": "5.5–11.0s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Wydanie wieczorne z ożywającą fotografią show na gali",
+      "text": "CAŁA HALA NA NOGACH!"
+    },
+    {
+      "time": "11.0–16.5s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Sensacja dnia + płynny zoom ze szpalty w pełnoekranowy kadr",
+      "text": "RYWAL PROSIŁ O SPARING… BŁĄD!"
+    },
+    {
+      "time": "16.5–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Edycja złota + finałowe wyskoczenie mistrza z pierwszej strony",
+      "text": "NOWY KRÓL KLATKI I TIKTOKA!"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.92
+    },
+    {
+      "time_s": 0.62,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 5.55,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.92
+    },
+    {
+      "time_s": 6.12,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 11.05,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.92
+    },
+    {
+      "time_s": 11.62,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 16.55,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.92
+    },
+    {
+      "time_s": 17.12,
+      "sfx": "impact-bass-2",
+      "gain": 0.98
+    },
+    {
+      "time_s": 17.4,
+      "sfx": "sparkle",
+      "gain": 0.82
+    }
+  ]
+}
