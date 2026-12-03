@@ -1,0 +1,84 @@
+{
+  "id": "10_slowmo_epic_champion",
+  "title": "DROGA MISTRZA",
+  "subtitle": "Luksusowy kinowy klip Black & 24K Gold + złoty bokeh (96 BPM)",
+  "style": "Seria 2 — Luxury 24K Black & Gold Cinema",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 23.0,
+  "bpm": 96.0,
+  "audio_style": "gold_orchestral",
+  "export_file": "exports/10_SLOWMO_EPIC_CHAMPION.mp4",
+  "cover_file": "exports/10_SLOWMO_EPIC_CHAMPION_cover.jpg",
+  "audio_file": "audio_mixes/10_slowmo_epic_champion.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–5.8s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Korekta Black & 24K Gold + unoszący się złoty bokeh",
+      "text": "WSZYSCY WIDZĄ ZWYCIĘSTWO…"
+    },
+    {
+      "time": "5.8–11.5s",
+      "photo": "BielonIMG/4.jpg",
+      "fx": "Powolny luksusowy odjazd kamery w złotej ramce",
+      "text": "MAŁO KTO WIDZI DROGĘ."
+    },
+    {
+      "time": "11.5–17.2s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Kinowe zbliżenie na twarz i gardę + metaliczny 3D",
+      "text": "ZERO WYMÓWEK. 100% SERCA."
+    },
+    {
+      "time": "17.2–23.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Finał zwycięstwa w 24K złocie i świetlistym bokeh",
+      "text": "LUKAS BIELON • ZŁOTA ERA"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.82
+    },
+    {
+      "time_s": 5.8,
+      "sfx": "impact-bass-1",
+      "gain": 0.85
+    },
+    {
+      "time_s": 11.5,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.8
+    },
+    {
+      "time_s": 17.2,
+      "sfx": "impact-bass-2",
+      "gain": 0.92
+    },
+    {
+      "time_s": 17.6,
+      "sfx": "sparkle",
+      "gain": 0.75
+    }
+  ]
+}

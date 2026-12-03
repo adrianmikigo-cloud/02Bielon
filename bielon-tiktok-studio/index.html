@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIELON MMA — TikTok &amp; Reels Studio (20 Montaży 9:16 + 10 EXTRA)</title>
+  <style>
+    :root {
+      --bg: #08090e;
+      --surface: #11131d;
+      --surface-2: #181b28;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f3f5fa;
+      --muted: #98a2b8;
+      --crimson: #e51d36;
+      --gold: #ffc72c;
+      --cyan: #22d3ee;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 18% 0%, rgba(229, 29, 54, 0.16), transparent 44%),
+                  radial-gradient(circle at 86% 10%, rgba(34, 211, 238, 0.12), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1320px; margin: 0 auto; padding: 28px 20px 72px; }
+
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 14px;
+      padding-bottom: 24px; margin-bottom: 26px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand-badge {
+      background: linear-gradient(135deg, var(--crimson), #990f22);
+      color: #fff; font-weight: 900; letter-spacing: 0.08em;
+      padding: 8px 14px; border-radius: 10px; font-size: 0.85rem;
+      box-shadow: 0 6px 24px rgba(229, 29, 54, 0.35);
+    }
+    .brand h1 { font-size: clamp(1.35rem, 2.5vw, 1.9rem); font-weight: 900; letter-spacing: -0.02em; }
+    .brand p { color: var(--muted); font-size: 0.9rem; }
+    .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 16px; border-radius: 11px; font-weight: 700; font-size: 0.88rem;
+      border: 1px solid var(--border); background: var(--surface);
+      color: var(--text); cursor: pointer; transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: rgba(255,255,255,0.28); background: var(--surface-2); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--crimson), #b81128);
+      border-color: transparent; color: #fff;
+    }
+    .btn-primary:hover { background: linear-gradient(135deg, #f32741, #c6152d); }
+
+    .stats-bar {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px; margin-bottom: 28px;
+    }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 18px;
+    }
+    .stat-label { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); }
+    .stat-value { font-size: 1.2rem; font-weight: 900; margin-top: 2px; }
+
+    .studio-grid {
+      display: grid; grid-template-columns: 370px 1fr; gap: 28px;
+      align-items: start; margin-bottom: 44px;
+    }
+    @media (max-width: 960px) { .studio-grid { grid-template-columns: 1fr; } }
+
+    .phone-wrap { display: flex; flex-direction: column; align-items: center; position: sticky; top: 20px; }
+    .phone-frame {
+      width: 100%; max-width: 356px; aspect-ratio: 9 / 16;
+      background: #000; border-radius: 34px; padding: 10px;
+      border: 2px solid rgba(255,255,255,0.16);
+      box-shadow: 0 28px 75px rgba(0, 0, 0, 0.75), 0 0 42px rgba(229, 29, 54, 0.22);
+      position: relative;
+    }
+    .phone-frame video {
+      width: 100%; height: 100%; border-radius: 25px;
+      background: #000; object-fit: cover; display: block;
+    }
+    .phone-actions {
+      display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;
+      margin-top: 14px; width: 100%; max-width: 356px;
+    }
+    .phone-actions .btn { flex: 1; justify-content: center; font-size: 0.82rem; padding: 9px 10px; }
+
+    .inspector {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 22px;
+    }
+    .filter-row {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;
+      padding-bottom: 14px; border-bottom: 1px solid var(--border);
+    }
+    .filter-btn {
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      color: var(--muted); border-radius: 999px; padding: 7px 14px;
+      font-weight: 800; font-size: 0.8rem; cursor: pointer; transition: 0.15s ease;
+    }
+    .filter-btn:hover { color: var(--text); border-color: rgba(255,255,255,0.28); }
+    .filter-btn.active { background: var(--crimson); color: #fff; border-color: transparent; }
+    .filter-btn.extra-btn.active { background: linear-gradient(135deg, #f59e0b, #d97706); color: #090b10; }
+
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px;
+    }
+    .tab {
+      background: var(--surface-2); border: 1px solid var(--border);
+      color: var(--muted); border-radius: 10px; padding: 7px 12px;
+      font-weight: 800; font-size: 0.78rem; cursor: pointer; transition: 0.15s ease;
+    }
+    .tab:hover { color: var(--text); border-color: rgba(255,255,255,0.25); }
+    .tab.active {
+      background: linear-gradient(135deg, var(--crimson), #b81128);
+      color: #fff; border-color: transparent;
+      box-shadow: 0 4px 16px rgba(229, 29, 54, 0.35);
+    }
+    .tab.is-extra { border-color: rgba(255, 199, 44, 0.35); color: #fde68a; }
+    .tab.is-extra.active { background: linear-gradient(135deg, #f59e0b, #ea580c); color: #090b10; }
+
+    .edit-header h2 { font-size: 1.5rem; font-weight: 900; }
+    .edit-header .sub { color: var(--muted); font-size: 0.94rem; margin-top: 2px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; margin-bottom: 18px; }
+    .pill {
+      padding: 5px 11px; border-radius: 999px; font-size: 0.76rem; font-weight: 800;
+      background: var(--surface-2); border: 1px solid var(--border);
+    }
+    .pill.gold { color: var(--gold); border-color: rgba(255,199,44,0.35); }
+    .pill.cyan { color: var(--cyan); border-color: rgba(34,211,238,0.35); }
+
+    .section-title {
+      font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--muted); margin-bottom: 10px; font-weight: 800;
+    }
+    .shot-list { display: flex; flex-direction: column; gap: 8px; }
+    .shot-row {
+      display: grid; grid-template-columns: 92px 132px 1fr; gap: 12px;
+      padding: 10px 12px; border-radius: 12px;
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06);
+      font-size: 0.84rem; align-items: center;
+    }
+    @media (max-width: 640px) { .shot-row { grid-template-columns: 1fr; gap: 4px; } }
+    .shot-time { font-weight: 900; color: var(--gold); font-variant-numeric: tabular-nums; }
+    .shot-photo { font-family: ui-monospace, monospace; font-size: 0.78rem; color: var(--cyan); }
+    .shot-fx { font-weight: 700; }
+    .shot-text { color: var(--muted); font-size: 0.8rem; margin-top: 2px; }
+
+    .gallery-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
+    }
+    .gallery-head h2 { font-size: 1.35rem; font-weight: 900; }
+    .gallery-head span { color: var(--muted); font-size: 0.88rem; }
+    .reels-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 18px;
+    }
+    .reel-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; overflow: hidden; cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .reel-card:hover {
+      transform: translateY(-4px); border-color: var(--crimson);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+    }
+    .reel-card.active { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(255,199,44,0.35); }
+    .reel-poster { position: relative; aspect-ratio: 9 / 16; background: #000; overflow: hidden; }
+    .reel-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .series-badge {
+      position: absolute; top: 10px; left: 10px;
+      padding: 4px 10px; border-radius: 999px; font-weight: 900; font-size: 0.7rem;
+      letter-spacing: 0.05em; background: rgba(8, 9, 14, 0.84); border: 1px solid rgba(255,255,255,0.2);
+    }
+    .series-badge.extra {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #090b10; border: none; box-shadow: 0 4px 16px rgba(245, 158, 11, 0.45);
+    }
+    .play-badge {
+      position: absolute; bottom: 10px; right: 10px;
+      background: rgba(8, 9, 14, 0.84); backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 5px 11px; border-radius: 999px; font-weight: 800; font-size: 0.74rem;
+    }
+    .reel-meta { padding: 13px; }
+    .reel-meta h3 { font-size: 0.98rem; font-weight: 900; }
+    .reel-meta p { color: var(--muted); font-size: 0.8rem; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge">20 × 9:16 STUDIO</span>
+        <div>
+          <h1>BIELON MMA — TikTok &amp; Reels Studio</h1>
+          <p>20 unikalnych montaży pionowych 1080×1920 @ 30fps (Seria 1 + Seria 2 + 10 Niespodzianek EXTRA!)</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a class="btn" href="../index.html">← Portfolio</a>
+        <a class="btn" href="../multimedia%20bielon/index.html">Galeria zdjęć</a>
+        <a class="btn" href="README.md">Dokumentacja</a>
+      </nav>
+    </header>
+
+    <section class="stats-bar">
+      <div class="stat-card"><div class="stat-label">Gotowe wersje</div><div class="stat-value">20 × MP4 (9:16)</div></div>
+      <div class="stat-card"><div class="stat-label">Formaty EXTRA</div><div class="stat-value">10 Niespodzianek!</div></div>
+      <div class="stat-card"><div class="stat-label">Rozdzielczość</div><div class="stat-value">1080 × 1920 • 30 fps</div></div>
+      <div class="stat-card"><div class="stat-label">Zdjęcia źródłowe</div><div class="stat-value">BielonIMG 1–9 (oryginały)</div></div>
+      <div class="stat-card"><div class="stat-label">Audio &amp; SFX</div><div class="stat-value">20 gatunków + Pixabay SFX</div></div>
+    </section>
+
+    <section class="studio-grid">
+      <div class="phone-wrap">
+        <div class="phone-frame">
+          <video id="mainPlayer" controls playsinline preload="metadata" poster="exports/16_FIFA_ULTIMATE_CARD_cover.jpg">
+            <source id="mainSource" src="exports/16_FIFA_ULTIMATE_CARD.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone-actions">
+          <a id="downloadMp4" class="btn btn-primary" href="exports/16_FIFA_ULTIMATE_CARD.mp4" download>⬇ Pobierz MP4</a>
+          <a id="downloadAudio" class="btn" href="audio_mixes/16_fifa_ultimate_card.mp3" download>🎵 Audio MP3</a>
+          <a id="downloadJson" class="btn" href="projects/16_fifa_ultimate_card.json" target="_blank">📄 Projekt JSON</a>
+        </div>
+      </div>
+
+      <div class="inspector">
+        <div class="filter-row" id="filterRow">
+          <button class="filter-btn active" data-filter="all">Wszystkie (20)</button>
+          <button class="filter-btn extra-btn" data-filter="extra2">🔥 NOWE EXTRA #6–10 (16–20)</button>
+          <button class="filter-btn extra-btn" data-filter="extra">★ EXTRA #1–5 (11–15)</button>
+          <button class="filter-btn" data-filter="s2">Seria 2: Style (06–10)</button>
+          <button class="filter-btn" data-filter="s1">Seria 1: Klasyki (01–05)</button>
+        </div>
+        <div class="tabs" id="tabs"></div>
+        <div class="edit-header">
+          <div>
+            <h2 id="editTitle">BIELON MMA</h2>
+            <p class="sub" id="editSubtitle"></p>
+            <div class="pill-row" id="editPills"></div>
+          </div>
+        </div>
+        <div class="section-title">Rozpiska montażowa (Shot-by-Shot Timeline)</div>
+        <div class="shot-list" id="shotList"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="gallery-head">
+        <h2 id="galleryTitle">Wszystkie 15 wersji montażowych</h2>
+        <span>Kliknij kartę, aby odtworzyć w podglądzie 9:16 z dźwiękiem</span>
+      </div>
+      <div class="reels-grid" id="reelsGrid"></div>
+    </section>
+  </div>
+
+  <script>
+    const EDITS = [
+      // === SERIA 1 (01–05) ===
+      {
+        id: "01_bielon_mma_trailer", num: "01", group: "s1", badge: "SERIA 1",
+        title: "BIELON MMA", subtitle: "Profesjonalny trailer kinowy & Fighter Intro (128 BPM)",
+        style: "A + D — MMA Cinematic & Fighter Intro", duration: "26.0 s", bpm: "128 BPM", size: "14.3 MB",
+        mp4: "exports/01_BIELON_MMA_TRAILER.mp4", cover: "exports/01_BIELON_MMA_TRAILER_cover.jpg",
+        audio: "audio_mixes/01_bielon_mma_trailer.mp3", json: "projects/01_bielon_mma_trailer.json",
+        shots: [
+          ["0.0–2.0s", "BielonIMG/6.jpg", "Punch zoom na oczy + letterbox slam + shockwave", "SPOKOJNIE… TO DOPIERO POCZĄTEK"],
+          ["2.0–5.5s", "BielonIMG/6.jpg", "3D Parallax + napis zza postaci + dym i iskry", "LUKAS BIELON + MAIN EVENT"],
+          ["5.5–9.0s", "BielonIMG/2.jpg", "Powolny cinematic zoom + sportowy HUD celownik", "NIE MA MIĘKKIEJ GRY"],
+          ["9.0–12.5s", "BielonIMG/4.jpg", "Ruch kamery od dołu do góry + płomienie i iskry", "KING OF THE CAGE"],
+          ["12.5–16.0s", "BielonIMG/3.jpg", "Whip-pan lewo→prawo + Freeze Frame", "KTO GO ZATRZYMA?"],
+          ["16.0–20.5s", "BielonIMG/1–6", "Szybkie cięcia na bicie 128 BPM + błyski + RGB", "BIELON / MODE: ON / NO LIMIT"],
+          ["20.5–26.0s", "BielonIMG/1.jpg", "Dynamiczne oddalenie sylwetki + światła areny", "BIELON MMA + LEGEND MODE"]
+        ]
+      },
+      {
+        id: "02_bielon_meme_humor", num: "02", group: "s1", badge: "SERIA 1",
+        title: "BIELON MEME", subtitle: "Humor TikTok MMA, dymki komiksowe & zwroty akcji (120 BPM)",
+        style: "B — TikTok Meme & Comic Humor", duration: "25.0 s", bpm: "120 BPM", size: "9.0 MB",
+        mp4: "exports/02_BIELON_MEME_HUMOR.mp4", cover: "exports/02_BIELON_MEME_HUMOR_cover.jpg",
+        audio: "audio_mixes/02_bielon_meme_humor.mp3", json: "projects/02_bielon_meme_humor.json",
+        shots: [
+          ["0.0–3.2s", "BielonIMG/8.jpg", "Zoom na chill pod palmami + strzałka", "Kiedy mówisz, że idziesz tylko popatrzeć…"],
+          ["3.2–6.8s", "BielonIMG/2.jpg", "Record scratch + Freeze Frame + BOOM!", "…5 SEKUND PÓŹNIEJ / TRYB BESTII"],
+          ["6.8–10.5s", "BielonIMG/9.jpg", "Dramatyczne zbliżenie na oczy + dymek", "Kiedy przeciwnik mówi: to tylko sparing"],
+          ["10.5–14.5s", "BielonIMG/3.jpg", "WHAT?! starburst + brawa", "Plan był prosty… do pierwszego gongu!"],
+          ["14.5–18.5s", "BielonIMG/7.jpg", "Pasek mocy 1000% + WOW!", "Poziom pewności siebie: 1000%"],
+          ["18.5–21.8s", "BielonIMG/5.jpg", "Bounce zoom pod neonem + dymek", "Mama mówiła, żeby nie zaczynać. SORRY MAMO!"],
+          ["21.8–25.0s", "BielonIMG/1.jpg", "Konfetti + komiksowe POP!", "Ja po jednym treningu MMA / BIELON UNLOCKED!"]
+        ]
+      },
+      {
+        id: "03_lukas_bielon_tiktok", num: "03", group: "s1", badge: "SERIA 1",
+        title: "LUKAS BIELON", subtitle: "Dynamiczny Viral TikTok — Drift Phonk, Glitch & Neon (136 BPM)",
+        style: "E + F — Glitch & Neon + Viral Edit", duration: "24.0 s", bpm: "136 BPM", size: "13.9 MB",
+        mp4: "exports/03_LUKAS_BIELON_TIKTOK.mp4", cover: "exports/03_LUKAS_BIELON_TIKTOK_cover.jpg",
+        audio: "audio_mixes/03_lukas_bielon_tiktok.mp3", json: "projects/03_lukas_bielon_tiktok.json",
+        shots: [
+          ["0.0–2.4s", "BielonIMG/5.jpg", "Whip-tilt z neonu Lukas Bielon na twarz", "BIELON MODE: ON"],
+          ["2.4–5.6s", "BielonIMG/7.jpg", "Glitch RGB + scanline HUD", "MAIN CHARACTER"],
+          ["5.6–9.2s", "BielonIMG/6.jpg", "2.5D Parallax + neon NO LIMIT zza postaci", "NO LIMIT + LUKAS BIELON"],
+          ["9.2–12.8s", "BielonIMG/3.jpg", "Glitch freeze + iskry + shatter", "CO TU SIĘ DZIEJE?!"],
+          ["12.8–16.8s", "BielonIMG/2,4,1,6", "Szybkie cięcia 136 BPM z motion blur", "LEVEL HARD / ZERO HAMULCÓW"],
+          ["16.8–20.4s", "BielonIMG/8 → 1", "Chill fakeout → potężny bass-drop", "CHWILA CHILLU… → ZA CHWILĘ BĘDZIE GRUBO!"],
+          ["20.4–24.0s", "BielonIMG/5.jpg", "Oddalenie na pełny kadr z neonem", "LUKAS BIELON • TIKTOK"]
+        ]
+      },
+      {
+        id: "04_bielon_show_tv", num: "04", group: "s1", badge: "SERIA 1",
+        title: "BIELON SHOW", subtitle: "Rozrywkowy program TV & Transmisja Sportowa LIVE (124 BPM)",
+        style: "C + H — Bielon Show & Sport News Broadcast", duration: "26.0 s", bpm: "124 BPM", size: "11.0 MB",
+        mp4: "exports/04_BIELON_SHOW_TV.mp4", cover: "exports/04_BIELON_SHOW_TV_cover.jpg",
+        audio: "audio_mixes/04_bielon_show_tv.mp3", json: "projects/04_bielon_show_tv.json",
+        shots: [
+          ["0.0–3.0s", "BielonIMG/5.jpg", "Studio LIVE HUD + belka informacyjna", "THE BIELON SHOW / PRZEJMUJE ANTENĘ"],
+          ["3.0–7.0s", "BielonIMG/6.jpg", "Tale-of-the-Tape + animowane paski statystyk", "CHARYZMA 99 / ENERGIA 100 / PEWNOŚĆ 1000%"],
+          ["7.0–11.2s", "BielonIMG/8 + 2", "Dynamiczny split-screen VS", "POZA KLATKĄ vs W KLATCE"],
+          ["11.2–15.5s", "BielonIMG/9.jpg", "Pilny wywiad TV + belka lower-third", "NIE PYTAJ O PLAN. PLAN JEST W GŁOWIE."],
+          ["15.5–19.8s", "BielonIMG/3 → 4", "INSTANT REPLAY HUD + zbliżenia", "KIEDY WCHODZISZ NA GALĘ JAK MISTRZ ŚWIATA"],
+          ["19.8–26.0s", "BielonIMG/1.jpg", "Błyski fleszy + konfetti + pasek TV", "THE BIELON SHOW • LEGEND MODE"]
+        ]
+      },
+      {
+        id: "05_crazy_mma_edit", num: "05", group: "s1", badge: "SERIA 1",
+        title: "CRAZY MMA EDIT", subtitle: "Maksymalne szaleństwo: Hyper-Zoom, 2×2 Grid, Glitch & Płomienie (145 BPM)",
+        style: "G + Max VFX — Crazy Zoom & Adrenaline Chaos", duration: "25.0 s", bpm: "145 BPM", size: "14.5 MB",
+        mp4: "exports/05_CRAZY_MMA_EDIT.mp4", cover: "exports/05_CRAZY_MMA_EDIT_cover.jpg",
+        audio: "audio_mixes/05_crazy_mma_edit.mp3", json: "projects/05_crazy_mma_edit.json",
+        shots: [
+          ["0.0–2.2s", "BielonIMG/2.jpg", "HYPER-ZOOM + radial blur + BOOM!", "ZA CHWILĘ BĘDZIE GRUBO!"],
+          ["2.2–5.2s", "BielonIMG/1.jpg", "Ekstremalne oddalenie + Dutch-angle", "CO TU SIĘ DZIEJE?!"],
+          ["5.2–8.5s", "BielonIMG/4,7,6,5", "4× mikro-zoom na tatuaże, szyję, oczy i dłoń", "TATUAŻE / CHARAKTER / SPOJRZENIE / LEVEL HARD"],
+          ["8.5–12.0s", "BielonIMG/8 → 3", "Fakeout relaksu → GLITCH smash", "ŻARTOWAŁEM!! / BIELON UNLOCKED"],
+          ["12.0–16.5s", "BielonIMG/1–6", "Pulsująca siatka 2×2 → eksplozja 3D Parallax", "GOTOWY?! → KING OF THE CAGE"],
+          ["16.5–20.8s", "BielonIMG/9 → 7", "Bounce-zoom + naklejki WHAT?! / 1000%", "KIEDY SŁYSZYSZ: OSTATNIA RUNDA!"],
+          ["20.8–25.0s", "BielonIMG/3,6,2,5→1", "Turbo montaż 0.4s + konfetti + shatter", "BIELON MMA • LEGEND MODE • NO LIMIT"]
+        ]
+      },
+
+      // === SERIA 2: 5 NOWYCH STYLÓW (06–10) ===
+      {
+        id: "06_retro_vhs_90s", num: "06", group: "s2", badge: "SERIA 2",
+        title: "BIELON 1998 • VHS", subtitle: "Klimat kasety VHS z 1998 r., tracking, Boom-Bap & Old School (118 BPM)",
+        style: "Seria 2 — Retro 90s VHS Fight Tape", duration: "22.0 s", bpm: "118 BPM", size: "6.8 MB",
+        mp4: "exports/06_RETRO_VHS_90S.mp4", cover: "exports/06_RETRO_VHS_90S_cover.jpg",
+        audio: "audio_mixes/06_retro_vhs_90s.mp3", json: "projects/06_retro_vhs_90s.json",
+        shots: [
+          ["0.0–4.2s", "BielonIMG/4.jpg", "Analogowy tracking VHS + data DEC 03 1998 + PLAY >", "TAŚMA ZNALEZIONA NA STRYCHU"],
+          ["4.2–8.6s", "BielonIMG/2.jpg", "Cięcie z szumem taśmy + shake + czerwony baner", "ROK 1998 • KLATKA BEZ ZASAD"],
+          ["8.6–13.0s", "BielonIMG/6.jpg", "Powolny zoom z analogowym RGB bleed", "KLASYK, KTÓRY NIE STARZEJE SIĘ NIGDY"],
+          ["13.0–17.4s", "BielonIMG/5.jpg", "Oddalenie na neon w stylu 90s + złoty neon", "STARA SZKOŁA • NOWA ENERGIA"],
+          ["17.4–22.0s", "BielonIMG/1.jpg", "Finałowe zwycięstwo + metaliczny 3D + shatter", "LUKAS BIELON • OLD SCHOOL"]
+        ]
+      },
+      {
+        id: "07_comic_book_hero", num: "07", group: "s2", badge: "SERIA 2",
+        title: "KAPITAN BIELON", subtitle: "Komiks Spider-Verse: halftone, skośne kadry, speedlines & KAPOW! (132 BPM)",
+        style: "Seria 2 — Spider-Verse Pop-Art Comic", duration: "22.0 s", bpm: "132 BPM", size: "7.2 MB",
+        mp4: "exports/07_COMIC_BOOK_HERO.mp4", cover: "exports/07_COMIC_BOOK_HERO_cover.jpg",
+        audio: "audio_mixes/07_comic_book_hero.mp3", json: "projects/07_comic_book_hero.json",
+        shots: [
+          ["0.0–4.2s", "BielonIMG/8.jpg", "Shader komiksowy halftone + żółta ramka narratora + dymek", "ROZDZIAŁ 1: SPOKÓJ PRZED BURZĄ…"],
+          ["4.2–8.8s", "BielonIMG/6 + 2", "Skośny dwukadrowy układ strony komiksu + BAM!", "ALE GDY DZWONI PIERWSZY GONG…"],
+          ["8.8–13.2s", "BielonIMG/4.jpg", "Promieniste manga speedlines + KAPOW!", "KAPITAN BIELON!"],
+          ["13.2–17.6s", "BielonIMG/3.jpg", "Komiksowy kadr z K.O.! i białymi liniami akcji", "PUBLICZNOŚĆ SZALEJE!"],
+          ["17.6–22.0s", "BielonIMG/1.jpg", "Okładka komiksu z konfetti i ramką", "THE BIELON COMICS #1 • CIĄG DALSZY NASTĄPI"]
+        ]
+      },
+      {
+        id: "08_game_fighter_select", num: "08", group: "s2", badge: "SERIA 2",
+        title: "CHOOSE FIGHTER", subtitle: "Gra Arcade MMA: wybór skina P1, paski HP, 99 HIT COMBO & K.O.! (140 BPM)",
+        style: "Seria 2 — Arcade Fighting Game UI", duration: "23.0 s", bpm: "140 BPM", size: "7.5 MB",
+        mp4: "exports/08_GAME_FIGHTER_SELECT.mp4", cover: "exports/08_GAME_FIGHTER_SELECT_cover.jpg",
+        audio: "audio_mixes/08_game_fighter_select.mp3", json: "projects/08_game_fighter_select.json",
+        shots: [
+          ["0.0–9.6s", "BielonIMG/8,2,3,5,6", "Karuzela wyboru 5 skinów P1 z podświetleniem arcade", "WYBIERZ ZAWODNIKA (5 skinów Bielona)"],
+          ["9.6–11.2s", "BielonIMG/6.jpg", "Paski HP + licznik czasu 99 + fala uderzeniowa", "ROUND 1 • FIGHT!!"],
+          ["11.2–19.0s", "BielonIMG/2,4,3,6", "Spadający pasek HP rywala do 0% + licznik 99 HIT COMBO!", "BIELON SPECIAL MOVE!"],
+          ["19.0–23.0s", "BielonIMG/1.jpg", "Konfetti + płomienny K.O.!! + Perfect Victory", "K.O.!! • PERFECT VICTORY"]
+        ]
+      },
+      {
+        id: "09_cyberpunk_hologram", num: "09", group: "s2", badge: "SERIA 2",
+        title: "BIELON 2099", subtitle: "Cyberpunk 2099: laserowy skaner biometryczny & deszcz Matrix (130 BPM)",
+        style: "Seria 2 — Cyberpunk 2099 Biometric Scan", duration: "22.0 s", bpm: "130 BPM", size: "7.2 MB",
+        mp4: "exports/09_CYBERPUNK_HOLOGRAM.mp4", cover: "exports/09_CYBERPUNK_HOLOGRAM_cover.jpg",
+        audio: "audio_mixes/09_cyberpunk_hologram.mp3", json: "projects/09_cyberpunk_hologram.json",
+        shots: [
+          ["0.0–5.2s", "BielonIMG/6.jpg", "Laserowy skan biometryczny góra-dół + neonowy deszcz danych", "SKANOWANIE ZAWODNIKA…"],
+          ["5.2–10.6s", "BielonIMG/7.jpg", "Zoom na tatuaż szyi + glitch RGB + celownik alarmowy", "ZAGROŻENIE: EKSTREMALNE"],
+          ["10.6–16.0s", "BielonIMG/5.jpg", "Skan pod neonem Lukas Bielon + HUD 9999%", "POZIOM MOCY: 9999%"],
+          ["16.0–22.0s", "BielonIMG/2.jpg", "Cyber-hologram finał + metaliczny 3D + shatter", "BIELON 2099 • PROJEKT: NIEZATRZYMANY"]
+        ]
+      },
+      {
+        id: "10_slowmo_epic_champion", num: "10", group: "s2", badge: "SERIA 2",
+        title: "DROGA MISTRZA", subtitle: "Luksusowy kinowy klip Black & 24K Gold + złoty bokeh (96 BPM)",
+        style: "Seria 2 — Luxury 24K Black & Gold Cinema", duration: "23.0 s", bpm: "96 BPM", size: "5.7 MB",
+        mp4: "exports/10_SLOWMO_EPIC_CHAMPION.mp4", cover: "exports/10_SLOWMO_EPIC_CHAMPION_cover.jpg",
+        audio: "audio_mixes/10_slowmo_epic_champion.mp3", json: "projects/10_slowmo_epic_champion.json",
+        shots: [
+          ["0.0–5.8s", "BielonIMG/6.jpg", "Korekta Black & 24K Gold + unoszący się złoty bokeh", "WSZYSCY WIDZĄ ZWYCIĘSTWO…"],
+          ["5.8–11.5s", "BielonIMG/4.jpg", "Powolny luksusowy odjazd kamery w złotej ramce", "MAŁO KTO WIDZI DROGĘ."],
+          ["11.5–17.2s", "BielonIMG/2.jpg", "Kinowe zbliżenie na twarz i gardę + metaliczny 3D", "ZERO WYMÓWEK. 100% SERCA."],
+          ["17.2–23.0s", "BielonIMG/1.jpg", "Finał zwycięstwa w 24K złocie i świetlistym bokeh", "LUKAS BIELON • ZŁOTA ERA"]
+        ]
+      },
+
+      // === EXTRA: 5 NOWYCH NIESPODZIANEK (11–15) ===
+      {
+        id: "11_extra_magazine_3d_cover", num: "11", group: "extra", badge: "★ EXTRA #1",
+        title: "MAGAZYN 3D", subtitle: "Żywa okładka magazynu 3D — głowa Łukasza przed winietą + blask papieru (122 BPM)",
+        style: "EXTRA #1 — Living 3D Magazine Cover", duration: "22.0 s", bpm: "122 BPM", size: "5.6 MB",
+        mp4: "exports/11_EXTRA_MAGAZINE_3D_COVER.mp4", cover: "exports/11_EXTRA_MAGAZINE_3D_COVER_cover.jpg",
+        audio: "audio_mixes/11_extra_magazine_3d_cover.mp3", json: "projects/11_extra_magazine_3d_cover.json",
+        shots: [
+          ["0.0–5.5s", "BielonIMG/6.jpg", "Okładka BIELON #01 z głową Łukasza PRZED tytułem (2.5D) + kod kreskowy", "KRÓL PRIME MMA • OKŁADKA ROKU"],
+          ["5.5–11.0s", "BielonIMG/2.jpg", "Przewrócenie na wydanie FIGHTER #02 + ruchomy połysk okładki", "NIE MA MIĘKKIEJ GRY • LEVEL HARD"],
+          ["11.0–16.5s", "BielonIMG/3.jpg", "Wydanie VIP SHOWMAN #03 + naklejka 1000% PEWNOŚCI", "MAIN CHARACTER"],
+          ["16.5–22.0s", "BielonIMG/1.jpg", "Wydanie kolekcjonerskie CHAMPION #04", "LUKAS BIELON • LEGEND MODE"]
+        ]
+      },
+      {
+        id: "12_extra_tiktok_pov_chat", num: "12", group: "extra", badge: "★ EXTRA #2",
+        title: "CZAT POV + SZKŁO", subtitle: "Ekran blokady iPhone + lawina powiadomień → rozbicie szkła i drop! (126 BPM)",
+        style: "EXTRA #2 — Viral iPhone Lockscreen POV", duration: "23.0 s", bpm: "126 BPM", size: "5.2 MB",
+        mp4: "exports/12_EXTRA_TIKTOK_POV_CHAT.mp4", cover: "exports/12_EXTRA_TIKTOK_POV_CHAT_cover.jpg",
+        audio: "audio_mixes/12_extra_tiktok_pov_chat.mp3", json: "projects/12_extra_tiktok_pov_chat.json",
+        shots: [
+          ["0.0–8.5s", "BielonIMG/5.jpg (tło)", "Ekran blokady 21:37 + 5 wyskakujących powiadomień → pękające szkło!", "Spokojny sparing? → UWAGA! BIELON ZDJĄŁ KOSZULKĘ!"],
+          ["8.5–11.4s", "BielonIMG/2.jpg", "Rozbicie ekranu w potężny trap drop + shake + płomienie", "TYLKO SPARING?!"],
+          ["11.4–14.3s", "BielonIMG/4.jpg", "Iskry i dym na ważeniu + czerwony baner", "NIE MA TAKIEJ OPCJI!"],
+          ["14.3–17.2s", "BielonIMG/3.jpg", "Komiksowe BOOM! + neonowy twist", "PLAN POSZEDŁ W PIACH!"],
+          ["17.2–23.0s", "BielonIMG/1.jpg", "Konfetti + metaliczny finał", "LUKAS BIELON • POWIADOMIENIE: MISTRZ WRÓCIŁ!"]
+        ]
+      },
+      {
+        id: "13_extra_wanted_bounty", num: "13", group: "extra", badge: "★ EXTRA #3",
+        title: "WANTED 99M $", subtitle: "List gończy Dziki Zachód / Anime Bounty — licznik do 99 999 999$! (114 BPM)",
+        style: "EXTRA #3 — Western / Anime Bounty Poster", duration: "22.0 s", bpm: "114 BPM", size: "4.6 MB",
+        mp4: "exports/13_EXTRA_WANTED_BOUNTY.mp4", cover: "exports/13_EXTRA_WANTED_BOUNTY_cover.jpg",
+        audio: "audio_mixes/13_extra_wanted_bounty.mp3", json: "projects/13_extra_wanted_bounty.json",
+        shots: [
+          ["0.0–4.6s", "BielonIMG/2.jpg", "Postarzany pergamin + licznik 100k→1M$ + pieczęć POSZUKIWANY", "ZARZUT #1: ZBYT GROŹNE SPOJRZENIE"],
+          ["4.6–9.2s", "BielonIMG/3.jpg", "Licznik rośnie do 10 000 000$ + czerwona pieczęć GROŹNY!", "ZARZUT #2: KRADZIEŻ CAŁEGO SHOW"],
+          ["9.2–13.8s", "BielonIMG/7.jpg", "Licznik do 50 000 000$ + pieczęć LEGEND", "ZARZUT #3: PEWNOŚĆ SIEBIE 1000%"],
+          ["13.8–17.8s", "BielonIMG/6.jpg", "MAX BOUNTY 99 999 999$ na pergaminie", "ZARZUT #4: BRAK HAMULCÓW W KLATCE!"],
+          ["17.8–22.0s", "BielonIMG/1.jpg", "Przebicie z sepii w pełny kolor + iskry i ogień", "NIE DO ZŁAPANIA! • LUKAS BIELON"]
+        ]
+      },
+      {
+        id: "14_extra_spotify_vinyl", num: "14", group: "extra", badge: "★ EXTRA #4",
+        title: "VINYL & SPOTIFY", subtitle: "Kręcący się winyl 3D + żywy wizualizer audio + Spotify Canvas (134 BPM)",
+        style: "EXTRA #4 — 3D Spinning Vinyl & Spotify Canvas", duration: "22.0 s", bpm: "134 BPM", size: "2.3 MB",
+        mp4: "exports/14_EXTRA_SPOTIFY_VINYL.mp4", cover: "exports/14_EXTRA_SPOTIFY_VINYL_cover.jpg",
+        audio: "audio_mixes/14_extra_spotify_vinyl.mp3", json: "projects/14_extra_spotify_vinyl.json",
+        shots: [
+          ["0.0–5.5s", "BielonIMG/5.jpg", "Kręcąca się płyta winylowa + okrągły spektrometr reagujący na bit", "01. BIELON MODE: ON (Deluxe Edition)"],
+          ["5.5–11.0s", "BielonIMG/6.jpg", "Zmiana okładki winylu i etykiety środka na bicie 134 BPM", "02. KING OF THE CAGE (Prime Anthem)"],
+          ["11.0–16.5s", "BielonIMG/3.jpg", "Szklana karta odtwarzacza Spotify z paskiem postępu", "03. CO TU SIĘ DZIEJE?! (Live in Arena)"],
+          ["16.5–22.0s", "BielonIMG/1.jpg", "Platynowy finał płyty + pulsujące widmo audio", "04. LEGEND MODE (Platinum Hit)"]
+        ]
+      },
+      {
+        id: "15_extra_multiverse_portal", num: "15", group: "extra", badge: "★ EXTRA #5",
+        title: "BIELON-VERSE", subtitle: "Multiwersum ognistych portali + ściana 3×3 wszystkich 9 zdjęć! (142 BPM)",
+        style: "EXTRA #5 — Multiverse Spark-Portals & 3×3 Wall", duration: "23.0 s", bpm: "142 BPM", size: "7.5 MB",
+        mp4: "exports/15_EXTRA_MULTIVERSE_PORTAL.mp4", cover: "exports/15_EXTRA_MULTIVERSE_PORTAL_cover.jpg",
+        audio: "audio_mixes/15_extra_multiverse_portal.mp3", json: "projects/15_extra_multiverse_portal.json",
+        shots: [
+          ["0.0–5.8s", "BielonIMG/8 → 5", "Ognisty wirujący portal iskier otwierający przejście między światami", "ZIEMIA-08 WAKACYJNY BOSS → ZIEMIA-05 KRÓL NEONÓW"],
+          ["5.8–11.6s", "BielonIMG/9 → 2", "Skoki przez portale z błyskawicami między wymiarami", "ZIEMIA-09 KIEROWCA RAJDU → ZIEMIA-02 TRYB BESTII"],
+          ["11.6–17.4s", "BielonIMG/3 → 6", "Portale iskier + elektryczne łuki na bicie 142 BPM", "ZIEMIA-03 MISTRZ SHOW → ZIEMIA-06 KING OF THE CAGE"],
+          ["17.4–23.0s", "WSZYSTKIE 9 (1–9)", "Otwarcie portalu na żywą ścianę 3×3 ze wszystkimi 9 zdjęciami Bielona!", "BIELON-VERSE • JEDEN BIELON • 9 WCIELEŃ • ZERO LIMITÓW"]
+        ]
+      },
+
+      // === SERIA 3: NOWE EXTRA #6–10 (16–20) ===
+      {
+        id: "16_fifa_ultimate_card", num: "16", group: "extra2", badge: "🔥 EXTRA #6",
+        title: "KARTA 99 OVR", subtitle: "Otwieranie paczki FIFA/UFC Legend + holograficzna karta 99 OVR! (128 BPM)",
+        style: "EXTRA #6 — 99 OVR Ultimate Walkout Card", duration: "22.0 s", bpm: "128 BPM", size: "6.6 MB",
+        mp4: "exports/16_FIFA_ULTIMATE_CARD.mp4", cover: "exports/16_FIFA_ULTIMATE_CARD_cover.jpg",
+        audio: "audio_mixes/16_fifa_ultimate_card.mp3", json: "projects/16_fifa_ultimate_card.json",
+        shots: [
+          ["0.0–4.0s", "Booster Pack 3D", "Drżąca złota paczka Legend Pack pękająca od błyskawic światła", "OTWIERAMY PACZKĘ LEGENDY…"],
+          ["4.0–9.0s", "BielonIMG/2.jpg", "Karta GOLD RARE 94 OVR z flagą Polski i przesuwającym się hologramem", "WALKOUT: POLSKA • MMA!"],
+          ["9.0–13.8s", "BielonIMG/6.jpg", "Ewolucja w diamentową kartę TOTY DIAMOND 98 OVR", "EWOLUCJA: 98 DIAMOND!"],
+          ["13.8–18.2s", "BielonIMG/1.jpg", "Karta PRIME ICON 99 OVR + wszystkie statystyki 99 + konfetti", "KARTA LEGENDY: 99 OVR!!"],
+          ["18.2–22.0s", "BielonIMG/1.jpg", "Pełnoekranowa celebracja zwycięstwa", "99 OVR • BIELON • NAJRZADSZA KARTA W GRZE!"]
+        ]
+      },
+      {
+        id: "17_netflix_docu_trailer", num: "17", group: "extra2", badge: "🔥 EXTRA #7",
+        title: "SERIAL BIELON+", subtitle: "Interfejs serialu dokumentalnego BIELON+ → kinowy zwiastun 4K (112 BPM)",
+        style: "EXTRA #7 — Streaming Original Docu Trailer", duration: "23.0 s", bpm: "112 BPM", size: "4.9 MB",
+        mp4: "exports/17_NETFLIX_DOCU_TRAILER.mp4", cover: "exports/17_NETFLIX_DOCU_TRAILER_cover.jpg",
+        audio: "audio_mixes/17_netflix_docu_trailer.mp3", json: "projects/17_netflix_docu_trailer.json",
+        shots: [
+          ["0.0–4.8s", "BielonIMG/6.jpg", "Ekran platformy BIELON+ (99% trafności • 4K) → kliknięcie ▶ Odtwórz zwiastun!", "BIELON: KRÓL KLATKI • SERIAL ORYGINALNY"],
+          ["4.8–9.4s", "BielonIMG/4.jpg", "Kinowe pasy letterbox + dokumentalna belka odcinka", "ODCINEK 1: JEDEN CZŁOWIEK. CAŁA HALA."],
+          ["9.4–14.0s", "BielonIMG/2.jpg", "Dym i iskry w klatce + dramatyczne cięcie", "ODCINEK 2: GDY GASNĄ ŚWIATŁA, ZACZYNA SIĘ GRA."],
+          ["14.0–18.6s", "BielonIMG/3.jpg", "Metaliczny 3D tytuł + zbliżenie na show na gali", "ODCINEK 3: HISTORIA PISANA NA ŻYWO."],
+          ["18.6–23.0s", "BielonIMG/1.jpg", "Plansza finałowa serialu z neonowym logo", "BIELON • JUŻ WKRÓTCE TYLKO W BIELON+"]
+        ]
+      },
+      {
+        id: "18_cctv_arena_breach", num: "18", group: "extra2", badge: "🔥 EXTRA #8",
+        title: "KAMERY CCTV", subtitle: "4 kamery ochrony hali + noktowizja + zbicie obiektywu i D&B drop! (164 BPM)",
+        style: "EXTRA #8 — Arena Security CCTV Breach", duration: "22.0 s", bpm: "164 BPM", size: "5.8 MB",
+        mp4: "exports/18_CCTV_ARENA_BREACH.mp4", cover: "exports/18_CCTV_ARENA_BREACH_cover.jpg",
+        audio: "audio_mixes/18_cctv_arena_breach.mp3", json: "projects/18_cctv_arena_breach.json",
+        shots: [
+          ["0.0–4.4s", "BielonIMG/5,4,6,2", "4-kanałowy podgląd kamer ochrony hali (CAM-01..04) z migającym alarmem", "ALARM OCHRONY HALI"],
+          ["4.4–8.6s", "BielonIMG/5.jpg", "Pełny ekran CAM-01 noktowizja + zielona ramka śledzenia celu", "ALARM: WYKRYTO RUCH — BIELON OPUSZCZA SZATNIĘ"],
+          ["8.6–12.8s", "BielonIMG/4.jpg", "CAM-02 Korytarz ważenia + glitch na bicie 164 BPM D&B", "ALARM: CEL NAMIERZONY • POZIOM ADRENALINY MAX"],
+          ["12.8–17.0s", "BielonIMG/2.jpg", "CAM-04 Oktagon → zbliżenie w obiektyw + utrata sygnału!", "ALARM: ZBLIŻENIE DO OBIEKTYWU → BRAK SYGNAŁU!"],
+          ["17.0–22.0s", "BielonIMG/6 → 1", "Przebicie z noktowizji w pełny kolor, iskry i płomienie", "OKTAGON PRZEJĘTY! • MISSION COMPLETE"]
+        ]
+      },
+      {
+        id: "19_casino_jackpot_777", num: "19", group: "extra2", badge: "🔥 EXTRA #9",
+        title: "JACKPOT 777", subtitle: "Jednoręki bandyta Vegas: 3 wirujące bębny ze zdjęciami → deszcz monet! (128 BPM)",
+        style: "EXTRA #9 — Vegas 3-Reel Casino Slot Machine", duration: "22.0 s", bpm: "128 BPM", size: "7.2 MB",
+        mp4: "exports/19_CASINO_JACKPOT_777.mp4", cover: "exports/19_CASINO_JACKPOT_777_cover.jpg",
+        audio: "audio_mixes/19_casino_jackpot_777.mp3", json: "projects/19_casino_jackpot_777.json",
+        shots: [
+          ["0.0–5.2s", "BielonIMG/1–9 (bębny)", "3 bębny automatu Vegas wirują z rozmyciem ruchu + lampki kasyna", "777 BIELON CASINO • LOSUJEMY MISTRZA GALI…"],
+          ["5.2–9.2s", "BielonIMG/2 (Bęben 1)", "Zablokowanie 1. bębna ze złotą ramką", "7 — TRYB BESTII WYLOSOWANY!"],
+          ["9.2–13.8s", "BielonIMG/6 (Bęben 2)", "Zablokowanie 2. bębna — rośnie napięcie!", "77 — JESZCZE JEDEN BĘBEN!!"],
+          ["13.8–17.8s", "BielonIMG/2 + 6 + 1", "TRZY SIÓDEMKI! Eksplozja deszczu złotych monet 3D!", "777 MEGA JACKPOT!!"],
+          ["17.8–22.0s", "BielonIMG/1.jpg", "Zwycięzca w deszczu złotych monet Vegas", "BIELON ZAWSZE WYGRYWA! • 777 JACKPOT"]
+        ]
+      },
+      {
+        id: "20_newspaper_front_page", num: "20", group: "extra2", badge: "🔥 EXTRA #10",
+        title: "GAZETA DNIA", subtitle: "Wirujące pierwsze strony „PRZEGLĄDU KLATKI” ożywające w pełny kolor! (124 BPM)",
+        style: "EXTRA #10 — Spinning Breaking-News Newspaper", duration: "22.0 s", bpm: "124 BPM", size: "7.0 MB",
+        mp4: "exports/20_NEWSPAPER_FRONT_PAGE.mp4", cover: "exports/20_NEWSPAPER_FRONT_PAGE_cover.jpg",
+        audio: "audio_mixes/20_newspaper_front_page.mp3", json: "projects/20_newspaper_front_page.json",
+        shots: [
+          ["0.0–5.5s", "BielonIMG/2.jpg", "Wirujący wlot pierwszej strony gazety → zdjęcie ożywa z czerni-bieli w kolor i wyskakuje!", "PRZEGLĄD KLATKI: SZOK NA GALI! BIELON ROZBIŁ BANK!"],
+          ["5.5–11.0s", "BielonIMG/3.jpg", "Wydanie wieczorne z ożywającą fotografią show na gali", "CAŁA HALA NA NOGACH!"],
+          ["11.0–16.5s", "BielonIMG/6.jpg", "Sensacja dnia + płynny zoom ze szpalty w pełnoekranowy kadr", "RYWAL PROSIŁ O SPARING… BŁĄD!"],
+          ["16.5–22.0s", "BielonIMG/1.jpg", "Edycja złota + finałowe wyskoczenie mistrza z pierwszej strony", "NOWY KRÓL KLATKI I TIKTOKA!"]
+        ]
+      }
+    ];
+
+    const player = document.getElementById("mainPlayer");
+    const source = document.getElementById("mainSource");
+    const tabsEl = document.getElementById("tabs");
+    const gridEl = document.getElementById("reelsGrid");
+    const filterBtns = [...document.querySelectorAll(".filter-btn")];
+    let currentFilter = "all";
+    let activeId = EDITS[15].id; // Start on NEW EXTRA #6 (99 OVR Card)!
+
+    function selectEditById(id, autoplay = false) {
+      activeId = id;
+      const e = EDITS.find(x => x.id === id) || EDITS[0];
+      document.getElementById("editTitle").textContent = `${e.num}. ${e.title}`;
+      document.getElementById("editSubtitle").textContent = e.subtitle;
+      document.getElementById("editPills").innerHTML = `
+        <span class="pill gold">${e.style}</span>
+        <span class="pill cyan">${e.bpm}</span>
+        <span class="pill">${e.duration}</span>
+        <span class="pill">1080×1920 • ${e.size}</span>
+      `;
+      document.getElementById("shotList").innerHTML = e.shots.map(s => `
+        <div class="shot-row">
+          <div class="shot-time">${s[0]}</div>
+          <div class="shot-photo">${s[1]}</div>
+          <div>
+            <div class="shot-fx">${s[2]}</div>
+            <div class="shot-text">Napisy: ${s[3]}</div>
+          </div>
+        </div>
+      `).join("");
+
+      player.pause();
+      player.poster = e.cover;
+      source.src = e.mp4;
+      player.load();
+      if (autoplay) player.play().catch(() => {});
+
+      document.getElementById("downloadMp4").href = e.mp4;
+      document.getElementById("downloadAudio").href = e.audio;
+      document.getElementById("downloadJson").href = e.json;
+
+      [...tabsEl.children].forEach(el => el.classList.toggle("active", el.dataset.id === id));
+      [...gridEl.children].forEach(el => el.classList.toggle("active", el.dataset.id === id));
+    }
+
+    function renderList() {
+      const items = currentFilter === "all" ? EDITS : EDITS.filter(e => e.group === currentFilter);
+      const titles = {
+        all: "Wszystkie 20 wersji montażowych",
+        extra2: "🔥 NOWE EXTRA #6–10 — Świeże Koncepty (16–20)",
+        extra: "★ EXTRA #1–5 — Niespodzianki (11–15)",
+        s2: "Seria 2 — 5 Nowych Stylów (06–10)",
+        s1: "Seria 1 — 5 Klasycznych Montaży (01–05)"
+      };
+      document.getElementById("galleryTitle").textContent = titles[currentFilter];
+
+      tabsEl.innerHTML = "";
+      gridEl.innerHTML = "";
+      items.forEach(e => {
+        const isEx = e.group === "extra" || e.group === "extra2";
+        const btn = document.createElement("button");
+        btn.className = "tab" + (isEx ? " is-extra" : "") + (e.id === activeId ? " active" : "");
+        btn.dataset.id = e.id;
+        btn.textContent = `${e.num}. ${e.title}`;
+        btn.addEventListener("click", () => selectEditById(e.id, true));
+        tabsEl.appendChild(btn);
+
+        const card = document.createElement("article");
+        card.className = "reel-card" + (e.id === activeId ? " active" : "");
+        card.dataset.id = e.id;
+        card.innerHTML = `
+          <div class="reel-poster">
+            <img src="${e.cover}" alt="${e.title}" loading="lazy">
+            <span class="series-badge ${isEx ? "extra" : ""}">${e.badge}</span>
+            <span class="play-badge">▶ ${e.duration} • ${e.bpm}</span>
+          </div>
+          <div class="reel-meta">
+            <h3>${e.num}. ${e.title}</h3>
+            <p>${e.subtitle}</p>
+          </div>
+        `;
+        card.addEventListener("click", () => {
+          selectEditById(e.id, true);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+        gridEl.appendChild(card);
+      });
+
+      if (!items.some(x => x.id === activeId) && items.length) {
+        selectEditById(items[0].id, false);
+      }
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentFilter = btn.dataset.filter;
+        filterBtns.forEach(b => b.classList.toggle("active", b === btn));
+        renderList();
+      });
+    });
+
+    renderList();
+    selectEditById(activeId, false);
+  </script>
+</body>
+</html>

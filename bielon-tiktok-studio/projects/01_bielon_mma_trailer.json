@@ -1,0 +1,157 @@
+{
+  "id": "01_bielon_mma_trailer",
+  "title": "BIELON MMA",
+  "subtitle": "Profesjonalny trailer kinowy & Fighter Intro (128 BPM)",
+  "style": "A + D — MMA Cinematic & Fighter Intro",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 26.0,
+  "bpm": 128.0,
+  "audio_style": "mma_trailer",
+  "export_file": "exports/01_BIELON_MMA_TRAILER.mp4",
+  "cover_file": "exports/01_BIELON_MMA_TRAILER_cover.jpg",
+  "audio_file": "audio_mixes/01_bielon_mma_trailer.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–2.0s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Punch zoom na oczy + letterbox slam + shockwave",
+      "text": "SPOKOJNIE… TO DOPIERO POCZĄTEK (litera po literze)"
+    },
+    {
+      "time": "2.0–5.5s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "3D Parallax + napis zza postaci + dym i iskry",
+      "text": "LUKAS BIELON (zza postaci) + MAIN EVENT"
+    },
+    {
+      "time": "5.5–9.0s",
+      "photo": "BielonIMG/2.jpg",
+      "fx": "Powolny cinematic zoom + sportowy HUD celownik",
+      "text": "NIE MA MIĘKKIEJ GRY (metaliczny 3D z połyskiem)"
+    },
+    {
+      "time": "9.0–12.5s",
+      "photo": "BielonIMG/4.jpg",
+      "fx": "Ruch kamery od dołu do góry + płomienie i iskry",
+      "text": "KING OF THE CAGE (efekt płomieni + rozpad)"
+    },
+    {
+      "time": "12.5–16.0s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Whip-pan lewo→prawo (motion blur) + Freeze Frame",
+      "text": "KTO GO ZATRZYMA? (baner sportowy z lewej)"
+    },
+    {
+      "time": "16.0–20.5s",
+      "photo": "BielonIMG/1,2,3,4,5,6",
+      "fx": "Szybkie cięcia na bicie 128 BPM + błyski + RGB",
+      "text": "BIELON / MODE: / ON / NO LIMIT"
+    },
+    {
+      "time": "20.5–26.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Dynamiczne oddalenie sylwetki + światła areny",
+      "text": "BIELON MMA + LEGEND MODE (shatter exit)"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.02,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 1.65,
+      "sfx": "riser",
+      "gain": 0.65
+    },
+    {
+      "time_s": 2.0,
+      "sfx": "impact-bass-2",
+      "gain": 0.92
+    },
+    {
+      "time_s": 5.2,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.8
+    },
+    {
+      "time_s": 5.5,
+      "sfx": "impact-bass-1",
+      "gain": 0.88
+    },
+    {
+      "time_s": 8.75,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.78
+    },
+    {
+      "time_s": 9.0,
+      "sfx": "impact-bass-2",
+      "gain": 0.9
+    },
+    {
+      "time_s": 12.3,
+      "sfx": "whoosh",
+      "gain": 0.85
+    },
+    {
+      "time_s": 14.0,
+      "sfx": "impact-bass-1",
+      "gain": 0.95
+    },
+    {
+      "time_s": 15.6,
+      "sfx": "riser",
+      "gain": 0.7
+    },
+    {
+      "time_s": 16.0,
+      "sfx": "impact-bass-2",
+      "gain": 0.95
+    },
+    {
+      "time_s": 17.12,
+      "sfx": "whoosh-short",
+      "gain": 0.7
+    },
+    {
+      "time_s": 18.24,
+      "sfx": "whoosh-short",
+      "gain": 0.7
+    },
+    {
+      "time_s": 19.36,
+      "sfx": "whoosh-short",
+      "gain": 0.7
+    },
+    {
+      "time_s": 20.5,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    },
+    {
+      "time_s": 21.1,
+      "sfx": "sparkle",
+      "gain": 0.55
+    }
+  ]
+}

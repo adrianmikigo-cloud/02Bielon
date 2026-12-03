@@ -1,0 +1,94 @@
+{
+  "id": "14_extra_spotify_vinyl",
+  "title": "EXTRA #4: VINYL DROP",
+  "subtitle": "Kręcący się winyl 3D + żywy wizualizer audio + Spotify Canvas (134 BPM)",
+  "style": "EXTRA #4 — 3D Spinning Vinyl & Spotify Canvas",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 22.0,
+  "bpm": 134.0,
+  "audio_style": "vinyl_hiphop",
+  "export_file": "exports/14_EXTRA_SPOTIFY_VINYL.mp4",
+  "cover_file": "exports/14_EXTRA_SPOTIFY_VINYL_cover.jpg",
+  "audio_file": "audio_mixes/14_extra_spotify_vinyl.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–5.5s",
+      "photo": "BielonIMG/5.jpg",
+      "fx": "Kręcąca się płyta winylowa + okrągły spektrometr reagujący na bit",
+      "text": "01. BIELON MODE: ON (Deluxe Edition)"
+    },
+    {
+      "time": "5.5–11.0s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Zmiana okładki winylu i etykiety środka na bicie 134 BPM",
+      "text": "02. KING OF THE CAGE (Prime Anthem)"
+    },
+    {
+      "time": "11.0–16.5s",
+      "photo": "BielonIMG/3.jpg",
+      "fx": "Szklana karta odtwarzacza Spotify z paskiem postępu",
+      "text": "03. CO TU SIĘ DZIEJE?! (Live in Arena)"
+    },
+    {
+      "time": "16.5–22.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Platynowy finał płyty + pulsujące widmo audio",
+      "text": "04. LEGEND MODE (Platinum Hit)"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.85
+    },
+    {
+      "time_s": 5.5,
+      "sfx": "whoosh-short",
+      "gain": 0.85
+    },
+    {
+      "time_s": 5.55,
+      "sfx": "impact-bass-1",
+      "gain": 0.88
+    },
+    {
+      "time_s": 11.0,
+      "sfx": "whoosh-short",
+      "gain": 0.85
+    },
+    {
+      "time_s": 11.05,
+      "sfx": "impact-bass-2",
+      "gain": 0.88
+    },
+    {
+      "time_s": 16.5,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 16.7,
+      "sfx": "sparkle",
+      "gain": 0.78
+    }
+  ]
+}

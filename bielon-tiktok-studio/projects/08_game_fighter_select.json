@@ -1,0 +1,114 @@
+{
+  "id": "08_game_fighter_select",
+  "title": "CHOOSE FIGHTER",
+  "subtitle": "Gra Arcade MMA: wybór skina P1, paski HP, 99 HIT COMBO & K.O.! (140 BPM)",
+  "style": "Seria 2 — Arcade Fighting Game UI",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 23.0,
+  "bpm": 140.0,
+  "audio_style": "arcade_synth",
+  "export_file": "exports/08_GAME_FIGHTER_SELECT.mp4",
+  "cover_file": "exports/08_GAME_FIGHTER_SELECT_cover.jpg",
+  "audio_file": "audio_mixes/08_game_fighter_select.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–9.6s",
+      "photo": "BielonIMG/8,2,3,5,6",
+      "fx": "Karuzela wyboru 5 skinów P1 z podświetleniem arcade",
+      "text": "WYBIERZ ZAWODNIKA (5 skinów Bielona)"
+    },
+    {
+      "time": "9.6–11.2s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Paski HP + licznik czasu 99 + fala uderzeniowa",
+      "text": "ROUND 1 • FIGHT!!"
+    },
+    {
+      "time": "11.2–19.0s",
+      "photo": "BielonIMG/2,4,3,6",
+      "fx": "Spadający pasek HP rywala do 0% + licznik 99 HIT COMBO!",
+      "text": "BIELON SPECIAL MOVE!"
+    },
+    {
+      "time": "19.0–23.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Konfetti + płomienny K.O.!! + Perfect Victory",
+      "text": "K.O.!! • PERFECT VICTORY"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.05,
+      "sfx": "ping",
+      "gain": 0.85
+    },
+    {
+      "time_s": 1.92,
+      "sfx": "click",
+      "gain": 0.9
+    },
+    {
+      "time_s": 3.84,
+      "sfx": "click",
+      "gain": 0.9
+    },
+    {
+      "time_s": 5.76,
+      "sfx": "click",
+      "gain": 0.9
+    },
+    {
+      "time_s": 7.68,
+      "sfx": "click",
+      "gain": 0.9
+    },
+    {
+      "time_s": 9.6,
+      "sfx": "impact-bass-1",
+      "gain": 0.98
+    },
+    {
+      "time_s": 11.2,
+      "sfx": "whoosh-short",
+      "gain": 0.82
+    },
+    {
+      "time_s": 12.5,
+      "sfx": "impact-bass-2",
+      "gain": 0.85
+    },
+    {
+      "time_s": 15.1,
+      "sfx": "impact-bass-2",
+      "gain": 0.88
+    },
+    {
+      "time_s": 19.0,
+      "sfx": "impact-bass-1",
+      "gain": 1.0
+    },
+    {
+      "time_s": 19.2,
+      "sfx": "chime",
+      "gain": 0.9
+    }
+  ]
+}

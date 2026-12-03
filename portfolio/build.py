@@ -20,7 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MEDIA_DIR_NAME = "multimedia bielon"
 CHARACTER_DIR_NAME = "BIELON_CHARACTER_STUDIO"
-EXCLUDED_DIRS = {".git", ".agents", ".claude", "assets", "portfolio", "node_modules", "__pycache__"}
+TIKTOK_DIR_NAME = "bielon-tiktok-studio"
+EXCLUDED_DIRS = {".git", ".agents", ".claude", ".venv", "assets", "portfolio", "node_modules", "__pycache__"}
 TEXT_EXTENSIONS = {".md", ".txt", ".json", ".srt", ".ass", ".csv"}
 MAX_TEXT_PREVIEW = 120_000
 MEDIA_TYPES = {
@@ -66,6 +67,11 @@ TITLES = {
     "skills/strony-www": "Skill: strony WWW",
     "skills/web-deploy": "Skill: publikacja stron",
     "skills/web-quality": "Skill: jakość stron",
+    "bielon-tiktok-studio": "BIELON MMA — TikTok Studio (20 montaży 9:16 + 10 EXTRA)",
+    "bielon-tiktok-studio/exports": "Gotowe eksporty MP4 (1080×1920)",
+    "bielon-tiktok-studio/projects": "Projekty montażowe JSON",
+    "bielon-tiktok-studio/audio_mixes": "Ścieżki dźwiękowe MP3",
+    "bielon-tiktok-studio/src": "Silnik VFX, animacji i audio (Python)",
 }
 
 DESCRIPTIONS = {
@@ -91,6 +97,11 @@ DESCRIPTIONS = {
     "skills/strony-www": "Instrukcje budowy responsywnych stron i portfolio w HTML, CSS i JavaScript.",
     "skills/web-deploy": "Publikacja statycznych stron na GitHub Pages i Vercelu.",
     "skills/web-quality": "Audyt HTML, CSS, JavaScript, dostępności, SEO i responsywności.",
+    "bielon-tiktok-studio": "20 gotowych montaży pionowych 1080×1920 — Seria 1 (01–05), Seria 2 (06–10) oraz 10 niespodzianek EXTRA (11–20): Magazyn 3D, iPhone POV, Wanted, Winyl, Multiwersum, Karta 99 OVR, Serial BIELON+, Kamery CCTV, Jackpot 777 i Gazeta Dnia.",
+    "bielon-tiktok-studio/exports": "Dwadzieścia gotowych plików MP4 9:16 (H.264/AAC) i okładek JPG do publikacji na TikTok, Reels i Shorts.",
+    "bielon-tiktok-studio/projects": "Pliki projektowe JSON z dokładną rozpiską ujęć, efektów, BPM i zdarzeń SFX dla 20 montaży.",
+    "bielon-tiktok-studio/audio_mixes": "Zmasterowane ścieżki audio MP3 w 20 unikalnych gatunkach muzycznych.",
+    "bielon-tiktok-studio/src": "Modularny silnik animacji 2.5D Parallax, typografii kinetycznej, efektów komiksowych i syntezy audio.",
 }
 
 
@@ -169,7 +180,13 @@ def build_media_feed(media_manifest: dict) -> list[dict]:
     manifest_types = {"obraz": "image", "wideo": "video", "napisy": "subtitle"}
     feed: list[dict] = []
 
-    for root_name in (MEDIA_DIR_NAME, CHARACTER_DIR_NAME):
+    collection_names = {
+        MEDIA_DIR_NAME: "Multimedia Bielon",
+        CHARACTER_DIR_NAME: "Bielon Character Studio",
+        TIKTOK_DIR_NAME: "BIELON MMA — TikTok Studio",
+    }
+
+    for root_name in (MEDIA_DIR_NAME, CHARACTER_DIR_NAME, TIKTOK_DIR_NAME):
         root = ROOT / root_name
         if not root.is_dir():
             continue
@@ -218,7 +235,7 @@ def build_media_feed(media_manifest: dict) -> list[dict]:
             feed.append({
                 "path": rel,
                 "root": root_name,
-                "collection": "Multimedia Bielon" if root_name == MEDIA_DIR_NAME else "Bielon Character Studio",
+                "collection": collection_names[root_name],
                 "folder": folder,
                 "category": category,
                 "categoryLabel": category_label,

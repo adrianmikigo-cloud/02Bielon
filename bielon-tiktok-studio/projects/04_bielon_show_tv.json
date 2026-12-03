@@ -1,0 +1,141 @@
+{
+  "id": "04_bielon_show_tv",
+  "title": "BIELON SHOW",
+  "subtitle": "Rozrywkowy program TV & Transmisja Sportowa LIVE (124 BPM)",
+  "style": "C + H — Bielon Show & Sport News Broadcast",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "codec": "H.264 / AAC"
+  },
+  "duration_s": 26.0,
+  "bpm": 124.0,
+  "audio_style": "sports_tv",
+  "export_file": "exports/04_BIELON_SHOW_TV.mp4",
+  "cover_file": "exports/04_BIELON_SHOW_TV_cover.jpg",
+  "audio_file": "audio_mixes/04_bielon_show_tv.mp3",
+  "source_photos": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "sfx_credits": "Pixabay Content License (.agents/skills/media-use/audio/assets/sfx/)",
+  "shots": [
+    {
+      "time": "0.0–3.0s",
+      "photo": "BielonIMG/5.jpg",
+      "fx": "Studio LIVE HUD + belka informacyjna + pasek newsów",
+      "text": "THE BIELON SHOW / LUKAS BIELON PRZEJMUJE ANTENĘ"
+    },
+    {
+      "time": "3.0–7.0s",
+      "photo": "BielonIMG/6.jpg",
+      "fx": "Karta zawodnika Tale-of-the-Tape + animowane paski statystyk",
+      "text": "CHARYZMA 99 / ENERGIA 100 / PEWNOŚĆ SIEBIE 1000%"
+    },
+    {
+      "time": "7.0–11.2s",
+      "photo": "BielonIMG/8 + 2",
+      "fx": "Dynamiczny split-screen z dwóch stron z podziałem VS",
+      "text": "POZA KLATKĄ vs W KLATCE"
+    },
+    {
+      "time": "11.2–15.5s",
+      "photo": "BielonIMG/9.jpg",
+      "fx": "Pilny wywiad TV + belka lower-third + dymek",
+      "text": "NIE PYTAJ O PLAN. PLAN JEST W GŁOWIE."
+    },
+    {
+      "time": "15.5–19.8s",
+      "photo": "BielonIMG/3 → 4",
+      "fx": "INSTANT REPLAY HUD + zbliżenia na ręce i tatuaże",
+      "text": "KIEDY WCHODZISZ NA GALĘ JAK MISTRZ ŚWIATA"
+    },
+    {
+      "time": "19.8–26.0s",
+      "photo": "BielonIMG/1.jpg",
+      "fx": "Błyski fleszy + konfetti + stały pasek TV na dole",
+      "text": "THE BIELON SHOW • LEGEND MODE"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_s": 0.02,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.85
+    },
+    {
+      "time_s": 0.15,
+      "sfx": "impact-bass-1",
+      "gain": 0.85
+    },
+    {
+      "time_s": 3.0,
+      "sfx": "notification",
+      "gain": 0.82
+    },
+    {
+      "time_s": 3.25,
+      "sfx": "ping",
+      "gain": 0.65
+    },
+    {
+      "time_s": 7.0,
+      "sfx": "whoosh",
+      "gain": 0.85
+    },
+    {
+      "time_s": 7.35,
+      "sfx": "impact-bass-2",
+      "gain": 0.88
+    },
+    {
+      "time_s": 11.2,
+      "sfx": "notification",
+      "gain": 0.85
+    },
+    {
+      "time_s": 12.3,
+      "sfx": "pop",
+      "gain": 0.8
+    },
+    {
+      "time_s": 15.5,
+      "sfx": "whoosh-cinematic",
+      "gain": 0.85
+    },
+    {
+      "time_s": 17.6,
+      "sfx": "click",
+      "gain": 0.8
+    },
+    {
+      "time_s": 19.8,
+      "sfx": "impact-bass-1",
+      "gain": 0.92
+    },
+    {
+      "time_s": 20.1,
+      "sfx": "chime",
+      "gain": 0.78
+    },
+    {
+      "time_s": 21.0,
+      "sfx": "click",
+      "gain": 0.65
+    },
+    {
+      "time_s": 22.3,
+      "sfx": "click",
+      "gain": 0.65
+    }
+  ]
+}
