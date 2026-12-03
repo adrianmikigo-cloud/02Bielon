@@ -182,6 +182,149 @@
     grid.innerHTML = cards.join('');
   }
 
+function setupMediaFeed() {
+    const grid = document.getElementById('mediaFeedGrid');
+    const status = document.getElementById('mediaFeedStatus');
+    const moreButton = document.getElementById('mediaFeedMore');
+    const moreWrapper = document.getElementById('mediaFeedMoreWrapper');
+    const filterButtons = [...document.querySelectorAll('[data-feed-filter]')];
+    const feedItems = data.mediaFeed || [];
+    if (!grid || !status || !moreButton || !moreWrapper || feedItems.length === 0) return;
+
+    const pageSize = 12;
+    let visibleCount = pageSize;
+    let activeFilter = 'all';
+
+    const typeLabels = {
+      image: 'Zdjęcie',
+      video: 'Wideo',
+      audio: 'Audio',
+      subtitle: 'Napisy',
+    };
+
+    function formatFeedBytes(bytes) {
+      if (!Number.isFinite(bytes) || bytes <= 0) return '0 KB';
+      if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(1).replace('.', ',')} MB`;
+    }
+
+    function matchesFilter(item) {
+      if (activeFilter === 'all') return true;
+      if (activeFilter === 'other') return item.type === 'audio' || item.type === 'subtitle';
+      return item.type === activeFilter;
+    }
+
+    function itemMeta(item) {
+      const parts = [typeLabels[item.type] || 'Plik'];
+      if (item.width && item.height) parts.push(`${item.width}×${item.height}`);
+      if (item.duration) {
+        const minutes = Math.floor(item.duration / 60);
+        const seconds = Math.round(item.duration % 60).toString().padStart(2, '0');
+        parts.push(`${minutes}:${seconds}`);
+      }
+      parts.push(formatFeedBytes(item.size));
+      return parts.join(' · ');
+    }
+
+    function itemFolder(item) {
+      return [item.collection, item.folder].filter(Boolean).join(' / ');
+    }
+
+    function renderFeedCard(item) {
+      const url = encodePath(item.path);
+      const title = escapeHtml(item.title);
+      const folder = escapeHtml(itemFolder(item));
+      const meta = escapeHtml(itemMeta(item));
+      const typeLabel = escapeHtml(typeLabels[item.type] || 'Plik');
+
+      if (item.type === 'image') {
+        return `
+          <article class="media-card">
+            <div class="media-card__preview">
+              <a href="${url}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz: ${title}">
+                <img src="${url}" alt="${title}" width="${item.width || 800}" height="${item.height || 600}" loading="lazy" decoding="async">
+              </a>
+              <span class="media-card__badge">${typeLabel}</span>
+            </div>
+            <div class="media-card__body">
+              <p class="media-card__folder">/${folder}/</p>
+              <h3 title="${title}">${title}</h3>
+              <p class="media-card__meta">${meta}</p>
+              <div class="media-card__actions">
+                <a href="${url}" target="_blank" rel="noopener noreferrer">Otwórz</a>
+                <a href="${url}" download>Pobierz</a>
+              </div>
+            </div>
+          </article>`;
+      }
+
+      if (item.type === 'video') {
+        return `
+          <article class="media-card">
+            <div class="media-card__preview">
+              <video controls playsinline preload="none" src="${url}" aria-label="${title}"></video>
+              <span class="media-card__badge">${typeLabel}</span>
+            </div>
+            <div class="media-card__body">
+              <p class="media-card__folder">/${folder}/</p>
+              <h3 title="${title}">${title}</h3>
+              <p class="media-card__meta">${meta}</p>
+              <div class="media-card__actions">
+                <a href="${url}" target="_blank" rel="noopener noreferrer">Otwórz</a>
+                <a href="${url}" download>Pobierz</a>
+              </div>
+            </div>
+          </article>`;
+      }
+
+      return `
+        <article class="subtitle-card">
+          <span class="subtitle-card__icon" aria-hidden="true">${escapeHtml(item.extension.toUpperCase())}</span>
+          <h3 title="${title}">${title}</h3>
+          <p>/${folder}/ · ${meta}</p>
+          <div class="subtitle-card__actions">
+            <a href="${url}" target="_blank" rel="noopener noreferrer">Otwórz</a>
+            <a href="${url}" download>Pobierz</a>
+          </div>
+        </article>`;
+    }
+
+    function renderFeed() {
+      const filtered = feedItems.filter(matchesFilter);
+      const visible = filtered.slice(0, visibleCount);
+      grid.innerHTML = visible.map(renderFeedCard).join('');
+      status.innerHTML = `<strong>${visible.length}</strong> z ${filtered.length} pozycji`;
+      moreWrapper.hidden = visible.length >= filtered.length;
+      const remaining = Math.max(0, filtered.length - visible.length);
+      moreButton.textContent = `Pokaż kolejne multimedia (${remaining})`;
+    }
+
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        activeFilter = button.dataset.feedFilter;
+        visibleCount = pageSize;
+        filterButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+        renderFeed();
+      });
+    });
+
+    moreButton.addEventListener('click', () => {
+      visibleCount += pageSize;
+      renderFeed();
+    });
+
+    const countAll = document.getElementById('feed-count-all');
+    const countImage = document.getElementById('feed-count-image');
+    const countVideo = document.getElementById('feed-count-video');
+    const countOther = document.getElementById('feed-count-other');
+    if (countAll) countAll.textContent = feedItems.length;
+    if (countImage) countImage.textContent = feedItems.filter((item) => item.type === 'image').length;
+    if (countVideo) countVideo.textContent = feedItems.filter((item) => item.type === 'video').length;
+    if (countOther) countOther.textContent = feedItems.filter((item) => item.type === 'audio' || item.type === 'subtitle').length;
+
+    renderFeed();
+  }
+
   function setupNavigation() {
     const button = document.querySelector('.nav-toggle');
     const nav = document.getElementById('siteNav');
@@ -210,12 +353,13 @@
     });
   }
 
-  document.getElementById('stat-media').textContent = data.stats.mediaItems;
-  document.getElementById('stat-videos').textContent = data.stats.mediaVideos;
+  document.getElementById('stat-media').textContent = data.stats.feedItems ?? data.stats.mediaItems;
+  document.getElementById('stat-videos').textContent = data.stats.feedVideos ?? data.stats.mediaVideos;
   document.getElementById('stat-directories').textContent = data.stats.directories;
   document.getElementById('stat-skills').textContent = data.stats.skills;
 
   renderCollections();
+  setupMediaFeed();
   renderDirectories();
   renderWebsites();
   setupNavigation();

@@ -29,11 +29,14 @@ jobs:
         with:
           enablement: true
 
+      - name: Rebuild portfolio index
+        run: python3 portfolio/build.py
+
       - name: Prepare static site
         shell: bash
         run: |
           mkdir -p _site
-          cp -a index.html assets portfolio "multimedia bielon" .nojekyll _site/
+          cp -a index.html assets portfolio "multimedia bielon" BIELON_CHARACTER_STUDIO .nojekyll _site/
           # W artefakcie skille muszą być zwykłymi plikami, nie symlinkami.
           cp -rL skills _site/skills
 

@@ -30,9 +30,10 @@
       </button>
       <nav class="site-nav" id="siteNav" aria-label="Nawigacja główna">
         <a href="#kolekcje">Kolekcje</a>
+        <a href="#multimedia">Multimedia</a>
         <a href="#katalog">Katalogi</a>
         <a href="#strony">Strony WWW</a>
-        <a class="site-nav__cta" href="multimedia%20bielon/index.html">Multimedia <span aria-hidden="true">↗</span></a>
+        <a class="site-nav__cta" href="multimedia%20bielon/index.html">Galeria <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -61,7 +62,7 @@
         </a>
       </div>
       <div class="shell hero__stats" aria-label="Statystyki portfolio">
-        <div><strong id="stat-media">37</strong><span>pozycji multimedialnych</span></div>
+        <div><strong id="stat-media">58</strong><span>pozycji multimedialnych</span></div>
         <div><strong id="stat-videos">5</strong><span>plików wideo</span></div>
         <div><strong id="stat-directories">—</strong><span>katalogów w portfolio</span></div>
         <div><strong id="stat-skills">77</strong><span>skilli i dodatków</span></div>
@@ -79,6 +80,33 @@
         </div>
         <div class="collection-grid" id="collectionGrid"></div>
         <noscript><p class="notice">Włącz JavaScript, aby zobaczyć automatycznie wygenerowany katalog.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section--line" id="multimedia" aria-labelledby="media-feed-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> KOLEJNO</p>
+            <h2 id="media-feed-title">Wszystkie multimedia</h2>
+          </div>
+          <p>Każde zdjęcie, wideo i napisy jako osobna pozycja. Kolejne partie ładują się bez pomijania plików.</p>
+        </div>
+        <div class="filter-tabs media-feed-filters" role="group" aria-label="Filtruj multimedia">
+          <button class="filter-tab" type="button" data-feed-filter="all" aria-pressed="true">Wszystko <span id="feed-count-all">—</span></button>
+          <button class="filter-tab" type="button" data-feed-filter="image" aria-pressed="false">Zdjęcia <span id="feed-count-image">—</span></button>
+          <button class="filter-tab" type="button" data-feed-filter="video" aria-pressed="false">Wideo <span id="feed-count-video">—</span></button>
+          <button class="filter-tab" type="button" data-feed-filter="other" aria-pressed="false">Audio i napisy <span id="feed-count-other">—</span></button>
+        </div>
+        <div class="media-status" aria-live="polite">
+          <span id="mediaFeedStatus"><strong>—</strong> pozycji</span>
+          <span>Kliknij pozycję, aby otworzyć pełny plik</span>
+        </div>
+        <div class="media-grid" id="mediaFeedGrid"></div>
+        <div class="directory-list__more" id="mediaFeedMoreWrapper">
+          <button class="button button--ghost button--small" type="button" id="mediaFeedMore">Pokaż kolejne multimedia</button>
+        </div>
+        <noscript><p class="notice">Włącz JavaScript, aby ładować kolejne pozycje multimediów.</p></noscript>
       </div>
     </section>
 

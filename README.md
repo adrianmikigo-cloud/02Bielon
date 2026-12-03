@@ -8,9 +8,16 @@ Bez frameworka i bez kroku budowania po stronie przeglądarki.
 | Strona | Bezpośredni link |
 |---|---|
 | Portfolio | <https://adrianmikigo-cloud.github.io/02Bielon/> |
+| Wszystkie multimedia | <https://adrianmikigo-cloud.github.io/02Bielon/#multimedia> |
 | Galeria multimediów | <https://adrianmikigo-cloud.github.io/02Bielon/multimedia%20bielon/> |
+| Bielon Character Studio | <https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/> |
 | Katalog plików | <https://adrianmikigo-cloud.github.io/02Bielon/portfolio/katalog.html> |
 | Repozytorium GitHub | <https://github.com/adrianmikigo-cloud/02Bielon> |
+
+Nowe multimedia są dodawane do sekcji **Wszystkie multimedia** i ładowane
+w kolejnych partiach. Po dodaniu plików należy uruchomić
+`python3 portfolio/build.py`, zacommitować zmiany i wypchnąć je do `main`;
+workflow GitHub Pages publikuje wtedy także `BIELON_CHARACTER_STUDIO`.
 
 Workflow `.github/workflows/pages.yml` publikuje stronę po każdej zmianie w `main`.
 Przygotowuje statyczny artefakt i rozwiązuje symlinki skilli, dzięki czemu także
