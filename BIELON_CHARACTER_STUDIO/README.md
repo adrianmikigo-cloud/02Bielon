@@ -17,12 +17,13 @@ Adres: <https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/st
 
 Działające moduły:
 
-- 24 scenerie z miniaturem i opisami,
+- 30 scenerii z miniaturami, opisami i wyborem,
 - 28 ruchów i póz z sekwencją do ośmiu beatów,
-- 21 efektów oraz 12 ustawień kamery,
-- 12 strojów i dodatków z aktywnym identity lock,
-- 58 edytowalnych koncepcji z promptami i ulubionymi,
-- 9 szablonów intro/promo,
+- 27 efektów oraz 15 ustawień kamery,
+- 28 strojów i dodatków z aktywnym identity lock, w tym kolekcja mody Sport Luxe, Techwear, Smart Casual i Gala Tuxedo,
+- 80 edytowalnych koncepcji z promptami i ulubionymi,
+- 12 gotowych stylizacji i 10 materiałów promo: plakaty, tapety i lookbook,
+- 15 szablonów intro/promo, w tym tapety i plakaty,
 - generatory promptów dla Google Flow, Kling, Runway, Veo, Seedance,
   Leonardo AI, Krea AI i modelu uniwersalnego,
 - własny CUSTOM SCENE GENERATOR, RANDOM SCENE i RANDOM PROMPT,

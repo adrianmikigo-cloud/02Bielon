@@ -45,6 +45,12 @@
     ['future-city', 'Futurystyczne miasto', 'Sci-Fi', 'Cyanowe holografia, wieże i latające światła.', 'future', '#20c9d4', '#171334', 'in an original futuristic city with elegant towers, cyan holograms and flying light trails'],
     ['industrial', 'Industrialne pomieszczenie', 'Sci-Fi', 'Stal, rury i kontrastowe snopy światła.', 'industrial', '#f5b942', '#25272a', 'inside a vast industrial chamber with steel structures, pipes and volumetric light beams'],
     ['photo-studio', 'Studio fotograficzne', 'Studio', 'Softboxy, bezszwowe tło i pełna kontrola światła.', 'photo', '#f5f0e8', '#52515a', 'in a professional photography studio with softboxes, seamless backdrop and controlled rim light'],
+    ['rooftop', 'Dachowiec o świcie', 'Miasto', 'Miejska panorama, złote światło i premium lounge.', 'city', '#f5b942', '#273044', 'on an elegant rooftop terrace at sunrise with a panoramic skyline, lounge furniture and warm golden light'],
+    ['fashion-runway', 'Wybieg modowy', 'Moda', 'Minimalistyczny runway, reflektory i editorial.', 'carpet', '#f5f0e8', '#302b35', 'on a minimalist fashion runway with editorial spotlights, a clean audience silhouette and premium magazine atmosphere'],
+    ['luxury-hotel', 'Hol luksusowego hotelu', 'Lifestyle', 'Kamień, mosiądz i dyskretne światło.', 'photo', '#f5b942', '#30291f', 'in a luxurious contemporary hotel lobby with stone, brass, tailored furniture and discreet warm lighting'],
+    ['barber-studio', 'Barber studio', 'Studio', 'Skóra, chrom i kinowe światło.', 'photo', '#e5322d', '#292426', 'in a premium barber studio with leather chairs, chrome details, warm mirrors and cinematic practical lights'],
+    ['basketball-court', 'Boisko koszykarskie', 'Sport', 'Miejskie boisko, trybuny i dynamiczne światło.', 'stadium', '#f5b942', '#243044', 'on an indoor basketball court with polished floor reflections, hoops and dramatic sports lighting'],
+    ['neon-arcade', 'Neonowa arcade', 'Gaming', 'Retro automaty, neon i playful energy.', 'gaming', '#ec4899', '#17132d', 'in a stylish retro-futuristic arcade with glowing game cabinets, neon signs and playful cinematic energy'],
     ['custom', 'Własna sceneria', 'Własne', 'Dowolne miejsce opisane własnym promptem.', 'custom', '#e5322d', '#202128', 'a custom original environment described by the user']
   ].map(([id, name, category, description, art, color, dark, prompt]) => ({ id, name, category, description, art, color, dark, prompt }));
 
@@ -91,6 +97,7 @@
     ['energy', 'Efekty energii', 'Abstrakcyjna cyanowa energia.', 'original abstract cyan energy trails that never cover the face'],
     ['flares', 'Rozbłyski', 'Kontrolowane flary obiektywu.', 'subtle anamorphic lens flares away from the eyes'],
     ['particles', 'Pył i cząsteczki', 'Drobne cząstki w świetle.', 'fine floating dust particles caught by the light'],
+    ['dust', 'Kurz treningowy', 'Pył sceniczny i pot treningowy w świetle.', 'warm training dust and chalk haze catching the arena light'],
     ['motion-blur', 'Motion blur', 'Kierunkowe smużenie ruchu.', 'directional motion blur on the background only, keeping the character readable'],
     ['impact', 'Efekt uderzenia', 'Krótki graficzny akcent akcji.', 'a brief graphic impact accent with no injury or gore'],
     ['camera-shake', 'Drgania kamery', 'Krótki kontrolowany wstrząs.', 'a short controlled camera shake at the action accent'],
@@ -100,7 +107,12 @@
     ['chrome-type', 'Chromowane napisy', 'Miejsce na chrome title.', 'a clean chrome typography area added in post-production, no generated lettering'],
     ['metal', 'Metaliczne elementy', 'Szczotkowany metal w scenie.', 'brushed metal scenic elements with realistic restrained reflections'],
     ['glitch', 'Efekty glitch', 'Krótkie cyfrowe przerywniki.', 'short controlled digital glitch transitions that never distort the face'],
-    ['transitions', 'Dynamiczne przejścia', 'Whip-pan i graficzne cięcia.', 'dynamic whip-pan and graphic match transitions between action beats']
+    ['transitions', 'Dynamiczne przejścia', 'Whip-pan i graficzne cięcia.', 'dynamic whip-pan and graphic match transitions between action beats'],
+    ['confetti', 'Konfetti', 'Kolorowy deszcz papieru na finał.', 'a celebratory burst of red, cyan, white and gold confetti behind the character'],
+    ['light-leaks', 'Light leaks', 'Analogowe prześwietlenia.', 'subtle analog light leaks in warm amber and restrained cyan at the frame edges'],
+    ['film-grain', 'Film grain', 'Delikatne ziarno filmowe.', 'fine cinematic film grain that preserves facial detail and line quality'],
+    ['hologram', 'Hologramy', 'Abstrakcyjne cyanowe interfejsy.', 'original abstract cyan holographic arcs and interface shapes that never cover the face'],
+    ['speed-lines', 'Speed lines', 'Dynamiczne linie akcji.', 'clean radial speed lines emphasizing motion while keeping the silhouette readable']
   ].map(([id, name, description, prompt]) => ({ id, name, description, prompt }));
 
   const cameras = [
@@ -115,7 +127,10 @@
     ['tracking', 'Kamera podążająca', 'Płynne śledzenie ruchu.', 'smooth tracking camera following the action at a constant distance'],
     ['push-in', 'Dynamiczne zbliżenie', 'Push-in na akcencie.', 'a controlled cinematic push-in ending on the key expression or pose'],
     ['orbit', 'Obrót wokół postaci', 'Łuk 90–180°.', 'a smooth orbital camera move around the character with stable anatomy'],
-    ['cinema', 'Kamera filmowa', 'Płynny, stabilizowany ruch.', 'smooth stabilized cinematic camera movement with gentle parallax and precise easing']
+    ['cinema', 'Kamera filmowa', 'Płynny, stabilizowany ruch.', 'smooth stabilized cinematic camera movement with gentle parallax and precise easing'],
+    ['drone', 'Dron · establishing', 'Szerokie ujęcie lokalizacji.', 'a smooth aerial establishing shot descending gently toward the character and location'],
+    ['over-shoulder', 'Przez ramię', 'Rozmowa i reakcja.', 'an over-the-shoulder shot with natural foreground framing and stable facial identity'],
+    ['macro', 'Makro detal', 'Tatuaż, tkanina lub dodatek.', 'an extreme close-up detail of wardrobe fabric, tattoo linework or an accessory without altering its design']
   ].map(([id, name, description, prompt]) => ({ id, name, description, prompt }));
 
   const outfits = [
@@ -130,7 +145,20 @@
     ['glasses', 'Okulary', 'Dodatek bez zasłaniania rysów.', 'subtle dark-framed glasses that do not hide the eyes or alter facial structure'],
     ['cap', 'Czapka', 'Czapka z zachowaniem linii włosów.', 'a simple black cap while preserving the canonical hairline and facial features'],
     ['chain', 'Łańcuch LB', 'Dyskretny złoty akcent.', 'a subtle gold LB chain over the canonical dark outfit'],
-    ['stage', 'Dodatki sceniczne', 'Mikrofon i sceniczny styling.', 'a stage-ready black and burgundy outfit with a wireless microphone and restrained gold LB detail']
+    ['stage', 'Dodatki sceniczne', 'Mikrofon i sceniczny styling.', 'a stage-ready black and burgundy outfit with a wireless microphone and restrained gold LB detail'],
+    ['sport-luxe', 'Sport Luxe', 'Techniczna kurtka, tapered trousers i premium sneakersy.', 'a premium black technical zip jacket with subtle red piping, fitted charcoal training top, tapered athletic trousers and immaculate white-red sneakers'],
+    ['athleisure-premium', 'Athleisure Premium', 'Dzianina, lekka kurtka i czyste sneakersy.', 'a coordinated premium athleisure set with a fine knit polo, lightweight bomber, tailored joggers and clean minimalist sneakers'],
+    ['velour-tracksuit', 'Velour Tracksuit', 'Aksamitny dres z dyskretnym lampasem.', 'a perfectly fitted black velour tracksuit with restrained red side piping, dark zip layer and clean premium sneakers'],
+    ['techwear', 'Techwear Future', 'Grafitowe warstwy i cyanowe detale.', 'a graphite modular techwear coat with magnetic seams, black high-neck base layer, articulated trousers and tiny cyan light piping'],
+    ['smart-casual', 'Smart Casual', 'Granatowa marynarka, T-shirt i chinosy.', 'an unstructured navy blazer, crisp white T-shirt, beige tailored chinos, minimal white sneakers and an understated silver watch'],
+    ['old-money', 'Modern Heritage', 'Dzianina, wełna i stonowana elegancja.', 'a refined camel wool overcoat, cream fine-gauge turtleneck, dark pleated trousers and polished brown leather shoes'],
+    ['monochrome-suit', 'Monochrome Suit', 'Grafitowy garnitur i jednolita kolorystyka.', 'a perfectly tailored charcoal monochrome suit, matching knit shirt, black leather shoes and a subtle tonal pocket square'],
+    ['gala-tuxedo', 'Gala Tuxedo', 'Smoking, satynowe klapy i czerń.', 'an impeccably fitted black tuxedo with satin peak lapels, black silk shirt, polished shoes and a deep red pocket square'],
+    ['denim-street', 'Denim Street', 'Premium denim i sneakersowa swoboda.', 'a premium dark denim jacket, heavyweight white T-shirt, black tapered jeans and clean red-white sneakers'],
+    ['resort-linen', 'Resort Linen', 'Len, jasne tony i letnia elegancja.', 'a relaxed sand-colored linen shirt, white premium T-shirt, navy tailored shorts and minimal white sneakers'],
+    ['satin-bomber', 'Satin Bomber', 'Błyszcząca bomberka i czerń.', 'a luxurious black satin bomber jacket with restrained burgundy lining, black knit shirt and tailored dark trousers'],
+    ['knit-turtleneck', 'Knit Turtleneck', 'Dzianinowy golf i marynarka.', 'a fine black turtleneck under a softly structured dark-brown blazer with tailored black trousers and minimalist leather sneakers'],
+    ['future', 'Futurystyczny look', 'Ciemny kombinezon z cyanowymi akcentami.', 'a sleek original dark future-forward layered outfit with graphite panels, cyan light seams and a restrained red LB accent']
   ].map(([id, name, description, prompt]) => ({ id, name, description, prompt }));
 
   const models = [
@@ -153,7 +181,13 @@
     ['interview-scene', 'Wywiad', 'Media', 'tv-studio', ['podcast-talk', 'joy'], ['spotlights', 'depth-3d'], 'medium', 'suit', 8, '16:9'],
     ['promo-film', 'Krótki film promocyjny', 'Promo', 'luxury-car', ['walk-toward', 'photo-pose'], ['flares', 'neon', 'transitions'], 'orbit', 'suit', 10, '16:9'],
     ['shorts-hook', 'TikTok / Shorts', 'Social', 'streamer', ['hold-phone', 'talk-camera', 'laugh'], ['neon', 'particles', 'glitch'], 'push-in', 'hoodie', 6, '9:16'],
-    ['animated-poster', 'Animowany plakat', 'Plakat', 'concert-stage', ['victory'], ['chrome-type', 'metal', 'energy'], 'low-angle', 'stage', 5, '4:5']
+    ['animated-poster', 'Animowany plakat', 'Plakat', 'concert-stage', ['victory'], ['chrome-type', 'metal', 'energy'], 'low-angle', 'stage', 5, '4:5'],
+    ['desktop-wallpaper', 'Tapeta desktop', 'Tapety', 'future-city', ['confidence'], ['neon', 'particles', 'depth-3d'], 'wide', 'techwear', 6, '16:9'],
+    ['mobile-wallpaper', 'Tapeta mobile', 'Tapety', 'night-street', ['walk-toward'], ['neon', 'light-leaks'], 'full-body', 'smart-casual', 6, '9:16'],
+    ['mma-premium-poster', 'Plakat MMA Premium', 'Plakat', 'cage-arena', ['fight-ready'], ['fog', 'spotlights', 'film-grain'], 'low-angle', 'sport-luxe', 5, '4:5'],
+    ['comedy-poster', 'Plakat Comedy Live', 'Plakat', 'concert-stage', ['laugh', 'talk-camera'], ['spotlights', 'light-leaks'], 'medium', 'satin-bomber', 5, '4:5'],
+    ['lookbook-sport', 'Lookbook Sport Luxe', 'Lookbook', 'photo-studio', ['photo-pose'], ['spotlights', 'film-grain'], 'full-body', 'sport-luxe', 5, '4:5'],
+    ['lookbook-elegance', 'Lookbook Elegancki wieczór', 'Lookbook', 'luxury-hotel', ['confidence'], ['flares', 'film-grain'], 'full-body', 'gala-tuxedo', 5, '4:5']
   ].map(([id, name, category, scene, motion, effect, camera, outfit, duration, ratio]) => ({ id, name, category, scene, motion, effect, camera, outfit, duration, ratio }));
 
   const conceptRows = [
@@ -214,17 +248,75 @@
     ['Meet and greet', 'Event', 'fan-hall', ['wave', 'photo-pose', 'joy'], ['flares', 'particles'], 'medium', 'everyday', 'Fikcyjne spotkanie z kibicami, przyjazne zdjęcia i autografy bez marek.'],
     ['Holograficzny telefon', 'Sci-Fi', 'future-city', ['hold-phone', 'surprise'], ['energy', 'neon'], 'close-up', 'future', 'Niebieski hologram dzwoni, Bielon reaguje z humorem.'],
     ['Key art: Ekskluzywny Patus', 'Promo', 'photo-studio', ['confidence', 'photo-pose'], ['chrome-type', 'metal', 'flares'], 'full-body', 'suit', 'Premium key art z zachowaniem sylwetki i miejscem na tytuł w postprodukcji.'],
-    ['Wieczór planszówek', 'Komedia', 'gaming', ['sit-computer', 'laugh', 'surprise'], ['neon', 'particles'], 'medium', 'hoodie', 'Fikcyjny wieczór z przyjaciółmi i komiczną reakcją na ruch poza kadrem.']
+    ['Wieczór planszówek', 'Komedia', 'gaming', ['sit-computer', 'laugh', 'surprise'], ['neon', 'particles'], 'medium', 'hoodie', 'Fikcyjny wieczór z przyjaciółmi i komiczną reakcją na ruch poza kadrem.'],
+    ['Sport-luxe editorial', 'Moda', 'fashion-runway', ['photo-pose', 'confidence'], ['spotlights', 'film-grain'], 'full-body', 'sport-luxe', 'Techniczna elegancja i sneakersy w editorialu na wybiegu.'],
+    ['Techwear after dark', 'Moda', 'night-street', ['walk-toward'], ['neon', 'fog'], 'tracking', 'techwear', 'Warstwowy techwear w neonowym mieście.'],
+    ['Smart casual interview', 'Moda', 'tv-studio', ['talk-camera', 'joy'], ['spotlights'], 'medium', 'smart-casual', 'Granatowa marynarka i swobodna rozmowa w studio.'],
+    ['Modern Heritage morning', 'Moda', 'luxury-hotel', ['walk-side', 'confidence'], ['flares'], 'full-body', 'old-money', 'Stonowana elegancja wełny i dzianiny w hotelowym holu.'],
+    ['Tuxedo premiere', 'Moda', 'red-carpet', ['photo-pose'], ['flares', 'spotlights'], 'full-body', 'gala-tuxedo', 'Smoking i satynowe klapy na fikcyjnej premierze.'],
+    ['Monochrome confidence', 'Moda', 'photo-studio', ['arms-crossed'], ['film-grain'], 'full-body', 'monochrome-suit', 'Grafitowy total look i spokojna pewność siebie.'],
+    ['Denim street story', 'Moda', 'city-center', ['walk-toward', 'point'], ['light-leaks'], 'tracking', 'denim-street', 'Miejska historia w premium denimie.'],
+    ['Resort day', 'Moda', 'beach', ['walk-side', 'joy'], ['flares', 'light-leaks'], 'wide', 'resort-linen', 'Lniany resort look i lekki letni klimat.'],
+    ['Satin bomber night', 'Moda', 'concert-stage', ['stage-entrance'], ['neon', 'spotlights'], 'medium', 'satin-bomber', 'Błyszcząca bomberka i sceniczna energia.'],
+    ['Knit and sneakers', 'Moda', 'podcast', ['podcast-talk'], ['particles'], 'medium', 'knit-turtleneck', 'Dzianinowy golf i minimalistyczne sneakersy w kameralnej rozmowie.'],
+    ['Rooftop victory', 'Lifestyle', 'rooftop', ['victory', 'crowd-reaction'], ['confetti', 'flares'], 'wide', 'velour-tracksuit', 'Poranny finał na dachu z konfetti i panoramicznym miastem.'],
+    ['Barber shop pre-show', 'Lifestyle', 'barber-studio', ['joy', 'confidence'], ['film-grain'], 'medium', 'smart-casual', 'Ostatnie poprawki przed fikcyjnym występem.'],
+    ['Basket crossover', 'Sport', 'basketball-court', ['run', 'jump'], ['speed-lines', 'impact'], 'tracking', 'athleisure-premium', 'Dynamiczny crossover między MMA i koszykówką.'],
+    ['Arcade high score', 'Gaming', 'neon-arcade', ['surprise', 'laugh'], ['neon', 'glitch'], 'medium', 'denim-street', 'Rekord na automacie i komediowa reakcja.'],
+    ['Rooftop sunrise', 'Lifestyle', 'rooftop', ['confidence', 'photo-pose'], ['light-leaks', 'film-grain'], 'full-body', 'sport-luxe', 'Sport-luxe editorial w złotym świetle świtu.'],
+    ['Hotel lobby entrance', 'Lifestyle', 'luxury-hotel', ['walk-toward'], ['flares'], 'cinema', 'monochrome-suit', 'Filmowe wejście w grafitowym monochrome.'],
+    ['Runway wave', 'Event', 'fashion-runway', ['stage-entrance', 'wave'], ['spotlights', 'confetti'], 'wide', 'gala-tuxedo', 'Showmańskie wejście na fikcyjny wybieg.'],
+    ['Comedy tailoring', 'Komedia', 'barber-studio', ['laugh', 'surprise'], ['film-grain', 'light-leaks'], 'medium', 'smart-casual', 'Przymiarka i autoironiczny komentarz przed kamerą.'],
+    ['Future fabric test', 'Sci-Fi', 'industrial', ['point', 'confidence'], ['hologram', 'metal'], 'macro', 'techwear', 'Test inteligentnej tkaniny z holograficznymi danymi.'],
+    ['Court side interview', 'Sport', 'basketball-court', ['talk-camera', 'joy'], ['stadium-lights'], 'medium', 'athleisure-premium', 'Krótki wywiad przy parkiecie w premium athleisure.'],
+    ['Neon arcade challenge', 'Gaming', 'neon-arcade', ['hold-phone', 'surprise'], ['neon', 'speed-lines'], 'push-in', 'denim-street', 'Pionowe wyzwanie dla widzów w neonowej arcade.'],
+    ['Golden suit finale', 'Moda', 'fashion-runway', ['victory', 'crowd-reaction'], ['confetti', 'flares'], 'orbit', 'old-money', 'Finał pokazu w stonowanej elegancji i złotym konfetti.']
   ];
 
   const concepts = conceptRows.map((row, index) => ({
     id: `concept-${String(index + 1).padStart(2, '0')}`,
     name: row[0], category: row[1], scene: row[2], motion: row[3],
-    effects: row[4].map((id) => id === 'hologram' || id === 'dust' ? 'particles' : id),
+    effects: row[4],
     camera: row[5], outfit: row[6], description: row[7],
     duration: row[1] === 'Promo' ? 8 : 6,
-    ratio: ['Streaming', 'Komedia'].includes(row[1]) ? '9:16' : '16:9'
+    ratio: row[1] === 'Moda' ? '4:5' : (['Streaming', 'Komedia'].includes(row[1]) ? '9:16' : '16:9')
   }));
 
-  window.BIELON_STUDIO_DATA = Object.freeze({ references, scenes, motions, effects, cameras, outfits, models, promos, concepts });
+  const looks = [
+    { id: 'look-sport-luxe', name: 'Sport Luxe', category: 'Sportowo', outfit: 'sport-luxe', scene: 'fashion-runway', camera: 'full-body', effects: ['spotlights', 'film-grain'], description: 'Techniczna kurtka, tapered trousers i czyste sneakersy.' },
+    { id: 'look-athleisure', name: 'Athleisure Premium', category: 'Sportowo', outfit: 'athleisure-premium', scene: 'basketball-court', camera: 'full-body', effects: ['stadium-lights'], description: 'Lekki premium dres na co dzień i do city story.' },
+    { id: 'look-velour', name: 'Velour Tracksuit', category: 'Sportowo', outfit: 'velour-tracksuit', scene: 'rooftop', camera: 'full-body', effects: ['confetti', 'flares'], description: 'Aksamitny dres z dyskretnym lampasem.' },
+    { id: 'look-techwear', name: 'Techwear Future', category: 'Nowocześnie', outfit: 'techwear', scene: 'future-city', camera: 'full-body', effects: ['neon', 'hologram'], description: 'Grafitowe warstwy i subtelne cyanowe detale.' },
+    { id: 'look-smart-casual', name: 'Smart Casual', category: 'Elegancko', outfit: 'smart-casual', scene: 'luxury-hotel', camera: 'full-body', effects: ['flares'], description: 'Granatowa marynarka, biały T-shirt i chinosy.' },
+    { id: 'look-heritage', name: 'Modern Heritage', category: 'Elegancko', outfit: 'old-money', scene: 'luxury-hotel', camera: 'full-body', effects: ['film-grain'], description: 'Wełna, dzianina i stonowana paleta.' },
+    { id: 'look-tuxedo', name: 'Gala Tuxedo', category: 'Elegancko', outfit: 'gala-tuxedo', scene: 'red-carpet', camera: 'full-body', effects: ['spotlights', 'flares'], description: 'Smoking z satynowymi klapami na wielki wieczór.' },
+    { id: 'look-monochrome', name: 'Monochrome Suit', category: 'Elegancko', outfit: 'monochrome-suit', scene: 'photo-studio', camera: 'full-body', effects: ['film-grain'], description: 'Grafitowy total look bez zbędnych dodatków.' },
+    { id: 'look-denim', name: 'Denim Street', category: 'Streetwear', outfit: 'denim-street', scene: 'neon-arcade', camera: 'full-body', effects: ['neon'], description: 'Ciemny denim i czyste sneakersy.' },
+    { id: 'look-resort', name: 'Resort Linen', category: 'Lifestyle', outfit: 'resort-linen', scene: 'beach', camera: 'full-body', effects: ['light-leaks'], description: 'Len i jasne tony na letnią scenę.' },
+    { id: 'look-satin', name: 'Satin Bomber', category: 'Wieczorowo', outfit: 'satin-bomber', scene: 'concert-stage', camera: 'medium', effects: ['neon', 'spotlights'], description: 'Błyszcząca bomberka i bordowa podszewka.' },
+    { id: 'look-knit', name: 'Knit Turtleneck', category: 'Smart', outfit: 'knit-turtleneck', scene: 'podcast', camera: 'medium', effects: ['particles'], description: 'Dzianinowy golf z miękką brązową marynarką.' }
+  ];
+
+  const promoRoot = '08_PREVIEW/promo';
+  const thumbRoot = '08_PREVIEW/studio-assets/promo-thumbs';
+  const artworkRows = [
+    ['future-desktop', 'Future Desktop', 'Tapety', '16:9', 'wallpapers/bielon-future-desktop.png', 'Desktop 1376×768 z miejscem na ikony i typografię.', 'future-city', 'techwear', 'wide', ['neon', 'particles'], ['confidence']],
+    ['city-mobile', 'City Mobile', 'Tapety', '9:16', 'wallpapers/bielon-city-mobile.png', 'Mobilna tapeta 768×1376 z ciemnym polem na zegar.', 'night-street', 'smart-casual', 'full-body', ['neon', 'light-leaks'], ['walk-toward']],
+    ['mma-fight-night', 'MMA Fight Night', 'Plakaty', '2:3', 'posters/bielon-mma-fight-night.png', 'Kinowy plakat MMA 848×1264 z fikcyjną zapowiedzią gali.', 'cage-arena', 'sport-luxe', 'low-angle', ['fog', 'spotlights', 'film-grain'], ['fight-ready']],
+    ['comedy-live', 'Comedy Live', 'Plakaty', '4:5', 'posters/bielon-comedy-live.png', 'Plakat komediowego występu 928×1152.', 'concert-stage', 'satin-bomber', 'medium', ['spotlights', 'light-leaks'], ['laugh']],
+    ['ekskluzywny-patus', 'Ekskluzywny Patus', 'Plakaty', '2:3', 'posters/bielon-ekskluzywny-patus.png', 'Premium character poster 848×1264 w czerni i złocie.', 'photo-studio', 'gala-tuxedo', 'full-body', ['flares', 'film-grain'], ['confidence']],
+    ['tiktok-live', 'LIVE Social Poster', 'Plakaty', '9:16', 'posters/bielon-tiktok-live.png', 'Pionowy plakat social 768×1376.', 'streamer', 'hoodie', 'medium', ['neon', 'particles'], ['hold-phone']],
+    ['look-sport-luxe-art', 'Sport Luxe Look', 'Lookbook', '4:5', 'lookbook/sport-luxe.png', 'Pełna sylwetka Sport Luxe 928×1152.', 'photo-studio', 'sport-luxe', 'full-body', ['spotlights'], ['photo-pose']],
+    ['look-elegant-art', 'Elegancki Wieczór Look', 'Lookbook', '4:5', 'lookbook/elegancki-wieczor.png', 'Pełna sylwetka Gala Tuxedo 928×1152.', 'luxury-hotel', 'gala-tuxedo', 'full-body', ['flares'], ['confidence']],
+    ['look-techwear-art', 'Techwear Look', 'Lookbook', '4:5', 'lookbook/techwear-future.png', 'Pełna sylwetka Techwear Future 928×1152.', 'future-city', 'techwear', 'full-body', ['neon'], ['confidence']],
+    ['look-smart-casual-art', 'Smart Casual Look', 'Lookbook', '4:5', 'lookbook/smart-casual.png', 'Pełna sylwetka Smart Casual 928×1152.', 'luxury-hotel', 'smart-casual', 'full-body', ['flares'], ['photo-pose']]
+  ];
+  const artworks = artworkRows.map(([id, name, category, ratio, file, description, scene, outfit, camera, effects, motions]) => ({
+    id, name, category, ratio, description, scene, outfit, camera, effects, motions,
+    file: `${promoRoot}/${file}`,
+    thumb: `${thumbRoot}/${file.replace(/\.png$/, '.webp')}`,
+    prompt: `Promotional character artwork: ${name}. Use the canonical LUKAS BIELON model and nine BielonIMG photographs as strict identity references. Preserve facial structure, hairstyle, facial hair, body proportions, tattoos and distinguishing marks. Scene: ${scene}. Wardrobe: ${outfit}. Premium original adult animation, clean typography area, no watermark, no copied characters.`
+  }));
+
+  window.BIELON_STUDIO_DATA = Object.freeze({ references, scenes, motions, effects, cameras, outfits, models, promos, concepts, looks, artworks });
 })();

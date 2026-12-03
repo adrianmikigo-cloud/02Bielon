@@ -85,6 +85,10 @@ DESCRIPTIONS = {
     "BIELON_CHARACTER_STUDIO/06_GOOGLE_FLOW_REFERENCES": "Osobne ujęcia referencyjne przygotowane dla Google Flow.",
     "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE": "Kanon postaci, paleta, ubrania i zasady spójności.",
     "BIELON_CHARACTER_STUDIO/08_PREVIEW": "Zbiorcze plansze prezentujące bibliotekę postaci.",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo": "Plakaty, tapety i lookbook promocyjny postaci.",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/posters": "Plakaty promocyjne w formatach 2:3, 4:5 i 9:16.",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/wallpapers": "Tapety desktop i mobile z miejscem na typografię.",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW/promo/lookbook": "Lookbook mody: Sport Luxe, Techwear, Gala i Smart Casual.",
     "multimedia bielon/zdjecia": "Fotografie, grafiki prasowe, plakaty i plansze referencyjne.",
     "multimedia bielon/zdjecia/BielonIMG": "Dziewięć fotografii z zestawu źródłowego BielonIMG.",
     "multimedia bielon/zdjecia/web": "Czternaście materiałów z publicznych artykułów i profili sportowych.",
@@ -226,6 +230,8 @@ def build_media_feed(media_manifest: dict) -> list[dict]:
                 folder = ""
             category = relative_to_root.parts[0] if len(relative_to_root.parts) > 1 else ""
             category_label = CHARACTER_CATEGORY_LABELS.get(category, "") if root_name == CHARACTER_DIR_NAME else ""
+            if root_name == CHARACTER_DIR_NAME and folder.startswith("08_PREVIEW/promo"):
+                category_label = "Plakaty i tapety"
             if root_name == CHARACTER_DIR_NAME:
                 number = re.match(r"^\d+", path.stem)
                 prefix = f"{category_label} {number.group(0)}" if category_label and number else category_label
