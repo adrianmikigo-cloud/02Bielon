@@ -77,6 +77,7 @@ export function resolveYtDlpPath(resourcesDir?: string): string | null {
 
 interface ActiveControl {
   cancelled: boolean;
+  stopAndSaveRequested: boolean;
   child?: ChildProcess;
   abortController?: AbortController;
   tempFiles: string[];
@@ -276,11 +277,48 @@ export class DownloadManager extends EventEmitter {
     };
 
     this.jobs.set(id, job);
-    this.controls.set(id, { cancelled: false, tempFiles: [] });
+    this.controls.set(id, { cancelled: false, stopAndSaveRequested: false, tempFiles: [] });
     this.queue.push(id);
     this.emitUpdate(job);
     this.pumpQueue();
     return { ...job };
+  }
+
+  /**
+   * Gracefully stops an ongoing LIVE recording (FFmpeg stdin 'q\n') and
+   * finalizes the MP4 file cleanly so everything recorded so far is kept!
+   */
+  stopAndSave(id: string): boolean {
+    const job = this.jobs.get(id);
+    const ctrl = this.controls.get(id);
+    if (!job || !ctrl) return false;
+    if (job.status !== "downloading" && job.status !== "analyzing") return false;
+
+    ctrl.stopAndSaveRequested = true;
+    job.status = "muxing";
+    job.speedText = "Zapisywanie LIVE MP4…";
+    job.etaText = "00:01";
+    this.emitUpdate(job);
+
+    if (ctrl.child) {
+      try {
+        if (ctrl.child.stdin && !ctrl.child.stdin.destroyed) {
+          ctrl.child.stdin.write("q\n");
+        }
+      } catch {
+        // fallback below
+      }
+      setTimeout(() => {
+        if (ctrl.child && !ctrl.child.killed && ctrl.child.exitCode === null) {
+          try {
+            ctrl.child.kill("SIGTERM");
+          } catch {
+            // ignore
+          }
+        }
+      }, 2500);
+    }
+    return true;
   }
 
   cancelDownload(id: string): boolean {
@@ -374,6 +412,8 @@ export class DownloadManager extends EventEmitter {
       } else {
         await this.downloadDirectHttpAndRemux(job, ctrl);
       }
+    } else if (job.kind === "tiktok_live") {
+      await this.recordTikTokLive(job, ctrl);
     } else {
       await this.downloadViaYtDlp(job, ctrl);
     }
@@ -511,21 +551,25 @@ export class DownloadManager extends EventEmitter {
     });
   }
 
-  private downloadViaFfmpegHls(job: DownloadJobSnapshot, ctrl: ActiveControl): Promise<void> {
+  private downloadViaFfmpegHls(job: DownloadJobSnapshot, ctrl: ActiveControl, streamUrl?: string): Promise<void> {
     return new Promise((resolve, reject) => {
       job.status = "downloading";
-      job.etaText = "LIVE / HLS";
+      job.etaText = "LIVE 00:00:00";
       this.emitUpdate(job);
 
+      const inputUrl = streamUrl || job.url;
+      const isHttp = /^https?:\/\//i.test(inputUrl);
       const args = [
         "-y",
-        "-i", job.url,
+        "-stdin",
+        ...(isHttp ? ["-reconnect", "1", "-reconnect_streamed", "1", "-reconnect_delay_max", "5", "-rw_timeout", "5000000"] : []),
+        "-i", inputUrl,
         "-c", "copy",
-        "-bsf:a", "aac_adtstoasc",
+        ...(/\.m3u8(\?.*)?$/i.test(inputUrl) ? ["-bsf:a", "aac_adtstoasc"] : []),
         "-movflags", "+faststart",
         job.outputPath,
       ];
-      const proc = spawn(this.ffmpegPath, args, { windowsHide: true });
+      const proc = spawn(this.ffmpegPath, args, { windowsHide: true, stdio: ["pipe", "pipe", "pipe"] });
       ctrl.child = proc;
       const startMs = Date.now();
       let errBuf = "";
@@ -533,27 +577,95 @@ export class DownloadManager extends EventEmitter {
       proc.stderr.on("data", (chunk) => {
         const line = chunk.toString();
         errBuf += line;
-        const sizeMatch = line.match(/size=\s*(\d+)\s*kB/i);
-        const timeMatch = line.match(/time=(\d+):(\d+):(\d+(?:\.\d+)?)/);
+        const sizeMatch = line.match(/size=\s*(\d+)\s*k?i?B/i);
+        const timeMatch = line.match(/time=(\d{2}:\d{2}:\d{2})/);
         if (sizeMatch || timeMatch) {
           const kb = sizeMatch ? parseInt(sizeMatch[1], 10) : 0;
           const bytes = kb * 1024;
           const elapsed = Math.max(0.1, (Date.now() - startMs) / 1000);
           job.downloadedBytes = Math.max(job.downloadedBytes, bytes);
           job.speedText = formatSpeed(job.downloadedBytes / elapsed);
-          job.progress = Math.min(95, Math.max(job.progress + 5, 20));
+          if (timeMatch) {
+            job.etaText = `LIVE ${timeMatch[1]}`;
+          }
+          job.progress = Math.min(95, Math.max(job.progress + 3, 25));
           this.emitUpdate(job);
         }
       });
 
-      proc.on("error", (err) => reject(new Error(`Błąd FFmpeg HLS: ${err.message}`)));
+      proc.on("error", (err) => reject(new Error(`Błąd FFmpeg LIVE/HLS: ${err.message}`)));
       proc.on("close", (code) => {
         ctrl.child = undefined;
         if (ctrl.cancelled) resolve();
-        else if (code === 0) resolve();
-        else reject(new Error(`FFmpeg HLS zakończył się błędem (${code}): ${errBuf.slice(-300)}`));
+        else if (code === 0 || (ctrl.stopAndSaveRequested && fs.existsSync(job.outputPath) && fs.statSync(job.outputPath).size > 0)) {
+          resolve();
+        } else {
+          reject(new Error(`FFmpeg LIVE/HLS zakończył się błędem (${code}): ${errBuf.slice(-300)}`));
+        }
       });
     });
+  }
+
+  /**
+   * Records a live public TikTok LIVE broadcast:
+   * 1) Resolves the public stream URL legally via yt-dlp -g
+   * 2) Captures directly via FFmpeg (-c copy -movflags +faststart) so the user can
+   *    click "Zatrzymaj i zapisz MP4" at any moment without corrupting the MP4 file.
+   */
+  private async recordTikTokLive(job: DownloadJobSnapshot, ctrl: ActiveControl): Promise<void> {
+    const ytDlp = resolveYtDlpPath(this.resourcesDir);
+    if (!ytDlp) {
+      throw new Error(
+        "Brak narzędzia yt-dlp w pakiecie lub PATH. Zainstaluj oficjalną paczkę Windows lub dodaj yt-dlp.exe do folderu resources/."
+      );
+    }
+
+    const preset = DEFAULT_QUALITIES.find((q) => q.id === job.qualityId);
+    const fmt = preset ? preset.formatSelector : "best";
+
+    const resolvedUrl = await new Promise<string | null>((resolve, reject) => {
+      const proc = spawn(ytDlp, ["--no-warnings", "--no-playlist", "-g", "-f", fmt, job.url], {
+        windowsHide: true,
+      });
+      ctrl.child = proc;
+      let out = "";
+      let err = "";
+      proc.stdout.on("data", (d) => { out += d.toString(); });
+      proc.stderr.on("data", (d) => { err += d.toString(); });
+      proc.on("error", (e) => reject(new Error(`Nie udało się uruchomić yt-dlp: ${e.message}`)));
+      proc.on("close", (code) => {
+        ctrl.child = undefined;
+        if (ctrl.cancelled) {
+          resolve(null);
+          return;
+        }
+        const firstUrl = out.trim().split(/\r?\n/).find((l) => /^https?:\/\//i.test(l.trim()));
+        if (code === 0 && firstUrl) {
+          resolve(firstUrl.trim());
+          return;
+        }
+        const lowerErr = err.toLowerCase();
+        if (
+          lowerErr.includes("not currently live") ||
+          lowerErr.includes("offline") ||
+          lowerErr.includes("live has ended") ||
+          lowerErr.includes("user is not live") ||
+          lowerErr.includes("room is not live")
+        ) {
+          reject(new Error(`Transmisja LIVE @${job.username} jest obecnie offline lub zakończona.`));
+          return;
+        }
+        // Fallback to standard yt-dlp capture if direct stream URL wasn't returned
+        resolve(null);
+      });
+    });
+
+    if (ctrl.cancelled) return;
+    if (resolvedUrl) {
+      await this.downloadViaFfmpegHls(job, ctrl, resolvedUrl);
+    } else {
+      await this.downloadViaYtDlp(job, ctrl);
+    }
   }
 
   private downloadViaYtDlp(job: DownloadJobSnapshot, ctrl: ActiveControl): Promise<void> {

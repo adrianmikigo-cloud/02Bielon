@@ -24,6 +24,7 @@ interface TikTokBridge {
     username?: string;
   }) => Promise<DownloadJobSnapshot>;
   cancelDownload: (id: string) => Promise<boolean>;
+  stopAndSave: (id: string) => Promise<boolean>;
   chooseFolder: () => Promise<AppSettings>;
   openFolder: (specificPath?: string) => Promise<boolean>;
   openFile: (filePath: string) => Promise<boolean>;
@@ -118,6 +119,7 @@ function renderJobs(): void {
 
   activeList.innerHTML = list.map((job) => {
     const canCancel = job.status === "queued" || job.status === "analyzing" || job.status === "downloading" || job.status === "muxing";
+    const canStopSave = job.status === "downloading" && (job.kind === "tiktok_live" || job.etaText.startsWith("LIVE"));
     const isDone = job.status === "completed";
     return `
       <article class="job-item" data-id="${escapeHtml(job.id)}">
@@ -130,11 +132,12 @@ function renderJobs(): void {
         </div>
         <div class="item-meta">
           <span>${job.progress}% • ${escapeHtml(job.qualityLabel)} • ${escapeHtml(job.speedText)}</span>
-          <span>Pozostało: <strong>${escapeHtml(job.etaText)}</strong></span>
+          <span>${job.etaText.startsWith("LIVE") ? `Nagrywanie: <strong>${escapeHtml(job.etaText)}</strong>` : `Pozostało: <strong>${escapeHtml(job.etaText)}</strong>`}</span>
         </div>
         <div class="item-meta">
           <span title="${escapeHtml(job.outputPath)}">📄 ${escapeHtml(job.fileName)}</span>
           <div class="item-actions">
+            ${canStopSave ? `<button class="btn btn-xs btn-save" data-action="stop-save" data-id="${escapeHtml(job.id)}">⏹ Zatrzymaj i zapisz MP4</button>` : ""}
             ${canCancel ? `<button class="btn btn-xs btn-danger" data-action="cancel" data-id="${escapeHtml(job.id)}">✕ Anuluj</button>` : ""}
             ${isDone ? `<button class="btn btn-xs" data-action="open-file" data-path="${escapeHtml(job.outputPath)}">▶ Odtwórz</button>` : ""}
             ${isDone ? `<button class="btn btn-xs" data-action="show-folder" data-path="${escapeHtml(job.outputPath)}">📂 Pokaż</button>` : ""}
@@ -272,6 +275,9 @@ document.addEventListener("click", async (evt) => {
   if (action === "cancel" && target.dataset.id) {
     await api.cancelDownload(target.dataset.id);
     showToast("Pobieranie anulowane.");
+  } else if (action === "stop-save" && target.dataset.id) {
+    await api.stopAndSave(target.dataset.id);
+    showToast("Zatrzymywanie transmisji LIVE i zapisywanie MP4…");
   } else if (action === "open-file" && target.dataset.path) {
     const ok = await api.openFile(target.dataset.path);
     if (!ok) showToast("Plik nie istnieje już na dysku.", true);

@@ -42,11 +42,14 @@ function waitForTerminalJob(manager, jobId, onProgress) {
   });
 }
 
-test("1. URL parser: recognizes TikTok LIVE, VOD, short links and rejects invalid links", () => {
-  const live = parseTikTokUrl("https://www.tiktok.com/@lukas.bielon/live");
+test("1. URL parser: recognizes TikTok LIVE (with tracking query params), VOD, short links and rejects invalid links", () => {
+  const live = parseTikTokUrl(
+    "https://www.tiktok.com/@lukas.bielon/live?enter_from_merge=homepage_follow&enter_method=top_window&entrance_detail=homepage_follow"
+  );
   assert.equal(live.valid, true);
   assert.equal(live.kind, "tiktok_live");
   assert.equal(live.username, "lukas.bielon");
+  assert.equal(live.normalizedUrl, "https://www.tiktok.com/@lukas.bielon/live");
 
   const vod = parseTikTokUrl("https://www.tiktok.com/@lukas.bielon/video/7412345678901234567");
   assert.equal(vod.valid, true);
@@ -117,6 +120,7 @@ test("3. End-to-end MP4 + HLS LIVE downloads, FFmpeg video/audio check, progress
 
   // Local HTTP test server (normal MP4, HLS LIVE stream, and throttled slow stream for cancel test)
   const sampleBuf = fs.readFileSync(sampleMp4);
+  let liveSeq = 0;
   const server = http.createServer((req, res) => {
     const reqPath = new URL(req.url, "http://127.0.0.1").pathname;
     if (reqPath === "/slow.mp4") {
@@ -135,6 +139,27 @@ test("3. End-to-end MP4 + HLS LIVE downloads, FFmpeg video/audio check, progress
         }
       }, 150);
       req.on("close", () => clearInterval(iv));
+      return;
+    }
+
+    if (reqPath === "/ongoing-live.m3u8") {
+      // Real sliding-window LIVE HLS playlist advancing media sequence on each poll
+      const s = liveSeq++;
+      const body = [
+        "#EXTM3U",
+        "#EXT-X-VERSION:3",
+        "#EXT-X-TARGETDURATION:1",
+        `#EXT-X-MEDIA-SEQUENCE:${s}`,
+        "#EXTINF:1.000,",
+        `seg_00${s % 3}.ts`,
+        "#EXTINF:1.000,",
+        `seg_00${(s + 1) % 3}.ts`,
+        "#EXTINF:1.000,",
+        `seg_00${(s + 2) % 3}.ts`,
+        "",
+      ].join("\n");
+      res.writeHead(200, { "Content-Type": "application/vnd.apple.mpegurl", "Content-Length": String(Buffer.byteLength(body)) });
+      res.end(body);
       return;
     }
 
@@ -215,9 +240,24 @@ test("3. End-to-end MP4 + HLS LIVE downloads, FFmpeg video/audio check, progress
     assert.equal(slowResult.status, "cancelled");
     assert.equal(fs.existsSync(slowJob.outputPath), false, "Cancelled download leaves no partial MP4");
 
+    // E2) Graceful LIVE Stop & Save MP4 (FFmpeg stdin 'q\n' -> playable MP4 + history entry!)
+    const liveStopJob = manager.enqueueDownload({
+      url: `http://127.0.0.1:${port}/ongoing-live.m3u8?user=lukas.bielon`,
+      outputDir,
+    });
+    const liveStopDonePromise = waitForTerminalJob(manager, liveStopJob.id);
+    await new Promise((r) => setTimeout(r, 900));
+    const stopOk = manager.stopAndSave(liveStopJob.id);
+    assert.equal(stopOk, true, "stopAndSave accepted on active LIVE recording");
+    const liveStopRes = await liveStopDonePromise;
+    assert.equal(liveStopRes.status, "completed", `LIVE Stop & Save failed: ${liveStopRes.error}`);
+    const mediaLiveStop = probeMediaStreams(liveStopRes.outputPath);
+    assert.equal(mediaLiveStop.hasVideo, true, "Stopped LIVE MP4 has valid H.264 video");
+    assert.equal(mediaLiveStop.hasAudio, true, "Stopped LIVE MP4 has valid AAC audio");
+
     // F) Persistent History Store check
     const persisted = new HistoryStore(dataDir, outputDir).getHistory();
-    assert.equal(persisted.length, 5, "History contains all 5 completed MP4 downloads");
+    assert.equal(persisted.length, 6, "History contains all 6 completed MP4 downloads");
   } finally {
     server.close();
     fs.rmSync(workDir, { recursive: true, force: true });

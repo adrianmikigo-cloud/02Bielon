@@ -85,6 +85,10 @@ function registerIpc(): void {
     return manager.cancelDownload(id);
   });
 
+  ipcMain.handle("app:stop-and-save", (_evt, id: string) => {
+    return manager.stopAndSave(id);
+  });
+
   ipcMain.handle("app:choose-folder", async () => {
     const res = await dialog.showOpenDialog(mainWindow || undefined!, {
       title: "Wybierz katalog zapisu nagrań MP4",
