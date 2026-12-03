@@ -31,7 +31,7 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: vodlabs-record
@@ -73,15 +73,46 @@ jobs:
           DURATION: ${{ inputs.duration }}
           WAIT: ${{ inputs.wait }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
           export PATH="$HOME/.local/bin:$PATH"
           mkdir -p "$HOME/Downloads/recordings"
           echo "Nagrywam: $STREAM_URL (limit $DURATION, oczekiwanie $WAIT)"
+          vod doctor > report-doctor.txt 2>&1 || true
           vod record --once --wait "$WAIT" --duration "$DURATION" "$STREAM_URL" --json \
-            | tee recording-result.json || echo "record zakończone kodem $?"
+            > recording-result.json 2> recording-error.txt || echo "record zakończone kodem $?"
           vod quit || true
-          echo '--- pliki ---'
-          find "$HOME/Downloads/recordings" -type f -printf '%s\t%p\n' | sort -nr | head -20
+          {
+            echo "URL: $STREAM_URL"
+            echo "DURATION: $DURATION / WAIT: $WAIT"
+            echo
+            echo "=== doctor ==="
+            cat report-doctor.txt
+            echo
+            echo "=== record stdout ==="
+            cat recording-result.json
+            echo
+            echo "=== record stderr ==="
+            cat recording-error.txt
+            echo
+            echo "=== pliki ==="
+            find "$HOME/Downloads/recordings" -type f -printf '%s\t%p\n' | sort -nr | head -20
+          } > report.txt
+          cat report.txt
+
+      - name: Opublikuj raport na gałęzi (diagnostyka)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan vodlabs-last-run
+          git rm -rf . >/dev/null 2>&1 || true
+          cp report.txt recording-result.json recording-error.txt report-doctor.txt . 2>/dev/null || true
+          git add report.txt recording-result.json recording-error.txt report-doctor.txt 2>/dev/null || true
+          git commit -m "VodLabs: raport ostatniego nagrania" || true
+          git push --force origin HEAD:vodlabs-last-run
 
       - name: Opublikuj nagranie jako artefakt
         if: always()
