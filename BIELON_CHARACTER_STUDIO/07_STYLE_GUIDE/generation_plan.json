@@ -1,0 +1,824 @@
+{
+  "project": "BIELON_CHARACTER_STUDIO",
+  "canonical_reference": "BIELON_CHARACTER_STUDIO/01_CHARACTER_SHEET/01_front_full_body_everyday.png",
+  "identity_references": [
+    "multimedia bielon/zdjecia/BielonIMG/1.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/2.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/3.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/4.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/5.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/6.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/7.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/8.jpg",
+    "multimedia bielon/zdjecia/BielonIMG/9.jpg"
+  ],
+  "rules": {
+    "one_shot_per_file": true,
+    "identity": "Preserve facial structure, hair, facial hair, tattoos, body proportions and distinguishing marks from the references.",
+    "style": "Original expressive adult animation; no direct copies of existing characters, scenes or logos.",
+    "fictional_scenes": true,
+    "ai_image_limit_per_turn": 10
+  },
+  "assets": [
+    {
+      "id": "VIEW_01",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/01_front_full_body_everyday.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. Front full body, everyday canonical outfit. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "VIEW_02",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/02_back_full_body.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. Back full body, neutral stance. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "VIEW_03",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/03_left_profile.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. Left full-body profile. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "VIEW_04",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/04_right_profile.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. Right full-body profile. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "VIEW_05",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/05_three_quarter_view.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. Three-quarter full-body view. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "VIEW_06",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/06_high_angle_top_view.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. High-angle top view. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "VIEW_07",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/07_low_angle_bottom_view.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. Low-angle worm's-eye view. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "VIEW_08",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/08_natural_stance.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. Natural relaxed everyday stance. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "VIEW_09",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/09_dynamic_silhouette.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Canonical animated Lukas Bielon. Dynamic showman action silhouette. Strict identity and outfit continuity, plain studio background, no text."
+    },
+    {
+      "id": "FACE_01",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/01_normal_smile.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: normal friendly closed-lip smile, relaxed eyebrows, warm confident eyes. No hands, no text."
+    },
+    {
+      "id": "FACE_02",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/02_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: broad open-mouth laugh, natural teeth, raised cheeks, squinted happy eyes. No hands, no text."
+    },
+    {
+      "id": "FACE_03",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/03_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: laughing to tears, eyes squeezed, one readable tear at each outer corner. No hands, no text."
+    },
+    {
+      "id": "FACE_04",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/04_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: sudden comic surprise, eyebrows up, wide eyes, small round open mouth. No hands, no text."
+    },
+    {
+      "id": "FACE_05",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/05_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: total comic shock, extremely wide eyes, contracted pupils, dropped jaw. No hands, no text."
+    },
+    {
+      "id": "FACE_06",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/06_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: delighted open-mouthed amazement, sparkling eyes, head tilted slightly. No hands, no text."
+    },
+    {
+      "id": "FACE_07",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/07_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: relaxed self-confidence, one eyebrow raised, knowing half-smile. No hands, no text."
+    },
+    {
+      "id": "FACE_08",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/08_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: fierce competitive stare, lowered brows, firm closed mouth, no villainy. No hands, no text."
+    },
+    {
+      "id": "FACE_09",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/09_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: deep pre-fight focus, narrowed eyes, controlled breathing, calm jaw. No hands, no text."
+    },
+    {
+      "id": "FACE_10",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/10_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: post-training exhaustion, heavy eyelids, flushed cheeks, tired amused smile. No hands, no text."
+    },
+    {
+      "id": "FACE_11",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/11_expression.png",
+      "kind": "image",
+      "status": "done",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: quiet satisfaction, soft proud smile, relaxed eyes, small approving nod. No hands, no text."
+    },
+    {
+      "id": "FACE_12",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/12_expression.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: irony and sarcasm, asymmetric raised eyebrow, sideways smirk. No hands, no text."
+    },
+    {
+      "id": "FACE_13",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/13_expression.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: mischievous little grin, narrowed playful eyes, one corner of mouth lifted. No hands, no text."
+    },
+    {
+      "id": "FACE_14",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/14_expression.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: cocky playful showman expression, chin up, broad crooked smile. No hands, no text."
+    },
+    {
+      "id": "FACE_15",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/15_expression.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: mock surprise, exaggerated wide eyes and pursed lips, clearly pretending. No hands, no text."
+    },
+    {
+      "id": "FACE_16",
+      "category": "02_FACE_EXPRESSIONS",
+      "file": "02_FACE_EXPRESSIONS/16_expression.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Head-and-shoulders facial model of the same canonical Lukas Bielon, front view, fixed camera, neutral dark-gray background. Expression: total positive comic madness, wild joyful eyes, huge unpredictable grin, energetic but friendly. No hands, no text."
+    },
+    {
+      "id": "POSE_01",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/01_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. walking directly toward camera, natural mid-stride, friendly showman energy. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_02",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/02_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. walking in side profile from left to right, clear heel-to-toe contact. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_03",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/03_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. walking away from camera while looking back over shoulder. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_04",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/04_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. running toward camera, dynamic but anatomically natural stride. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_05",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/05_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. joyful vertical jump, knees bent, arms up, huge smile. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_06",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/06_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. stylish rhythmic dance step, one arm curved overhead, hips counterbalanced. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_07",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/07_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. intentionally silly dance, loose knees, flapping elbows, comic but controlled. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_08",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/08_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. friendly wave toward viewer, weight on back leg, open hand. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_09",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/09_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. pointing directly at viewer with one hand, playful confident grin. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_10",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/10_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. welcoming beckoning gesture with one arm, warm open posture. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_11",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/11_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. animated conversation, both hands gesturing at different heights, engaged face. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_12",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/12_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. laughing with head tilted back, one hand on stomach, full body visible. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_13",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/13_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. sitting relaxed in a simple modern armchair, full body and chair visible. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_14",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/14_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. leaning one shoulder against a plain studio wall, ankles crossed. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_15",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/15_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. standing with arms crossed, confident amused expression. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_16",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/16_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. victory pose, both fists raised, chest open, joyful shout. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_17",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/17_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. MMA fighting stance, gloves up, chin tucked, balanced footwork. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_18",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/18_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. boxing guard, compact elbows, focused eyes, subtle forward bounce. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_19",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/19_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. controlled training kick toward a heavy bag, no opponent, no injury. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "POSE_20",
+      "category": "03_BODY_POSES",
+      "file": "03_BODY_POSES/20_pose.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body production pose of the same canonical animated Lukas Bielon, everyday outfit unless the action requires sportswear. dynamic full-body turn, torso and hips counter-rotating, clear silhouette. Entire silhouette, hands and feet visible, plain warm-gray studio background, no text."
+    },
+    {
+      "id": "SEQ_WALK_01",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/walk_01_start.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, start phase of confident showman walk toward camera. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_WALK_02",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/walk_02_middle.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, middle phase of confident showman walk toward camera. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_WALK_03",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/walk_03_end.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, end phase of confident showman walk toward camera. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_RUN_01",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/run_01_start.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, start phase of energetic run from left to right. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_RUN_02",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/run_02_middle.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, middle phase of energetic run from left to right. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_RUN_03",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/run_03_end.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, end phase of energetic run from left to right. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_DANCE_01",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/dance_01_start.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, start phase of signature silly Bielon dance with a spin. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_DANCE_02",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/dance_02_middle.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, middle phase of signature silly Bielon dance with a spin. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_DANCE_03",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/dance_03_end.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, end phase of signature silly Bielon dance with a spin. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_MMA_01",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/mma_01_start.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, start phase of MMA training combination: guard, step and controlled heavy-bag kick. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_MMA_02",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/mma_02_middle.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, middle phase of MMA training combination: guard, step and controlled heavy-bag kick. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "SEQ_MMA_03",
+      "category": "04_ACTION_SEQUENCES",
+      "file": "04_ACTION_SEQUENCES/mma_03_end.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Animation key pose, end phase of MMA training combination: guard, step and controlled heavy-bag kick. Same canonical Lukas Bielon, full body, consistent proportions and outfit, neutral studio background, clean readable silhouette, no motion blur, no text."
+    },
+    {
+      "id": "ENV_01",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/01_mma_arena.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: packed fictional MMA arena, dramatic entrance walkway, red and gold lights, no real logos or audience close-up faces. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_02",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/02_mma_octagon.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: inside a generic octagon before a fictional friendly exhibition, coaches and crowd softly simplified, no real branding. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_03",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/03_mma_training.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: modern MMA gym, heavy bags and mats, training with a coach, disciplined positive mood. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_04",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/04_mma_locker_room.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: clean fictional locker room, preparing hand wraps, focused but relaxed. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_05",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/05_mma_press_conference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: fictional pre-fight press conference, microphones and abstract sports backdrop, charismatic comedic answer. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_06",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/06_mma_commentary.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: fictional fight commentary desk, two generic microphones, animated discussion, no real event footage. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_07",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/07_tiktok_studio.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: modern TikTok Live studio, phone camera, microphone, cyan and red LED lights, abstract comment shapes without readable text. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_08",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/08_tiktok_reaction.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: close medium shot reacting to an off-screen funny viewer question, playful face, ring light and phone. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_09",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/09_luxury_car.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: fictional luxury car at night, warm hotel entrance, character leaning nearby in elegant outfit, comedic contrast. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_10",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/10_luxury_pool.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: fictional elegant hotel pool at sunset, character in tasteful summer party outfit, harmless visual joke. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_11",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/11_future_city.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: original futuristic city plaza, flying transit in distance, cyan holographic shapes, adventurous tone. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_12",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/12_beach_adventure.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: sunny beach adventure, character in casual summer clothes, playful walk, no real event claim. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_13",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/13_karting_quad.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: fictional recreational karting track, character in safety gear beside a kart, excited but safe. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_14",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/14_charity_gifts.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: fictional warm community event, character kneeling to offer wrapped gifts to children, guardian consent implied, joyful respectful mood, no real organization logos. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "ENV_15",
+      "category": "05_ENVIRONMENTS",
+      "file": "05_ENVIRONMENTS/15_charity_group.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-color cinematic environment reference with the same canonical animated Lukas Bielon. Scene: fictional charity group photo, diverse generic community members, warm inclusive smiles, no real event documentation. Positive original adult-animation style, consistent character design, clear staging, no readable text, no watermark, no real brand logos."
+    },
+    {
+      "id": "FLOW_01",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/01_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. waist-up front view, neutral confident smile, plain background. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_02",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/02_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. waist-up three-quarter view, conversational hand gesture, plain background. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_03",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/03_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. full-body front view, relaxed production stance, plain background. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_04",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/04_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. full-body side profile, natural stance, plain background. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_05",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/05_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. tight face close-up, friendly expressive eyes, clean silhouette. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_06",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/06_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. extreme close-up of eyes and upper-face expression, natural anatomy. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_07",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/07_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. walking key pose, full body, no motion blur. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_08",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/08_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. running key pose, full body, no motion blur. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_09",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/09_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. talking performance, waist-up, mouth in a natural mid-speech shape. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_10",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/10_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. laughing performance, waist-up, joyful open mouth and lifted cheeks. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_11",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/11_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. gesticulating showman, full body, both hands readable. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_12",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/12_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. MMA training with heavy bag, full body, correct guard and foot placement. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_13",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/13_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. TikTok Live performance, medium-wide shot, phone and microphone framing. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_14",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/14_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. comedy scene, character reacting to an off-screen harmless surprise. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_15",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/15_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. futuristic scene, character interacting with an abstract cyan hologram. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_16",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/16_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. fictional charity scene, warmly handing a gift to a child with caregivers nearby. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_17",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/17_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. dynamic movement, full body, strong readable action line, no motion blur. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "FLOW_18",
+      "category": "06_GOOGLE_FLOW_REFERENCES",
+      "file": "06_GOOGLE_FLOW_REFERENCES/18_reference.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Google Flow production reference, one isolated shot of the same canonical Lukas Bielon. victory pose, full body, both fists raised, triumphant joyful expression. Clean staging, consistent face, hair, facial hair, tattoos, body proportions and rendering, no text, no logo, no watermark."
+    },
+    {
+      "id": "OUTFIT_01",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/outfit_01_everyday.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body front costume continuity model of the same canonical Lukas Bielon wearing black LB T-shirt, charcoal tapered joggers, white-red sneakers. Neutral stance, entire silhouette, plain studio background, no text or logos beyond the original LB emblem."
+    },
+    {
+      "id": "OUTFIT_02",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/outfit_02_mma.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body front costume continuity model of the same canonical Lukas Bielon wearing red-black unbranded MMA shorts and gloves, hand wraps, no blood. Neutral stance, entire silhouette, plain studio background, no text or logos beyond the original LB emblem."
+    },
+    {
+      "id": "OUTFIT_03",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/outfit_03_training.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body front costume continuity model of the same canonical Lukas Bielon wearing dark sleeveless training shirt, sports shorts, hand wraps. Neutral stance, entire silhouette, plain studio background, no text or logos beyond the original LB emblem."
+    },
+    {
+      "id": "OUTFIT_04",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/outfit_04_party.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body front costume continuity model of the same canonical Lukas Bielon wearing black and burgundy party shirt, subtle gold LB chain, tailored trousers. Neutral stance, entire silhouette, plain studio background, no text or logos beyond the original LB emblem."
+    },
+    {
+      "id": "OUTFIT_05",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/outfit_05_future.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body front costume continuity model of the same canonical Lukas Bielon wearing graphite futuristic suit with thin cyan light seams and small red LB accent. Neutral stance, entire silhouette, plain studio background, no text or logos beyond the original LB emblem."
+    },
+    {
+      "id": "OUTFIT_06",
+      "category": "01_CHARACTER_SHEET",
+      "file": "01_CHARACTER_SHEET/outfit_06_elegant.png",
+      "kind": "image",
+      "status": "pending",
+      "prompt": "Full-body front costume continuity model of the same canonical Lukas Bielon wearing perfectly fitted black suit, dark T-shirt, deep red pocket square. Neutral stance, entire silhouette, plain studio background, no text or logos beyond the original LB emblem."
+    },
+    {
+      "id": "PREVIEW_01",
+      "category": "08_PREVIEW",
+      "file": "08_PREVIEW/01_character_turnaround.jpg",
+      "kind": "montage",
+      "status": "pending",
+      "prompt": "Non-AI contact sheet assembled from the completed separate files: all completed character views. Add only simple filename labels in post-production."
+    },
+    {
+      "id": "PREVIEW_02",
+      "category": "08_PREVIEW",
+      "file": "08_PREVIEW/02_face_expression_board.jpg",
+      "kind": "montage",
+      "status": "pending",
+      "prompt": "Non-AI contact sheet assembled from the completed separate files: all 16 facial expressions. Add only simple filename labels in post-production."
+    },
+    {
+      "id": "PREVIEW_03",
+      "category": "08_PREVIEW",
+      "file": "08_PREVIEW/03_body_pose_board.jpg",
+      "kind": "montage",
+      "status": "pending",
+      "prompt": "Non-AI contact sheet assembled from the completed separate files: all 20 body poses. Add only simple filename labels in post-production."
+    },
+    {
+      "id": "PREVIEW_04",
+      "category": "08_PREVIEW",
+      "file": "08_PREVIEW/04_universe_board.jpg",
+      "kind": "montage",
+      "status": "pending",
+      "prompt": "Non-AI contact sheet assembled from the completed separate files: environments and Google Flow references. Add only simple filename labels in post-production."
+    }
+  ]
+}

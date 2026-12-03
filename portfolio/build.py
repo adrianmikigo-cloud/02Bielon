@@ -2,8 +2,9 @@
 """Generator danych statycznego portfolio Bielon.
 
 Skanuje widoczne katalogi repozytorium i tworzy:
-- portfolio/data.js — indeks wszystkich katalogów,
-- multimedia bielon/media-data.js — dane galerii na podstawie manifest.json.
+- portfolio/data.js — indeks katalogów oraz kolejka wszystkich multimediów,
+- multimedia bielon/media-data.js — dane galerii na podstawie manifest.json,
+- BIELON_CHARACTER_STUDIO/media-data.js — dane galerii postaci.
 
 Uruchomienie z katalogu głównego repozytorium:
     python3 portfolio/build.py
@@ -18,12 +19,41 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MEDIA_DIR_NAME = "multimedia bielon"
+CHARACTER_DIR_NAME = "BIELON_CHARACTER_STUDIO"
 EXCLUDED_DIRS = {".git", ".agents", ".claude", "assets", "portfolio", "node_modules", "__pycache__"}
 TEXT_EXTENSIONS = {".md", ".txt", ".json", ".srt", ".ass", ".csv"}
 MAX_TEXT_PREVIEW = 120_000
+MEDIA_TYPES = {
+    ".jpg": "image",
+    ".jpeg": "image",
+    ".png": "image",
+    ".webp": "image",
+    ".gif": "image",
+    ".svg": "image",
+    ".mp4": "video",
+    ".webm": "video",
+    ".ogv": "video",
+    ".mp3": "audio",
+    ".wav": "audio",
+    ".ogg": "audio",
+    ".m4a": "audio",
+    ".srt": "subtitle",
+    ".ass": "subtitle",
+}
+CHARACTER_CATEGORY_LABELS = {
+    "01_CHARACTER_SHEET": "Character sheet",
+    "02_FACE_EXPRESSIONS": "Mimika",
+    "03_BODY_POSES": "Pozy ciała",
+    "04_ACTION_SEQUENCES": "Sekwencje ruchu",
+    "05_ENVIRONMENTS": "Środowiska",
+    "06_GOOGLE_FLOW_REFERENCES": "Google Flow",
+    "07_STYLE_GUIDE": "Style guide",
+    "08_PREVIEW": "Plansze podglądowe",
+}
 
 TITLES = {
     "multimedia bielon": "Multimedia Bielon",
+    "BIELON_CHARACTER_STUDIO": "Bielon Character Studio",
     "multimedia bielon/zdjecia": "Zdjęcia",
     "multimedia bielon/zdjecia/BielonIMG": "BielonIMG — zdjęcia źródłowe",
     "multimedia bielon/zdjecia/web": "Zdjęcia i grafiki z internetu",
@@ -40,6 +70,15 @@ TITLES = {
 
 DESCRIPTIONS = {
     "multimedia bielon": "Zdjęcia, filmy, gotowe rolki i napisy Łukasza „Lukasa” Bielona w prostej galerii.",
+    "BIELON_CHARACTER_STUDIO": "Animowana biblioteka postaci, mimiki, poz i środowisk Bielon Universe.",
+    "BIELON_CHARACTER_STUDIO/01_CHARACTER_SHEET": "Widoki postaci, proporcje i warianty ubioru.",
+    "BIELON_CHARACTER_STUDIO/02_FACE_EXPRESSIONS": "Osobne plansze mimiki twarzy do animacji.",
+    "BIELON_CHARACTER_STUDIO/03_BODY_POSES": "Pozy, gesty i ruch pełnej sylwetki.",
+    "BIELON_CHARACTER_STUDIO/04_ACTION_SEQUENCES": "Kluczowe fazy ruchu: start, środek i zakończenie.",
+    "BIELON_CHARACTER_STUDIO/05_ENVIRONMENTS": "Fikcyjne środowiska MMA, TikTok Live, przygody i akcje charytatywne.",
+    "BIELON_CHARACTER_STUDIO/06_GOOGLE_FLOW_REFERENCES": "Osobne ujęcia referencyjne przygotowane dla Google Flow.",
+    "BIELON_CHARACTER_STUDIO/07_STYLE_GUIDE": "Kanon postaci, paleta, ubrania i zasady spójności.",
+    "BIELON_CHARACTER_STUDIO/08_PREVIEW": "Zbiorcze plansze prezentujące bibliotekę postaci.",
     "multimedia bielon/zdjecia": "Fotografie, grafiki prasowe, plakaty i plansze referencyjne.",
     "multimedia bielon/zdjecia/BielonIMG": "Dziewięć fotografii z zestawu źródłowego BielonIMG.",
     "multimedia bielon/zdjecia/web": "Czternaście materiałów z publicznych artykułów i profili sportowych.",
@@ -112,6 +151,88 @@ def file_info(path: Path) -> dict:
     return info
 
 
+def humanize_filename(path: Path) -> str:
+    stem = re.sub(r"^\d+[_\-\s]*", "", path.stem)
+    text = re.sub(r"[_\-]+", " ", stem).strip()
+    if not text:
+        text = path.stem
+    return text[:1].upper() + text[1:]
+
+
+def build_media_feed(media_manifest: dict) -> list[dict]:
+    """Buduje jedną, stabilną kolejność wszystkich multimediów portfolio."""
+    manifest_by_path = {
+        f"{MEDIA_DIR_NAME}/{item['plik']}": item
+        for item in media_manifest.get("pozycje", [])
+        if item.get("plik")
+    }
+    manifest_types = {"obraz": "image", "wideo": "video", "napisy": "subtitle"}
+    feed: list[dict] = []
+
+    for root_name in (MEDIA_DIR_NAME, CHARACTER_DIR_NAME):
+        root = ROOT / root_name
+        if not root.is_dir():
+            continue
+        for path in sorted(root.rglob("*"), key=lambda item: item.as_posix().lower()):
+            if not path.is_file() or path.name.startswith("."):
+                continue
+            extension = path.suffix.lower()
+            if extension not in MEDIA_TYPES:
+                continue
+
+            rel = posix(path)
+            manifest_item = manifest_by_path.get(rel)
+            media_type = MEDIA_TYPES[extension]
+            title = humanize_filename(path)
+            width = None
+            height = None
+            duration = None
+            source = ""
+
+            if manifest_item:
+                media_type = manifest_types.get(manifest_item.get("typ"), media_type)
+                title = manifest_item.get("tytul") or title
+                width = manifest_item.get("szerokosc")
+                height = manifest_item.get("wysokosc")
+                duration = manifest_item.get("czas_trwania_s")
+                source = manifest_item.get("strona_zrodlowa") or manifest_item.get("zrodlo_url") or ""
+            elif rel == f"{MEDIA_DIR_NAME}/podglad-zdjec.jpg":
+                title = "Stykówka zdjęć i grafik Bielon"
+
+            relative_to_root = path.relative_to(root)
+            folder = relative_to_root.parent.as_posix()
+            if folder == ".":
+                folder = ""
+            category = relative_to_root.parts[0] if len(relative_to_root.parts) > 1 else ""
+            category_label = CHARACTER_CATEGORY_LABELS.get(category, "") if root_name == CHARACTER_DIR_NAME else ""
+            if root_name == CHARACTER_DIR_NAME:
+                number = re.match(r"^\d+", path.stem)
+                prefix = f"{category_label} {number.group(0)}" if category_label and number else category_label
+                if prefix:
+                    title = f"{prefix} — {title}"
+
+            feed.append({
+                "path": rel,
+                "root": root_name,
+                "collection": "Multimedia Bielon" if root_name == MEDIA_DIR_NAME else "Bielon Character Studio",
+                "folder": folder,
+                "category": category,
+                "categoryLabel": category_label,
+                "title": title,
+                "type": media_type,
+                "extension": extension.lstrip("."),
+                "size": path.stat().st_size,
+                "width": width,
+                "height": height,
+                "duration": duration,
+                "source": source,
+            })
+
+    for position, item in enumerate(feed, 1):
+        item["position"] = position
+    return feed
+
+
 def main() -> None:
     directories = collect_directories()
     entries: list[dict] = []
@@ -172,6 +293,12 @@ def main() -> None:
         elif item.get("typ") == "napisy":
             media_counts["subtitles"] += 1
 
+    media_feed = build_media_feed(media_manifest)
+    feed_counts = {"image": 0, "video": 0, "audio": 0, "subtitle": 0}
+    for item in media_feed:
+        feed_counts[item["type"]] = feed_counts.get(item["type"], 0) + 1
+    character_feed = [item for item in media_feed if item["root"] == CHARACTER_DIR_NAME]
+
     lock_path = ROOT / "skills-lock.json"
     skills_count = 0
     if lock_path.is_file():
@@ -189,12 +316,18 @@ def main() -> None:
             "mediaImages": media_counts["image"],
             "mediaVideos": media_counts["video"],
             "mediaSubtitles": media_counts["subtitles"],
+            "feedItems": len(media_feed),
+            "feedImages": feed_counts["image"],
+            "feedVideos": feed_counts["video"],
+            "feedAudio": feed_counts["audio"],
+            "feedSubtitles": feed_counts["subtitle"],
             "skills": skills_count,
         },
         "topLevel": [entry["path"] for entry in entries if entry["parent"] == ""],
         # Każda strona z index.html ma być dostępna w sekcji „Strony WWW”.
         # Galeria multimediów również jest samodzielną stroną, mimo rodzaju „media”.
         "websites": [entry["path"] for entry in entries if entry["hasIndex"]],
+        "mediaFeed": media_feed,
         "directories": entries,
     }
 
@@ -204,8 +337,18 @@ def main() -> None:
     media_js = "window.BIELON_MEDIA = " + json.dumps(media_manifest, ensure_ascii=False, indent=2) + ";\n"
     (ROOT / MEDIA_DIR_NAME / "media-data.js").write_text(media_js, encoding="utf-8")
 
+    character_data = {
+        "generatedAt": data["generatedAt"],
+        "items": character_feed,
+    }
+    character_js = "window.BIELON_CHARACTER_MEDIA = " + json.dumps(character_data, ensure_ascii=False, indent=2) + ";\n"
+    character_dir = ROOT / CHARACTER_DIR_NAME
+    if character_dir.is_dir():
+        (character_dir / "media-data.js").write_text(character_js, encoding="utf-8")
+
     print(f"Zapisano portfolio/data.js — {len(entries)} katalogów.")
     print(f"Zapisano {MEDIA_DIR_NAME}/media-data.js — {len(media_manifest.get('pozycje', []))} pozycji.")
+    print(f"Wszystkie multimedia w portfolio: {len(media_feed)} (character studio: {len(character_feed)}).")
     print(f"Wykryte strony WWW: {', '.join(data['websites']) if data['websites'] else 'brak (poza portfolio)'}")
 
 
