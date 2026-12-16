@@ -1,8 +1,8 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-03T22:02:19.019860+00:00",
+  "generatedAt": "2026-12-16T17:55:59.443377+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 123,
+    "directories": 127,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
@@ -17,15 +17,18 @@ window.PORTFOLIO_DATA = {
   "topLevel": [
     "multimedia bielon",
     "skills",
+    "audiobooki",
     "Bielon",
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
     "FREAK_FIGHT_POLSKA",
     "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
-    "tiktok-live-downloader"
+    "tiktok-live-downloader",
+    "VODLABS"
   ],
   "websites": [
     "multimedia bielon",
+    "audiobooki",
     "Bielon",
     "bielon-tiktok-studio",
     "BIELON_CHARACTER_STUDIO",
@@ -8470,6 +8473,42 @@ window.PORTFOLIO_DATA = {
       "directoryCount": 57
     },
     {
+      "path": "audiobooki",
+      "name": "audiobooki",
+      "title": "audiobooki",
+      "description": "Katalog audiobooki: 23 plików i 2 podkatalogów.",
+      "kind": "website",
+      "hasIndex": true,
+      "parent": "",
+      "directories": [
+        "audiobooki/audio",
+        "audiobooki/covers"
+      ],
+      "files": [
+        {
+          "name": "app.js",
+          "path": "audiobooki/app.js",
+          "extension": "js",
+          "size": 11993
+        },
+        {
+          "name": "index.html",
+          "path": "audiobooki/index.html",
+          "extension": "html",
+          "size": 6096
+        },
+        {
+          "name": "style.css",
+          "path": "audiobooki/style.css",
+          "extension": "css",
+          "size": 11290
+        }
+      ],
+      "fileCount": 23,
+      "directFileCount": 3,
+      "directoryCount": 2
+    },
+    {
       "path": "Bielon",
       "name": "Bielon",
       "title": "Archiwum Instagram — @lukas.bielon",
@@ -8651,7 +8690,7 @@ window.PORTFOLIO_DATA = {
           "text": "# POLISH FREAK FIGHT LEGENDS — 5 Wersji Wideo (TikTok / Reels / Shorts)\n\nSeria **5 profesjonalnych, dynamicznych filmów pionowych 9:16 (1080×1920, 30 fps, H.264 + AAC 48 kHz stereo)** inspirowanych stylem **BIELON MMA**, zmontowanych wyłącznie z oryginalnych fotografii zawodników w `FREAK_FIGHT_POLSKA/assets/zawodnicy/`.\n\n## 5 gotowych wersji montażowych\n1. **`01_drama` — FREAK FIGHT DRAMA (24.5 s):** Cesarz Najman vs Don Kasjo — *„Wszystko zaczęło się niewinnie…”*, zbliżenia min, freeze frame na koronacji z paskiem **`POZIOM DRAMY: 1000%`**, komiksowe `BOOM!`/`WHAT?!` i split-screen showdown.\n2. **`02_meme` — FREAK FIGHT MEME (24.6 s):** *„Kiedy miała być spokojna konferencja…”* — Boxdel, Daro Lew vs ochrona, Bonus BGC, Natan, Ferrari, Muran i Aroy z komiksowymi dymkami, record-scratchem i nagłymi zatrzymaniami obrazu.\n3. **`03_legends` — LEGENDS OF FREAK FIGHTS (27.7 s):** Sportowy trailer z czerwonymi światłami areny, unoszącymi się iskrami i dynamicznymi wejściami 8 legend (Popek, Najman, Linkimaster, Don Diego, Ferrari, Daro Lew, Muran, Bonus BGC, Wampir).\n4. **`04_boss` — WHO IS THE BOSS? (22.9 s):** Podział ekranu 50/50 (góra/dół i lewo/prawo), Ferrari vs Polak, licznik **`POZIOM EGO: 999% OVERLOAD`**, komiksowe riposty i bonusowy pojedynek Denisa Załęckiego & Don Kasjo.\n5. **`05_crazy` — CRAZY FREAK FIGHT SHOW (22.1 s):** 144 BPM Drift Phonk, glitch RGB, ekstremalne zbliżenia twarzy, błyski stroboskopowe, szybkie cięcia i plot-twist finałowy.\n\n## Organizacja plików\n- `exports/tiktok/` — 5 masterów 1080×1920 MP4 (TikTok)\n- `exports/reels/` — 5 eksportów 1080×1920 MP4 (Instagram Reels)\n- `exports/shorts/` — 5 eksportów 1080×1920 MP4 (YouTube Shorts)\n- `projects/{drama,meme,legends,boss,crazy}/` — `project.json`, `script.md`, `cover.jpg`\n- `audio/` — 5 legalnych, proceduralnie zsyntetyzowanych ścieżek 48 kHz stereo MP3 + SFX\n- `captions/` — 5 plików napisów czasowych `.srt`\n- `graphics/` — okładki wszystkich 5 filmów oraz baner zbiorczy `banner_all_5.jpg`\n- `scripts/` — kompletny, odtwarzalny silnik montażu (`render_freak_legends.py`, `audio_engine.py`)\n- `reports/` — raport kontroli jakości `QUALITY_REPORT.md` oraz `quality_metrics.json`\n"
         }
       ],
-      "fileCount": 54,
+      "fileCount": 52,
       "directFileCount": 2,
       "directoryCount": 7
     },
@@ -8706,9 +8745,181 @@ window.PORTFOLIO_DATA = {
           "text": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"module\": \"ES2022\",\n    \"moduleResolution\": \"Bundler\",\n    \"lib\": [\"ES2022\", \"DOM\"],\n    \"outDir\": \"dist\",\n    \"rootDir\": \"src\",\n    \"strict\": true,\n    \"skipLibCheck\": true,\n    \"forceConsistentCasingInFileNames\": true,\n    \"sourceMap\": false\n  },\n  \"include\": [\n    \"src/renderer/**/*.ts\"\n  ]\n}\n"
         }
       ],
-      "fileCount": 7439,
+      "fileCount": 20,
       "directFileCount": 5,
       "directoryCount": 5
+    },
+    {
+      "path": "VODLABS",
+      "name": "VODLABS",
+      "title": "VODLABS",
+      "description": "VodLabs Recorder(https://github.com/vodlabs-io/recorder) (v0.0.32) to darmowy",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "",
+      "directories": [],
+      "files": [
+        {
+          "name": "README.md",
+          "path": "VODLABS/README.md",
+          "extension": "md",
+          "size": 2578,
+          "text": "# VodLabs Recorder — jak nagrywać\n\n[VodLabs Recorder](https://github.com/vodlabs-io/recorder) (v0.0.32) to darmowy\nprogram do automatycznego nagrywania transmisji live z TikTok, Twitch, YouTube,\nKick i ~50 innych platform. Licencja: **PolyForm Noncommercial 1.0.0** — użycie\nniekomercyjne.\n\n## Stan w tym repozytorium\n\n- CLI `vod` i daemon `vlrecd` są zainstalowane w sandboxie Areny\n  (`~/.local/bin/vod`, `~/.local/bin/vlrecd`), `vod health` zwraca `ok`.\n- **Nagrywanie w sandboxie nie działa**: firewall sesji przepuszcza tylko GitHub,\n  npm i PyPI, więc `api.vodlabs.io`, `nats.vodlabs.io` oraz strony platform\n  odpowiadają `EOF`. Tego ograniczenia nie da się obejść z wnętrza sesji.\n\n## Trzy działające drogi\n\n### 1. Twój komputer (najprościej)\n\n| System | Plik |\n| --- | --- |\n| Windows 11 x64 | `VodLabs-Recorder-Windows-x64-Setup.zip` |\n| Windows 11 ARM | `VodLabs-Recorder-Windows-arm64-Setup.zip` |\n| macOS Apple Silicon | `VodLabs-Recorder-macOS-arm64.dmg` |\n| macOS Intel | `VodLabs-Recorder-macOS-x64.dmg` |\n| Linux x64 | `VodLabs-Recorder-Linux-x64-Setup.tar.gz` |\n\nWszystko w [Releases](https://github.com/vodlabs-io/recorder/releases/latest).\nCLI na macOS/Linux: `curl -fsSL https://vodlabs.io/install.sh | sh`.\n\n### 2. Serwer / NAS — Docker\n\n```yaml\nservices:\n  recorder:\n    image: ghcr.io/vodlabs-io/recorder:latest\n    container_name: vodlabs-recorder\n    restart: unless-stopped\n    user: \"1000:1000\"\n    ports: [\"8080:8080\"]\n    environment:\n      TZ: Europe/Warsaw\n    volumes:\n      - ./config:/config\n      - ./recordings:/recordings\n      - cache:/cache\n    read_only: true\n    cap_drop: [ALL]\n    security_opt: [\"no-new-privileges:true\"]\n    stop_grace_period: 2m\nvolumes:\n  cache:\n```\n\n```bash\ndocker compose up -d\ndocker compose exec recorder vod web url\n```\n\n### 3. GitHub Actions — nagranie w chmurze\n\nWorkflow `.github/workflows/vodlabs-record.yml` (Actions → *VodLabs — nagranie\nlive (ręczne)* → *Run workflow*) pobiera oficjalne CLI, nagrywa podany stream\ni publikuje plik jako artefakt do pobrania z strony uruchomienia.\n\n- limit runnera: 6 h, artefakt trzymany 7 dni,\n- nagrywaj tylko materiał, do którego masz prawa,\n- w **publicznym** repo artefakt może pobrać każdy — dla prywatnych nagrań\n  zrób prywatny fork albo usuń artefakt po pobraniu.\n\n## Podstawowe komendy\n\n```bash\nvod record https://www.tiktok.com/@user/live     # dodaj kanał i nagrywaj, gdy wyjdzie live\nvod record --once --duration 10m <url>           # jednorazowo, max 10 minut\nvod streamer list\nvod status\nvod web url\nvod quit\n```\n"
+        }
+      ],
+      "fileCount": 1,
+      "directFileCount": 1,
+      "directoryCount": 0
+    },
+    {
+      "path": "audiobooki/audio",
+      "name": "audio",
+      "title": "audio",
+      "description": "Katalog audio: 10 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "audiobooki",
+      "directories": [],
+      "files": [
+        {
+          "name": "01.mp3",
+          "path": "audiobooki/audio/01.mp3",
+          "extension": "mp3",
+          "size": 234284
+        },
+        {
+          "name": "02.mp3",
+          "path": "audiobooki/audio/02.mp3",
+          "extension": "mp3",
+          "size": 193533
+        },
+        {
+          "name": "03.mp3",
+          "path": "audiobooki/audio/03.mp3",
+          "extension": "mp3",
+          "size": 185800
+        },
+        {
+          "name": "04.mp3",
+          "path": "audiobooki/audio/04.mp3",
+          "extension": "mp3",
+          "size": 183711
+        },
+        {
+          "name": "05.mp3",
+          "path": "audiobooki/audio/05.mp3",
+          "extension": "mp3",
+          "size": 167410
+        },
+        {
+          "name": "06.mp3",
+          "path": "audiobooki/audio/06.mp3",
+          "extension": "mp3",
+          "size": 198339
+        },
+        {
+          "name": "07.mp3",
+          "path": "audiobooki/audio/07.mp3",
+          "extension": "mp3",
+          "size": 177859
+        },
+        {
+          "name": "08.mp3",
+          "path": "audiobooki/audio/08.mp3",
+          "extension": "mp3",
+          "size": 172008
+        },
+        {
+          "name": "09.mp3",
+          "path": "audiobooki/audio/09.mp3",
+          "extension": "mp3",
+          "size": 169082
+        },
+        {
+          "name": "10.mp3",
+          "path": "audiobooki/audio/10.mp3",
+          "extension": "mp3",
+          "size": 178486
+        }
+      ],
+      "fileCount": 10,
+      "directFileCount": 10,
+      "directoryCount": 0
+    },
+    {
+      "path": "audiobooki/covers",
+      "name": "covers",
+      "title": "covers",
+      "description": "Katalog covers: 10 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "audiobooki",
+      "directories": [],
+      "files": [
+        {
+          "name": "01.jpg",
+          "path": "audiobooki/covers/01.jpg",
+          "extension": "jpg",
+          "size": 306785
+        },
+        {
+          "name": "02.jpg",
+          "path": "audiobooki/covers/02.jpg",
+          "extension": "jpg",
+          "size": 208333
+        },
+        {
+          "name": "03.jpg",
+          "path": "audiobooki/covers/03.jpg",
+          "extension": "jpg",
+          "size": 304811
+        },
+        {
+          "name": "04.jpg",
+          "path": "audiobooki/covers/04.jpg",
+          "extension": "jpg",
+          "size": 225998
+        },
+        {
+          "name": "05.jpg",
+          "path": "audiobooki/covers/05.jpg",
+          "extension": "jpg",
+          "size": 273363
+        },
+        {
+          "name": "06.jpg",
+          "path": "audiobooki/covers/06.jpg",
+          "extension": "jpg",
+          "size": 249428
+        },
+        {
+          "name": "07.jpg",
+          "path": "audiobooki/covers/07.jpg",
+          "extension": "jpg",
+          "size": 284622
+        },
+        {
+          "name": "08.jpg",
+          "path": "audiobooki/covers/08.jpg",
+          "extension": "jpg",
+          "size": 307264
+        },
+        {
+          "name": "09.jpg",
+          "path": "audiobooki/covers/09.jpg",
+          "extension": "jpg",
+          "size": 301164
+        },
+        {
+          "name": "10.jpg",
+          "path": "audiobooki/covers/10.jpg",
+          "extension": "jpg",
+          "size": 228523
+        }
+      ],
+      "fileCount": 10,
+      "directFileCount": 10,
+      "directoryCount": 0
     },
     {
       "path": "bielon-tiktok-studio/audio_mixes",
@@ -10577,7 +10788,7 @@ window.PORTFOLIO_DATA = {
       "path": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO/scripts",
       "name": "scripts",
       "title": "scripts",
-      "description": "Katalog scripts: 4 plików i 0 podkatalogów.",
+      "description": "Katalog scripts: 2 plików i 0 podkatalogów.",
       "kind": "directory",
       "hasIndex": false,
       "parent": "POLISH_FREAK_FIGHT_LEGENDS_VIDEO",
@@ -10596,7 +10807,7 @@ window.PORTFOLIO_DATA = {
           "size": 58871
         }
       ],
-      "fileCount": 4,
+      "fileCount": 2,
       "directFileCount": 2,
       "directoryCount": 0
     },
