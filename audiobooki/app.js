@@ -3,7 +3,7 @@
 /* Biblioteka Audiobooków — logika playera (inspirowana Audiobookshelf) */
 
 const BOOKS = [
-  { id: "01", title: "Pan Tadeusz",          author: "Adam Mickiewicz",       year: 1834, genre: "epopeja narodowa",            cover: "covers/01.jpg", audio: "audio/01.mp3" },
+  { id: "01", title: "Pan Tadeusz",          author: "Adam Mickiewicz",       year: 1834, genre: "epopeja narodowa",            cover: "covers/01.jpg", audio: "audio/01.mp3", captions: "captions/01.vtt" },
   { id: "02", title: "Quo Vadis",            author: "Henryk Sienkiewicz",    year: 1896, genre: "powieść historyczna",         cover: "covers/02.jpg", audio: "audio/02.mp3" },
   { id: "03", title: "Lalka",                author: "Bolesław Prus",         year: 1890, genre: "powieść społeczno-obyczajowa", cover: "covers/03.jpg", audio: "audio/03.mp3" },
   { id: "04", title: "Wesele",               author: "Stanisław Wyspiański",  year: 1901, genre: "dramat",                      cover: "covers/04.jpg", audio: "audio/04.mp3" },
@@ -32,6 +32,9 @@ let speedIdx = 0;
 let lastSave = 0;
 let lastRender = 0;
 let prevVolume = 1;
+let ccOn = true;
+let textTrack = null;
+let trackEl = null;
 
 /* ---------- helpers ---------- */
 
@@ -71,7 +74,7 @@ function cardHTML(b) {
   const playing = currentId === b.id && !audio.paused;
   return (
     '<article class="card' + (playing ? " playing" : "") + '" data-id="' + b.id + '" tabindex="0" role="button" aria-label="Odtwórz: ' + b.title + '">' +
-      '<div class="cover">' +
+      '<div class="cover' + (b.anim ? " anim-" + b.anim : "") + '">' +
         '<img src="' + b.cover + '" alt="Okładka: ' + b.title + '" loading="lazy">' +
         '<div class="cover-grad"></div>' +
         '<div class="cover-txt">' +
@@ -166,6 +169,53 @@ function updatePlayIcons() {
   });
 }
 
+/* ---------- napisy (.vtt) ---------- */
+function clearCaptions() {
+  if (trackEl) { trackEl.remove(); trackEl = null; }
+  textTrack = null;
+  $("#pCaption").hidden = true;
+  $("#btnCC").hidden = true;
+}
+
+function loadCaptions(b) {
+  clearCaptions();
+  if (!b.captions) return;
+  const btn = $("#btnCC");
+  btn.hidden = false;
+  btn.classList.toggle("on", ccOn);
+  btn.setAttribute("aria-pressed", String(ccOn));
+  trackEl = document.createElement("track");
+  trackEl.kind = "subtitles";
+  trackEl.label = "Polski";
+  trackEl.srclang = "pl";
+  trackEl.src = b.captions;
+  trackEl.default = true;
+  trackEl.addEventListener("load", () => {
+    textTrack = trackEl.track;
+    textTrack.mode = "hidden"; // renderujemy ręcznie w #pCaption
+    updateCaption();
+  });
+  audio.appendChild(trackEl);
+}
+
+function updateCaption() {
+  const el = $("#pCaption");
+  if (!ccOn || !textTrack || !textTrack.activeCues || !textTrack.activeCues.length) {
+    el.hidden = true;
+    return;
+  }
+  el.textContent = textTrack.activeCues[0].text;
+  el.hidden = false;
+}
+
+function toggleCC() {
+  ccOn = !ccOn;
+  const btn = $("#btnCC");
+  btn.setAttribute("aria-pressed", String(ccOn));
+  btn.classList.toggle("on", ccOn);
+  updateCaption();
+}
+
 /* ---------- playback ---------- */
 
 function togglePlay(id) {
@@ -194,6 +244,7 @@ function togglePlay(id) {
   audio.src = b.audio;
   audio.load();
   updatePlayerInfo();
+  loadCaptions(b);
   updatePlayIcons();
   setSeekFill();
   $("#tCur").textContent = fmt(resumeAt);
@@ -220,11 +271,13 @@ audio.addEventListener("play", updatePlayIcons);
 audio.addEventListener("pause", () => { updatePlayIcons(); renderAll(); });
 audio.addEventListener("ended", () => {
   if (currentId && isFinite(audio.duration)) saveProg(currentId, audio.duration, audio.duration);
+  $("#pCaption").hidden = true;
   renderAll();
 });
 audio.addEventListener("timeupdate", () => {
   const d = audio.duration;
   $("#tCur").textContent = fmt(audio.currentTime);
+  updateCaption();
   if (isFinite(d) && d > 0) {
     $("#tDur").textContent = fmt(d);
     const seek = $("#seek");
@@ -259,6 +312,7 @@ $("#btnBack").addEventListener("click", () => { audio.currentTime = Math.max(0, 
 $("#btnFwd").addEventListener("click", () => {
   if (isFinite(audio.duration)) audio.currentTime = Math.min(audio.duration, audio.currentTime + 30);
 });
+$("#btnCC").addEventListener("click", toggleCC);
 $("#btnSpeed").addEventListener("click", () => {
   speedIdx = (speedIdx + 1) % SPEEDS.length;
   audio.playbackRate = SPEEDS[speedIdx];
@@ -299,6 +353,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === " ") { e.preventDefault(); $("#btnPlay").click(); }
   else if (e.key === "ArrowLeft" && currentId) { e.preventDefault(); $("#btnBack").click(); }
   else if (e.key === "ArrowRight" && currentId) { e.preventDefault(); $("#btnFwd").click(); }
+  else if (e.key.toLowerCase() === "c" && currentId && !$("#btnCC").hidden) { toggleCC(); }
   else if (e.key.toLowerCase() === "m") { $("#btnMute").click(); }
 });
 

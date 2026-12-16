@@ -1,8 +1,8 @@
 window.PORTFOLIO_DATA = {
-  "generatedAt": "2026-12-16T17:55:59.443377+00:00",
+  "generatedAt": "2026-12-16T19:18:33.017178+00:00",
   "repository": "adrianmikigo-cloud/02Bielon",
   "stats": {
-    "directories": 127,
+    "directories": 128,
     "mediaItems": 37,
     "mediaImages": 26,
     "mediaVideos": 5,
@@ -8476,12 +8476,13 @@ window.PORTFOLIO_DATA = {
       "path": "audiobooki",
       "name": "audiobooki",
       "title": "audiobooki",
-      "description": "Katalog audiobooki: 23 plików i 2 podkatalogów.",
+      "description": "Player inspirowany Audiobookshelf(https://github.com/advplyr/audiobookshelf) (statyczny, bez serwera).",
       "kind": "website",
       "hasIndex": true,
       "parent": "",
       "directories": [
         "audiobooki/audio",
+        "audiobooki/captions",
         "audiobooki/covers"
       ],
       "files": [
@@ -8489,24 +8490,31 @@ window.PORTFOLIO_DATA = {
           "name": "app.js",
           "path": "audiobooki/app.js",
           "extension": "js",
-          "size": 11993
+          "size": 13557
         },
         {
           "name": "index.html",
           "path": "audiobooki/index.html",
           "extension": "html",
-          "size": 6096
+          "size": 6267
+        },
+        {
+          "name": "README.md",
+          "path": "audiobooki/README.md",
+          "extension": "md",
+          "size": 3424,
+          "text": "# Biblioteka Audiobooków — dokumentacja dla redaktora\n\nPlayer inspirowany [Audiobookshelf](https://github.com/advplyr/audiobookshelf) (statyczny, bez serwera).\nPoniżej wyjaśniam, jak **samemu dokładać animacje okładek i napisy** — bez dotykania reszty kodu.\n\n## Struktura\n\n```text\naudiobooki/\n├── index.html      # strona (nagłówek, siatka, pasek odtwarzacza, przycisk CC)\n├── style.css       # styl + gotowe animacje (sekcja na końcu pliku)\n├── app.js          # dane książek + logika playera\n├── covers/01..10.jpg   # okładki (wymagane: pole cover)\n├── audio/01..10.mp3    # nagrania (wymagane: pole audio)\n├── captions/01.vtt     # napisy (opcjonalne: pole captions)\n└── README.md       # ten plik\n```\n\n## 1. Animacje okładek\n\nW pliku **`app.js`**, w tablicy `BOOKS`, każdy wpis może dodać pole **`anim`**:\n\n```js\n{ id: \"06\", title: \"Sklepy cynamonowe\", ..., anim: \"float\" },\n```\n\nDostępne animacje (zdefiniowane w `style.css`):\n\n| Wartość | Efekt |\n|---|---|\n| `float` | okładka unosi się w delikatnym dryfie |\n| `glow` | wokół okładki pulsuje fioletowa poświata |\n| `kenburns` | powolne przybliżenie kadru (efekt „żywej\" okładki) |\n| `shine` | po okładce przesuwa się błysk światła |\n| *brak pola / `\"\"`* | statyczna okładka (domyślnie) |\n\nPrzykład — dwie animacje naraz nie są potrzebne, wystarczy jedna wartość.\n\n### Własna animacja\n\n1. W `style.css` dopisz regułę dla klasy `.anim-moja`:\n\n```css\n.anim-moja img { animation: moja 3s linear infinite; }\n@keyframes moja {\n  0%   { filter: hue-rotate(0deg); }\n  100% { filter: hue-rotate(360deg); }\n}\n```\n\n2. W `app.js` ustaw `anim: \"moja\"` przy wybranej książce.\n\n## 2. Napisy (napisy do odtwarzacza)\n\nNapisy to osobne pliki **WebVTT** (`captions/*.vtt`) wskazane w danych książki.\n\n### Dodanie napisów do książki\n\n1. Utwórz plik `audiobooki/captions/NN.vtt` (numer jak dla okładki/nagrania),\n2. W `app.js` dopisz do wpisu książki pole **`captions`**:\n\n```js\n{ id: \"02\", title: \"Quo Vadis\", ..., captions: \"captions/02.vtt\" },\n```\n\nGotowe — w pasku odtwarzacza pojawi się przycisk **CC** (skrót klawiszowy **C**),\na tekst będzie pod paskiem nad odtwarzaczem.\n\nPrzykład już jest w repo: **`captions/01.vtt`** (Pan Tadeusz) — otwórz go jako wzorzec.\n\n### Szablon pliku VTT\n\n```text\nWEBVTT\n\n00:00:00.500 --> 00:00:04.000\nPierwsza kwestia do czytania.\n\n00:00:04.200 --> 00:00:08.000\nDruga kwestia — pamiętaj o pustej linii między napisami.\n```\n\nWskazówki:\n\n- format czasu `gg:mm:ss.mss` (godzina opcjonalna, wystarczy `mm:ss.mss`),\n- między kwestiami zawsze pusta linia,\n- dopasuj czasy do nagrania (realne długości: `01` ≈ 29 s, `02` ≈ 24 s, `03` ≈ 23 s,\n  `04` ≈ 23 s, `05` ≈ 21 s, `06` ≈ 25 s, `07` ≈ 22 s, `08` ≈ 21,5 s, `09` ≈ 21 s, `10` ≈ 22 s),\n- serwer musi podawać `.vtt` jako `text/vtt` (GitHub Pages i `python3 -m http.server` robią to poprawnie).\n\n## 3. Publikacja zmian\n\n```bash\npython3 portfolio/build.py   # odświeżenie indeksu portfolio\ngit add audiobooki\ngit commit -m \"Audiobooki: nowe animacje/napisy\"\ngit push origin main         # po merge — workflow Pages opublikuje zmiany\n```\n\n## Skróty klawiszowe playera\n\n| Klawisz | Działanie |\n|---|---|\n| Spacja | odtwarzanie / pauza |\n| ← / → | cofnij 10 s / do przodu 30 s |\n| C | włącz/wyłącz napisy (jeśli książka ma plik `.vtt`) |\n| M | wycisz |\n"
         },
         {
           "name": "style.css",
           "path": "audiobooki/style.css",
           "extension": "css",
-          "size": 11290
+          "size": 13181
         }
       ],
-      "fileCount": 23,
-      "directFileCount": 3,
-      "directoryCount": 2
+      "fileCount": 25,
+      "directFileCount": 4,
+      "directoryCount": 3
     },
     {
       "path": "Bielon",
@@ -8844,6 +8852,27 @@ window.PORTFOLIO_DATA = {
       ],
       "fileCount": 10,
       "directFileCount": 10,
+      "directoryCount": 0
+    },
+    {
+      "path": "audiobooki/captions",
+      "name": "captions",
+      "title": "captions",
+      "description": "Katalog captions: 1 plików i 0 podkatalogów.",
+      "kind": "directory",
+      "hasIndex": false,
+      "parent": "audiobooki",
+      "directories": [],
+      "files": [
+        {
+          "name": "01.vtt",
+          "path": "audiobooki/captions/01.vtt",
+          "extension": "vtt",
+          "size": 645
+        }
+      ],
+      "fileCount": 1,
+      "directFileCount": 1,
       "directoryCount": 0
     },
     {

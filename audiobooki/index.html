@@ -108,6 +108,7 @@
   </div>
 
   <div class="p-right">
+    <button id="btnCC" class="ctrl chip" title="Napisy (C)" aria-label="Napisy" aria-pressed="true" hidden>CC</button>
     <button id="btnSpeed" class="ctrl chip" title="Prędkość odtwarzania">1×</button>
     <div class="vol">
       <button id="btnMute" class="ctrl" title="Wycisz (M)" aria-label="Wycisz">
@@ -118,6 +119,8 @@
     </div>
   </div>
 </footer>
+
+<div class="p-caption" id="pCaption" hidden></div>
 
 <audio id="audio" preload="metadata"></audio>
 <script src="app.js"></script>
