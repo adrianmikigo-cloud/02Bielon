@@ -34,7 +34,7 @@ więc działają zarówno lokalnie, jak i pod adresem
 |---|---|---|
 | Portfolio | `index.html` | Kolekcje, lista wszystkich katalogów i wykryte strony WWW |
 | Multimedia | `multimedia bielon/index.html` | Galeria 26 obrazów, 5 filmów i 6 plików napisów z filtrami oraz lightboxem |
-| Odtwarzacz audiobooków | `audiobooki/index.html` | Player 10 polskich klasyków: spójne okładki, lektor syntetyczny, pasek odtwarzacza, zapis postępu |
+| Odtwarzacz audiobooków | `audiobooki/index.html` | Player 10 polskich klasyków: okładki, lektor, pasek odtwarzacza, zapis postępu; animacje okładek i napisy `.vtt` dodasz sam — patrz `audiobooki/README.md` |
 | Podgląd katalogu | `portfolio/katalog.html?sciezka=…` | Podkatalogi, pliki, podgląd zdjęć/wideo i plików tekstowych |
 
 Katalog z własnym `index.html` jest traktowany jako **strona internetowa** i otwiera się
