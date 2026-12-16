@@ -12,6 +12,7 @@ Bez frameworka i bez kroku budowania po stronie przeglądarki.
 | Galeria multimediów | <https://adrianmikigo-cloud.github.io/02Bielon/multimedia%20bielon/> |
 | Bielon Character Studio | <https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/> |
 | Katalog plików | <https://adrianmikigo-cloud.github.io/02Bielon/portfolio/katalog.html> |
+| Odtwarzacz audiobooków | <https://adrianmikigo-cloud.github.io/02Bielon/audiobooki/> |
 | Repozytorium GitHub | <https://github.com/adrianmikigo-cloud/02Bielon> |
 
 Nowe multimedia są dodawane do sekcji **Wszystkie multimedia** i ładowane
@@ -33,6 +34,7 @@ więc działają zarówno lokalnie, jak i pod adresem
 |---|---|---|
 | Portfolio | `index.html` | Kolekcje, lista wszystkich katalogów i wykryte strony WWW |
 | Multimedia | `multimedia bielon/index.html` | Galeria 26 obrazów, 5 filmów i 6 plików napisów z filtrami oraz lightboxem |
+| Odtwarzacz audiobooków | `audiobooki/index.html` | Player 10 polskich klasyków: spójne okładki, lektor syntetyczny, pasek odtwarzacza, zapis postępu |
 | Podgląd katalogu | `portfolio/katalog.html?sciezka=…` | Podkatalogi, pliki, podgląd zdjęć/wideo i plików tekstowych |
 
 Katalog z własnym `index.html` jest traktowany jako **strona internetowa** i otwiera się
