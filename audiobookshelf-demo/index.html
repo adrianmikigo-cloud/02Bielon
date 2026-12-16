@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audiobookshelf Demo — Klasyka Polska</title>
+<meta name="description" content="Statyczna replika interfejsu Audiobookshelf z biblioteką 10 polskich klasyków. GitHub Pages.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <!-- ===== Sidebar (jak w Audiobookshelf) ===== -->
+  <aside class="sidebar">
+    <a class="brand" href="#/">
+      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6366f1"/>
+        </linearGradient></defs>
+        <rect width="48" height="48" rx="10" fill="url(#g)"/>
+        <path d="M12.5 15.5c4.4-2.1 8.4-2 11.5.5v17.4c-3.1-2.5-7.1-2.6-11.5-.5V15.5z" fill="#fff" opacity=".95"/>
+        <path d="M35.5 15.5c-4.4-2.1-8.4-2-11.5.5v17.4c3.1-2.5 7.1-2.6 11.5-.5V15.5z" fill="#fff" opacity=".7"/>
+      </svg>
+      <span class="brand-name">Audiobookshelf<span class="badge">DEMO</span></span>
+    </a>
+
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.2-4.2"/></svg>
+      <input id="search" type="search" placeholder="Szukaj…" autocomplete="off" aria-label="Szukaj książek">
+    </label>
+
+    <nav class="nav">
+      <a href="#/" class="nav-item" id="navHome">
+        <svg viewBox="0 0 24 24"><path d="M12 3.2 3.5 10.2V21h6v-6h5v6h6V10.2z"/></svg>
+        Strona główna
+      </a>
+      <div class="nav-label">Biblioteki</div>
+      <a href="#/" class="nav-item nav-lib" id="navLib">
+        <svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>
+        Klasyka Polska (demo)
+      </a>
+    </nav>
+
+    <div class="side-foot">
+      <a href="https://3377-zg0958obw71m4s313w45.e2b.app/" target="_blank" rel="noopener">▶ Prawdziwy ABS (na żywo)</a>
+      <a href="../">← Portfolio Bielon</a>
+      <span class="side-note">github.io — tylko statyczne pliki</span>
+    </div>
+  </aside>
+
+  <!-- ===== Główna zawartość ===== -->
+  <main class="main">
+    <header class="topbar">
+      <h1 id="pageTitle">Strona główna</h1>
+      <div class="user-chip" title="Zalogowany (demo)">
+        <span class="avatar">a</span> admin
+      </div>
+    </header>
+
+    <div class="notice">
+      <strong>Statyczna replika interfejsu Audiobookshelf</strong> opublikowana na GitHub Pages
+      (bez serwera). Prawdziwy Audiobookshelf z biblioteką demo działa pod linkiem
+      <a href="https://3377-zg0958obw71m4s313w45.e2b.app/" target="_blank" rel="noopener">na żywo w podglądzie</a> —
+      tam też logowanie: <code>admin / bielon-demo-2026</code>.
+    </div>
+
+    <!-- Widok: strona główna -->
+    <section id="homeView">
+      <div class="block" id="continueSection" hidden>
+        <h2>Kontynuuj słuchanie</h2>
+        <div class="row" id="continueRow"></div>
+      </div>
+      <div class="block">
+        <h2>Klasyka Polska (demo) <span class="count" id="gridCount"></span></h2>
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="emptyState" hidden>Brak wyników dla zapytania „<span id="queryEcho"></span>”.</p>
+      </div>
+    </section>
+
+    <!-- Widok: pojedyncza książka -->
+    <section id="bookView" hidden></section>
+  </main>
+</div>
+
+<!-- ===== Pasek odtwarzacza (jak w ABS) ===== -->
+<footer class="player" id="player" hidden aria-label="Odtwarzacz">
+  <div class="p-info">
+    <img class="p-cover" id="pCover" alt="">
+    <div class="p-meta">
+      <strong id="pTitle">—</strong>
+      <span id="pAuthor">—</span>
+    </div>
+  </div>
+
+  <div class="p-center">
+    <div class="p-controls">
+      <button id="btnPrev" class="ctrl" title="Poprzednia" aria-label="Poprzednia książka">
+        <svg viewBox="0 0 24 24"><path d="M7 6h2v12H7zM19 6.5v11L10 12l9-5.5z"/></svg>
+      </button>
+      <button id="btnBack" class="ctrl" title="Cofnij 10 s" aria-label="Cofnij 10 sekund">
+        <svg viewBox="0 0 24 24"><path d="M12 5V2L8 5.5 12 9V6a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg><i>10</i>
+      </button>
+      <button id="btnPlay" class="ctrl ctrl-play" title="Odtwórz / wstrzymaj (Spacja)" aria-label="Odtwórz">
+        <svg class="ic-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        <svg class="ic-pause" viewBox="0 0 24 24" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+      </button>
+      <button id="btnFwd" class="ctrl" title="Do przodu 30 s" aria-label="Do przodu 30 sekund">
+        <svg viewBox="0 0 24 24"><path d="M12 5V2l4 3.5L12 9V6a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/></svg><i>30</i>
+      </button>
+      <button id="btnNext" class="ctrl" title="Następna" aria-label="Następna książka">
+        <svg viewBox="0 0 24 24"><path d="M15 6h2v12h-2zM5 6.5v11L14 12 5 6.5z"/></svg>
+      </button>
+    </div>
+    <div class="p-seek">
+      <span class="t" id="tCur">0:00</span>
+      <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Pozycja odtwarzania">
+      <span class="t" id="tDur">0:00</span>
+    </div>
+  </div>
+
+  <div class="p-right">
+    <button id="btnCC" class="ctrl chip" title="Napisy (C)" aria-label="Napisy" aria-pressed="true" hidden>CC</button>
+    <button id="btnSpeed" class="ctrl chip" title="Prędkość">1×</button>
+    <div class="vol">
+      <button id="btnMute" class="ctrl" title="Wycisz (M)" aria-label="Wycisz">
+        <svg class="ic-vol" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4.5v-15L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+        <svg class="ic-mute" viewBox="0 0 24 24" hidden><path d="M4 9v6h4l5 4.5v-15L8 9H4zm15.7.3-1.4-1.4L16 8.2 14.6 6.8 13.2 8.2l1.4 1.4-1.4 1.4 1.4 1.4-1.4 1.4 1.4 1.4 1.4-1.4-1.4-1.4 1.4-1.4-1.4-1.4z"/></svg>
+      </button>
+      <input type="range" id="vol" min="0" max="1" step="0.01" value="1" aria-label="Głośność">
+    </div>
+  </div>
+</footer>
+
+<div class="p-caption" id="pCaption" hidden></div>
+<audio id="audio" preload="metadata"></audio>
+<script src="app.js"></script>
+</body>
+</html>

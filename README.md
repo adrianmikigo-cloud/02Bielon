@@ -13,6 +13,7 @@ Bez frameworka i bez kroku budowania po stronie przeglądarki.
 | Bielon Character Studio | <https://adrianmikigo-cloud.github.io/02Bielon/BIELON_CHARACTER_STUDIO/> |
 | Katalog plików | <https://adrianmikigo-cloud.github.io/02Bielon/portfolio/katalog.html> |
 | Odtwarzacz audiobooków | <https://adrianmikigo-cloud.github.io/02Bielon/audiobooki/> |
+| Audiobookshelf Demo (replika UI) | <https://adrianmikigo-cloud.github.io/02Bielon/audiobookshelf-demo/> |
 | Repozytorium GitHub | <https://github.com/adrianmikigo-cloud/02Bielon> |
 
 Nowe multimedia są dodawane do sekcji **Wszystkie multimedia** i ładowane
