@@ -56,3 +56,4 @@ Nowe strony odwołują się do obrazów z tych ogłoszeń bezpośrednio; w razie
 - `renowacja-drewna.jpg` — ilustracja olejowania drewnianej podłogi wygenerowana komputerowo do sekcji o podejściu.
 
 To ilustracje, nie zdjęcia rzeczywistych realizacji ani pracowników firmy. Wstawka z `realizacja-podloga-02.jpg` pochodzi z wcześniej opisanego profilu Rekos.
+- `parkiet-wizytowka.jpg` — wygenerowana komputerowo ilustracja dębowego parkietu używana jako tło animowanej wizytówki; nie przedstawia rzeczywistej realizacji.
