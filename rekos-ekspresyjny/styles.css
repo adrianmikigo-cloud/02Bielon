@@ -1,0 +1,46 @@
+/* Ekspresyjny wariant: miedź, mocna typografia i nieregularny rytm. */
+:root {
+  --bg: #f4eee7;
+  --surface: #fff9f3;
+  --surface-deep: #ead8cc;
+  --ink: #2b2024;
+  --muted: #735f62;
+  --line: rgba(43, 32, 36, .2);
+  --accent: #b65f3c;
+  --accent-rgb: 182, 95, 60;
+  --on-accent: #ffffff;
+  --font-head: Impact, Haettenschweiler, "Arial Narrow Bold", "Arial Narrow", sans-serif;
+}
+body { background-image: linear-gradient(110deg, rgba(182, 95, 60, .07), transparent 42%); }
+.site-header { background: rgba(255, 249, 243, .94); }
+.hero { background: #2b2024; }
+.hero-media::after { background: linear-gradient(90deg, rgba(43, 32, 36, .92), rgba(43, 32, 36, .58) 58%, rgba(43, 32, 36, .34)); }
+.hero-copy { max-width: 780px; }
+.hero .accent-text { color: #f2b28f; }
+.hero-content { padding-top: 80px; }
+.expressive-strip { width: 102%; margin-left: -1%; overflow: hidden; color: #fff; background: var(--accent); transform: rotate(-2deg); }
+.expressive-strip-track { display: flex; width: max-content; gap: 24px; padding: 13px 0; white-space: nowrap; font-family: var(--font-head); font-size: 1rem; letter-spacing: .06em; }
+.expressive-strip-track span:nth-child(even) { color: #2b2024; }
+.section-kicker { letter-spacing: .18em; }
+.service-card { border: 2px solid var(--ink); border-radius: 4px; box-shadow: 7px 7px 0 rgba(43, 32, 36, .13); }
+.service-card:nth-child(even) { transform: rotate(1deg); }
+.service-card:hover { transform: translateY(-8px) rotate(0); }
+.service-number { font-size: 1rem; }
+.about-logo { border: 3px solid var(--ink); border-radius: 4px; transform: rotate(2deg); box-shadow: 10px 10px 0 var(--accent); }
+.gallery-card { border: 3px solid var(--ink); border-radius: 4px; box-shadow: 7px 7px 0 rgba(43, 32, 36, .16); }
+.gallery-card:nth-child(1) { grid-column: span 8; }
+.gallery-card:nth-child(2) { grid-column: span 4; }
+.gallery-card:nth-child(3) { grid-column: span 5; }
+.gallery-card:nth-child(4) { grid-column: span 7; }
+.contact-form { border: 2px solid var(--ink); border-radius: 4px; box-shadow: 9px 9px 0 var(--accent); }
+.customizer { border: 2px solid var(--ink); border-radius: 4px; }
+.option-button, .area-list li, .btn { border-radius: 4px; }
+@media (max-width: 900px) {
+  .gallery-card:nth-child(n) { grid-column: span 6; }
+}
+@media (max-width: 640px) {
+  .expressive-strip { transform: rotate(-1deg); }
+  .expressive-strip-track { gap: 16px; font-size: .8rem; }
+  .service-card:nth-child(even), .about-logo { transform: none; }
+  .gallery-card:nth-child(n) { grid-column: auto; }
+}

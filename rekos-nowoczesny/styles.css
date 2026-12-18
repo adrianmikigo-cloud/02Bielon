@@ -1,0 +1,43 @@
+/* Nowoczesny wariant: chłodna zieleń, szerokie kadry i redakcyjny rytm. */
+:root {
+  --bg: #eef2f0;
+  --surface: #ffffff;
+  --surface-deep: #dfe8e3;
+  --ink: #17282a;
+  --muted: #5d6d6c;
+  --line: rgba(23, 40, 42, .17);
+  --accent: #244b3c;
+  --accent-rgb: 36, 75, 60;
+  --on-accent: #ffffff;
+  --font-head: Georgia, "Times New Roman", serif;
+}
+body { background-image: linear-gradient(135deg, rgba(36, 75, 60, .045), transparent 45%); }
+.site-header { background: rgba(238, 242, 240, .94); }
+.hero { background: #17282a; }
+.hero-media { inset: 0 0 0 auto; width: 62%; }
+.hero-media::after { background: linear-gradient(90deg, rgba(23, 40, 42, .98) 0%, rgba(23, 40, 42, .68) 52%, rgba(23, 40, 42, .38) 100%); }
+.hero-copy { max-width: 650px; }
+.hero .accent-text { color: #b4d8c2; }
+.hero-badge { background: #f7faf8; }
+.modern-strip { overflow: hidden; color: #fff; background: var(--accent); }
+.modern-strip-track { display: flex; width: max-content; gap: 26px; padding: 14px 0; white-space: nowrap; font-family: var(--font-head); font-size: .78rem; font-weight: 700; letter-spacing: .13em; }
+.modern-strip-track span:nth-child(even) { color: #b4d8c2; }
+.section-kicker { letter-spacing: .2em; }
+.service-card { border-radius: 2px; background: rgba(255, 255, 255, .72); }
+.service-card::before { content: ""; position: absolute; top: 0; left: 0; width: 42px; height: 3px; background: var(--accent); }
+.service-card { position: relative; }
+.about-logo { border-radius: 2px; transform: none; }
+.gallery-card { border-radius: 2px; }
+.gallery-card:nth-child(1) img { aspect-ratio: 16 / 10; }
+.gallery-card:nth-child(2) img { aspect-ratio: 16 / 10; }
+.contact-form { border-radius: 2px; border-top: 3px solid var(--accent); }
+.customizer { border-radius: 2px; }
+.option-button, .area-list li { border-radius: 2px; }
+@media (max-width: 900px) {
+  .hero-media { width: 100%; }
+  .hero-media::after { background: linear-gradient(90deg, rgba(23, 40, 42, .88), rgba(23, 40, 42, .58)); }
+  .hero-copy { margin-inline: auto; }
+}
+@media (max-width: 640px) {
+  .modern-strip-track { gap: 18px; font-size: .68rem; }
+}

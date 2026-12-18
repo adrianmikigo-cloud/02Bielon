@@ -1,0 +1,29 @@
+/* Klasyczny, ciepły wariant Rekos. */
+:root {
+  --bg: #f5f1ea;
+  --surface: #fffdf9;
+  --surface-deep: #ebe3d8;
+  --ink: #20262b;
+  --muted: #687078;
+  --accent: #b87938;
+  --accent-rgb: 184, 121, 56;
+  --on-accent: #ffffff;
+  --font-head: "Arial Narrow", "Roboto Condensed", Arial, sans-serif;
+}
+body { background-image: radial-gradient(rgba(184, 121, 56, .08) 1px, transparent 1px); background-size: 22px 22px; }
+.hero-media img { object-position: 54% center; }
+.hero-content { padding-top: 100px; }
+.hero-copy { border-left: 3px solid var(--accent); padding-left: clamp(18px, 3vw, 34px); }
+body[data-layout="focus"] .hero-copy { border-left: 0; padding-left: 0; }
+body[data-layout="editorial"] .hero-copy { border-left: 0; border-right: 3px solid var(--accent); padding-left: 0; padding-right: clamp(18px, 3vw, 34px); }
+.service-card { position: relative; overflow: hidden; }
+.service-card::after { content: ""; position: absolute; right: -28px; bottom: -38px; width: 100px; height: 100px; border: 1px solid rgba(var(--accent-rgb), .18); border-radius: 50%; }
+.section-head h2 { max-width: 650px; }
+.about-logo { transform: rotate(-1.5deg); }
+.gallery-card { box-shadow: 0 10px 30px rgba(32, 38, 43, .08); }
+.contact-form { border-top: 4px solid var(--accent); }
+@media (max-width: 640px) {
+  .hero-copy { padding-left: 18px; }
+  body[data-layout="editorial"] .hero-copy { padding-right: 18px; }
+  .about-logo { transform: none; }
+}

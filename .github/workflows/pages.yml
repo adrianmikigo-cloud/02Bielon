@@ -1,8 +1,12 @@
 name: Deploy GitHub Pages
 
+# Oficjalne akcje GitHub: checkout, configure-pages, upload-pages-artifact i deploy-pages.
+# Artefakt zawiera wszystkie trzy katalogi Rekos, więc ich adresy nie nadpisują się.
+# Można uruchomić go ręcznie również dla gałęzi arena/30cee20b-02bielon.
+
 on:
   push:
-    branches: [main]
+    branches: [main, arena/30cee20b-02bielon]
   workflow_dispatch:
 
 permissions:
