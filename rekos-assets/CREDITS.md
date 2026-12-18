@@ -49,3 +49,10 @@ Strona galerii: https://www.oferteo.pl/rekos/firma/3950059
 Zakres usług, opis wyceny i obszaru działania oraz orientacyjna cena cyklinowania pochodzą z profilu wskazanego przez użytkownika: https://www.oferteo.pl/rekos-cyklinowanie-i-renowacja-podlog/firma/7753151 oraz ogłoszenia https://www.olx.pl/d/oferta/renowacja-podlog-cyklinowanie-parkietow-i-schodow-rekos-malbork-CID4371-ID1cFsd2.html (odczyt 18.12.2026). Cena jest orientacyjna i wymaga potwierdzenia u wykonawcy.
 
 Nowe strony odwołują się do obrazów z tych ogłoszeń bezpośrednio; w razie błędu używają istniejących lokalnych zdjęć. Prawa do materiałów należą do ich właścicieli. Przed użyciem komercyjnym należy potwierdzić prawo do publikacji. Zdjęcia z ogłoszeń są opisane jako materiały źródłowe, a nie jako zweryfikowane zdjęcia ukończonych realizacji. Adresy wskazane w różnych profilach są rozbieżne, dlatego w nowych propozycjach nie podano adresu siedziby. Telefon i e-mail zachowano z wcześniejszych stron i należy je potwierdzić dla wskazanych ogłoszeń.
+
+## Ilustracje drewnianych podłóg — warianty Harmonia, Naturalna, Światło
+
+- `wnetrze-parkiet-hero.jpg` — ilustracja wnętrza z parkietem wygenerowana komputerowo do tła strony.
+- `renowacja-drewna.jpg` — ilustracja szlifowania drewnianej podłogi wygenerowana komputerowo do sekcji o podejściu.
+
+To ilustracje, nie zdjęcia rzeczywistych realizacji ani pracowników firmy. Wstawka z `realizacja-podloga-02.jpg` pochodzi z wcześniej opisanego profilu Rekos.
