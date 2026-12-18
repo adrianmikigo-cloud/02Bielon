@@ -52,7 +52,7 @@ Nowe strony odwołują się do obrazów z tych ogłoszeń bezpośrednio; w razie
 
 ## Ilustracje drewnianych podłóg — warianty Harmonia, Naturalna, Światło
 
-- `wnetrze-parkiet-hero.jpg` — ilustracja wnętrza z parkietem wygenerowana komputerowo do tła strony.
-- `renowacja-drewna.jpg` — ilustracja szlifowania drewnianej podłogi wygenerowana komputerowo do sekcji o podejściu.
+- `wnetrze-parkiet-hero.jpg` — ilustracja parkietu wygenerowana komputerowo do tła strony.
+- `renowacja-drewna.jpg` — ilustracja olejowania drewnianej podłogi wygenerowana komputerowo do sekcji o podejściu.
 
 To ilustracje, nie zdjęcia rzeczywistych realizacji ani pracowników firmy. Wstawka z `realizacja-podloga-02.jpg` pochodzi z wcześniej opisanego profilu Rekos.
