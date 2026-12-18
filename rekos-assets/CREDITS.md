@@ -57,3 +57,13 @@ Nowe strony odwołują się do obrazów z tych ogłoszeń bezpośrednio; w razie
 
 To ilustracje, nie zdjęcia rzeczywistych realizacji ani pracowników firmy. Wstawka z `realizacja-podloga-02.jpg` pochodzi z wcześniej opisanego profilu Rekos.
 - `parkiet-wizytowka.jpg` — wygenerowana komputerowo ilustracja dębowego parkietu używana jako tło animowanej wizytówki; nie przedstawia rzeczywistej realizacji.
+
+## Prawdziwe zdjęcia stockowe — Harmonia, Naturalna i Światło
+
+Trzy główne tła w tych wersjach korzystają ze zdjęć Pexels, a nie z wcześniejszych ilustracji generowanych komputerowo. Są to fotografie ilustracyjne, nie udokumentowane realizacje firmy. Zdjęcia są pobierane z serwerów Pexels; w przypadku niedostępności wczytywane jest lokalne zdjęcie `realizacja-podloga-02.jpg`.
+
+- Magda Ehlers, „Pattern on a Hardwood Flooring” (4900×3232): https://www.pexels.com/photo/pattern-on-a-hardwood-flooring-15066939/
+- ClickerHappy, „Person Holding Pencil” (3358×2016): https://www.pexels.com/photo/person-holding-pencil-1388944/
+- Magda Ehlers, „Wooden Boards on the Floor” (4318×2753): https://www.pexels.com/photo/wooden-boards-on-the-floor-10900708/
+
+Zdjęcia oznaczone jako darmowe: https://www.pexels.com/license/. Licencja pozwala na wykorzystanie zdjęć i ich modyfikowanie, z ograniczeniami opisanymi na stronie licencji.
