@@ -1,0 +1,36 @@
+name: Rekos Expressive — kontrola jakości
+
+# Osobny audyt katalogu. Publikacja odbywa się jednym wspólnym workflow pages.yml,
+# aby trzy workflow nie nadpisywały nawzajem tego samego serwisu Pages.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, arena/30cee20b-02bielon]
+    paths:
+      - 'rekos-ekspresyjny/**'
+      - 'rekos-assets/**'
+      - 'scripts/validate-rekos.py'
+      - '.github/workflows/rekos-expressive.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate expressive site
+        run: python3 scripts/validate-rekos.py rekos-ekspresyjny > rekos-expressive-report.txt
+      - name: Save quality report
+        uses: actions/upload-artifact@v4
+        with:
+          name: rekos-expressive-quality-report
+          path: rekos-expressive-report.txt
+          if-no-files-found: error
+          retention-days: 7

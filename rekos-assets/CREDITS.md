@@ -1,0 +1,45 @@
+# Rekos — źródła materiałów
+
+## Dane firmy
+
+- **Rekos / Patryk Rekowski**, Modrzewiowa 7, 83-130 Rajkowy.
+- Telefon **575 152 607** — z przesłanego przez użytkownika logotypu Rekos.
+- E-mail **Wood.renovation.pl@gmail.com**, adres i zakres usług — z publicznego profilu Oferteo: https://www.oferteo.pl/rekos/firma/3950059
+- Obszar działania podany na profilu Oferteo: Warmińsko-mazurskie, Kujawsko-pomorskie, Pomorskie.
+- Profil firmy na Fixly: https://fixly.pl/profil/hrjcqiyr
+- Instagram wskazany przez firmę: https://www.instagram.com/wood.renovation/
+
+Na stronach celowo nie publikuję niepotwierdzonego dopisku „lok. 16” ani danych rejestrowych z niezweryfikowanych źródeł.
+
+## Oryginalne zdjęcia realizacji
+
+Poniższe pliki pochodzą z publicznej galerii profilu Rekos na Oferteo. Są prezentowane jako materiały firmy z podaniem źródła; prawa do zdjęć pozostają u właściciela. Przed komercyjnym wykorzystaniem warto potwierdzić zgodę właściciela galerii.
+
+| Plik w projekcie | Oryginalny adres publiczny |
+| --- | --- |
+| `realizacja-podloga-01.jpg` (2048×2048) | https://static.oferteo.pl/images/portfolio/3950059/orig/175322029-crop-94426710-9704-4c54-bd14-43ebc890403b.jpeg.jpg |
+| `realizacja-podloga-02.jpg` (1440×1440) | https://static.oferteo.pl/images/portfolio/3950059/orig/175326145-crop-2cd54c7b-df4d-4c73-ae19-42a8d9a9d708.jpeg.jpg |
+| `realizacja-schody-01.jpg` (1265×1687) | https://static.oferteo.pl/images/portfolio/3950059/orig/175323791-crop-5bb4bc66-e6e4-4730-89e8-3bb592eaa646.jpeg.jpg |
+| `realizacja-schody-02.jpg` (414×418, kadrowanie nagłówka Instagram) | https://static.oferteo.pl/images/portfolio/3950059/orig/175325013-crop-9844c2af-a3f3-4c91-ab0d-352899053268.jpeg.jpg |
+
+Strona galerii: https://www.oferteo.pl/rekos/firma/3950059
+
+## Logo
+
+- `logo-rekos.jpg` — przesłany przez użytkownika plik `ReksioSponor00.jpg` (2048×1365).
+- `logo-header.png` — kadrowana wersja logotypu przygotowanego wcześniej w projekcie `reksio_plakaty`.
+
+## Zdjęcie stockowe do efektu hero
+
+- **Antoni Shkraba / Pexels**, zdjęcie „Close-up of Sanding Wood”.
+- Strona i licencja: https://www.pexels.com/photo/close-up-of-sanding-wood-5466146/ oraz https://www.pexels.com/license/
+- Pexels podaje wymiary **4000×2667** i oznaczenie **Free**. Licencja Pexels zezwala na bezpłatne wykorzystanie i modyfikację; atrybucja nie jest wymagana, ale jest mile widziana.
+- Wersja wysokiej rozdzielczości jest ładowana z oficjalnego adresu Pexels (parametr `w=2400`). `stock-sanding-fallback.jpg` jest lokalną, zmniejszoną kopią tego samego zdjęcia (1125×750), używaną tylko w razie niedostępności sieci.
+- Adres wysokiej rozdzielczości: https://images.pexels.com/photos/5466146/pexels-photo-5466146.jpeg?auto=compress&cs=tinysrgb&w=2400
+
+## GSAP
+
+- **GSAP 3.13.0** i **ScrollTrigger**, pobrane z oficjalnego pakietu npm `gsap`.
+- Projekt: https://gsap.com/ oraz https://github.com/greensock/GSAP
+- Licencja standardowa „no charge”: https://gsap.com/standard-license
+- Pliki `gsap.min.js` i `ScrollTrigger.min.js` są dołączane lokalnie, dzięki czemu strony nie zależą od CDN przy uruchamianiu animacji.
