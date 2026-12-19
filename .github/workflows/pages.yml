@@ -33,6 +33,20 @@ jobs:
         with:
           enablement: true
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: rekos-cinematic-3d/package-lock.json
+
+      - name: Build REKOS Cinematic
+        working-directory: rekos-cinematic-3d
+        run: |
+          npm ci
+          npm test
+          npm run build
+
       - name: Rebuild portfolio index
         run: python3 portfolio/build.py
 
@@ -48,11 +62,15 @@ jobs:
             --exclude='./.agents' \
             --exclude='./.claude' \
             --exclude='./_site' \
+            --exclude='*/node_modules' \
             --exclude='*/__pycache__' \
             -cf - . | tar -xf - -C _site
           # W artefakcie skille muszą być zwykłymi plikami, nie symlinkami.
           rm -rf _site/skills
           cp -rL skills _site/skills
+          # Replace source with the built app, keeping the other sites.
+          rm -rf _site/rekos-cinematic-3d
+          cp -r rekos-cinematic-3d/dist _site/rekos-cinematic-3d
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
