@@ -1,0 +1,62 @@
+(() => {
+  'use strict';
+  const toggle = document.querySelector('[data-toggle]');
+  const menu = document.querySelector('[data-menu]');
+  const navLinks = [...menu.querySelectorAll('a[href^="#"]')];
+  const sections = navLinks.map(a => document.querySelector(a.hash)).filter(Boolean);
+  const closeMenu = () => { menu.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); toggle.setAttribute('aria-label','Otwórz menu'); };
+  toggle.addEventListener('click', () => { const open = menu.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); toggle.setAttribute('aria-label', open ? 'Zamknij menu' : 'Otwórz menu'); });
+  navLinks.forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+  const updateNav = () => {
+    let active = null;
+    sections.forEach(section => { if (section.getBoundingClientRect().top <= 160) active = section; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 5) active = sections[sections.length - 1];
+    navLinks.forEach(a => { const current = active && a.hash === '#' + active.id; a.classList.toggle('active', !!current); if (current) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current'); });
+  };
+  window.addEventListener('scroll', updateNav, {passive:true}); window.addEventListener('resize', updateNav); updateNav();
+  document.querySelectorAll('img[data-fallback]').forEach(img => {
+    const fallback = () => { if (img.dataset.fallback) { img.src = img.dataset.fallback; delete img.dataset.fallback; } };
+    img.addEventListener('error', fallback); if (img.complete && !img.naturalWidth) fallback();
+  });
+  const gallery = document.querySelector('[data-gallery]');
+  const cards = [...gallery.querySelectorAll('.gallery-item')];
+  const counter = document.querySelector('[data-counter]');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const position = card => card.getBoundingClientRect().left - gallery.getBoundingClientRect().left + gallery.scrollLeft;
+  const current = () => cards.reduce((best, card, index) => Math.abs(position(card) - gallery.scrollLeft) < Math.abs(position(cards[best]) - gallery.scrollLeft) ? index : best, 0);
+  const move = index => { const chosen = Math.max(0, Math.min(cards.length - 1, index)); gallery.scrollTo({left: position(cards[chosen]), behavior: reduced.matches ? 'auto' : 'smooth'}); };
+  document.querySelector('[data-prev]').addEventListener('click', () => move(current() - 1));
+  document.querySelector('[data-next]').addEventListener('click', () => move(current() + 1));
+  gallery.addEventListener('scroll', () => { counter.textContent = `${String(current() + 1).padStart(2,'0')} / ${String(cards.length).padStart(2,'0')}`; }, {passive:true});
+  gallery.addEventListener('keydown', e => { if (e.target === gallery && ['ArrowRight','ArrowLeft'].includes(e.key)) { e.preventDefault(); move(current() + (e.key === 'ArrowRight' ? 1 : -1)); } });
+  let drag = null, moved = false;
+  gallery.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse' && e.button === 0) { drag = {x:e.clientX, scroll:gallery.scrollLeft}; moved = false; } });
+  window.addEventListener('pointermove', e => { if (!drag) return; const delta = e.clientX - drag.x; if (Math.abs(delta) > 7) { moved = true; gallery.scrollLeft = drag.scroll - delta; } });
+  window.addEventListener('pointerup', () => { drag = null; });
+  gallery.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  const dialog = document.querySelector('.lightbox');
+  const image = dialog.querySelector('img');
+  const caption = dialog.querySelector('figcaption');
+  let selected = 0, opener = null;
+  const show = index => { selected = (index + cards.length) % cards.length; const source = cards[selected].querySelector('img'); image.src = source.currentSrc || source.src; image.alt = source.alt; caption.textContent = `${cards[selected].dataset.title} · ${selected + 1} / ${cards.length}`; };
+  cards.forEach((card,index) => card.addEventListener('click', () => { opener = card; show(index); dialog.showModal(); document.body.classList.add('dialog-open'); dialog.querySelector('.lightbox-close').focus(); }));
+  dialog.querySelector('.lightbox-close').addEventListener('click', () => dialog.close());
+  dialog.querySelector('.lightbox-prev').addEventListener('click', () => show(selected - 1));
+  dialog.querySelector('.lightbox-next').addEventListener('click', () => show(selected + 1));
+  dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => { document.body.classList.remove('dialog-open'); if (opener) opener.focus(); });
+  dialog.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(selected + (e.key === 'ArrowRight' ? 1 : -1)); } });
+  const motionButton = document.querySelector('[data-motion]');
+  motionButton.hidden = true;
+  if (window.gsap && window.ScrollTrigger && !reduced.matches) {
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.from('.hero-enter', {opacity:0,y:22,duration:.8,stagger:.12,ease:'power2.out',clearProps:'transform,opacity'});
+    document.querySelectorAll('.reveal').forEach(item => gsap.from(item, {opacity:0,y:24,duration:.7,ease:'power2.out',clearProps:'transform,opacity',scrollTrigger:{trigger:item,start:'top 91%',once:true}}));
+    const floating = gsap.to('[data-card]', {y:-13,rotation:-4,rotationX:16,rotationY:-4,duration:3,ease:'sine.inOut',repeat:-1,yoyo:true,paused:true});
+    ScrollTrigger.create({trigger:'.business',start:'top bottom',end:'bottom top',onEnter:() => { if (motionButton.getAttribute('aria-pressed') === 'false') floating.play(); },onEnterBack:() => { if (motionButton.getAttribute('aria-pressed') === 'false') floating.play(); },onLeave:() => floating.pause(),onLeaveBack:() => floating.pause()});
+    motionButton.hidden = false;
+    motionButton.addEventListener('click', () => { const paused = motionButton.getAttribute('aria-pressed') !== 'true'; motionButton.setAttribute('aria-pressed',String(paused)); motionButton.textContent = paused ? 'Wznów animację' : 'Zatrzymaj animację'; if (paused) floating.pause(); else floating.play(); });
+    reduced.addEventListener('change', e => { if (e.matches) { floating.pause(0); motionButton.hidden = true; } else { motionButton.hidden = false; if (motionButton.getAttribute('aria-pressed') === 'false') floating.play(); } });
+  }
+})();
