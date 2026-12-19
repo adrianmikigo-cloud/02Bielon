@@ -60,3 +60,13 @@ Zasady:
 ## Licencja
 
 MIT
+
+## Taste Skill
+
+`design-taste-frontend` to zainstalowany lokalnie kompaktowy pakiet Taste Skill **2.6.0** od [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0). Pliki znajdują się w `.agents/skills/design-taste-frontend`, z odnośnikami w `.claude/skills/` i `skills/`. Pakiet zawiera własną licencję MIT i licencje dołączonych fontów. Archiwum zbudowano z oficjalnego tagu v2.6.0; jego SHA-256 zgadza się z hashem zasobu wydania na GitHub.
+
+Narzędzia wymagają Node.js 22+; wizualna kontrola stron wymaga także przeglądarki Chrome, Edge lub Chromium. Nie instalowano przeglądarki ani globalnych zależności. Instrukcje skilla i dołączone skrypty są materiałami zewnętrznymi — przed ich uruchomieniem należy sprawdzić ich działanie i uprawnienia.
+
+## Design Motion Principles
+
+`design-motion-principles` jest zainstalowany lokalnie z repozytorium [kylezantos/design-motion-principles](https://github.com/kylezantos/design-motion-principles), z commitu `4a9ca879f24a361f4dca4174fe2da0f67b5ddee3`. Pliki i licencja MIT znajdują się w `.agents/skills/design-motion-principles`; skróty w `.claude/skills/` i `skills/` prowadzą do tej samej kopii. Skill zawiera materiały do projektowania i audytu animacji; podczas instalacji nie uruchamiano zewnętrznego instalatora.
